@@ -1,0 +1,50 @@
+import { assetUrl } from '../lib/assets';
+
+/**
+ * Galería editorial de historiadores y Padres de la Iglesia relevantes para el capítulo.
+ * Muestra retrato en 3:4, fechas, obra citada y cita primaria traducida.
+ */
+export default function WitnessGallery({ witnesses }) {
+  if (!witnesses || !witnesses.length) return null;
+
+  return (
+    <section className="teo-witnesses" aria-labelledby="teo-witnesses-title">
+      <header className="teo-witnesses__head">
+        <h2 id="teo-witnesses-title" className="teo-witnesses__title">
+          Testigos Históricos y Patrísticos
+        </h2>
+        <p className="teo-witnesses__subtitle">
+          Fuentes documentales primarias contemporáneas y patrísticas vinculadas a la exégesis de este capítulo.
+        </p>
+      </header>
+
+      <div className="teo-witnesses__grid">
+        {witnesses.map(w => (
+          <article key={w.id} className="teo-witness">
+            <div className="teo-witness__portrait">
+              <img
+                src={assetUrl(w.portrait)}
+                alt={w.alt}
+                loading="lazy"
+                width="300"
+                height="400"
+              />
+            </div>
+            <div className="teo-witness__body">
+              <div className="teo-witness__top">
+                <h3 className="teo-witness__name">{w.name}</h3>
+                <span className="teo-witness__dates">{w.dates}</span>
+              </div>
+              <p className="teo-witness__role">{w.role}</p>
+              <blockquote className="teo-witness__quote">
+                <p>{w.quote}</p>
+                <footer className="teo-witness__work">{w.work}</footer>
+              </blockquote>
+              <p className="teo-witness__note">{w.note}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+}

@@ -66,6 +66,16 @@
     text-overflow: ellipsis;
   }
 
+  .mnav-top__ctx--link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-right: 0.45rem;
+    color: #e8c776;
+    text-decoration: none;
+    font-weight: 500;
+  }
+
   .mnav-top__actions {
     display: flex;
     align-items: center;
@@ -182,6 +192,44 @@
   .mnav-pop__item:focus-visible {
     background: rgba(255, 255, 255, 0.08);
     color: #e8c776;
+  }
+
+  .mnav-paper {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.45rem;
+    padding: 0.7rem 0.75rem 0.25rem;
+  }
+
+  .mnav-paper__btn {
+    min-height: 44px;
+    padding: 0 0.55rem;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--text);
+    font: inherit;
+    font-size: 0.82rem;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    cursor: pointer;
+  }
+
+  .mnav-paper__btn.is-on {
+    border-color: #d6b25e;
+    color: #e8c776;
+    background: rgba(214, 178, 94, 0.14);
+  }
+
+  .mnav-paper__swatch {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    flex: none;
   }
 
   .mnav-aa__controls {

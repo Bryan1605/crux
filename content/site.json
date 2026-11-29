@@ -11,6 +11,7 @@
       "textColor": "#f4f4f5",
       "links": [
         { "label": "Fundamentos", "href": "/estudio?cat=01-fundamentos", "ariaLabel": "Estudios de fundamentos doctrinales" },
+        { "label": "Teología Sistemática", "href": "/teologia", "ariaLabel": "Teología Sistemática del Preterismo Parcial en tres tomos" },
         { "label": "Parábolas", "href": "/estudio?cat=09-parabolas", "ariaLabel": "Estudios de las parábolas de Jesús" },
         { "label": "Apologética", "href": "/estudio?cat=06-apologetica", "ariaLabel": "Estudios de apologética" },
         { "label": "Preguntas con la Biblia", "href": "/#preguntas-con-la-biblia", "ariaLabel": "Preguntas con la Biblia: todos los fascículos de apologética" }
@@ -52,6 +53,7 @@
     "links": [
       { "label": "Inicio", "href": "/" },
       { "label": "Estudio", "href": "/estudio" },
+      { "label": "Teología Sistemática", "href": "/teologia" },
       { "label": "Concilios", "href": "/concilios" },
       { "label": "Temas", "href": "/temas" },
       { "label": "Buscar", "href": "/buscar" },

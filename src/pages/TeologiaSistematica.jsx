@@ -1,0 +1,994 @@
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useNavigate, useSearchParams } from 'react-router-dom';
+import { gsap } from 'gsap';
+import { motion } from 'motion/react';
+
+import ChapterMediaStage from '../components/ChapterMediaStage';
+import ChapterMotionAid from '../components/ChapterMotionAid';
+import CountUp from '../components/CountUp/CountUp';
+import DosSiglosDiagram from '../components/DosSiglosDiagram';
+import ScriptureDrawer from '../components/ScriptureDrawer';
+import SynopticComparator from '../components/SynopticComparator';
+import WitnessGallery from '../components/WitnessGallery';
+import { getChapterMedia } from '../data/teologiaMedia';
+import { assetUrl } from '../lib/assets';
+import { findPlainBibleRefs, parseBibleRef } from '../lib/bibleRefs';
+import { renderProse } from '../lib/markdown';
+import { useSeo, useSite } from '../lib/site';
+import { teologiaSeo } from '../lib/teologiaSeo';
+
+import './TeologiaSistematica.css';
+
+const PAPER_KEY = 'crux.teologia.papel';
+const FONT_KEY = 'crux.teologia.letra';
+const FS_MIN = 15;
+const FS_MAX = 22;
+
+const PAPERS = [
+  { id: 'noche', label: 'Noche', swatch: '#0e0e12' },
+  { id: 'crema', label: 'Crema', swatch: '#fbf8f1' },
+  { id: 'sepia', label: 'Sepia', swatch: '#f3e7d1' }
+];
+
+const prefersReduced = () =>
+  typeof window !== 'undefined' &&
+  window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const readPref = (key, fallback) => {
+  try {
+    return window.localStorage.getItem(key) ?? fallback;
+  } catch {
+    return fallback;
+  }
+};
+
+const writePref = (key, val) => {
+  try {
+    window.localStorage.setItem(key, String(val));
+  } catch {
+    /* modo privado */
+  }
+};
+
+function slugifyHeading(text) {
+  return String(text || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
+function expandCodeCitations(rawText, baseContext = {}) {
+  const parts = String(rawText || '')
+    .split(';')
+    .map(p => p.trim())
+    .filter(Boolean);
+  if (!parts.length) return null;
+
+  const out = [];
+  let activeCtx = { ...baseContext };
+  for (const part of parts) {
+    const ref = parseBibleRef(part, activeCtx);
+    if (!ref) return null;
+    activeCtx = {
+      bookId: ref.bookId,
+      bookName: ref.bookName,
+      chapter: ref.chapter
+    };
+    out.push({ label: part, ref });
+  }
+  return out;
+}
+
+function getCellContext(el, baseContext) {
+  const td = el.closest?.('td');
+  if (!td) return baseContext;
+  const tr = td.parentElement;
+  const table = td.closest('table');
+  if (!tr || !table) return baseContext;
+  const colIdx = [...tr.children].indexOf(td);
+  const th = table.querySelectorAll('thead tr th')[colIdx];
+  if (!th) return baseContext;
+  const hits = findPlainBibleRefs(th.textContent || '', baseContext);
+  if (!hits.length) return baseContext;
+  const hit = hits[0].ref;
+  return {
+    bookId: hit.bookId,
+    bookName: hit.bookName,
+    chapter: hit.chapter
+  };
+}
+
+function createRefButton(doc, label, ref) {
+  const btn = doc.createElement('button');
+  btn.type = 'button';
+  btn.className = 'teo-bref';
+  btn.textContent = label;
+  btn.dataset.bref = JSON.stringify(ref);
+  btn.title = `Abrir ${ref.bookName} ${ref.chapter} en NTV y original`;
+  return btn;
+}
+
+/** Convierte Markdown a HTML, inyecta ids en <h2> y convierte citas bíblicas (en backticks o prosa) en botones interactivos. */
+function compileChapterHtml(markdownText, baseContext = {}) {
+  const rawHtml = renderProse(markdownText);
+  if (typeof DOMParser === 'undefined') return rawHtml;
+  const doc = new DOMParser().parseFromString(rawHtml, 'text/html');
+  const seen = new Map();
+  doc.querySelectorAll('h2').forEach(h2 => {
+    const base = slugifyHeading(h2.textContent) || 'seccion';
+    const count = (seen.get(base) || 0) + 1;
+    seen.set(base, count);
+    h2.id = count > 1 ? `${base}-${count}` : base;
+  });
+  doc.querySelectorAll('table').forEach(table => {
+    table.setAttribute('tabindex', '0');
+  });
+
+  doc.querySelectorAll('code').forEach(code => {
+    if (code.closest('pre')) return;
+    const cellCtx = getCellContext(code, baseContext);
+    const citations = expandCodeCitations(code.textContent, cellCtx);
+    if (!citations) return;
+
+    const frag = doc.createDocumentFragment();
+    citations.forEach((item, idx) => {
+      if (idx > 0) frag.appendChild(doc.createTextNode('; '));
+      frag.appendChild(createRefButton(doc, item.label, item.ref));
+    });
+    code.replaceWith(frag);
+  });
+
+  // Enlaza también citas bíblicas explícitas en texto corrido (sin modificar enlaces, títulos ni botones)
+  const walker = doc.createTreeWalker(doc.body, NodeFilter.SHOW_TEXT);
+  const textNodes = [];
+  let node;
+  while ((node = walker.nextNode())) {
+    if (!node.nodeValue || !/\d/.test(node.nodeValue)) continue;
+    const parent = node.parentElement;
+    if (!parent || parent.closest('a, button, code, pre, h1, h2, h3, h4, h5, h6')) continue;
+    if (!parent.closest('p, li, blockquote, td')) continue;
+    textNodes.push(node);
+  }
+
+  for (const textNode of textNodes) {
+    const text = textNode.nodeValue;
+    const cellCtx = getCellContext(textNode.parentElement, baseContext);
+    const hits = findPlainBibleRefs(text, cellCtx);
+    if (!hits.length) continue;
+
+    const frag = doc.createDocumentFragment();
+    let cursor = 0;
+    for (const hit of hits) {
+      if (hit.start > cursor) {
+        frag.appendChild(doc.createTextNode(text.slice(cursor, hit.start)));
+      }
+      frag.appendChild(createRefButton(doc, hit.text, hit.ref));
+      cursor = hit.end;
+    }
+    if (cursor < text.length) {
+      frag.appendChild(doc.createTextNode(text.slice(cursor)));
+    }
+    textNode.replaceWith(frag);
+  }
+
+  return doc.body.innerHTML;
+}
+
+function Icon({ name }) {
+  const paths = {
+    back: 'M15 18l-6-6 6-6',
+    next: 'M9 18l6-6-6-6',
+    arrowRight: 'M5 12h14M13 6l6 6-6 6',
+    book: 'M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5zM4 5.5V21',
+    list: 'M4 7h16M4 12h12M4 17h14',
+    search: 'M11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm5-2 4 4'
+  };
+  return (
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+      <path
+        d={paths[name]}
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.75"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+/* -------------------------------------------------------------------------- */
+/* Lector de Folio inmersivo                                                  */
+/* -------------------------------------------------------------------------- */
+
+function FolioReader({
+  catalog,
+  chapter,
+  volume,
+  paper,
+  setPaper,
+  fontSize,
+  setFontSize,
+  onClose,
+  onOpenChapter
+}) {
+  const navigate = useNavigate();
+  const [state, setState] = useState({ status: 'loading', html: '' });
+  const [activeSec, setActiveSec] = useState(chapter.sections?.[0]?.id || '');
+  const [tocOpen, setTocOpen] = useState(false);
+  const [progress, setProgress] = useState(0);
+  const [activeRef, setActiveRef] = useState(null);
+  const articleRef = useRef(null);
+
+  const chapterMedia = useMemo(
+    () => getChapterMedia(volume.id, chapter.slug),
+    [volume.id, chapter.slug]
+  );
+
+  const flatChapters = useMemo(
+    () =>
+      catalog.tomos.flatMap(t =>
+        t.chapters.map(c => ({ tomo: t, chapter: c }))
+      ),
+    [catalog]
+  );
+
+  const currentIdx = flatChapters.findIndex(
+    item => item.tomo.id === volume.id && item.chapter.slug === chapter.slug
+  );
+  const prevItem = currentIdx > 0 ? flatChapters[currentIdx - 1] : null;
+  const nextItem =
+    currentIdx >= 0 && currentIdx < flatChapters.length - 1
+      ? flatChapters[currentIdx + 1]
+      : null;
+
+  useEffect(() => {
+    let alive = true;
+    setState({ status: 'loading', html: '' });
+    setTocOpen(false);
+    setProgress(0);
+    window.scrollTo(0, 0);
+
+    fetch(assetUrl(chapter.file))
+      .then(res => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.text();
+      })
+      .then(md => {
+        if (!alive) return;
+        let baseCtx = { bookId: '', bookName: '', chapter: null };
+        if (volume.id === 'tomo-2') {
+          const m = /^Cap-(\d+)/i.exec(chapter.slug);
+          baseCtx = {
+            bookId: 'apocalipsis',
+            bookName: 'Apocalipsis',
+            chapter: m ? Number(m[1]) : null
+          };
+        } else if (volume.id === 'tomo-3') {
+          baseCtx = {
+            bookId: 'mateo',
+            bookName: 'Mateo',
+            chapter: chapter.slug.startsWith('06') ? 25 : 24
+          };
+        }
+        setState({ status: 'ok', html: compileChapterHtml(md, baseCtx) });
+        setActiveSec(chapter.sections?.[0]?.id || '');
+      })
+      .catch(() => {
+        if (alive) setState({ status: 'error', html: '' });
+      });
+
+    return () => {
+      alive = false;
+    };
+  }, [chapter]);
+
+  // Barra de progreso de lectura
+  useEffect(() => {
+    let raf = 0;
+    const update = () => {
+      raf = 0;
+      const doc = document.documentElement;
+      const total = doc.scrollHeight - window.innerHeight;
+      if (total <= 0) {
+        setProgress(1);
+        return;
+      }
+      setProgress(Math.min(1, Math.max(0, window.scrollY / total)));
+    };
+    const onScroll = () => {
+      if (!raf) raf = requestAnimationFrame(update);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    update();
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      if (raf) cancelAnimationFrame(raf);
+    };
+  }, [state.status]);
+
+  // Seguimiento de la sección visible en el índice lateral
+  useEffect(() => {
+    if (state.status !== 'ok' || !articleRef.current) return undefined;
+    const headings = [...articleRef.current.querySelectorAll('h2[id]')];
+    if (!headings.length) return undefined;
+
+    const obs = new IntersectionObserver(
+      entries => {
+        const visible = entries
+          .filter(e => e.isIntersecting)
+          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visible[0]?.target?.id) setActiveSec(visible[0].target.id);
+      },
+      { rootMargin: '-120px 0px -65% 0px', threshold: 0 }
+    );
+
+    headings.forEach(h => obs.observe(h));
+    return () => obs.disconnect();
+  }, [state.status, state.html]);
+
+  const handleProseClick = useCallback(
+    e => {
+      const brefBtn = e.target.closest('button[data-bref]');
+      if (brefBtn) {
+        try {
+          const parsed = JSON.parse(brefBtn.dataset.bref);
+          setActiveRef(parsed);
+        } catch {
+          /* cita malformada */
+        }
+        return;
+      }
+      const a = e.target.closest('a[href]');
+      if (!a) return;
+      const href = a.getAttribute('href') || '';
+      if (href.startsWith('/')) {
+        e.preventDefault();
+        navigate(href);
+      }
+    },
+    [navigate]
+  );
+
+  const jumpTo = id => {
+    const el = document.getElementById(id);
+    if (el) {
+      el.scrollIntoView({ behavior: prefersReduced() ? 'auto' : 'smooth', block: 'start' });
+      setActiveSec(id);
+      setTocOpen(false);
+    }
+  };
+
+  return (
+    <main
+      id="main"
+      className={`teo-reader teo-papel--${paper}`}
+      style={{ '--teo-accent': volume.accent, '--teo-fs': `${fontSize}px` }}
+    >
+      <div className="teo-reader__bar">
+        <div
+          className="teo-reader__progress"
+          style={{ transform: `scaleX(${progress})` }}
+          aria-hidden="true"
+        />
+        <div className="container teo-reader__bar-inner">
+          <button type="button" className="teo-ctrl teo-ctrl--back" onClick={onClose}>
+            <Icon name="back" />
+            <span>Índice de tomos</span>
+          </button>
+
+          <div className="teo-reader__crumb" aria-label="Ubicación del capítulo">
+            <span>Tomo {volume.num}</span>
+            <span aria-hidden="true">/</span>
+            <strong>{chapter.code}</strong>
+          </div>
+
+          <div className="teo-reader__tools">
+            <div className="teo-papers" role="group" aria-label="Tema de papel">
+              {PAPERS.map(p => (
+                <button
+                  key={p.id}
+                  type="button"
+                  className="teo-paper-btn"
+                  aria-pressed={paper === p.id}
+                  aria-label={`Papel ${p.label}`}
+                  title={`Papel ${p.label}`}
+                  onClick={() => setPaper(p.id)}
+                >
+                  <span
+                    className="teo-paper-btn__swatch"
+                    style={{ backgroundColor: p.swatch }}
+                    aria-hidden="true"
+                  />
+                  <span className="teo-paper-btn__text">{p.label}</span>
+                </button>
+              ))}
+            </div>
+
+            <div className="teo-fontsize" role="group" aria-label="Tamaño de letra">
+              <button
+                type="button"
+                className="teo-ctrl"
+                onClick={() => setFontSize(f => Math.max(FS_MIN, f - 1))}
+                disabled={fontSize <= FS_MIN}
+                aria-label="Reducir tamaño de letra"
+              >
+                A−
+              </button>
+              <button
+                type="button"
+                className="teo-ctrl"
+                onClick={() => setFontSize(f => Math.min(FS_MAX, f + 1))}
+                disabled={fontSize >= FS_MAX}
+                aria-label="Aumentar tamaño de letra"
+              >
+                A+
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div className="container teo-reader__layout">
+        <aside className="teo-toc" aria-label="Índice del capítulo">
+          <button
+            type="button"
+            className="teo-toc__toggle"
+            aria-expanded={tocOpen}
+            onClick={() => setTocOpen(o => !o)}
+          >
+            <Icon name="list" />
+            <span>En este capítulo ({chapter.sections.length})</span>
+          </button>
+
+          <div className={`teo-toc__panel${tocOpen ? ' is-open' : ''}`}>
+            <p className="teo-toc__head">En este capítulo</p>
+            <ol className="teo-toc__list">
+              {chapter.sections.map(sec => (
+                <li key={sec.id}>
+                  <button
+                    type="button"
+                    className={`teo-toc__link${activeSec === sec.id ? ' is-active' : ''}`}
+                    onClick={() => jumpTo(sec.id)}
+                  >
+                    {sec.label}
+                  </button>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </aside>
+
+        <article className="teo-folio">
+          <header className="teo-folio__head">
+            <h1>{chapter.title}</h1>
+            {chapter.subtitle && <p className="teo-folio__sub">{chapter.subtitle}</p>}
+            <div className="teo-folio__meta">
+              <span>Tomo {volume.num}</span>
+              <span aria-hidden="true">·</span>
+              <span>{chapter.code}</span>
+              <span aria-hidden="true">·</span>
+              <span>{chapter.minutes} min de lectura</span>
+              <span aria-hidden="true">·</span>
+              <span>{chapter.words.toLocaleString('es-ES')} palabras</span>
+            </div>
+          </header>
+
+          <ChapterMediaStage media={chapterMedia} />
+
+          {chapterMedia.synoptic && (
+            <SynopticComparator chapterSlug={chapter.slug} />
+          )}
+
+          {chapterMedia.aid && (
+            <ChapterMotionAid aidType={chapterMedia.aid} />
+          )}
+
+          {state.status === 'loading' && (
+            <div className="teo-folio__state" aria-busy="true">
+              Abriendo folio del capítulo…
+            </div>
+          )}
+
+          {state.status === 'error' && (
+            <div className="teo-folio__state">
+              <p>No se pudo cargar este capítulo. Comprueba tu conexión e inténtalo de nuevo.</p>
+              <button type="button" className="btn btn--ghost" onClick={onClose}>
+                Volver al índice
+              </button>
+            </div>
+          )}
+
+          {state.status === 'ok' && (
+            <div
+              ref={articleRef}
+              className="teo-prose"
+              onClick={handleProseClick}
+              dangerouslySetInnerHTML={{ __html: state.html }}
+            />
+          )}
+
+          <WitnessGallery witnesses={chapterMedia.witnesses} />
+
+          <nav className="teo-pager" aria-label="Navegación entre capítulos">
+            {prevItem ? (
+              <button
+                type="button"
+                className="teo-pager__btn"
+                onClick={() => onOpenChapter(prevItem.tomo.id, prevItem.chapter.slug)}
+              >
+                <span className="teo-pager__dir">
+                  <Icon name="back" /> Capítulo anterior · Tomo {prevItem.tomo.num}
+                </span>
+                <strong>{prevItem.chapter.title}</strong>
+              </button>
+            ) : (
+              <div />
+            )}
+
+            {nextItem && (
+              <button
+                type="button"
+                className="teo-pager__btn teo-pager__btn--next"
+                onClick={() => onOpenChapter(nextItem.tomo.id, nextItem.chapter.slug)}
+              >
+                <span className="teo-pager__dir">
+                  Siguiente capítulo · Tomo {nextItem.tomo.num} <Icon name="next" />
+                </span>
+                <strong>{nextItem.chapter.title}</strong>
+              </button>
+            )}
+          </nav>
+        </article>
+      </div>
+
+      <ScriptureDrawer
+        passageRef={activeRef}
+        onClose={() => setActiveRef(null)}
+      />
+    </main>
+  );
+}
+
+/* -------------------------------------------------------------------------- */
+/* Página principal: Hub editorial de los III Tomos                           */
+/* -------------------------------------------------------------------------- */
+
+export default function TeologiaSistematica() {
+  const site = useSite();
+  const [searchParams, setSearchParams] = useSearchParams();
+  const [catalog, setCatalog] = useState(null);
+  const [loadError, setLoadError] = useState(false);
+  const [query, setQuery] = useState('');
+  const [searchAll, setSearchAll] = useState(false);
+  const [paper, setPaper] = useState(() => readPref(PAPER_KEY, 'noche'));
+  const [fontSize, setFontSize] = useState(() => {
+    const n = Number(readPref(FONT_KEY, '17'));
+    return Number.isFinite(n) ? Math.min(FS_MAX, Math.max(FS_MIN, n)) : 17;
+  });
+
+  const heroRef = useRef(null);
+  const catalogSectionRef = useRef(null);
+
+  const paramTomo = searchParams.get('tomo') || 'tomo-1';
+  const paramDoc = searchParams.get('doc') || '';
+
+  useEffect(() => {
+    writePref(PAPER_KEY, paper);
+    if (typeof window !== 'undefined') {
+      window.dispatchEvent(new CustomEvent('crux:teologia-paper', { detail: paper }));
+    }
+  }, [paper]);
+
+  useEffect(() => {
+    const onPaperEvent = e => {
+      const next = e.detail;
+      if (next && PAPERS.some(p => p.id === next)) {
+        setPaper(prev => (prev === next ? prev : next));
+      }
+    };
+    window.addEventListener('crux:teologia-paper', onPaperEvent);
+    return () => window.removeEventListener('crux:teologia-paper', onPaperEvent);
+  }, []);
+
+  useEffect(() => {
+    writePref(FONT_KEY, fontSize);
+  }, [fontSize]);
+
+  useEffect(() => {
+    let alive = true;
+    fetch(assetUrl('/textos/teologia/index.json'))
+      .then(res => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+      })
+      .then(data => {
+        if (alive) setCatalog(data);
+      })
+      .catch(() => {
+        if (alive) setLoadError(true);
+      });
+    return () => {
+      alive = false;
+    };
+  }, []);
+
+  const activeSelection = useMemo(() => {
+    if (!catalog) return { volume: null, chapter: null };
+    const vol =
+      catalog.tomos.find(t => t.id === paramTomo) || catalog.tomos[0] || null;
+    const chap =
+      paramDoc && vol ? vol.chapters.find(c => c.slug === paramDoc) || null : null;
+    return { volume: vol, chapter: chap };
+  }, [catalog, paramTomo, paramDoc]);
+
+  const baseSeo = teologiaSeo(site.marca.nombre);
+  useSeo(
+    activeSelection.chapter
+      ? {
+          title: `${activeSelection.chapter.title} — ${site.marca.nombre}`,
+          description: activeSelection.chapter.thesis || baseSeo.description,
+          ogImage: site.seo?.ogImage
+        }
+      : {
+          ...baseSeo,
+          ogImage: site.seo?.ogImage
+        }
+  );
+
+  // Entrada cinética editorial del hero (solo cuando no está abierto el lector)
+  useEffect(() => {
+    if (!catalog || activeSelection.chapter) return undefined;
+    const el = heroRef.current;
+    if (!el || prefersReduced()) return undefined;
+
+    const ctx = gsap.context(() => {
+      const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+      tl.from('.teo-hero__title', {
+        y: 26,
+        opacity: 0,
+        duration: 0.72,
+        clearProps: 'transform,opacity'
+      })
+        .from(
+          '.teo-hero__rule',
+          {
+            scaleX: 0,
+            transformOrigin: 'left center',
+            duration: 0.6,
+            clearProps: 'transform'
+          },
+          '-=0.45'
+        )
+        .from(
+          '.teo-hero__lead, .teo-hero__actions, .teo-hero__ledger',
+          {
+            y: 16,
+            opacity: 0,
+            duration: 0.55,
+            stagger: 0.08,
+            clearProps: 'transform,opacity'
+          },
+          '-=0.38'
+        );
+    }, heroRef);
+
+    return () => ctx.revert();
+  }, [catalog, activeSelection.chapter]);
+
+  const openChapter = useCallback(
+    (tomoId, slug) => {
+      setSearchParams({ tomo: tomoId, doc: slug });
+    },
+    [setSearchParams]
+  );
+
+  const selectVolume = useCallback(
+    tomoId => {
+      setSearchParams({ tomo: tomoId });
+    },
+    [setSearchParams]
+  );
+
+  const closeReader = useCallback(() => {
+    setSearchParams({ tomo: activeSelection.volume?.id || 'tomo-1' });
+  }, [activeSelection.volume, setSearchParams]);
+
+  const filteredItems = useMemo(() => {
+    if (!catalog) return [];
+    const q = query.trim().toLowerCase();
+    const pool = searchAll
+      ? catalog.tomos.flatMap(t => t.chapters.map(c => ({ tomo: t, chapter: c })))
+      : (activeSelection.volume?.chapters || []).map(c => ({
+          tomo: activeSelection.volume,
+          chapter: c
+        }));
+
+    if (!q) return pool;
+    return pool.filter(({ tomo, chapter }) => {
+      const hay = `${tomo.shortLabel} ${chapter.code} ${chapter.title} ${chapter.subtitle} ${chapter.thesis}`.toLowerCase();
+      return hay.includes(q);
+    });
+  }, [catalog, activeSelection.volume, query, searchAll]);
+
+  if (loadError) {
+    return (
+      <main id="main" className="teo-page">
+        <div className="container teo-state">
+          <h1>Teología Sistemática del Preterismo Parcial</h1>
+          <p className="muted">No se pudo cargar el catálogo de los tres tomos.</p>
+        </div>
+      </main>
+    );
+  }
+
+  if (!catalog) {
+    return (
+      <main id="main" className="teo-page">
+        <div className="container teo-state" aria-busy="true">
+          <p className="muted">Cargando los tres tomos de Teología Sistemática…</p>
+        </div>
+      </main>
+    );
+  }
+
+  if (activeSelection.chapter && activeSelection.volume) {
+    return (
+      <FolioReader
+        catalog={catalog}
+        chapter={activeSelection.chapter}
+        volume={activeSelection.volume}
+        paper={paper}
+        setPaper={setPaper}
+        fontSize={fontSize}
+        setFontSize={setFontSize}
+        onClose={closeReader}
+        onOpenChapter={openChapter}
+      />
+    );
+  }
+
+  const activeVol = activeSelection.volume || catalog.tomos[0];
+
+  return (
+    <main id="main" className="teo-page">
+      <header ref={heroRef} className="teo-hero">
+        {catalog.heroImage && (
+          <div className="teo-hero__media" aria-hidden="true">
+            <img src={assetUrl(catalog.heroImage)} alt="" />
+          </div>
+        )}
+        <div className="container teo-hero__inner">
+          <h1 className="teo-hero__title">Teología Sistemática del Preterismo Parcial</h1>
+
+          <div className="teo-hero__rule" aria-hidden="true" />
+
+          <div className="teo-hero__grid">
+            <div className="teo-hero__copy">
+              <p className="teo-hero__lead">
+                Obra doctrinal en tres tomos sobre el amilenialismo reformado y el preterismo parcial ortodoxo: la estructura bíblica de los Dos Siglos aplicada desde la teología sistemática hasta el Apocalipsis completo y el Discurso del Monte de los Olivos.
+              </p>
+              <div className="teo-hero__actions">
+                <button
+                  type="button"
+                  className="btn btn--primary teo-btn"
+                  onClick={() =>
+                    openChapter(
+                      catalog.tomos[0].id,
+                      catalog.tomos[0].chapters[0].slug
+                    )
+                  }
+                >
+                  <Icon name="book" />
+                  <span>Comenzar por el Bloque I</span>
+                </button>
+                <button
+                  type="button"
+                  className="btn btn--ghost teo-btn"
+                  onClick={() =>
+                    catalogSectionRef.current?.scrollIntoView({
+                      behavior: prefersReduced() ? 'auto' : 'smooth'
+                    })
+                  }
+                >
+                  <span>Explorar los {catalog.totals.chapters} capítulos</span>
+                  <Icon name="arrowRight" />
+                </button>
+              </div>
+            </div>
+
+            <dl className="teo-hero__ledger">
+              <div>
+                <dt>Volúmenes</dt>
+                <dd>
+                  <CountUp to={catalog.totals.volumes} duration={0.65} /> tomos
+                </dd>
+              </div>
+              <div>
+                <dt>Extensión total</dt>
+                <dd>
+                  <CountUp to={catalog.totals.chapters} duration={0.75} /> capítulos
+                </dd>
+              </div>
+              <div>
+                <dt>Cuerpo escrito</dt>
+                <dd>
+                  <CountUp to={catalog.totals.words} separator="." duration={0.85} /> palabras
+                </dd>
+              </div>
+              <div>
+                <dt>Lectura estimada</dt>
+                <dd>
+                  ~<CountUp to={catalog.totals.hours} duration={0.65} /> horas
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </header>
+
+      <DosSiglosDiagram onOpenChapter={openChapter} />
+
+      <section
+        ref={catalogSectionRef}
+        className="teo-catalog"
+        aria-labelledby="teo-catalog-heading"
+      >
+        <div className="container">
+          <div className="teo-catalog__head">
+            <h2 id="teo-catalog-heading">Índice de los Tres Tomos</h2>
+            <p className="muted">
+              Elige un volumen para navegar por sus capítulos o filtra por pasaje bíblico, doctrina o término teológico.
+            </p>
+          </div>
+
+          <div className="teo-volumes" role="tablist" aria-label="Seleccionar tomo">
+            {catalog.tomos.map(vol => {
+              const isSelected = vol.id === activeVol.id;
+              return (
+                <button
+                  key={vol.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={isSelected}
+                  className={`teo-volume-tab${isSelected ? ' is-active' : ''}`}
+                  style={{ '--vol-accent': vol.accent }}
+                  onClick={() => {
+                    selectVolume(vol.id);
+                    setSearchAll(false);
+                  }}
+                >
+                  {isSelected && (
+                    <motion.span
+                      layoutId="teo-volume-indicator"
+                      className="teo-volume-tab__bg"
+                      transition={{ type: 'spring', stiffness: 380, damping: 32 }}
+                    />
+                  )}
+                  <span className="teo-volume-tab__num">Tomo {vol.num}</span>
+                  <strong className="teo-volume-tab__title">{vol.title}</strong>
+                  <span className="teo-volume-tab__meta">
+                    {vol.chapterCount} capítulos · {vol.words.toLocaleString('es-ES')} palabras
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+
+          <article
+            className="teo-plate"
+            style={{ '--vol-accent': activeVol.accent }}
+          >
+            <div className="teo-plate__art" aria-hidden="true">
+              {activeVol.cover ? (
+                <img src={assetUrl(activeVol.cover)} alt="" loading="lazy" />
+              ) : (
+                <div className="teo-plate__typographic">
+                  <span className="teo-plate__roman">{activeVol.num}</span>
+                  <span className="teo-plate__line" />
+                  <span className="teo-plate__cap">Tomo {activeVol.num}</span>
+                </div>
+              )}
+            </div>
+
+            <div className="teo-plate__body">
+              <h3>{activeVol.title}</h3>
+              <p className="teo-plate__sub">{activeVol.subtitle}</p>
+              <p className="teo-plate__summary">{activeVol.summary}</p>
+              <div className="teo-plate__foot">
+                <span>{activeVol.chapterCount} entregas redactadas</span>
+                <span aria-hidden="true">·</span>
+                <span>~{activeVol.minutes} min de lectura completa</span>
+                <button
+                  type="button"
+                  className="btn btn--ghost teo-btn"
+                  onClick={() => openChapter(activeVol.id, activeVol.chapters[0].slug)}
+                >
+                  <span>Abrir {activeVol.chapters[0].code}</span>
+                  <Icon name="arrowRight" />
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <div className="teo-toolbar">
+            <label className="teo-search" htmlFor="teo-search-input">
+              <Icon name="search" />
+              <input
+                id="teo-search-input"
+                type="search"
+                className="teo-search__input"
+                value={query}
+                onChange={e => setQuery(e.target.value)}
+                placeholder="Filtrar por capítulo, pasaje (ej. Mt 24, Ap 20, Dn 9) o término…"
+              />
+            </label>
+
+            <button
+              type="button"
+              className="chip teo-scope-btn"
+              aria-pressed={searchAll}
+              onClick={() => setSearchAll(s => !s)}
+            >
+              {searchAll ? 'Buscando en los 3 tomos' : `Solo en Tomo ${activeVol.num}`}
+            </button>
+          </div>
+
+          {filteredItems.length === 0 ? (
+            <div className="teo-empty">
+              <p>No hay capítulos que coincidan con «{query}».</p>
+              <button
+                type="button"
+                className="btn btn--ghost"
+                onClick={() => {
+                  setQuery('');
+                  setSearchAll(true);
+                }}
+              >
+                Limpiar filtro
+              </button>
+            </div>
+          ) : (
+            <ol className="teo-list">
+              {filteredItems.map(({ tomo, chapter }) => (
+                <li
+                  key={chapter.id}
+                  className="teo-item"
+                  style={{ '--vol-accent': tomo.accent }}
+                >
+                  <button
+                    type="button"
+                    className="teo-item__btn"
+                    onClick={() => openChapter(tomo.id, chapter.slug)}
+                  >
+                    <div className="teo-item__code">
+                      {searchAll && <span>Tomo {tomo.num} · </span>}
+                      <strong>{chapter.code}</strong>
+                    </div>
+
+                    <div className="teo-item__main">
+                      <h3>{chapter.title}</h3>
+                      {chapter.thesis && <p>{chapter.thesis}</p>}
+                    </div>
+
+                    <div className="teo-item__aside">
+                      <span>{chapter.minutes} min</span>
+                      <span className="teo-item__words">
+                        {chapter.words.toLocaleString('es-ES')} pal.
+                      </span>
+                      <span className="teo-item__arrow" aria-hidden="true">
+                        <Icon name="arrowRight" />
+                      </span>
+                    </div>
+                  </button>
+                </li>
+              ))}
+            </ol>
+          )}
+        </div>
+      </section>
+    </main>
+  );
+}

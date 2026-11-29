@@ -15,6 +15,7 @@ const Adventismo = lazy(() => import('./pages/Adventismo'));
 const Dispensacionalismo = lazy(() => import('./pages/Dispensacionalismo'));
 const GuiaLectura = lazy(() => import('./pages/GuiaLectura'));
 const BibliaHebreo = lazy(() => import('./pages/BibliaHebreo'));
+const TeologiaSistematica = lazy(() => import('./pages/TeologiaSistematica'));
 
 import Home from './pages/Home';
 import Estudio from './pages/Estudio';
@@ -113,6 +114,14 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/estudio" element={<Estudio />} />
+          <Route
+            path="/teologia"
+            element={
+              <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
+                <TeologiaSistematica />
+              </Suspense>
+            }
+          />
           <Route path="/estudio/personajes/:slug" element={<Personaje />} />
           <Route path="/estudio/:slug" element={<EstudioDetalle />} />
           <Route path="/biblia" element={<Biblia />} />

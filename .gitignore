@@ -42,6 +42,13 @@ src/assets/imgs/**/*.jpg
 src/assets/imgs/**/*.jpeg
 src/assets/imgs/Portadas_Para_Biblía_Patrística_Optimizadas/
 src/assets/imgs/Fundamentos/
+src/assets/imgs/Cayo_Suetonio_Tranquilo/
+src/assets/imgs/Eusebio_de_Cesarea*/
+src/assets/imgs/Flavio_Josefo/
+src/assets/imgs/Publio_Cornelio*/
+src/assets/imgs/San_Agustín*/
+src/assets/imgs/San_Juan_Crisóstomo*/
+src/assets/imgs/Teología Sistematica/
 
 # Claude Code: ajustes personales (los comandos y launch.json sí se versionan)
 .claude/settings.local.json

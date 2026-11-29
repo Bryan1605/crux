@@ -1,0 +1,1471 @@
+{
+  "title": "Teología Sistemática del Preterismo Parcial",
+  "author": "Bryan Colmenares",
+  "updated": "Noviembre de 2026",
+  "heroImage": "/img/teologia/hero-dos-siglos.webp",
+  "totals": {
+    "volumes": 3,
+    "chapters": 38,
+    "words": 129219,
+    "hours": 10
+  },
+  "tomos": [
+    {
+      "id": "tomo-1",
+      "num": "I",
+      "shortLabel": "Tomo I · Sistemática",
+      "title": "Teología Sistemática del Preterismo Parcial",
+      "subtitle": "Bloques I al VIII, Pneumatología y Glosario Técnico",
+      "summary": "Arquitectura doctrinal reformada desde la estructura bíblica de los Dos Siglos: bibliología, soberanía pactual, antropología psicosomática, cristología, pneumatología, eclesiología y escatología consumada.",
+      "accent": "#d4b47c",
+      "cover": "/img/teologia/tomo-1-arquitectura.webp",
+      "chapterCount": 10,
+      "words": 32778,
+      "minutes": 149,
+      "chapters": [
+        {
+          "id": "tomo-1/01-Prolegomenos-Hermeneutica-de-los-Dos-Siglos",
+          "slug": "01-Prolegomenos-Hermeneutica-de-los-Dos-Siglos",
+          "code": "Bloque I",
+          "title": "Bloque I · Prolegómenos: Hermenéutica de los Dos Siglos",
+          "fullTitle": "Bloque I · Prolegómenos: Hermenéutica de los Dos Siglos",
+          "subtitle": "Tomo I · Teología Sistemática del Preterismo Parcial",
+          "thesis": "Canon hermenéutico de audiencia: No es legítimo extraer de un texto profético una conclusión doctrinal que los receptores originales, provistos del Antiguo Testamento y de su lengua griega, jamás habrían pod…",
+          "words": 5506,
+          "minutes": 25,
+          "file": "/textos/teologia/tomo-1/01-Prolegomenos-Hermeneutica-de-los-Dos-Siglos.md",
+          "sections": [
+            {
+              "id": "introduccion-por-que-la-escatologia-deja-de-ser-un-apendice",
+              "label": "Introducción: por qué la escatología deja de ser un apéndice"
+            },
+            {
+              "id": "1-1-la-estructura-biblica-de-los-dos-siglos-aion-presente-vs-aion-venidero",
+              "label": "1.1 La estructura bíblica de los dos siglos (aiōn presente vs. aiōn venidero)"
+            },
+            {
+              "id": "1-2-reglas-objetivas-de-interpretacion-el-filtro-hermeneutico",
+              "label": "1.2 Reglas objetivas de interpretación (el filtro hermenéutico)"
+            },
+            {
+              "id": "1-3-matriz-de-demarcacion-el-blindaje-contra-la-arbitrariedad",
+              "label": "1.3 Matriz de demarcación: el blindaje contra la arbitrariedad"
+            },
+            {
+              "id": "1-4-falacias-exegeticas-de-los-extremos-y-dialogo-milenial",
+              "label": "1.4 Falacias exegéticas de los extremos y diálogo milenial"
+            },
+            {
+              "id": "1-5-sintesis-del-bloque-i-y-mapa-de-fuentes",
+              "label": "1.5 Síntesis del Bloque I y mapa de fuentes"
+            }
+          ]
+        },
+        {
+          "id": "tomo-1/02-Bibliologia-Revelacion-Pactos-y-Canon",
+          "slug": "02-Bibliologia-Revelacion-Pactos-y-Canon",
+          "code": "Bloque II",
+          "title": "Bloque II · Bibliología: Revelación, Pactos y Cierre del Canon",
+          "fullTitle": "Bloque II · Bibliología: Revelación, Pactos y Cierre del Canon",
+          "subtitle": "Tomo I · Teología Sistemática del Preterismo Parcial",
+          "thesis": "En la teología reformada clásica, la doctrina de las Sagradas Escrituras (Bibliología) suele tratarse desde los atributos formales del texto: inspiración, inerrancia, autoridad, claridad y suficiencia (2 Ti…",
+          "words": 3427,
+          "minutes": 16,
+          "file": "/textos/teologia/tomo-1/02-Bibliologia-Revelacion-Pactos-y-Canon.md",
+          "sections": [
+            {
+              "id": "introduccion-la-escritura-como-documento-pactual",
+              "label": "Introducción: la Escritura como documento pactual"
+            },
+            {
+              "id": "2-1-revelacion-especial-y-transiciones-pactuales",
+              "label": "2.1 Revelación especial y transiciones pactuales"
+            },
+            {
+              "id": "2-2-datacion-del-nuevo-testamento-y-el-debate-neron-vs-domiciano",
+              "label": "2.2 Datación del Nuevo Testamento y el debate Nerón vs. Domiciano"
+            },
+            {
+              "id": "2-3-independencia-estructural-por-que-el-sistema-no-es-fragil-ante-la-fecha-de-patmos",
+              "label": "2.3 Independencia estructural: por qué el sistema no es frágil ante la fecha de Patmos"
+            },
+            {
+              "id": "2-4-el-ano-70-d-c-el-cierre-apostolico-y-la-vigencia-permanente-del-canon",
+              "label": "2.4 El año 70 d. C., el cierre apostólico y la vigencia permanente del Canon"
+            },
+            {
+              "id": "2-5-sintesis-del-bloque-ii-y-mapa-de-fuentes",
+              "label": "2.5 Síntesis del Bloque II y mapa de fuentes"
+            }
+          ]
+        },
+        {
+          "id": "tomo-1/03-Teologia-Propia-Soberania-Pacto-y-Juicio",
+          "slug": "03-Teologia-Propia-Soberania-Pacto-y-Juicio",
+          "code": "Bloque III",
+          "title": "Bloque III · Teología Propia: Soberanía, Pacto y Juicio en la Historia",
+          "fullTitle": "Bloque III · Teología Propia: Soberanía, Pacto y Juicio en la Historia",
+          "subtitle": "Tomo I · Teología Sistemática del Preterismo Parcial",
+          "thesis": "Ninguna escatología es más sólida que la doctrina de Dios que la sustenta. Cuando se pregunta por qué la caída de Jerusalén y la destrucción del Templo en el año 70 d. C. ocupan un lugar tan decisivo en los…",
+          "words": 3018,
+          "minutes": 14,
+          "file": "/textos/teologia/tomo-1/03-Teologia-Propia-Soberania-Pacto-y-Juicio.md",
+          "sections": [
+            {
+              "id": "introduccion-el-caracter-de-dios-como-raiz-del-juicio-pactual",
+              "label": "Introducción: el carácter de Dios como raíz del juicio pactual"
+            },
+            {
+              "id": "3-1-el-dios-trino-como-senor-de-los-pactos",
+              "label": "3.1 El Dios Trino como Señor de los pactos"
+            },
+            {
+              "id": "3-2-el-dia-del-senor-y-la-teofania-judicial-de-venir-en-las-nubes",
+              "label": "3.2 El «Día del Señor» y la teofanía judicial de «venir en las nubes»"
+            },
+            {
+              "id": "3-3-providencia-soberania-y-los-imperios-humanos-como-vara-judicial",
+              "label": "3.3 Providencia, soberanía y los imperios humanos como vara judicial"
+            },
+            {
+              "id": "3-4-sintesis-del-bloque-iii-y-mapa-de-fuentes",
+              "label": "3.4 Síntesis del Bloque III y mapa de fuentes"
+            }
+          ]
+        },
+        {
+          "id": "tomo-1/04-Antropologia-y-Hamartiologia-Creacion-y-Muerte",
+          "slug": "04-Antropologia-y-Hamartiologia-Creacion-y-Muerte",
+          "code": "Bloque IV",
+          "title": "Bloque IV · Antropología y Hamartiología: Unidad Psicosomática y Muerte",
+          "fullTitle": "Bloque IV · Antropología y Hamartiología: Unidad Psicosomática y Muerte",
+          "subtitle": "Tomo I · Teología Sistemática del Preterismo Parcial",
+          "thesis": "«Entonces Jehová Dios formó al hombre del polvo de la tierra, y sopló en su nariz aliento de vida, y fue el hombre un ser viviente (néfesh jayáh).» (Gn 2:7)",
+          "words": 2657,
+          "minutes": 12,
+          "file": "/textos/teologia/tomo-1/04-Antropologia-y-Hamartiologia-Creacion-y-Muerte.md",
+          "sections": [
+            {
+              "id": "introduccion-por-que-la-doctrina-del-hombre-decide-la-escatologia",
+              "label": "Introducción: por qué la doctrina del hombre decide la escatología"
+            },
+            {
+              "id": "4-1-el-ser-humano-como-unidad-psicosomatica-creada-buena-por-dios",
+              "label": "4.1 El ser humano como unidad psicosomática creada buena por Dios"
+            },
+            {
+              "id": "4-2-el-pecado-de-adan-y-la-muerte-fisica-como-intrusa-el-ultimo-enemigo",
+              "label": "4.2 El pecado de Adán y la muerte física como intrusa («el último enemigo»)"
+            },
+            {
+              "id": "4-3-el-blindaje-anti-dualista-frontera-irreconciliable-con-el-preterismo-total",
+              "label": "4.3 El blindaje anti-dualista: frontera irreconciliable con el Preterismo Total"
+            },
+            {
+              "id": "4-4-sintesis-del-bloque-iv-y-mapa-de-fuentes",
+              "label": "4.4 Síntesis del Bloque IV y mapa de fuentes"
+            }
+          ]
+        },
+        {
+          "id": "tomo-1/05-Cristologia-Rey-Entronizado-y-Vindicado",
+          "slug": "05-Cristologia-Rey-Entronizado-y-Vindicado",
+          "code": "Bloque V",
+          "title": "Bloque V · Cristología: El Rey Entronizado y Vindicado",
+          "fullTitle": "Bloque V · Cristología: El Rey Entronizado y Vindicado",
+          "subtitle": "Tomo I · Teología Sistemática del Preterismo Parcial",
+          "thesis": "«Mas ahora Cristo ha resucitado de los muertos; primicias (aparchē) de los que durmieron es hecho. Porque por cuanto la muerte entró por un hombre, también por un hombre la resurrección de los muertos… Cada…",
+          "words": 2976,
+          "minutes": 14,
+          "file": "/textos/teologia/tomo-1/05-Cristologia-Rey-Entronizado-y-Vindicado.md",
+          "sections": [
+            {
+              "id": "introduccion-christus-victor-ya-reina",
+              "label": "Introducción: Christus Victor ya reina"
+            },
+            {
+              "id": "5-1-la-resurreccion-corporal-de-cristo-como-primicias-reales-1-co-15-20-23",
+              "label": "5.1 La resurrección corporal de Cristo como primicias reales (1 Co 15:20–23)"
+            },
+            {
+              "id": "5-2-ascension-y-entronizacion-a-la-diestra-del-padre",
+              "label": "5.2 Ascensión y entronización a la diestra del Padre"
+            },
+            {
+              "id": "5-3-el-triple-oficio-munus-triplex-vindicado-en-el-ano-70-d-c",
+              "label": "5.3 El triple oficio (Munus Triplex) vindicado en el año 70 d. C."
+            },
+            {
+              "id": "5-4-sintesis-del-bloque-v-y-mapa-de-fuentes",
+              "label": "5.4 Síntesis del Bloque V y mapa de fuentes"
+            }
+          ]
+        },
+        {
+          "id": "tomo-1/06-Soteriologia-Ya-pero-Todavia-No",
+          "slug": "06-Soteriologia-Ya-pero-Todavia-No",
+          "code": "Bloque VI",
+          "title": "Bloque VI · Soteriología: El «Ya, pero Todavía No»",
+          "fullTitle": "Bloque VI · Soteriología: El «Ya, pero Todavía No»",
+          "subtitle": "Tomo I · Teología Sistemática del Preterismo Parcial",
+          "thesis": "«…y vivieron y reinaron con Cristo mil años. Pero los otros muertos no volvieron a vivir hasta que se cumplieron mil años. Esta es la primera resurrección. Bienaventurado y santo el que tiene parte en la pri…",
+          "words": 2493,
+          "minutes": 11,
+          "file": "/textos/teologia/tomo-1/06-Soteriologia-Ya-pero-Todavia-No.md",
+          "sections": [
+            {
+              "id": "introduccion-la-salvacion-entre-la-inauguracion-y-la-consumacion",
+              "label": "Introducción: la salvación entre la inauguración y la consumación"
+            },
+            {
+              "id": "6-1-gracia-soberana-justificacion-e-irrevocabilidad-de-la-salvacion",
+              "label": "6.1 Gracia soberana, justificación e irrevocabilidad de la salvación"
+            },
+            {
+              "id": "6-2-las-dos-resurrecciones-en-el-nuevo-testamento",
+              "label": "6.2 Las dos resurrecciones en el Nuevo Testamento"
+            },
+            {
+              "id": "6-3-el-estado-intermedio-y-la-esperanza-de-la-glorificacion",
+              "label": "6.3 El estado intermedio y la esperanza de la glorificación"
+            },
+            {
+              "id": "6-4-sintesis-del-bloque-vi-y-mapa-de-fuentes",
+              "label": "6.4 Síntesis del Bloque VI y mapa de fuentes"
+            }
+          ]
+        },
+        {
+          "id": "tomo-1/06B-Pneumatologia-Espiritu-en-los-Dos-Siglos",
+          "slug": "06B-Pneumatologia-Espiritu-en-los-Dos-Siglos",
+          "code": "Bloque VI-B",
+          "title": "06B-Pneumatologia-Espiritu-en-los-Dos-Siglos",
+          "fullTitle": "06B-Pneumatologia-Espiritu-en-los-Dos-Siglos",
+          "subtitle": "",
+          "thesis": "En el marco amilenial del preterismo parcial, la pneumatología articula el puente orgánico entre el «ya» de la resurrección de Cristo y el «todavía no» de la consumación corporal. El derramamiento de Penteco…",
+          "words": 2020,
+          "minutes": 9,
+          "file": "/textos/teologia/tomo-1/06B-Pneumatologia-Espiritu-en-los-Dos-Siglos.md",
+          "sections": [
+            {
+              "id": "6b-1-pentecostes-y-joel-2-28-32-los-postreros-dias-previos-al-ano-70-d-c",
+              "label": "6B.1 Pentecostés y Joel 2:28–32: los «postreros días» previos al año 70 d. C."
+            },
+            {
+              "id": "6b-2-dones-fundacionales-y-revelatorios-30-70-d-c-frente-a-la-obra-ordinaria-del-espiritu",
+              "label": "6B.2 Dones fundacionales y revelatorios (30–70 d. C.) frente a la obra ordinaria del Espíritu"
+            },
+            {
+              "id": "6b-3-el-espiritu-como-arras-y-primicias-de-la-resurreccion-corporal-futura",
+              "label": "6B.3 El Espíritu como arras y primicias de la resurrección corporal futura"
+            },
+            {
+              "id": "6b-4-el-espiritu-en-el-apocalipsis-y-dialogo-amilenial-vs-postmilenial",
+              "label": "6B.4 El Espíritu en el Apocalipsis y diálogo Amilenial vs. Postmilenial"
+            },
+            {
+              "id": "6b-5-sintesis-doctrinal-autoevaluacion-y-fuentes-verificadas",
+              "label": "6B.5 Síntesis doctrinal, autoevaluación y fuentes verificadas"
+            }
+          ]
+        },
+        {
+          "id": "tomo-1/07-Eclesiologia-Israel-Reconstituido-y-Templo",
+          "slug": "07-Eclesiologia-Israel-Reconstituido-y-Templo",
+          "code": "Bloque VII",
+          "title": "Bloque VII · Eclesiología: El Israel Reconstituido y el Nuevo Templo",
+          "fullTitle": "Bloque VII · Eclesiología: El Israel Reconstituido y el Nuevo Templo",
+          "subtitle": "Tomo I · Teología Sistemática del Preterismo Parcial",
+          "thesis": "«Habiendo recibido el perdón de los pecados, y puesta nuestra confianza en el nombre del Señor, hemos llegado a ser nuevas criaturas, formadas de nuevo desde el principio. Por eso en nuestra morada Dios verd…",
+          "words": 3160,
+          "minutes": 14,
+          "file": "/textos/teologia/tomo-1/07-Eclesiologia-Israel-Reconstituido-y-Templo.md",
+          "sections": [
+            {
+              "id": "introduccion-ni-parentesis-temporal-ni-reemplazo-racial",
+              "label": "Introducción: ni paréntesis temporal ni reemplazo racial"
+            },
+            {
+              "id": "7-1-un-solo-pueblo-de-dios-cumplimiento-y-expansion-pactual",
+              "label": "7.1 Un solo pueblo de Dios: cumplimiento y expansión pactual"
+            },
+            {
+              "id": "7-2-los-cuarenta-anos-de-transicion-30-70-d-c-y-la-emancipacion-del-templo",
+              "label": "7.2 Los cuarenta años de transición (30–70 d. C.) y la emancipación del Templo"
+            },
+            {
+              "id": "7-3-vigencia-permanente-de-la-iglesia-la-gran-comision-y-los-sacramentos",
+              "label": "7.3 Vigencia permanente de la Iglesia, la Gran Comisión y los sacramentos"
+            },
+            {
+              "id": "7-4-mision-e-historia-amilenialismo-en-dialogo-con-el-postmilenialismo",
+              "label": "7.4 Misión e historia: Amilenialismo en diálogo con el Postmilenialismo"
+            },
+            {
+              "id": "7-5-sintesis-del-bloque-vii-y-mapa-de-fuentes",
+              "label": "7.5 Síntesis del Bloque VII y mapa de fuentes"
+            }
+          ]
+        },
+        {
+          "id": "tomo-1/08-Escatologia-Juicio-Historico-y-Consumacion",
+          "slug": "08-Escatologia-Juicio-Historico-y-Consumacion",
+          "code": "Bloque VIII",
+          "title": "Bloque VIII · Escatología: Juicio Histórico, Consumación y Apologética",
+          "fullTitle": "Bloque VIII · Escatología: Juicio Histórico, Consumación y Apologética",
+          "subtitle": "Tomo I · Teología Sistemática del Preterismo Parcial",
+          "thesis": "«Varones galileos, ¿por qué estáis mirando al cielo? Este mismo Jesús, que ha sido tomado de vosotros al cielo, así vendrá como le habéis visto ir al cielo» (Hch 1:11; cf. Mt 24:36; 1 Ts 4:16; He 9:28; Tit 2…",
+          "words": 4724,
+          "minutes": 21,
+          "file": "/textos/teologia/tomo-1/08-Escatologia-Juicio-Historico-y-Consumacion.md",
+          "sections": [
+            {
+              "id": "introduccion-convergencia-de-toda-la-teologia-sistematica",
+              "label": "Introducción: convergencia de toda la Teología Sistemática"
+            },
+            {
+              "id": "8-1-escatologia-cumplida-30-70-d-c-el-fin-del-siglo-mosaico",
+              "label": "8.1 Escatología cumplida (30–70 d. C.): el fin del siglo mosaico"
+            },
+            {
+              "id": "8-2-apocalipsis-20-como-capitulo-bisagra-el-milenio",
+              "label": "8.2 Apocalipsis 20 como capítulo bisagra: el Milenio"
+            },
+            {
+              "id": "8-3-escatologia-futura-la-consumacion-cosmica-y-corporal",
+              "label": "8.3 Escatología futura: la consumación cósmica y corporal"
+            },
+            {
+              "id": "8-4-apendice-apologetico-y-patristico",
+              "label": "8.4 Apéndice Apologético y Patrístico"
+            },
+            {
+              "id": "8-5-sintesis-del-bloque-viii-cierre-del-tomo-i-y-fuentes",
+              "label": "8.5 Síntesis del Bloque VIII, cierre del Tomo I y fuentes"
+            }
+          ]
+        },
+        {
+          "id": "tomo-1/09-Glosario-Terminos-Bibl-Teologicos",
+          "slug": "09-Glosario-Terminos-Bibl-Teologicos",
+          "code": "Glosario",
+          "title": "09-Glosario-Terminos-Bibl-Teologicos",
+          "fullTitle": "09-Glosario-Terminos-Bibl-Teologicos",
+          "subtitle": "",
+          "thesis": "Propósito: Estandarizar el vocabulario exegético, griego y hebreo empleado a lo largo del Tomo I y establecer la base léxica de referencia para el comentario capítulo por capítulo del Tomo II (Apocalipsis).…",
+          "words": 2797,
+          "minutes": 13,
+          "file": "/textos/teologia/tomo-1/09-Glosario-Terminos-Bibl-Teologicos.md",
+          "sections": [
+            {
+              "id": "tabla-de-referencia-alfabetica",
+              "label": "Tabla de referencia alfabética"
+            },
+            {
+              "id": "entradas-tecnicas",
+              "label": "Entradas técnicas"
+            },
+            {
+              "id": "guia-breve-de-consulta-para-el-tomo-ii-apocalipsis",
+              "label": "Guía breve de consulta para el Tomo II (Apocalipsis)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tomo-2",
+      "num": "II",
+      "shortLabel": "Tomo II · Apocalipsis",
+      "title": "Comentario Exegético al Apocalipsis",
+      "subtitle": "Capítulos 1 al 22, versículo por versículo",
+      "summary": "Exégesis histórica y teológica de todo el Apocalipsis bajo la línea rectora del amilenialismo reformado en diálogo con Schreiner, Bauckham, Gentry Jr., Chilton y fuentes patrísticas verificadas.",
+      "accent": "#c97b74",
+      "cover": "/img/teologia/tomo-2-apocalipsis.webp",
+      "chapterCount": 22,
+      "words": 72655,
+      "minutes": 329,
+      "chapters": [
+        {
+          "id": "tomo-2/Cap-01-Prologo-y-Hijo-del-Hombre",
+          "slug": "Cap-01-Prologo-y-Hijo-del-Hombre",
+          "code": "Apocalipsis 1",
+          "title": "Prólogo y la Visión del Hijo del Hombre",
+          "fullTitle": "Tomo II · Capítulo 1: Prólogo y la Visión del Hijo del Hombre",
+          "subtitle": "Comentario exegético a Apocalipsis 1:1–20",
+          "thesis": "Apocalipsis 1 fija el marco epistolar, litúrgico y temporal de toda la profecía. Lejos de proyectar los acontecimientos centrales del libro a milenios remotos, el prólogo (en táchei, 1:1; ho kairós engýs, 1:…",
+          "words": 4566,
+          "minutes": 21,
+          "file": "/textos/teologia/tomo-2/Cap-01-Prologo-y-Hijo-del-Hombre.md",
+          "sections": [
+            {
+              "id": "1-1-ubicacion-y-estructura",
+              "label": "1.1 Ubicación y estructura"
+            },
+            {
+              "id": "1-2-exegesis-detallada-versiculo-por-versiculo",
+              "label": "1.2 Exégesis detallada (versículo por versículo)"
+            },
+            {
+              "id": "1-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "1.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "1-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "1.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "1-5-testimonio-historico-y-patristico",
+              "label": "1.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "1-6-sintesis-doctrinal-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "1.6 Síntesis doctrinal, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        },
+        {
+          "id": "tomo-2/Cap-02-Cartas-Efeso-a-Tiatira",
+          "slug": "Cap-02-Cartas-Efeso-a-Tiatira",
+          "code": "Apocalipsis 2",
+          "title": "Las Cartas a Éfeso, Esmirna, Pérgamo y Tiatira",
+          "fullTitle": "Tomo II · Capítulo 2: Las Cartas a Éfeso, Esmirna, Pérgamo y Tiatira",
+          "subtitle": "Comentario exegético a Apocalipsis 2:1–29",
+          "thesis": "Los mensajes dictados por el Cristo glorificado a las cuatro primeras iglesias de Asia Menor revelan la anatomía espiritual real de la Iglesia en la antesala de la crisis imperial y pactual del siglo I: la l…",
+          "words": 4110,
+          "minutes": 19,
+          "file": "/textos/teologia/tomo-2/Cap-02-Cartas-Efeso-a-Tiatira.md",
+          "sections": [
+            {
+              "id": "2-1-ubicacion-y-estructura",
+              "label": "2.1 Ubicación y estructura"
+            },
+            {
+              "id": "2-2-exegesis-detallada-versiculo-por-versiculo",
+              "label": "2.2 Exégesis detallada (versículo por versículo)"
+            },
+            {
+              "id": "2-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "2.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "2-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "2.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "2-5-testimonio-historico-y-patristico",
+              "label": "2.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "2-6-sintesis-doctrinal-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "2.6 Síntesis doctrinal, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        },
+        {
+          "id": "tomo-2/Cap-03-Cartas-Sardis-a-Laodicea",
+          "slug": "Cap-03-Cartas-Sardis-a-Laodicea",
+          "code": "Apocalipsis 3",
+          "title": "Las Cartas a Sardis, Filadelfia y Laodicea",
+          "fullTitle": "Tomo II · Capítulo 3: Las Cartas a Sardis, Filadelfia y Laodicea",
+          "subtitle": "Comentario exegético a Apocalipsis 3:1–22",
+          "thesis": "El cierre del ciclo epistolar a las iglesias de Asia completa el diagnóstico pactual del Cristo resucitado sobre su pueblo visible: frente a la reputación vacía de Sardis, la fidelidad débil pero inquebranta…",
+          "words": 3534,
+          "minutes": 16,
+          "file": "/textos/teologia/tomo-2/Cap-03-Cartas-Sardis-a-Laodicea.md",
+          "sections": [
+            {
+              "id": "3-1-ubicacion-y-estructura",
+              "label": "3.1 Ubicación y estructura"
+            },
+            {
+              "id": "3-2-exegesis-detallada-versiculo-por-versiculo",
+              "label": "3.2 Exégesis detallada (versículo por versículo)"
+            },
+            {
+              "id": "3-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "3.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "3-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "3.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "3-5-testimonio-historico-y-patristico",
+              "label": "3.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "3-6-sintesis-doctrinal-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "3.6 Síntesis doctrinal, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        },
+        {
+          "id": "tomo-2/Cap-04-El-Trono-y-los-Ancianos",
+          "slug": "Cap-04-El-Trono-y-los-Ancianos",
+          "code": "Apocalipsis 4",
+          "title": "El Trono Celestial y los Veinticuatro Ancianos",
+          "fullTitle": "Tomo II · Capítulo 4: El Trono Celestial y los Veinticuatro Ancianos",
+          "subtitle": "Comentario exegético a Apocalipsis 4:1–11",
+          "thesis": "Antes de abrirse un solo sello de juicio en la tierra, Apocalipsis 4 eleva la mirada de la Iglesia hacia el centro de gravedad absoluto del universo: el Trono establecido en el cielo (4:2). La teofanía del C…",
+          "words": 3505,
+          "minutes": 16,
+          "file": "/textos/teologia/tomo-2/Cap-04-El-Trono-y-los-Ancianos.md",
+          "sections": [
+            {
+              "id": "4-1-ubicacion-y-estructura",
+              "label": "4.1 Ubicación y estructura"
+            },
+            {
+              "id": "4-2-exegesis-detallada-versiculo-por-versiculo",
+              "label": "4.2 Exégesis detallada (versículo por versículo)"
+            },
+            {
+              "id": "4-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "4.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "4-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "4.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "4-5-testimonio-historico-y-patristico",
+              "label": "4.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "4-6-sintesis-doctrinal-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "4.6 Síntesis doctrinal, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        },
+        {
+          "id": "tomo-2/Cap-05-El-Libro-Sellado-y-el-Cordero",
+          "slug": "Cap-05-El-Libro-Sellado-y-el-Cordero",
+          "code": "Apocalipsis 5",
+          "title": "El Libro Sellado y el Cordero Inmolado",
+          "fullTitle": "Tomo II · Capítulo 5: El Libro Sellado y el Cordero Inmolado",
+          "subtitle": "Comentario exegético a Apocalipsis 5:1–14",
+          "thesis": "Si Apocalipsis 4 contempla la majestad eterna del Creador en su Trono, Apocalipsis 5 dramatiza el acontecimiento histórico-redentor decisivo del año 30 d. C.: la ascensión y entronización mediatorial de Jesu…",
+          "words": 2945,
+          "minutes": 13,
+          "file": "/textos/teologia/tomo-2/Cap-05-El-Libro-Sellado-y-el-Cordero.md",
+          "sections": [
+            {
+              "id": "5-1-ubicacion-y-estructura",
+              "label": "5.1 Ubicación y estructura"
+            },
+            {
+              "id": "5-2-exegesis-detallada-versiculo-por-versiculo",
+              "label": "5.2 Exégesis detallada (versículo por versículo)"
+            },
+            {
+              "id": "5-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "5.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "5-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "5.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "5-5-testimonio-historico-y-patristico",
+              "label": "5.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "5-6-sintesis-doctrinal-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "5.6 Síntesis doctrinal, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        },
+        {
+          "id": "tomo-2/Cap-06-Los-Seis-Primeros-Sellos",
+          "slug": "Cap-06-Los-Seis-Primeros-Sellos",
+          "code": "Apocalipsis 6",
+          "title": "Los Seis Primeros Sellos",
+          "fullTitle": "Tomo II · Capítulo 6: Los Seis Primeros Sellos",
+          "subtitle": "Comentario exegético a Apocalipsis 6:1–17",
+          "thesis": "Cuando el Cordero entronizado comienza a abrir los sellos del rollo pactual (5:7), la historia desata en secuencia profética exacta los juicios anunciados por Jesús en el Monte de los Olivos (Mt 24:4–30; Lc…",
+          "words": 3497,
+          "minutes": 16,
+          "file": "/textos/teologia/tomo-2/Cap-06-Los-Seis-Primeros-Sellos.md",
+          "sections": [
+            {
+              "id": "6-1-ubicacion-y-estructura",
+              "label": "6.1 Ubicación y estructura"
+            },
+            {
+              "id": "6-2-exegesis-detallada-versiculo-por-versiculo",
+              "label": "6.2 Exégesis detallada (versículo por versículo)"
+            },
+            {
+              "id": "6-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "6.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "6-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "6.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "6-5-testimonio-historico-y-patristico",
+              "label": "6.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "6-6-sintesis-doctrinal-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "6.6 Síntesis doctrinal, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        },
+        {
+          "id": "tomo-2/Cap-07-Los-144000-y-la-Gran-Multitud",
+          "slug": "Cap-07-Los-144000-y-la-Gran-Multitud",
+          "code": "Apocalipsis 7",
+          "title": "Los 144 000 Sellados y la Gran Multitud",
+          "fullTitle": "Tomo II · Capítulo 7: Los 144 000 Sellados y la Gran Multitud",
+          "subtitle": "Comentario exegético a Apocalipsis 7:1–17",
+          "thesis": "Insertado como interludio consolador entre el sexto sello (6:12–17) y el séptimo sello (8:1), Apocalipsis 7 responde directamente a la pregunta con que cerró el capítulo anterior («¿Quién podrá sostenerse en…",
+          "words": 2947,
+          "minutes": 13,
+          "file": "/textos/teologia/tomo-2/Cap-07-Los-144000-y-la-Gran-Multitud.md",
+          "sections": [
+            {
+              "id": "7-1-ubicacion-y-estructura",
+              "label": "7.1 Ubicación y estructura"
+            },
+            {
+              "id": "7-2-exegesis-detallada-versiculo-por-versiculo",
+              "label": "7.2 Exégesis detallada (versículo por versículo)"
+            },
+            {
+              "id": "7-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "7.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "7-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "7.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "7-5-testimonio-historico-y-patristico",
+              "label": "7.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "7-6-sintesis-doctrinal-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "7.6 Síntesis doctrinal, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        },
+        {
+          "id": "tomo-2/Cap-08-Septimo-Sello-y-Primeras-Trompetas",
+          "slug": "Cap-08-Septimo-Sello-y-Primeras-Trompetas",
+          "code": "Apocalipsis 8",
+          "title": "El Séptimo Sello y las Cuatro Primeras Trompetas",
+          "fullTitle": "Tomo II · Capítulo 8: El Séptimo Sello y las Cuatro Primeras Trompetas",
+          "subtitle": "Comentario exegético a Apocalipsis 8:1–13",
+          "thesis": "La apertura del séptimo sello (8:1) no introduce una calma vacía sino el despliegue telescópico del segundo gran septenario de juicio: las siete trompetas (8:2–11:19). Precedido por la escena litúrgica donde…",
+          "words": 3053,
+          "minutes": 14,
+          "file": "/textos/teologia/tomo-2/Cap-08-Septimo-Sello-y-Primeras-Trompetas.md",
+          "sections": [
+            {
+              "id": "8-1-ubicacion-y-estructura",
+              "label": "8.1 Ubicación y estructura"
+            },
+            {
+              "id": "8-2-exegesis-detallada-versiculo-por-versiculo",
+              "label": "8.2 Exégesis detallada (versículo por versículo)"
+            },
+            {
+              "id": "8-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "8.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "8-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "8.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "8-5-testimonio-historico-y-patristico",
+              "label": "8.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "8-6-sintesis-doctrinal-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "8.6 Síntesis doctrinal, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        },
+        {
+          "id": "tomo-2/Cap-09-Quinta-y-Sexta-Trompeta",
+          "slug": "Cap-09-Quinta-y-Sexta-Trompeta",
+          "code": "Apocalipsis 9",
+          "title": "La Quinta y la Sexta Trompeta (Los Dos Primeros Ayes)",
+          "fullTitle": "Tomo II · Capítulo 9: La Quinta y la Sexta Trompeta (Los Dos Primeros Ayes)",
+          "subtitle": "Comentario exegético a Apocalipsis 9:1–21",
+          "thesis": "Con el sonido de las trompetas quinta y sexta comienzan los dos primeros «¡Ay!» anunciados por el águila en 8:13. El foco se traslada del entorno natural hacia el tormento espiritual y la destrucción humana…",
+          "words": 3005,
+          "minutes": 14,
+          "file": "/textos/teologia/tomo-2/Cap-09-Quinta-y-Sexta-Trompeta.md",
+          "sections": [
+            {
+              "id": "9-1-ubicacion-y-estructura",
+              "label": "9.1 Ubicación y estructura"
+            },
+            {
+              "id": "9-2-exegesis-detallada-versiculo-por-versiculo",
+              "label": "9.2 Exégesis detallada (versículo por versículo)"
+            },
+            {
+              "id": "9-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "9.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "9-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "9.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "9-5-testimonio-historico-y-patristico",
+              "label": "9.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "9-6-sintesis-doctrinal-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "9.6 Síntesis doctrinal, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        },
+        {
+          "id": "tomo-2/Cap-10-El-Angel-Fuerte-y-el-Librito",
+          "slug": "Cap-10-El-Angel-Fuerte-y-el-Librito",
+          "code": "Apocalipsis 10",
+          "title": "El Ángel Fuerte y el Librito Abierto",
+          "fullTitle": "Tomo II · Capítulo 10: El Ángel Fuerte y el Librito Abierto",
+          "subtitle": "Comentario exegético a Apocalipsis 10:1–11",
+          "thesis": "Entre el segundo ay de impenitencia (9:20–21) y el triunfo definitivo de la séptima trompeta (11:15–19), Apocalipsis 10 abre el segundo gran interludio del libro (10:1–11:14). Frente a la insuficiencia de lo…",
+          "words": 2754,
+          "minutes": 13,
+          "file": "/textos/teologia/tomo-2/Cap-10-El-Angel-Fuerte-y-el-Librito.md",
+          "sections": [
+            {
+              "id": "10-1-ubicacion-y-estructura",
+              "label": "10.1 Ubicación y estructura"
+            },
+            {
+              "id": "10-2-exegesis-detallada-versiculo-por-versiculo",
+              "label": "10.2 Exégesis detallada (versículo por versículo)"
+            },
+            {
+              "id": "10-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "10.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "10-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "10.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "10-5-testimonio-historico-y-patristico",
+              "label": "10.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "10-6-sintesis-doctrinal-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "10.6 Síntesis doctrinal, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        },
+        {
+          "id": "tomo-2/Cap-11-El-Templo-Medido-y-los-Dos-Testigos",
+          "slug": "Cap-11-El-Templo-Medido-y-los-Dos-Testigos",
+          "code": "Apocalipsis 11",
+          "title": "El Templo Medido, los Dos Testigos y la Séptima Trompeta",
+          "fullTitle": "Tomo II · Capítulo 11: El Templo Medido, los Dos Testigos y la Séptima Trompeta",
+          "subtitle": "Comentario exegético a Apocalipsis 11:1–19",
+          "thesis": "Apocalipsis 11 constituye el eje arquitectónico medio de todo el libro. Al medir el verdadero santuario (naós) dejando fuera el atrio entregado a los gentiles por 42 meses (11:1–2, paralelo directo de Lc 21:…",
+          "words": 3397,
+          "minutes": 15,
+          "file": "/textos/teologia/tomo-2/Cap-11-El-Templo-Medido-y-los-Dos-Testigos.md",
+          "sections": [
+            {
+              "id": "11-1-ubicacion-y-estructura",
+              "label": "11.1 Ubicación y estructura"
+            },
+            {
+              "id": "11-2-exegesis-detallada-versiculo-por-versiculo",
+              "label": "11.2 Exégesis detallada (versículo por versículo)"
+            },
+            {
+              "id": "11-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "11.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "11-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "11.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "11-5-testimonio-historico-y-patristico",
+              "label": "11.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "11-6-sintesis-doctrinal-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "11.6 Síntesis doctrinal, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        },
+        {
+          "id": "tomo-2/Cap-12-La-Mujer-el-Dragon-y-el-Hijo",
+          "slug": "Cap-12-La-Mujer-el-Dragon-y-el-Hijo",
+          "code": "Apocalipsis 12",
+          "title": "La Mujer, el Dragón y el Hijo Varón",
+          "fullTitle": "Tomo II · Capítulo 12: La Mujer, el Dragón y el Hijo Varón",
+          "subtitle": "Comentario exegético a Apocalipsis 12:1–17",
+          "thesis": "Al abrir la segunda mitad del Apocalipsis (caps. 12–22), el capítulo 12 retrocede teológicamente hasta el nacimiento y entronización del Mesías (12:5, 30 d. C.) para desvelar el conflicto espiritual profundo…",
+          "words": 3159,
+          "minutes": 14,
+          "file": "/textos/teologia/tomo-2/Cap-12-La-Mujer-el-Dragon-y-el-Hijo.md",
+          "sections": [
+            {
+              "id": "12-1-ubicacion-y-estructura",
+              "label": "12.1 Ubicación y estructura"
+            },
+            {
+              "id": "12-2-exegesis-detallada-versiculo-por-versiculo",
+              "label": "12.2 Exégesis detallada (versículo por versículo)"
+            },
+            {
+              "id": "12-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "12.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "12-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "12.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "12-5-testimonio-historico-y-patristico",
+              "label": "12.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "12-6-sintesis-doctrinal-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "12.6 Síntesis doctrinal, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        },
+        {
+          "id": "tomo-2/Cap-13-Las-Dos-Bestias-y-el-666",
+          "slug": "Cap-13-Las-Dos-Bestias-y-el-666",
+          "code": "Apocalipsis 13",
+          "title": "Las Dos Bestias y el Número 666",
+          "fullTitle": "Tomo II · Capítulo 13: Las Dos Bestias y el Número 666",
+          "subtitle": "Comentario exegético a Apocalipsis 13:1–18",
+          "thesis": "En respuesta directa a 12:17, el Dragón derrotado en el cielo convoca a dos agentes terrenales —la Bestia que sube del mar (13:1–10, el poder imperial romano persecutor parodiando al Cordero inmolado y resuc…",
+          "words": 3596,
+          "minutes": 16,
+          "file": "/textos/teologia/tomo-2/Cap-13-Las-Dos-Bestias-y-el-666.md",
+          "sections": [
+            {
+              "id": "13-1-ubicacion-y-estructura",
+              "label": "13.1 Ubicación y estructura"
+            },
+            {
+              "id": "13-2-exegesis-detallada-versiculo-por-versiculo",
+              "label": "13.2 Exégesis detallada (versículo por versículo)"
+            },
+            {
+              "id": "13-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "13.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "13-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "13.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "13-5-testimonio-historico-y-patristico",
+              "label": "13.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "13-6-sintesis-doctrinal-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "13.6 Síntesis doctrinal, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        },
+        {
+          "id": "tomo-2/Cap-14-El-Cordero-en-Sion-y-las-Dos-Siegas",
+          "slug": "Cap-14-El-Cordero-en-Sion-y-las-Dos-Siegas",
+          "code": "Apocalipsis 14",
+          "title": "El Cordero en Sión, los Tres Ángeles y las Dos Siegas",
+          "fullTitle": "Tomo II · Capítulo 14: El Cordero en Sión, los Tres Ángeles y las Dos Siegas",
+          "subtitle": "Comentario exegético a Apocalipsis 14:1–20",
+          "thesis": "Frente al reinado aparente de la trinidad satánica en caps. 12–13, Apocalipsis 14 cierra la sección central revelando la victoria segura del Cordero en el monte de Sión con los 144 000 marcados con el nombre…",
+          "words": 3192,
+          "minutes": 15,
+          "file": "/textos/teologia/tomo-2/Cap-14-El-Cordero-en-Sion-y-las-Dos-Siegas.md",
+          "sections": [
+            {
+              "id": "14-1-ubicacion-y-estructura",
+              "label": "14.1 Ubicación y estructura"
+            },
+            {
+              "id": "14-2-exegesis-detallada-versiculo-por-versiculo",
+              "label": "14.2 Exégesis detallada (versículo por versículo)"
+            },
+            {
+              "id": "14-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "14.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "14-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "14.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "14-5-testimonio-historico-y-patristico",
+              "label": "14.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "14-6-sintesis-doctrinal-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "14.6 Síntesis doctrinal, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        },
+        {
+          "id": "tomo-2/Cap-15-El-Mar-de-Vidrio-y-los-Vencedores",
+          "slug": "Cap-15-El-Mar-de-Vidrio-y-los-Vencedores",
+          "code": "Apocalipsis 15",
+          "title": "El Mar de Vidrio, los Vencedores y la Preparación de las Siete Copas",
+          "fullTitle": "Tomo II · Capítulo 15: El Mar de Vidrio, los Vencedores y la Preparación de las Siete Copas",
+          "subtitle": "Comentario exegético a Apocalipsis 15:1–8",
+          "thesis": "Aunque es el capítulo más breve del Apocalipsis (8 versículos), Apocalipsis 15 funciona como el pórtico litúrgico del Nuevo Éxodo antes del derramamiento sin mezcla de las siete copas de la ira de Dios (cap.…",
+          "words": 2593,
+          "minutes": 12,
+          "file": "/textos/teologia/tomo-2/Cap-15-El-Mar-de-Vidrio-y-los-Vencedores.md",
+          "sections": [
+            {
+              "id": "15-1-ubicacion-y-estructura",
+              "label": "15.1 Ubicación y estructura"
+            },
+            {
+              "id": "15-2-exegesis-detallada-versiculo-por-versiculo",
+              "label": "15.2 Exégesis detallada (versículo por versículo)"
+            },
+            {
+              "id": "15-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "15.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "15-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "15.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "15-5-testimonio-historico-y-patristico",
+              "label": "15.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "15-6-sintesis-doctrinal-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "15.6 Síntesis doctrinal, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        },
+        {
+          "id": "tomo-2/Cap-16-Las-Siete-Copas-y-Armagedon",
+          "slug": "Cap-16-Las-Siete-Copas-y-Armagedon",
+          "code": "Apocalipsis 16",
+          "title": "Las Siete Copas de la Ira y Armagedón",
+          "fullTitle": "Tomo II · Capítulo 16: Las Siete Copas de la Ira y Armagedón",
+          "subtitle": "Comentario exegético a Apocalipsis 16:1–21",
+          "thesis": "Con el derramamiento rápido y total (100 %) de las siete copas de la ira de Dios, el Apocalipsis lleva las plagas del Nuevo Éxodo a su clímax judicial sin dilación. Lejos de narrar una Tercera Guerra Mundial…",
+          "words": 3305,
+          "minutes": 15,
+          "file": "/textos/teologia/tomo-2/Cap-16-Las-Siete-Copas-y-Armagedon.md",
+          "sections": [
+            {
+              "id": "16-1-ubicacion-y-estructura",
+              "label": "16.1 Ubicación y estructura"
+            },
+            {
+              "id": "16-2-exegesis-detallada-versiculo-por-versiculo",
+              "label": "16.2 Exégesis detallada (versículo por versículo)"
+            },
+            {
+              "id": "16-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "16.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "16-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "16.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "16-5-testimonio-historico-y-patristico",
+              "label": "16.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "16-6-sintesis-doctrinal-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "16.6 Síntesis doctrinal, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        },
+        {
+          "id": "tomo-2/Cap-17-La-Gran-Ramera-y-la-Bestia",
+          "slug": "Cap-17-La-Gran-Ramera-y-la-Bestia",
+          "code": "Apocalipsis 17",
+          "title": "La Gran Ramera y la Bestia de Siete Cabezas",
+          "fullTitle": "Tomo II · Capítulo 17: La Gran Ramera y la Bestia de Siete Cabezas",
+          "subtitle": "Comentario exegético a Apocalipsis 17:1–18",
+          "thesis": "Apocalipsis 17 descorre el velo sobre la identidad y ruina de «la gran Babilonia» mencionada en 14:8 y 16:19. Al contrastar deliberadamente a la Gran Ramera vestida de púrpura y escarlata sumo-sacerdotal (17…",
+          "words": 3524,
+          "minutes": 16,
+          "file": "/textos/teologia/tomo-2/Cap-17-La-Gran-Ramera-y-la-Bestia.md",
+          "sections": [
+            {
+              "id": "17-1-ubicacion-y-estructura",
+              "label": "17.1 Ubicación y estructura"
+            },
+            {
+              "id": "17-2-exegesis-detallada-versiculo-por-versiculo",
+              "label": "17.2 Exégesis detallada (versículo por versículo)"
+            },
+            {
+              "id": "17-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "17.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "17-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "17.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "17-5-testimonio-historico-y-patristico",
+              "label": "17.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "17-6-sintesis-doctrinal-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "17.6 Síntesis doctrinal, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        },
+        {
+          "id": "tomo-2/Cap-18-La-Caida-de-Babilonia",
+          "slug": "Cap-18-La-Caida-de-Babilonia",
+          "code": "Apocalipsis 18",
+          "title": "La Caída de Babilonia y los Lamentos Comerciales",
+          "fullTitle": "Tomo II · Capítulo 18: La Caída de Babilonia y los Lamentos Comerciales",
+          "subtitle": "Comentario exegético a Apocalipsis 18:1–24",
+          "thesis": "Si el capítulo 17 desveló el misterio teológico de la Gran Ramera cabalgando sobre la Bestia, Apocalipsis 18 entona su elegía fúnebre profética siguiendo el patrón de las endechas sobre Babilonia (Is 13; 21;…",
+          "words": 2957,
+          "minutes": 13,
+          "file": "/textos/teologia/tomo-2/Cap-18-La-Caida-de-Babilonia.md",
+          "sections": [
+            {
+              "id": "18-1-ubicacion-y-estructura",
+              "label": "18.1 Ubicación y estructura"
+            },
+            {
+              "id": "18-2-exegesis-detallada-versiculo-por-versiculo",
+              "label": "18.2 Exégesis detallada (versículo por versículo)"
+            },
+            {
+              "id": "18-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "18.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "18-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "18.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "18-5-testimonio-historico-y-patristico",
+              "label": "18.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "18-6-sintesis-doctrinal-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "18.6 Síntesis doctrinal, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        },
+        {
+          "id": "tomo-2/Cap-19-Las-Bodas-del-Cordero-y-el-Jinete",
+          "slug": "Cap-19-Las-Bodas-del-Cordero-y-el-Jinete",
+          "code": "Apocalipsis 19",
+          "title": "Las Bodas del Cordero y el Jinete del Caballo Blanco",
+          "fullTitle": "Tomo II · Capítulo 19: Las Bodas del Cordero y el Jinete del Caballo Blanco",
+          "subtitle": "Comentario exegético a Apocalipsis 19:1–21",
+          "thesis": "Apocalipsis 19 constituye el giro triunfal supremo de la segunda mitad del libro. En su primera mitad (19:1–10), responde al «Alégrate sobre ella, cielo» (18:20) con el único cuádruple «¡Aleluya!» del Nuevo…",
+          "words": 3132,
+          "minutes": 14,
+          "file": "/textos/teologia/tomo-2/Cap-19-Las-Bodas-del-Cordero-y-el-Jinete.md",
+          "sections": [
+            {
+              "id": "19-1-ubicacion-y-estructura",
+              "label": "19.1 Ubicación y estructura"
+            },
+            {
+              "id": "19-2-exegesis-detallada-versiculo-por-versiculo",
+              "label": "19.2 Exégesis detallada (versículo por versículo)"
+            },
+            {
+              "id": "19-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "19.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "19-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "19.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "19-5-testimonio-historico-y-patristico",
+              "label": "19.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "19-6-sintesis-doctrinal-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "19.6 Síntesis doctrinal, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        },
+        {
+          "id": "tomo-2/Cap-20-El-Milenio-Gog-y-el-Juicio-Final",
+          "slug": "Cap-20-El-Milenio-Gog-y-el-Juicio-Final",
+          "code": "Apocalipsis 20",
+          "title": "El Milenio, Gog y Magog y el Juicio del Gran Trono Blanco",
+          "fullTitle": "Tomo II · Capítulo 20: El Milenio, Gog y Magog y el Juicio del Gran Trono Blanco",
+          "subtitle": "Comentario exegético a Apocalipsis 20:1–15",
+          "thesis": "Apocalipsis 20 es la clave estructural que articula la escatología amilenial del preterismo parcial ortodoxo. Lejos de narrar un reino judío terrenal posterior al retorno físico de Cristo, el capítulo recapi…",
+          "words": 3626,
+          "minutes": 16,
+          "file": "/textos/teologia/tomo-2/Cap-20-El-Milenio-Gog-y-el-Juicio-Final.md",
+          "sections": [
+            {
+              "id": "20-1-ubicacion-y-estructura",
+              "label": "20.1 Ubicación y estructura"
+            },
+            {
+              "id": "20-2-exegesis-detallada-versiculo-por-versiculo",
+              "label": "20.2 Exégesis detallada (versículo por versículo)"
+            },
+            {
+              "id": "20-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "20.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "20-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "20.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "20-5-testimonio-historico-y-patristico",
+              "label": "20.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "20-6-sintesis-doctrinal-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "20.6 Síntesis doctrinal, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        },
+        {
+          "id": "tomo-2/Cap-21-Cielos-Nuevos-y-Nueva-Jerusalen",
+          "slug": "Cap-21-Cielos-Nuevos-y-Nueva-Jerusalen",
+          "code": "Apocalipsis 21",
+          "title": "Cielos Nuevos, Tierra Nueva y la Nueva Jerusalén",
+          "fullTitle": "Tomo II · Capítulo 21: Cielos Nuevos, Tierra Nueva y la Nueva Jerusalén",
+          "subtitle": "Comentario exegético a Apocalipsis 21:1–27",
+          "thesis": "Inmediatamente después de lanzarse la Muerte y el Hades al lago de fuego (20:14), Apocalipsis 21 inaugura la Nueva Creación física consumada (kainós, renovación cualitativa, no aniquilación) en la que ya no…",
+          "words": 2921,
+          "minutes": 13,
+          "file": "/textos/teologia/tomo-2/Cap-21-Cielos-Nuevos-y-Nueva-Jerusalen.md",
+          "sections": [
+            {
+              "id": "21-1-ubicacion-y-estructura",
+              "label": "21.1 Ubicación y estructura"
+            },
+            {
+              "id": "21-2-exegesis-detallada-versiculo-por-versiculo",
+              "label": "21.2 Exégesis detallada (versículo por versículo)"
+            },
+            {
+              "id": "21-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "21.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "21-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "21.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "21-5-testimonio-historico-y-patristico",
+              "label": "21.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "21-6-sintesis-doctrinal-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "21.6 Síntesis doctrinal, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        },
+        {
+          "id": "tomo-2/Cap-22-El-Rio-de-Vida-y-el-Epilogo",
+          "slug": "Cap-22-El-Rio-de-Vida-y-el-Epilogo",
+          "code": "Apocalipsis 22",
+          "title": "El Río de Agua de Vida, el Árbol de la Vida y el Epílogo de Maranatha",
+          "fullTitle": "Tomo II · Capítulo 22: El Río de Agua de Vida, el Árbol de la Vida y el Epílogo de Maranatha",
+          "subtitle": "Comentario exegético a Apocalipsis 22:1–21",
+          "thesis": "El capítulo final del Apocalipsis —y del canon cristiano entero— cierra dos grandes arcos arquitectónicos simultáneos. En 22:1–5, culmina la visión del estado eterno (21:1–22:5) restaurando y superando el Ed…",
+          "words": 3337,
+          "minutes": 15,
+          "file": "/textos/teologia/tomo-2/Cap-22-El-Rio-de-Vida-y-el-Epilogo.md",
+          "sections": [
+            {
+              "id": "22-1-ubicacion-y-estructura",
+              "label": "22.1 Ubicación y estructura"
+            },
+            {
+              "id": "22-2-exegesis-detallada-versiculo-por-versiculo",
+              "label": "22.2 Exégesis detallada (versículo por versículo)"
+            },
+            {
+              "id": "22-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "22.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "22-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "22.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "22-5-testimonio-historico-y-patristico",
+              "label": "22.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "22-6-sintesis-doctrinal-cierre-del-tomo-ii-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "22.6 Síntesis doctrinal, cierre del Tomo II, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tomo-3",
+      "num": "III",
+      "shortLabel": "Tomo III · Monte de los Olivos",
+      "title": "Comentario Sinóptico al Discurso del Monte de los Olivos",
+      "subtitle": "Armonía paralela de Mateo 24–25, Marcos 13 y Lucas 21",
+      "summary": "Lectura sinóptica comparada tomando Lucas 21:20 como piedra de Rosetta y la bisagra gramatical de Mateo 24:36 («Perì dè») entre el juicio del 70 d. C. y el Juicio Final universal.",
+      "accent": "#8fb3a2",
+      "cover": "/img/teologia/tomo-3-sinopticos.webp",
+      "chapterCount": 6,
+      "words": 23786,
+      "minutes": 108,
+      "chapters": [
+        {
+          "id": "tomo-3/01-Escenario-y-Preguntas-de-los-Discipulos",
+          "slug": "01-Escenario-y-Preguntas-de-los-Discipulos",
+          "code": "Cap. 1",
+          "title": "El Escenario del Templo y las Preguntas de los Discípulos",
+          "fullTitle": "Tomo III · Capítulo 1: El Escenario del Templo y las Preguntas de los Discípulos",
+          "subtitle": "Comentario sinóptico a Mateo 24:1–3 | Marcos 13:1–4 | Lucas 21:5–7",
+          "thesis": "El Discurso del Monte de los Olivos no nació como un tratado abstracto sobre la geopolítica del siglo XXI, sino como respuesta directa de Jesús a la consternación de cuatro discípulos frente a su anuncio exp…",
+          "words": 3721,
+          "minutes": 17,
+          "file": "/textos/teologia/tomo-3/01-Escenario-y-Preguntas-de-los-Discipulos.md",
+          "sections": [
+            {
+              "id": "1-1-ubicacion-y-tabla-sinoptica-paralela",
+              "label": "1.1 Ubicación y tabla sinóptica paralela"
+            },
+            {
+              "id": "1-2-exegesis-sinoptica-detallada",
+              "label": "1.2 Exégesis sinóptica detallada"
+            },
+            {
+              "id": "1-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "1.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "1-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "1.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "1-5-testimonio-historico-y-patristico",
+              "label": "1.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "1-6-sintesis-doctrinal-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "1.6 Síntesis doctrinal, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        },
+        {
+          "id": "tomo-3/02-Principio-de-Dolores-y-Testimonio-Apostolico",
+          "slug": "02-Principio-de-Dolores-y-Testimonio-Apostolico",
+          "code": "Cap. 2",
+          "title": "El Principio de Dolores y el Testimonio Apostólico Mundial",
+          "fullTitle": "Tomo III · Capítulo 2: El Principio de Dolores y el Testimonio Apostólico Mundial",
+          "subtitle": "Comentario sinóptico a Mateo 24:4–14 | Marcos 13:5–13 | Lucas 21:8–19",
+          "thesis": "Lejos de ser un catálogo perpetuo de noticias sensacionalistas para el siglo XXI, Mateo 24:4–14 (paralelo exacto de Marcos 13:5–13, Lucas 21:8–19 y los primeros cinco sellos de Apocalipsis 6:1–11) traza el m…",
+          "words": 3935,
+          "minutes": 18,
+          "file": "/textos/teologia/tomo-3/02-Principio-de-Dolores-y-Testimonio-Apostolico.md",
+          "sections": [
+            {
+              "id": "2-1-ubicacion-y-tabla-sinoptica-paralela",
+              "label": "2.1 Ubicación y tabla sinóptica paralela"
+            },
+            {
+              "id": "2-2-exegesis-sinoptica-detallada",
+              "label": "2.2 Exégesis sinóptica detallada"
+            },
+            {
+              "id": "2-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "2.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "2-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "2.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "2-5-testimonio-historico-y-patristico",
+              "label": "2.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "2-6-sintesis-doctrinal-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "2.6 Síntesis doctrinal, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        },
+        {
+          "id": "tomo-3/03-La-Abominacion-Desoladora-y-la-Gran-Tribulacion",
+          "slug": "03-La-Abominacion-Desoladora-y-la-Gran-Tribulacion",
+          "code": "Cap. 3",
+          "title": "La Abominación Desoladora, la Huida de Judea y la Gran Tribulación",
+          "fullTitle": "Tomo III · Capítulo 3: La Abominación Desoladora, la Huida de Judea y la Gran Tribulación",
+          "subtitle": "Comentario sinóptico a Mateo 24:15–28 | Marcos 13:14–23 | Lucas 21:20–24",
+          "thesis": "El paralelo sinóptico entre Mateo 24:15, Marcos 13:14 y Lucas 21:20 funciona como la verdadera «piedra de Rosetta» de toda la escatología bíblica: allí donde Mateo y Marcos conservan la cifra profética danié…",
+          "words": 4612,
+          "minutes": 21,
+          "file": "/textos/teologia/tomo-3/03-La-Abominacion-Desoladora-y-la-Gran-Tribulacion.md",
+          "sections": [
+            {
+              "id": "3-1-ubicacion-y-tabla-sinoptica-paralela",
+              "label": "3.1 Ubicación y tabla sinóptica paralela"
+            },
+            {
+              "id": "3-2-exegesis-sinoptica-detallada",
+              "label": "3.2 Exégesis sinóptica detallada"
+            },
+            {
+              "id": "3-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "3.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "3-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "3.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "3-5-testimonio-historico-y-patristico",
+              "label": "3.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "3-6-sintesis-doctrinal-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "3.6 Síntesis doctrinal, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        },
+        {
+          "id": "tomo-3/04-Venida-en-las-Nubes-Higuera-y-Esta-Generacion",
+          "slug": "04-Venida-en-las-Nubes-Higuera-y-Esta-Generacion",
+          "code": "Cap. 4",
+          "title": "Venida en las Nubes, Parábola de la Higuera y «Esta Generación»",
+          "fullTitle": "Tomo III · Capítulo 4: Venida en las Nubes, Parábola de la Higuera y «Esta Generación»",
+          "subtitle": "Comentario sinóptico a Mateo 24:29–35 | Marcos 13:24–31 | Lucas 21:25–33",
+          "thesis": "Introducida por el adverbio temporal inmediato euthéōs («inmediatamente después de la tribulación de aquellos días», Mt 24:29), esta perícopa culmina la respuesta directa de Jesús a la caída del Templo herod…",
+          "words": 4266,
+          "minutes": 19,
+          "file": "/textos/teologia/tomo-3/04-Venida-en-las-Nubes-Higuera-y-Esta-Generacion.md",
+          "sections": [
+            {
+              "id": "4-1-ubicacion-y-tabla-sinoptica-paralela",
+              "label": "4.1 Ubicación y tabla sinóptica paralela"
+            },
+            {
+              "id": "4-2-exegesis-sinoptica-detallada",
+              "label": "4.2 Exégesis sinóptica detallada"
+            },
+            {
+              "id": "4-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "4.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "4-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "4.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "4-5-testimonio-historico-y-patristico",
+              "label": "4.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "4-6-sintesis-doctrinal-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "4.6 Síntesis doctrinal, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        },
+        {
+          "id": "tomo-3/05-La-Bisagra-de-Mateo-24-36-y-Vigilancia",
+          "slug": "05-La-Bisagra-de-Mateo-24-36-y-Vigilancia",
+          "code": "Cap. 5",
+          "title": "La Bisagra de Mateo 24:36 y el Llamado a la Vigilancia",
+          "fullTitle": "Tomo III · Capítulo 5: La Bisagra de Mateo 24:36 y el Llamado a la Vigilancia",
+          "subtitle": "Comentario sinóptico a Mateo 24:36–51 | Marcos 13:32–37 | Lucas 21:34–36 (cf. 17:26–37)",
+          "thesis": "Con la fórmula griega de cambio de tópico Perì dè tēs hēméras ekeínēs («Pero en cuanto a aquel día y la hora…», Mt 24:36; Mc 13:32), Jesús abre la segunda gran mitad del Discurso del Monte de los Olivos (Mt…",
+          "words": 3873,
+          "minutes": 18,
+          "file": "/textos/teologia/tomo-3/05-La-Bisagra-de-Mateo-24-36-y-Vigilancia.md",
+          "sections": [
+            {
+              "id": "5-1-ubicacion-y-tabla-sinoptica-paralela",
+              "label": "5.1 Ubicación y tabla sinóptica paralela"
+            },
+            {
+              "id": "5-2-exegesis-sinoptica-detallada",
+              "label": "5.2 Exégesis sinóptica detallada"
+            },
+            {
+              "id": "5-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "5.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "5-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "5.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "5-5-testimonio-historico-y-patristico",
+              "label": "5.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "5-6-sintesis-doctrinal-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "5.6 Síntesis doctrinal, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        },
+        {
+          "id": "tomo-3/06-Parabolas-del-Reino-y-Juicio-Final-Mateo-25",
+          "slug": "06-Parabolas-del-Reino-y-Juicio-Final-Mateo-25",
+          "code": "Cap. 6",
+          "title": "Parábolas del Reino y el Juicio Final en Mateo 25",
+          "fullTitle": "Tomo III · Capítulo 6: Parábolas del Reino y el Juicio Final en Mateo 25",
+          "subtitle": "Comentario sinóptico-escatológico a Mateo 25:1–46 (y paralelos temáticos en Lucas 12:35–48; 19:11–27)",
+          "thesis": "Conectado sintácticamente mediante el adverbio Tóte («Entonces», 25:1) directamente con el horizonte de «aquel día» abierto en Mateo 24:36, el capítulo 25 de Mateo constituye la culminación inseparable del D…",
+          "words": 3379,
+          "minutes": 15,
+          "file": "/textos/teologia/tomo-3/06-Parabolas-del-Reino-y-Juicio-Final-Mateo-25.md",
+          "sections": [
+            {
+              "id": "6-1-ubicacion-y-tabla-estructural-paralela",
+              "label": "6.1 Ubicación y tabla estructural paralela"
+            },
+            {
+              "id": "6-2-exegesis-sinoptica-detallada",
+              "label": "6.2 Exégesis sinóptica detallada"
+            },
+            {
+              "id": "6-3-lectura-rectora-preterismo-parcial-amilenial-y-dialogo-fraterno",
+              "label": "6.3 Lectura rectora (Preterismo Parcial Amilenial y diálogo fraterno)"
+            },
+            {
+              "id": "6-4-contraste-con-futurismo-e-hiperpreterismo",
+              "label": "6.4 Contraste con futurismo e hiperpreterismo"
+            },
+            {
+              "id": "6-5-testimonio-historico-y-patristico",
+              "label": "6.5 Testimonio histórico y patrístico"
+            },
+            {
+              "id": "6-6-sintesis-doctrinal-cierre-del-tomo-iii-aplicacion-pastoral-y-fuentes-verificadas",
+              "label": "6.6 Síntesis doctrinal, cierre del Tomo III, aplicación pastoral y fuentes verificadas"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

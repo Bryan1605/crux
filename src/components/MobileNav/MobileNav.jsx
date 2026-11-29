@@ -5,9 +5,25 @@ import { GoArrowUpRight } from 'react-icons/go';
 import './MobileNav.css';
 
 const READING_SCALE_KEY = 'crux.reading.scale';
+const TEOLOGIA_PAPER_KEY = 'crux.teologia.papel';
+const TEOLOGIA_PAPERS = [
+  { id: 'noche', label: 'Noche', swatch: '#0e0e12' },
+  { id: 'crema', label: 'Crema', swatch: '#fbf8f1' },
+  { id: 'sepia', label: 'Sepia', swatch: '#f3e7d1' }
+];
 const SCALE_MIN = 0.9;
 const SCALE_MAX = 1.3;
 const SCALE_STEP = 0.1;
+
+function readTeologiaPaper() {
+  try {
+    const val = window.localStorage.getItem(TEOLOGIA_PAPER_KEY);
+    if (val && TEOLOGIA_PAPERS.some(p => p.id === val)) return val;
+  } catch {
+    /* modo privado */
+  }
+  return 'noche';
+}
 
 function readScale() {
   try {
@@ -22,7 +38,10 @@ function readScale() {
 }
 
 /** Determina el contexto de lectura según la ruta actual. */
-function routeContext(pathname) {
+function routeContext(pathname, search = '') {
+  if (pathname === '/teologia' && new URLSearchParams(search).get('doc')) {
+    return { label: 'Tomos', isReader: false, isLongReading: true, isTeologiaDoc: true };
+  }
   if (pathname === '/biblia') return { label: 'Biblia Patrística', isReader: true, isLongReading: false };
   if (pathname === '/biblia/ntv') return { label: 'Biblia NTV', isReader: true, isLongReading: false };
   if (pathname === '/biblia/hebreo') return { label: 'Biblia Hebrea', isReader: true, isLongReading: false };
@@ -106,8 +125,8 @@ function TocIcon() {
  *  - Drawer tipo Hoja Inferior (Bottom Sheet) con todas las secciones de `content/site.json` + Guía de lectura.
  */
 export default function MobileNav({ logo, logoAlt = 'Crux', items = [] }) {
-  const { pathname } = useLocation();
-  const ctx = useMemo(() => routeContext(pathname), [pathname]);
+  const { pathname, search } = useLocation();
+  const ctx = useMemo(() => routeContext(pathname, search), [pathname, search]);
 
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [hiddenBar, setHiddenBar] = useState(false);
@@ -115,6 +134,7 @@ export default function MobileNav({ logo, logoAlt = 'Crux', items = [] }) {
   const [aaOpen, setAaOpen] = useState(false);
   const [headings, setHeadings] = useState([]);
   const [scale, setScale] = useState(readScale);
+  const [teologiaPaper, setTeologiaPaper] = useState(readTeologiaPaper);
 
   const menuBtnRef = useRef(null);
   const closeDrawerBtnRef = useRef(null);
@@ -132,6 +152,26 @@ export default function MobileNav({ logo, logoAlt = 'Crux', items = [] }) {
     }
   }, [scale]);
 
+  // Sincronización del tema de papel de Teología Sistemática
+  useEffect(() => {
+    const onPaperEvent = e => {
+      const next = e.detail;
+      if (next && TEOLOGIA_PAPERS.some(p => p.id === next)) setTeologiaPaper(next);
+    };
+    window.addEventListener('crux:teologia-paper', onPaperEvent);
+    return () => window.removeEventListener('crux:teologia-paper', onPaperEvent);
+  }, []);
+
+  const chooseTeologiaPaper = id => {
+    setTeologiaPaper(id);
+    try {
+      window.localStorage.setItem(TEOLOGIA_PAPER_KEY, id);
+    } catch {
+      /* modo privado */
+    }
+    window.dispatchEvent(new CustomEvent('crux:teologia-paper', { detail: id }));
+  };
+
   // Cerrar paneles y mostrar barra al cambiar de ruta
   useEffect(() => {
     setDrawerOpen(false);
@@ -139,7 +179,7 @@ export default function MobileNav({ logo, logoAlt = 'Crux', items = [] }) {
     setAaOpen(false);
     setHiddenBar(false);
     scrollState.current = { lastY: window.scrollY || 0, delta: 0 };
-  }, [pathname]);
+  }, [pathname, search]);
 
   // Escaneo de subtítulos h2 visibles en vistas de lectura larga (<= 768 px)
   useEffect(() => {
@@ -162,7 +202,7 @@ export default function MobileNav({ logo, logoAlt = 'Crux', items = [] }) {
       const collect = selector => {
         const list = [];
         main.querySelectorAll(selector).forEach((el, idx) => {
-          if (el.closest('[hidden], .sr-only, .bcta, .empty-state, .study-detail__meta-group')) return;
+          if (el.closest('[hidden], .sr-only, .bcta, .empty-state, .study-detail__meta-group, .teo-drawer')) return;
           if (el.getAttribute('aria-hidden') === 'true') return;
           const rect = el.getBoundingClientRect();
           if (rect.width === 0 && rect.height === 0) return;
@@ -193,22 +233,21 @@ export default function MobileNav({ logo, logoAlt = 'Crux', items = [] }) {
 
     scan();
     const timer = window.setTimeout(scan, 180);
-    const main = document.querySelector('main#main');
-    const observer =
-      main && typeof MutationObserver !== 'undefined'
+    const bodyObserver =
+      typeof MutationObserver !== 'undefined'
         ? new MutationObserver(scan)
         : null;
-    if (observer && main) {
-      observer.observe(main, { childList: true, subtree: true, attributes: true, attributeFilter: ['hidden'] });
+    if (bodyObserver) {
+      bodyObserver.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['hidden'] });
     }
     mq.addEventListener?.('change', scan);
 
     return () => {
       window.clearTimeout(timer);
-      observer?.disconnect();
+      bodyObserver?.disconnect();
       mq.removeEventListener?.('change', scan);
     };
-  }, [ctx.isLongReading, pathname]);
+  }, [ctx.isLongReading, pathname, search]);
 
   // Auto-hide suave de la barra inferior al hacer scroll en móvil
   useEffect(() => {
@@ -352,7 +391,11 @@ export default function MobileNav({ logo, logoAlt = 'Crux', items = [] }) {
             <Link to="/" className="mnav-top__brand" aria-label={`${logoAlt} — Inicio`}>
               <img src={logo} alt={logoAlt} className="mnav-top__logo" />
             </Link>
-            {ctx.label ? (
+            {ctx.isTeologiaDoc ? (
+              <Link to="/teologia" className="mnav-top__ctx mnav-top__ctx--link" aria-label="Volver al índice de tomos">
+                ← {ctx.label}
+              </Link>
+            ) : ctx.label ? (
               <span className="mnav-top__ctx">{ctx.label}</span>
             ) : null}
           </div>
@@ -421,20 +464,40 @@ export default function MobileNav({ logo, logoAlt = 'Crux', items = [] }) {
           </div>
         )}
 
-        {/* Panel flotante: Tamaño de letra (Aa) */}
+        {/* Panel flotante: Tamaño de letra y papel (Aa) */}
         {aaOpen && (
-          <div id="mnav-aa-panel" className="mnav-pop" role="region" aria-label="Tamaño de letra">
+          <div id="mnav-aa-panel" className="mnav-pop" role="region" aria-label="Opciones de lectura">
             <div className="mnav-pop__head">
-              <span>Tamaño de lectura</span>
+              <span>{ctx.isTeologiaDoc ? 'Lectura y papel' : 'Tamaño de lectura'}</span>
               <button
                 type="button"
                 className="mnav-pop__close"
-                aria-label="Cerrar tamaño de letra"
+                aria-label="Cerrar opciones de lectura"
                 onClick={() => setAaOpen(false)}
               >
                 ×
               </button>
             </div>
+            {ctx.isTeologiaDoc && (
+              <div className="mnav-paper" role="group" aria-label="Tema de papel">
+                {TEOLOGIA_PAPERS.map(p => (
+                  <button
+                    key={p.id}
+                    type="button"
+                    className={`mnav-paper__btn${teologiaPaper === p.id ? ' is-on' : ''}`}
+                    aria-pressed={teologiaPaper === p.id}
+                    onClick={() => chooseTeologiaPaper(p.id)}
+                  >
+                    <span
+                      className="mnav-paper__swatch"
+                      style={{ backgroundColor: p.swatch }}
+                      aria-hidden="true"
+                    />
+                    <span>{p.label}</span>
+                  </button>
+                ))}
+              </div>
+            )}
             <div className="mnav-aa__controls">
               <button
                 type="button"

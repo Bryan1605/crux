@@ -19,14 +19,20 @@ import puppeteer from 'puppeteer-core';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const PUBLIC = path.join(ROOT, 'public');
+const NARRACIONES_PATH = path.join(ROOT, 'content', 'narraciones.json');
 const CHROME = 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
 const REPORT = process.argv.includes('--report');
 
-/** Narraciones a medir: id, ruta pública y número de tramos de la onda. */
-const ITEMS = [
-  { id: 'judas', src: '/audio/ntv/judas.ogg', out: '/audio/ntv/judas.peaks.json', buckets: 960 },
-  { id: 'romanos-1', src: '/audio/ntv/romanos-1.ogg', out: '/audio/ntv/romanos-1.peaks.json', buckets: 960 }
-];
+const narracionesData = JSON.parse(fs.readFileSync(NARRACIONES_PATH, 'utf8'));
+/** Narraciones a medir leídas desde `content/narraciones.json`. */
+const ITEMS = (narracionesData.items || [])
+  .filter(item => item.src && item.peaks)
+  .map(item => ({
+    id: item.id,
+    src: item.src,
+    out: item.peaks,
+    buckets: 960
+  }));
 
 const MIME = {
   '.ogg': 'audio/ogg',
@@ -118,7 +124,23 @@ try {
     );
 
     if (!REPORT && !same) fs.writeFileSync(target, `${JSON.stringify(payload)}\n`);
+
+    const entry = narracionesData.items.find(n => n.id === item.id);
+    if (entry && !REPORT) {
+      const nextDur = Math.round(payload.duration * 100) / 100;
+      if (entry.duration !== nextDur) {
+        entry.duration = nextDur;
+        narracionesData._dirty = true;
+      }
+    }
+
     if (!peaks.peaks.length) failed += 1;
+  }
+
+  if (!REPORT && narracionesData._dirty) {
+    delete narracionesData._dirty;
+    fs.writeFileSync(NARRACIONES_PATH, `${JSON.stringify(narracionesData, null, 2)}\n`, 'utf8');
+    console.log('✓ content/narraciones.json actualizado con duraciones reales.');
   }
 
   if (failed) {

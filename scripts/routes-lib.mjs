@@ -22,6 +22,7 @@ import { APOLOGETICA_FASCICULOS } from '../src/lib/apologeticaSeo.js';
 import { guiaLecturaSeo } from '../src/lib/guiaSeo.js';
 import { hebreoSeo } from '../src/lib/hebreoSeo.js';
 import { libroSeo, librosIndexSeo } from '../src/lib/librosSeo.js';
+import { teologiaSeo } from '../src/lib/teologiaSeo.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CONTENT = path.join(ROOT, 'content');
@@ -129,6 +130,13 @@ export function siteRoutes() {
       title: `${brand} — Estudio`,
       description: `${studies.length} fichas en ${categories.length} categorías: ${etiquetas}.`,
       type: 'website',
+      indexable: true
+    },
+    {
+      path: '/teologia',
+      ...teologiaSeo(brand),
+      type: 'website',
+      ogImage: OG_IMAGE,
       indexable: true
     },
     {
