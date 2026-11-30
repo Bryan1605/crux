@@ -2,7 +2,7 @@
   "version": 1,
   "fuente": {
     "archivo": "Eventos del Porvenir (Editorial Vida)",
-    "actualizado": "2026-11-20",
+    "actualizado": "2026-11-30",
     "nota": "Citas literales en español de J. Dwight Pentecost, «Eventos del Porvenir: Estudios de Escatología Bíblica» (Editorial Vida, traducción de «Things to Come», 1958), comprobadas página por página frente a la edición impresa. Las citas bíblicas en la sección «Lo que dice la Biblia» provienen literalmente de la NTV del sitio."
   },
   "etiquetas": {
@@ -18,7 +18,7 @@
     "titulo": "Eventos del Porvenir: Estudios de Escatología Bíblica",
     "edicion": "Editorial Vida (traducción al español de Things to Come, 1958)"
   },
-  "equidad": "El dispensacionalismo clásico afirma doctrinas centrales de la fe cristiana histórica: confiesa la Trinidad, la deidad plena de Cristo, la inspiración y autoridad de las Escrituras, la salvación por gracia mediante la fe en la sangre de Cristo y su regreso visible. No se examina aquí como una secta ajena al Evangelio, sino como un sistema hermenéutico y escatológico que introduce dos pueblos eternamente separados, una Iglesia «paréntesis», un rapto secreto previo a la tribulación y la reanudación de sacrificios animales en el milenio.",
+  "equidad": "El dispensacionalismo clásico afirma doctrinas centrales de la fe cristiana histórica: confiesa la Trinidad, la deidad plena de Cristo, la inspiración y autoridad de las Escrituras, la salvación por gracia mediante la fe en la sangre de Cristo y su regreso visible. No se examina aquí como una secta ajena al Evangelio, sino como un sistema hermenéutico y escatológico que introduce dos pueblos eternamente separados, una Iglesia «paréntesis», un rapto secreto previo a la tribulación, una teocracia milenaria con subordinación gentil y la reanudación de sacrificios animales en el milenio.",
   "partes": [
     {
       "id": "I",
@@ -33,6 +33,11 @@
           "es": "La única conclusión lógica que puede originarse de esta discusión es que los creyentes gentiles del presente día, aun considerados como una descendencia de Abraham, no son la descendencia en la cual las promesas nacionales han de cumplirse. … El punto de que la Iglesia de hoy no es el Israel en el cual se cumplen estos pactos, parece, pues, bien establecido."
         },
         {
+          "paginas": [97],
+          "autorCitado": "J. N. Darby",
+          "es": "hay uno y sólo un Nuevo Pacto en la Escritura, hecho con las casas de Israel y Judá, para ser cumplido en un tiempo futuro, con el cual la iglesia no tiene absolutamente ninguna relación. … El Evangelio no es un pacto, sino la revelación de la salvación de Dios."
+        },
+        {
           "paginas": [99],
           "es": "Prescindiendo de la relación de la Iglesia con el Nuevo Pacto como se ha explicado en estos tres puntos de vista, hay un punto general acorde: el Nuevo Pacto de Jer 31:31-34 debe cumplirse y sólo podrá cumplirse en la nación de Israel y no en la Iglesia. … Es una tergiversación del pensamiento del escritor a los Hebreos afirmar que él enseña que el Nuevo Pacto de Israel es actualmente operante en la Iglesia."
         },
@@ -45,7 +50,7 @@
         "texto": "La columna vertebral del sistema dispensacional es mantener una dicotomía permanente entre Israel y la Iglesia, incluso al precio de negar que la Iglesia participe plenamente del Nuevo Pacto prometido en Jeremías 31:",
         "puntos": [
           "Toma Efesios 2:11-12 (la antigua alienación de los gentiles «en aquel tiempo», antes de Cristo) y pasa por alto Efesios 2:13-19, donde Pablo enseña justo lo contrario: ahora somos conciudadanos e integrantes de un solo pueblo nuevo.",
-          "Niega que la Iglesia actual sea la destinataria del Nuevo Pacto de Jeremías 31:31-34, pese a que Hebreos 8:8-13 lo cita textualmente para demostrar que el primer pacto ya caducó en Cristo.",
+          "Llega al extremo de declarar que «la iglesia no tiene absolutamente ninguna relación» con el Nuevo Pacto de Jeremías 31, que «el Evangelio no es un pacto» (Darby, p. 97) y que la Iglesia apenas recibe bendiciones desde fuera «sin estar dentro de ese nuevo pacto ni estar cumpliéndolo» (p. 100), contradiciendo a Cristo («Esta copa es el nuevo pacto… confirmado con mi sangre», Lucas 22:20), a Pablo («ministros de su nuevo pacto», 2 Corintios 3:6) y a Hebreos 8:8-13.",
           "Divide a los redimidos en dos programas, dos esperanzas y dos destinos eternos separados (uno terrenal para Israel, otro celestial para la Iglesia)."
         ]
       },
@@ -111,13 +116,18 @@
         {
           "paginas": [304, 305],
           "es": "La oferta del reino era una oferta contingente. Dios conocía demasiado bien la respuesta que la nación de Israel daría a la oferta del reino; no obstante, el establecimiento del reino teocrático dependía del arrepentimiento de la nación, el reconocimiento de Juan el Bautista como el precursor prometido, y la recepción de Jesucristo como el rey teocrático. … Lo que alcanzó el propósito divino de salvación mediante la muerte de Cristo fue el rechazamiento del reino que le ofreció a Israel."
+        },
+        {
+          "paginas": [305],
+          "autorCitado": "G. N. H. Peters",
+          "es": "La pregunta, ¿Cómo, pues, se hubiera cumplido la propiciación mediante el derramamiento de sangre? nada en absoluto tiene que ver con la sinceridad de esta oferta, por cuanto la multiforme sabiduría de Dios hubiera sido igual a la emergencia bien fuera, anticipándose a algún otro período, o proveyendo para ello previamente; o de alguna otra manera, desconocida para nosotros."
         }
       ],
       "significa": {
         "texto": "Para encajar los veinte siglos de la Iglesia dentro de una expectativa política terrenal para Israel, el dispensacionalismo convierte la era cristiana entera en una interrupción imprevista por los profetas:",
         "puntos": [
-          "Si el reino hubiera dependido de una recepción política en Galilea, la cruz aparece casi como un desvío provocado por el rechazo, en lugar del cumplimiento soberano anunciado desde el Génesis y los Profetas.",
-          "Tratar la Iglesia como un «paréntesis» desconocido en el Antiguo Testamento contradice a Pablo y a Pedro, quienes demuestran que la inclusión de todas las naciones estaba anunciada desde Abraham, los Salmos, Isaías y Amós (Romanos 15:9-12; Hechos 15:15-17)."
+          "Afirmar que si Israel hubiera coronado a Jesús en Galilea Dios habría resuelto la propiciación «igual a la emergencia… de alguna otra manera, desconocida para nosotros» (Peters, p. 305) reduce la cruz del Cordero «elegido antes de la creación del mundo» (1 Pedro 1:19-20; Hechos 2:23) a una contingencia evitada o suplida por otro medio.",
+          "Relegar incluso el Sermón del Monte a los requisitos legales de un reino contingente ofrecido a Israel (p. 306) y tratar a la Iglesia como un «paréntesis» desconocido en el Antiguo Testamento contradice a Pablo y a Pedro, quienes prueban la inclusión de todas las naciones con Abraham, los Salmos, Isaías y Amós (Romanos 15:9-12; Hechos 15:15-17)."
         ]
       },
       "confiesa": {
@@ -182,6 +192,11 @@
           "autorCitado": "G. B. Stanton y J. F. Walvoord",
           "nota": "Pentecost resume aquí la postura de Stanton y Walvoord sobre la supuesta partida del Espíritu Santo residente junto con el rapto previo a la tribulación.",
           "es": "La era de la iglesia comenzó con el advenimiento del Espíritu en Pentecostés, y cerrará con un reverso del Pentecostés, la remoción del Espíritu. Esto no significa que Él no será operante, sino que ya no estará residente. … Se insiste en que los ministerios particulares del Espíritu Santo para con el creyente en esta edad presente (bautismo, 1Co 12:12-13; morada, 1Co 6:19-20; sello, Efe 1:13; Efe 4:30; y plenitud, Efe 5:18) terminarán."
+        },
+        {
+          "paginas": [188],
+          "autorCitado": "J. F. Walvoord y J. D. Pentecost",
+          "es": "no hay evidencias de la presencia residente del Espíritu Santo en los creyentes durante la tribulación. … Por cuanto todos los ministerios del Espíritu para con el creyente de hoy dependen de su presencia residente, la ausencia de ésta impedirá todos los ministerios dependientes para con los santos de la tribulación."
         }
       ],
       "significa": {
@@ -189,7 +204,7 @@
         "puntos": [
           "Inserta un silencio de dos mil años entre la semana 69 y la semana 70 de Daniel 9, ignorando que un reloj de «setenta semanas» continuas se mide desde el decreto hasta la muerte del Ungido y la ruina de Jerusalén.",
           "Imagina una «segunda venida» secreta para la Iglesia siete años antes de la segunda venida visible —con lo cual resultan tres venidas de Cristo, algo desconocido en el Nuevo Testamento—.",
-          "Supone que el Espíritu Santo deja de morar e identificarse como sello tras el rapto, dejando sin base la regeneración y fe de millones que supuestamente se convertirían en la tribulación."
+          "Enseñar un «reverso del Pentecostés» en que terminan el bautismo, la morada y el sello del Espíritu en los creyentes (pp. 187–188) contradice la promesa expresa de Jesús («estará con ustedes para siempre», Juan 14:16) y la regla paulina de que quien no tiene al Espíritu no pertenece a Cristo (Romanos 8:9)."
         ]
       },
       "confiesa": {
@@ -253,12 +268,18 @@
         {
           "paginas": [314],
           "es": "Sin embargo, parece mejor entender que Pedro no está diciendo que la experiencia que tienen ante ellos es el cumplimiento de la profecía de Joel, para que ellos se consideren en el reino, sino que más bien, Pedro está citando la profecía de Joel para verificar el hecho, que Israel conocía por sus Escrituras, de que tal experiencia de la plenitud del Espíritu era posible."
+        },
+        {
+          "paginas": [332, 333],
+          "autorCitado": "R. B. Girdlestone",
+          "nota": "Pentecost cita extensamente a Girdlestone al argumentar los derechos reales de Jesús al trono davídico de Palestina.",
+          "es": "Nos inclinamos, por lo tanto, a la conclusión de que la posición de nuestro Señor como Hijo de David fue establecida, humanamente hablando, por la acción de José al adoptarlo, y no mediante el hecho de que María fuese con toda probabilidad descendiente de David."
         }
       ],
       "significa": {
         "texto": "Cuando los textos del Nuevo Testamento declaran que el cumplimiento ya ocurrió en Cristo y en el siglo I, la hermenéutica dispensacional se ve obligada a redefinir las palabras más claras de Jesús y de Pedro:",
         "puntos": [
-          "Pedro en Hechos 2:30-35 une expresamente la promesa de sentar a un descendiente en el trono de David con la resurrección y ascensión de Cristo a la derecha del Padre; negar que ese trono sea davídico contradice su sermón entero.",
+          "Pedro en Hechos 2:30-35 une expresamente la promesa de sentar a un descendiente en el trono de David con la resurrección y ascensión de Cristo a la derecha del Padre; negar que ese trono sea davídico contradice su sermón entero, y reducir la filiación davídica de Jesús a mera adopción por José (pp. 332–333) contradice Romanos 1:3 («descendiente del rey David» en su naturaleza humana).",
           "En Mateo 24:34 «esta generación» designa siempre en el Evangelio de Mateo a los contemporáneos de Jesús (cf. Mateo 23:36), nunca a la «raza judía» durante milenios.",
           "Pedro no presentó a Joel como una analogía distante: afirmó explícitamente «lo que ustedes ven es lo que el profeta Joel predijo hace mucho tiempo», situando el lenguaje cósmico profético (cf. Isaías 13, 19, 34; Ezequiel 32) en el horizonte del siglo I."
         ]
@@ -306,32 +327,147 @@
     },
     {
       "id": "V",
-      "titulo": "Jerarquía étnica y subordinación de los gentiles en el milenio",
+      "titulo": "La teocracia milenaria: gobierno, jerarquía y vida diaria en el Milenio",
+      "citas": [
+        {
+          "paginas": [292],
+          "autorCitado": "G. N. H. Peters",
+          "es": "Teocracia es el gobierno del estado mediante la inmediata dirección de Dios; Jehová condescendió en reinar sobre Israel de la misma manera directa en que un rey terrenal reina sobre su pueblo. … El asumió la superioridad, no sólo religiosa, sino política, sobre los descendientes de Abraham. El se constituyó a Sí mismo, en el sentido más estricto de la expresión, en Rey de Israel, y el gobierno de Israel llegó a ser, en consecuencia, estricta y literalmente, una teocracia."
+        },
+        {
+          "paginas": [331],
+          "autorCitado": "G. N. H. Peters",
+          "es": "No será una república, por cuanto los poderes legislativo, ejecutivo y judicial no residirán esencialmente en el pueblo, sino en Dios el Rey; y sin embargo, abarcará en sí tanto los elementos de una monarquía como los de una república; las de una monarquía, en que la absoluta soberanía residirá en la persona del único gran Rey, al cual todos los demás estarán subordinados"
+        },
+        {
+          "paginas": [331, 332],
+          "autorCitado": "G. N. H. Peters",
+          "es": "(7) esta teocracia es la preferencia propia de Dios como forma de gobierno, y si no se restaura, su gobierno propuesto sería un fracaso . . . ; … (12) no importa cuan gloriosa pueda ser en su designio esta era, la Redención es aún incompleta, estado que continuará hasta que \"el Mesías\" venga a restituir la teocracia ..."
+        },
+        {
+          "paginas": [334],
+          "es": "Se concluye que en el gobierno del milenio, David será designado regente sobre Palestina y reinará sobre esa tierra como príncipe, ministrando bajo la autoridad de Jesucristo, el Rey. El príncipe podrá así dirigir en la adoración, ofrecer sacrificios conmemorativos, dividir la tierra que se le asignará entre su descendencia fiel, sin violar su posición adquirida por la resurrección."
+        },
+        {
+          "paginas": [335, 336],
+          "es": "La parábola de Luc 19:12-28 indica que les será dada autoridad a individuos sobre diez y cinco ciudades en el reino. Evidentemente ellos serán responsables ante el jefe de la tribu, el cual a su vez será responsable ante David, quien será responsable ante el mismo Rey. … El gobierno enjuiciará sumariamente cualquier brote de pecado (Sal 2:9-Sal 72:1-4; Isa 29:20-21; Isa 65:20; Isa 66:24; Zac 14:16-21; Jer 31:29-30). \"Herirá la tierra con la vara de su boca, y con el espíritu de sus labios matará al impío\" (Isa 11:4). Cualquier acto abierto contra la autoridad del Rey será castigado con la muerte física."
+        },
+        {
+          "paginas": [326, 327],
+          "es": "Los santos vivos que entren en el milenio con sus cuerpos naturales, engendrarán hijos durante toda la era. La población de la tierra se elevará. Los que nazcan en esa era no nacerán exentos de pecado, de manera que la salvación será necesaria (Jer 30:20; Jer 31:29; Eze 47:22, Zac 10:8). … Habrá una sociedad industrializada plenamente desarrollada, que proveerá para las necesidades de los súbditos del Rey (Isa 62:8-9; Isa 65:21-23; Jer 31:5; Eze 48:18-19). La agricultura así como la manufactura proveerán empleo."
+        },
+        {
+          "paginas": [359],
+          "autorCitado": "W. R. Newell",
+          "es": "Visto desde el lado de las naciones, las gentes de la tierra: a. Serán mil años que estarán bajo el cetro de la vara de hierro . . . b. Sin embargo, habrá paz al fin entre las naciones; impuesta ciertamente, pero real . . . c. Todas las naciones estarán obligadas a ir de año en año para adorar al Rey, Jehová de los ejércitos, y a guardar la fiesta de los tabernáculos . . ."
+        },
+        {
+          "paginas": [364, 387],
+          "es": "Así, la era milenaria estará relacionada sólo con los hombres que hayan sido salvos, pero que estén viviendo en sus cuerpos naturales. Esta ciudad celestial será puesta en relación con la tierra al principio del milenio, y quizá se haga visible sobre la tierra. Desde esta ciudad celestial, el Hijo mayor de David ejercerá su gobierno mesiánico, en la cual reinará la Esposa, y desde la cual los santos recompensados del Antiguo Testamento ejercerán su autoridad en el gobierno. … Este lugar de morada preparado para la Esposa, en el cual los santos del Antiguo Testamento encontrarán su lugar como siervos (Apo 22:3), es trasladado hacia abajo para permanecer en el aire sobre la tierra de Palestina, durante el milenio, tiempo durante el cual los santos ejercerán su derecho a reinar."
+        }
+      ],
+      "significa": {
+        "texto": "Para «Eventos del Porvenir», el Milenio no es el estado eterno ni un símbolo del reinado actual de Cristo, sino una «prueba final a la humanidad caída» bajo circunstancias ideales (p. 317) con un gobierno político estrictamente teocrático y condiciones materiales detalladas en veintitrés rasgos:",
+        "puntos": [
+          "Afirmación de «Redención incompleta» y «fracaso»: Pentecost respalda la tesis de Peters de que sin esta restauración estatal «su gobierno propuesto sería un fracaso» y «la Redención es aún incompleta» (p. 331), frente al «¡Todo ha terminado!» de la cruz (Juan 19:30) y la «redención eterna» ya ganada por Cristo (Hebreos 9:12).",
+          "Monarquía teocrática absoluta y fusión Iglesia–Estado: «no será una república», pues todos los poderes legislativo, ejecutivo y judicial se concentran en Cristo (p. 331), fundiendo Iglesia y Estado en un «gobierno mundial» unificado (pp. 298, 336) cuya paz es «impuesta ciertamente» bajo vara de hierro (Newell, p. 359).",
+          "Pirámide jerárquica en cinco niveles: (1) Cristo desde la Nueva Jerusalén suspendida en el aire sobre Palestina —donde la Iglesia es la Esposa y los santos del AT actúan como «siervos» que van y vienen entre el aire y la tierra (pp. 364, 386–387)—; (2) David resucitado como «príncipe» vicerregente en Jerusalén (p. 334; Gaebelein, p. 353); (3) los doce apóstoles sobre las doce tribus (siete al norte y cinco al sur de la porción santa, pp. 335, 341); (4) gobernadores de diez y cinco ciudades (p. 335); y (5) jueces y autoridades delegadas sobre todas las naciones gentiles (pp. 335–336).",
+          "Vida diaria en la tierra (condiciones A–W, pp. 325–327): se elimina la ferocidad y ponzoña animal (I), aumenta literalmente la luz solar y lunar multiplicando las cosechas (R), desaparecen las enfermedades y deformidades sin «idiotez ni cuerpos enanos» y regresa la longevidad patriarcal (J, K, N), pero permanece la muerte «como una medida penal» sumaria ante cualquier pecado abierto (J, p. 326; p. 336); los mortales engendran hijos con naturaleza caída en una «sociedad industrializada plenamente desarrollada» de agricultura y manufactura sin gasto militar, un idioma mundial unificado y peregrinación obligatoria anual a Jerusalén (A, O, P, Q, S, T)."
+        ]
+      },
+      "confiesa": {
+        "ortodoxia": [
+          "Credo Niceno-Constantinopolitano (381): «Subió a los cielos, y está sentado a la derecha del Padre; y de nuevo vendrá con gloria para juzgar a vivos y muertos, y su reino no tendrá fin»."
+        ],
+        "reforma": [
+          "Confesión de Augsburgo (1530), art. XVII: condena la enseñanza de un reino mundano terrenal antes de la resurrección general y confiesa la consumación inmediata tras el regreso visible de Cristo.",
+          "Catecismo de Heidelberg, preg. 52: en su regreso, Cristo no instala una corte política provisional sobre mortales pecadores, sino que consuma el juicio y lleva a toda su Iglesia consigo a la gloria eterna."
+        ]
+      },
+      "biblia": {
+        "cita": {
+          "ref": "Juan 18:36",
+          "texto": "Jesús contestó: —Mi reino no es un reino terrenal. Si lo fuera, mis seguidores lucharían para impedir que yo sea entregado a los líderes judíos; pero mi reino no es de este mundo."
+        },
+        "puntos": [
+          {
+            "ref": "Lc 20:34-36",
+            "refs": ["Lucas 20:34-36"],
+            "cita": ["en el mundo que vendrá, los que sean dignos de ser levantados de los muertos no se casarán", "ni volverán a morir"],
+            "texto": "los resucitados (incluido David) no procrean ni dividen tierras entre descendencia terrenal."
+          },
+          {
+            "ref": "1 Co 15:50",
+            "refs": ["1 Corintios 15:50"],
+            "cita": ["nuestros cuerpos físicos no pueden heredar el reino de Dios"],
+            "texto": "ninguna carne mortal y corruptible hereda el reino consumado."
+          },
+          {
+            "ref": "1 Co 15:54",
+            "refs": ["1 Corintios 15:54"],
+            "cita": ["La muerte es devorada en victoria"],
+            "texto": "la transformación en el regreso de Cristo pone fin definitivo a la muerte."
+          },
+          {
+            "ref": "Ap 21:4",
+            "refs": ["Apocalipsis 21:4"],
+            "cita": ["no habrá más muerte ni tristeza ni llanto ni dolor"],
+            "texto": "la Nueva Jerusalén desciende cuando la muerte ya no existe, no suspendida sobre mortales ejecutados."
+          },
+          {
+            "ref": "Ef 4:4-5",
+            "refs": ["Efesios 4:4-5"],
+            "cita": ["hay un solo cuerpo y un solo Espíritu", "una misma esperanza gloriosa"],
+            "texto": "un único pueblo con una única esperanza celestial y eterna, nunca dos esferas paralelas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "VI",
+      "titulo": "La supremacía de Israel y la subordinación de los gentiles",
       "citas": [
         {
           "paginas": [285],
           "es": "Este grupo de gentiles que será introducido al reino cumple las profecías (Dan 7:14; Isa 55:5; Miq 4:2) que declaran que un gran grupo de gentiles será sojuzgado bajo el reinado del Rey, aun cuando éste sea el reino de Israel."
         },
         {
-          "paginas": [334],
-          "es": "Se concluye que en el gobierno del milenio, David será designado regente sobre Palestina y reinará sobre esa tierra como príncipe, ministrando bajo la autoridad de Jesucristo, el Rey."
-        },
-        {
           "paginas": [339, 340],
           "es": "(4) Ella será exaltada sobre los gentiles (Isa 14:1-2; Isa 49:22-23; Isa 60:14-17; Isa 61:6-7). … (2) Los gentiles serán siervos de Israel durante esa era (Isa 14:1-2; Isa 49:22-23; Isa 60:14; Isa 61:5; Zac 8:22-23). Las naciones que usurparon la autoridad sobre Israel en tiempos pasados se encontrarán con que ese pueblo antes pisoteado será entonces exaltado, y ellas mismas sujetas a su reino."
+        },
+        {
+          "paginas": [340, 341],
+          "autorCitado": "J. D. Pentecost y M. F. Unger",
+          "es": "Jerusalén llegará a ser el centro de la tierra milenaria (Isa 2:2-4; Jer 31:6; Miq 4:1; Zac 2:10-11). Debido a que el mundo estará bajo el dominio del Rey de Israel, el centro de Palestina llegará a ser el centro de toda la tierra. … Por primera vez Israel poseerá toda la tierra prometida a Abraham (Gén 15:18-21). … La porción santa sería entonces un cuadrado espacioso, de 54,4 kilómetros por cada lado, alrededor de 2960 kilómetros cuadrados. Esta superficie sería el centro de todos los intereses del gobierno y del culto divinos tal como se establecerán en la tierra milenaria."
+        },
+        {
+          "paginas": [347],
+          "autorCitado": "William Kelly",
+          "es": "Israel aún volverá a la tierra, y se convertirá en verdad, y será bendecido, bajo la dirección de Jehová su Dios; pero como Israel, no como cristianos, que llegan a ser entretanto todos los creyentes, sean judíos o gentiles. … Cuando se cumplan las visiones de Ezequiel, se cumplirá el reinado de Jehová-Jesús sobre la tierra, y la distinción entre Israel y los gentiles se reanudará, aunque para bendición, bajo el nuevo pacto; y no como en la antigüedad, para maldición, bajo la ley"
         },
         {
           "paginas": [352],
           "autorCitado": "M. F. Unger y J. D. Pentecost",
           "nota": "El primer párrafo corresponde a la cita de M. F. Unger recogida por Pentecost en esa página (la edición impresa escribe «sólo será bendecidas» y «separan»); el segundo párrafo es la respuesta editorial de Pentecost.",
           "es": "Una concierne al cristianismo donde no hay judío ni gentil, sino que todos son uno en Cristo. La otra trata del judaísmo restablecido, cuando Israel será bendecido directamente, y los gentiles sólo será bendecidas [sic] por medio de los judíos y mediante la subordinación a ellos: ése será un estado de cosas que estará en contraste diametral con el cristianismo. … Surgen a veces objeciones de que Dios ha roto para siempre la barrera que separan a judíos y gentiles y los ha hecho uno. Este punto surge por no tener en cuenta que éste es el propósito de Dios para la edad presente, pero no tiene ninguna relación con el programa de Dios para la era milenaria."
+        },
+        {
+          "paginas": [352, 353],
+          "autorCitado": "Adolph Saphir",
+          "es": "Es verdad que en la Iglesia de Cristo el judío y el gentil son uno; es verdad que en el reino también el judío y el gentil tendrán un solo camino de acceso a Dios… Pero por ningún respecto se debe deducir de ello que la posición del judío y del gentil tienen que ser iguales, o que sus posiciones distintivas en el reino militan contra su unidad en el Señor Jesucristo."
+        },
+        {
+          "paginas": [381],
+          "autorCitado": "W. R. Newell",
+          "es": "Ahora bien, Israel es la nación elegida de Dios: elegida no para el pasado, ni aun para la era milenaria, sino para siempre. ¡Sin embargo, si Israel es la nación elegida, se presupone la existencia de otras naciones!"
         }
       ],
       "significa": {
-        "texto": "Al tomar las figuras de los profetas sobre las naciones acudiendo a Sión como un futuro orden geopolítico literal, el dispensacionalismo termina afirmando abiertamente que en el milenio se levantará de nuevo la distinción entre judío y gentil:",
+        "texto": "Al interpretar literalmente la imaginería poética de Isaías, Miqueas y Zacarías como una jerarquía geopolítica futura (sin confundir jamás esta crítica teológica al sistema con el respeto debido al pueblo judío), el dispensacionalismo enseña abiertamente que en el milenio se levantará otra vez la separación étnica que Cristo abolió en la cruz:",
         "puntos": [
-          "Relegar «ya no hay judío ni gentil» (Gálatas 3:28) a un paréntesis temporal («la edad presente») convierte en reversible la unidad que Cristo compró con su sangre (Efesios 2:14-16).",
-          "Postular un «judaísmo restablecido… en contraste diametral con el cristianismo» donde los gentiles reciben bendición «mediante la subordinación» a Israel contradice todo el testimonio apostólico de Efesios, Gálatas y Romanos."
+          "Los gentiles como siervos subordinados: Pentecost enseña sin ambages que «los gentiles serán siervos de Israel» y quedarán «sujetas a su reino» (pp. 339–340), recibiendo bendición únicamente «por medio de los judíos y mediante la subordinación a ellos» (Unger/Pentecost, p. 352), mientras todas las naciones quedan obligadas a subir año tras año a Jerusalén (W. R. Newell, pp. 359, 381).",
+          "Capitalidad terrenal y reparto tribal geográfico: Palestina queda redistribuida de Este a Oeste en franjas (siete tribus al norte y cinco al sur de la «porción santa» cuadrada de 54,4 km de lado ≈ 2960 km², pp. 340–341), en lugar de la «patria celestial» y la herencia cósmica que esperaban Abraham y los creyentes (Romanos 4:13; Hebreos 11:16; 12:22).",
+          "Relegación temporal del Evangelio y castas eternas: afirmar que romper la barrera entre judío y gentil sólo rige «para la edad presente» (p. 352), que los salvos vivirán «como Israel, no como cristianos» reanudando «la distinción entre Israel y los gentiles» (Kelly, p. 347), que los gentiles no tienen por qué ocupar igual posición que los judíos (Saphir, p. 353) y que esa diferenciación nacional durará «para siempre» (Newell, p. 381) reedifica el muro derribado en Cristo (Gálatas 2:18; Efesios 2:14-18)."
         ]
       },
       "confiesa": {
@@ -355,29 +491,35 @@
             "texto": "el muro divisorio entre judío y gentil quedó demolido definitivamente en la cruz."
           },
           {
-            "ref": "Ef 2:19-20",
-            "refs": ["Efesios 2:19-20"],
-            "cita": ["ya no son unos desconocidos ni extranjeros. Son ciudadanos junto con todo el pueblo santo de Dios"],
-            "texto": "ningún creyente es ciudadano de segunda categoría ni súbdito extranjero."
+            "ref": "Ef 3:6",
+            "refs": ["Efesios 3:6"],
+            "cita": ["gozan por igual de las riquezas heredadas por los hijos de Dios", "Ambos pueblos forman parte del mismo cuerpo"],
+            "texto": "no hay igualdad solo temporal sino coherencia eterna en un mismo cuerpo."
           },
           {
-            "ref": "Sal 110:1",
-            "refs": ["Salmos 110:1"],
-            "cita": ["Siéntate en el lugar de honor a mi derecha, hasta que humille a tus enemigos"],
-            "texto": "quien gobierna y somete a las naciones es el Señor Jesucristo mismo, exaltado a la derecha del Padre."
+            "ref": "Gá 2:18",
+            "refs": ["Gálatas 2:18"],
+            "cita": ["soy un pecador si vuelvo a construir el viejo sistema de la ley que ya eché abajo"],
+            "texto": "volver a levantar la separación legal y cúltica ya derribada contradice la cruz."
           },
           {
-            "ref": "Hch 15:16-17",
-            "refs": ["Hechos 15:16-17"],
-            "cita": ["restauraré la casa caída de David", "incluidos todos los gentiles"],
-            "texto": "la promesa davídica sobre los gentiles se cumple llamándolos por el Evangelio al único pueblo de Dios."
+            "ref": "Ro 10:12",
+            "refs": ["Romanos 10:12"],
+            "cita": ["No hay diferencia entre los judíos y los gentiles en ese sentido"],
+            "texto": "un mismo Señor rico y accesible por igual, sin subordinación de naciones intermediarias."
+          },
+          {
+            "ref": "He 12:22-24",
+            "refs": ["Hebreos 12:22-24"],
+            "cita": ["ustedes han llegado al monte Sión, a la ciudad del Dios viviente, a la Jerusalén celestial"],
+            "texto": "la verdadera Sión a la que ya nos acercamos por el Nuevo Pacto es la celestial, no una metrópoli geopolítica futura."
           }
         ]
       }
     },
     {
-      "id": "VI",
-      "titulo": "Sacrificios de animales, múltiples resurrecciones y rebelión final",
+      "id": "VII",
+      "titulo": "El templo, el sacerdocio milenario, los sacrificios y la rebelión final",
       "citas": [
         {
           "paginas": [278, 279],
@@ -386,6 +528,25 @@
         {
           "paginas": [287],
           "es": "Parecería que aun el observador superficial podría ver que la Palabra de Dios no se puede usar para sostener la idea de un juicio general, cuando hay no menos de ocho juicios diferentes que se mencionan en la Escritura, cada uno con un tiempo, un lugar, unos sujetos, una base y un resultado diferentes."
+        },
+        {
+          "paginas": [343, 344],
+          "autorCitado": "M. F. Unger y J. D. Pentecost",
+          "es": "El templo mismo estará situado en medio de este cuadrado (la porción santa, y no en la ciudad de Jerusalén), sobre un monte muy alto, que estará milagrosamente listo para este propósito cuando haya de erigirse el templo. … A este atrio se entrará por tres puertas, una de las cuales, construida como todas las demás, es la puerta oriental (Eze 40:6-16), una estructura de 25 por 50 codos (Eze 40:21), por la cual entrará la gloria de Jehová shekina al templo (Eze 43:1-6), que se mantendrá cerrada (Eze 44:2-3). … Adyacente a la puerta del norte en esta área habrá ocho mesas para preparar los sacrificios (Eze 40:40-43). … El único mueble que se describe es la mesa o altar de madera (Eze 41:22) … Este río fluye desde el sur del templo a través de la ciudad de Jerusalén, y luego se divide para desembocar en el mar Muerto y al mar Mediterráneo"
+        },
+        {
+          "paginas": [346],
+          "es": "Hay el restablecimiento del orden levítico en el hecho de que los hijos de Sadoc son apartados para el ministerio sacerdotal (Eze 43:19). … Habrá observancia de lunas nuevas y sábados (Eze 46:1). Se ofrecerán sacrificios matutinos diariamente (Eze 46:13). … Se observará otra vez la fiesta de la Pascua (Eze 45:21-25) y la fiesta de los Tabernáculos será un evento anual (Eze 45:25)."
+        },
+        {
+          "paginas": [347, 348],
+          "autorCitado": "J. D. Pentecost y Nathaniel West",
+          "es": "los sacerdotes que servirán no serán tomados de todo el linaje levítico, ya que ese linaje como tal fue puesto a un lado debido a su apostasía, sino que serán tomados de los hijos de Sadoc. Los levitas limitarán su ministerio a guardar y mantener el templo y serán excluidos del ministerio sacerdotal, con excepción de los hijos de Sadoc. … No habrá ningún arca del pacto, ninguna urna de maná, ninguna vara de Aarón que florezca, ningunas tablas de la ley, ningunos querubines, ningún propiciatorio, ningunos candeleros de oro, ningún pan de la proposición, ningún velo, ningún Lugar Santísimo inaccesible adonde sólo el sumo sacerdote pueda entrar; ni tampoco hay un sumo sacerdote que ofrezca propiciación para quitar el pecado, o para interceder por el pueblo."
+        },
+        {
+          "paginas": [333, 349],
+          "autorCitado": "J. D. Pentecost y F. W. Grant",
+          "es": "En Eze 45:22 se dice que el príncipe sacrificará por sí mismo un becerro por el pecado. … En Eze 46:16 se nos indica que el príncipe tendrá hijos y compartirá una herencia con ellos. … Parece también que él ocupa una posición representativa del pueblo ante Dios, por cuanto tiene el privilegio de comunicarse con Jehová en la puerta Oriental. … Parece ocupar un lugar intermediario entre el pueblo y el sacerdocio … él es responsable de suministrar las varias ofrendas para las fiestas, las lunas nuevas, los sábados, en todas las solemnidades de la casa de Israel"
         },
         {
           "paginas": [351, 354],
@@ -399,11 +560,12 @@
         }
       ],
       "significa": {
-        "texto": "Aquí culminan las tensiones internas del sistema frente a la cristología y escatología del Nuevo Testamento:",
+        "texto": "Aquí culminan las tensiones internas del sistema frente a la cristología, el sacerdocio único de Cristo y la escatología del Nuevo Testamento:",
         "puntos": [
-          "Fragmentar la resurrección en cinco fases y el juicio final en ocho tribunales contradice la enseñanza literal de Jesús (una sola «hora», Juan 5:28-29; «el día final», Juan 6:39-40) y de Pablo («una resurrección», Hechos 24:15; 1 Corintios 15:23-26).",
-          "Suprimir la Cena del Señor para volver a sacrificar animales en un templo de piedra —aun llamándolos «conmemorativos»— invierte directamente la epístola a los Hebreos (7:12; 10:1-18).",
-          "Imaginar santos glorificados e inmortales conviviendo sobre la tierra con pecadores mortales que finalmente rodean y asedian a Cristo y sus santos (Gog y Magog) confunde la naturaleza simbólica de Apocalipsis 20."
+          "Arquitectura literal del templo milenario: separado de la ciudad de Jerusalén y erigido en medio de la porción santa (2960 km²), cuenta con atrio exterior de 30 cámaras, atrio interior (100×100 codos) con 8 mesas sacrificiales, pórtico (20×11 codos), Lugar Santo (40×20 codos) con una única mesa de madera, Lugar Santísimo (20×20 codos), 90 cámaras laterales en tres pisos, cocinas sacrificiales en las cuatro esquinas y un río sanador que brota hacia el mar Muerto y el Mediterráneo (pp. 343–345).",
+          "Qué desaparece y quién sirve como sacerdote: faltan el arca del pacto, el propiciatorio, el velo, el Sumo Sacerdote, el Día de la Expiación, el sacrificio vespertino y Pentecostés (West, p. 348); los levitas comunes quedan degradados a guardias y mantenimiento, y el sacerdocio se restringe al linaje de Sadoc (pp. 347–348), acompañado por sacrificios matutinos diarios, sábados, lunas nuevas, Pascua, Tabernáculos y Jubileo (p. 346).",
+          "Un «príncipe» resucitado intermediario y ofrendas por su pecado: David resucitado ocupa la Puerta Oriental en una «posición representativa del pueblo ante Dios» e «intermediario entre el pueblo y el sacerdocio», suministra los animales para el culto, tiene hijos a los que hereda tierra y ofrece un becerro «por su propio pecado» (pp. 333–334, 349), además de suprimirse para siempre la Cena del Señor (p. 351), en choque directo con Hebreos 7:12, 10:1-18, Lucas 20:34-36 y 1 Timoteo 2:5.",
+          "Fragmentación de resurrecciones, juicios y rebelión final: dividir la resurrección en cinco fases y el juicio en ocho tribunales (pp. 278–287) e imaginar inmortales glorificados asediados al final por mortales pecadores (Gog y Magog, pp. 366–367) contradice Juan 5:28-29, Hechos 24:15 y 1 Corintios 15:23-26."
         ]
       },
       "confiesa": {
@@ -432,6 +594,12 @@
             "refs": ["1 Corintios 11:26"],
             "cita": ["anuncian la muerte del Señor hasta que él vuelva"],
             "texto": "el memorial instituido por Cristo es la Cena del Señor, no sacrificios de toros ni machos cabríos."
+          },
+          {
+            "ref": "Col 2:16-17",
+            "refs": ["Colosenses 2:16-17"],
+            "cita": ["sólo sombras de la realidad que vendrá. Y Cristo mismo es esa realidad"],
+            "texto": "días santos, lunas nuevas y días de descanso eran sombras cuyo cumplimiento permanente es Cristo."
           },
           {
             "ref": "Jn 5:28-29",
@@ -515,6 +683,46 @@
       "pagina": 366,
       "ref": "1 Corintios 15:24-26",
       "texto": "Si cuando Cristo regresa el último enemigo en ser destruido es la muerte y luego entrega el reino al Padre, ¿cómo podría seguir un reino de mil años donde todavía nacen pecadores, mueren hombres y Satanás reúne ejércitos contra Jerusalén?"
+    },
+    {
+      "pagina": 336,
+      "ref": "1 Corintios 15:54-55",
+      "texto": "Si el triunfo de la resurrección al regresar Cristo devora la muerte para siempre, ¿cómo puede el milenio posterior a su regreso castigar con «la muerte física» sumaria a pecadores mortales?"
+    },
+    {
+      "pagina": 334,
+      "ref": "Lucas 20:34-36",
+      "texto": "Si Jesús declaró que quienes alcanzan la resurrección ni se casan ni vuelven a morir, ¿cómo podría David resucitado dividir tierras «entre su descendencia fiel» y ofrecer sacrificios conmemorativos?"
+    },
+    {
+      "pagina": 364,
+      "ref": "Efesios 4:4-6",
+      "texto": "Si la Biblia confiesa «un solo cuerpo… y una misma esperanza gloriosa», ¿dónde enseña el Nuevo Testamento dos esferas humanas paralelas durante mil años: una Esposa suspendida en el aire sobre Palestina y súbditos mortales abajo?"
+    },
+    {
+      "pagina": 347,
+      "ref": "Gálatas 2:18",
+      "texto": "Si Pablo llama prevaricación volver a edificar la pared divisoria que destruyó la cruz, ¿por qué se afirma que en el milenio «la distinción entre Israel y los gentiles se reanudará» y las naciones servirán bajo subordinación?"
+    },
+    {
+      "pagina": 331,
+      "ref": "Juan 19:30",
+      "texto": "Si Cristo proclamó en la cruz «¡Todo ha terminado!» y Hebreos 9:12 declara ganada una redención eterna, ¿con qué fundamento afirma la teología del libro (p. 331) que sin teocracia terrenal «la Redención es aún incompleta» y el gobierno de Dios «sería un fracaso»?"
+    },
+    {
+      "pagina": 305,
+      "ref": "1 Pedro 1:18-20",
+      "texto": "Si Pedro enseña que Cristo fue designado como Cordero de sacrificio antes de la creación del mundo, ¿cómo puede decirse (p. 305) que ante una aceptación judía en Galilea la sabiduría de Dios habría resuelto la «emergencia… de alguna otra manera» sin la cruz?"
+    },
+    {
+      "pagina": 187,
+      "ref": "Juan 14:16",
+      "texto": "Si Jesús prometió que el Espíritu Santo «estará con ustedes para siempre» y Romanos 8:9 enseña que sin Él nadie pertenece a Cristo, ¿qué base bíblica hay para enseñar un «reverso del Pentecostés» en que el Espíritu deja de morar y sellar a los creyentes?"
+    },
+    {
+      "pagina": 349,
+      "ref": "1 Timoteo 2:5",
+      "texto": "Si la Escritura declara categóricamente que hay «un solo mediador entre Dios y la humanidad: Cristo Jesús hombre», ¿cómo puede situarse en el templo milenario a un «príncipe» resucitado como «intermediario entre el pueblo y el sacerdocio» ofreciendo un becerro por su propio pecado?"
     }
   ]
 }

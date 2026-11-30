@@ -150,7 +150,7 @@ if (apoloById.has('adventismo')) {
   check('«adventismo» encuentra el fascículo de 100 preguntas', has(q('adventismo'), 'apologetica', 'adventismo'), top(q('adventismo')));
 }
 if (apoloById.has('dispensacionalismo')) {
-  check('«dispensacionalismo» encuentra el fascículo de 50 preguntas', has(q('dispensacionalismo'), 'apologetica', 'dispensacionalismo'), top(q('dispensacionalismo')));
+  check('«dispensacionalismo» encuentra el fascículo de 60 preguntas', has(q('dispensacionalismo'), 'apologetica', 'dispensacionalismo'), top(q('dispensacionalismo')));
 }
 check('«pablo» encuentra el personaje', has(q('pablo'), 'personaje', 'apostol-pablo'), top(q('pablo')));
 check('«perdon» encuentra el estudio Perdón', has(q('perdon'), 'estudio', '01-fundamentos--01-perdon'), top(q('perdon')));

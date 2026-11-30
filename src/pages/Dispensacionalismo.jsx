@@ -4,18 +4,18 @@ import doctrina from '../../content/apologetica/dispensacionalismo-doctrina.json
 import ApologeticaFasciculo from './ApologeticaFasciculo';
 
 /*
- * «Dispensacionalismo: 50 preguntas, solo con la Biblia» (/apologetica/dispensacionalismo).
+ * «Dispensacionalismo: 60 preguntas, solo con la Biblia» (/apologetica/dispensacionalismo).
  * Datos generados con `node scripts/build-apologetica.mjs --write` y citas verificadas
  * de J. Dwight Pentecost, *Eventos del Porvenir* (Editorial Vida).
  */
 const COPY = {
   eyebrow: 'Para hermanos y estudiantes dispensacionalistas',
-  h1Line1: '50 preguntas,',
+  h1Line1: '60 preguntas,',
   h1Line2: 'solo con la Biblia',
   lead:
-    '¿Enseña el Nuevo Testamento dos pueblos de Dios separados, un rapto secreto previo a la tribulación y un retorno a sacrificios de animales? Aquí tienes 50 preguntas para examinarlo directamente en el griego del Codex Sinaiticus y en español, junto con 24 citas textuales de J. Dwight Pentecost.',
-  step1: 'Son 50, en 6 temas. No hace falta hacerlas todas: elige un tema y ve despacio.',
-  tabPreguntas: '50 preguntas',
+    '¿Enseña el Nuevo Testamento dos pueblos de Dios separados, un rapto secreto previo a la tribulación, una teocracia milenaria con supremacía de Israel sobre los gentiles y sacrificios de animales? Aquí tienes 60 preguntas para examinarlo directamente en el griego del Codex Sinaiticus y en español, junto con 43 citas textuales de J. Dwight Pentecost.',
+  step1: 'Son 60, en 7 temas. No hace falta hacerlas todas: elige un tema y ve despacio.',
+  tabPreguntas: '60 preguntas',
   tabDoctrina: '¿Qué enseña el dispensacionalismo?',
   libroCredito: (
     <p>

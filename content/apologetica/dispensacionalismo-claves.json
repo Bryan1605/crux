@@ -108,6 +108,43 @@
     "50": [
       { "ref": "Apocalipsis 21:22", "es": ["No vi ningún templo en la ciudad, porque el Señor Dios Todopoderoso y el Cordero son el templo"], "grc": ["ναο ουκ ειδον εν αυτη"] },
       { "ref": "Lucas 24:25-27", "es": ["explicándoles lo que las Escrituras decían acerca de él mismo"], "grc": ["τα περι εαυτου"] }
+    ],
+    "51": [
+      { "ref": "Efesios 3:6", "es": ["gozan por igual de las riquezas heredadas", "Ambos pueblos forman parte del mismo cuerpo"], "grc": ["τα εθνη ϲυνκληρονομα και ϲυνϲωμα και ϲυνμετοχα"] },
+      { "ref": "Colosenses 3:11", "es": ["no importa si uno es judío o gentil", "Cristo es lo único que importa"], "grc": ["ουκ ενι ελλη και ιουδαιοϲ", "παντα και εν παϲιν χϲ"] }
+    ],
+    "52": [
+      { "ref": "1 Corintios 15:54-55", "es": ["La muerte es devorada en victoria"], "grc": ["κατεποθη ο θανατοϲ ειϲ νικοϲ"] },
+      { "ref": "Apocalipsis 21:4", "es": ["no habrá más muerte ni tristeza ni llanto ni dolor"], "grc": ["και ο θανατοϲ ουκ εϲται ετι"] }
+    ],
+    "53": [
+      { "ref": "Lucas 20:34-36", "es": ["no se casarán, ni se darán en casamiento", "ni volverán a morir"], "grc": ["ουτε γαμουϲιν ουτε γαμιζονται", "ουτε γαρ αποθανιν ετι δυνανται"] }
+    ],
+    "54": [
+      { "ref": "Gálatas 2:18", "es": ["soy un pecador si vuelvo a construir el viejo sistema de la ley que ya eché abajo"], "grc": ["ει γαρ α κατελυϲα ταυτα παλιν οικοδομω"] }
+    ],
+    "55": [
+      { "ref": "Romanos 10:12-13", "es": ["No hay diferencia entre los judíos y los gentiles en ese sentido"], "grc": ["ου γαρ εϲτιν διαϲτολη ιουδαιου τε και ελληνοϲ"] },
+      { "ref": "Efesios 2:18", "es": ["todos podemos tener acceso al Padre por medio del mismo Espíritu Santo"], "grc": ["εχομεν την προϲαγωγην", "εν ενι πνι προϲ τον πατερα"] }
+    ],
+    "56": [
+      { "ref": "Juan 10:16", "es": ["habrá un solo rebaño con un solo pastor"], "grc": ["γενηϲεται μια ποιμνη ειϲ ποιμην"] },
+      { "ref": "Efesios 4:4-6", "es": ["hay un solo cuerpo y un solo Espíritu", "una misma esperanza gloriosa"], "grc": ["εν ϲωμα και εν πνα", "εν μια ελπιδι"] }
+    ],
+    "57": [
+      { "ref": "Colosenses 2:16-17", "es": ["sólo sombras de la realidad que vendrá. Y Cristo mismo es esa realidad"], "grc": ["ϲκια των μελλοντω το δε ϲωμα του χυ"] },
+      { "ref": "Gálatas 4:9-11", "es": ["¿por qué quieren retroceder y convertirse otra vez en esclavos", "cumplir con ciertos días o meses, estaciones o años"], "grc": ["ημεραϲ παρατηρειϲθε και μηναϲ και καιρουϲ και ενιαυτουϲ"] }
+    ],
+    "58": [
+      { "ref": "Romanos 4:13", "es": ["dar toda la tierra a Abraham y a sus descendientes"], "grc": ["το κληρονομο αυτον ειναι κοϲμου"] },
+      { "ref": "Hebreos 11:13-16", "es": ["buscaban un lugar mejor, una patria celestial"], "grc": ["κριττονοϲ ορεγονται τουτ εϲτιν επουρανιου"] }
+    ],
+    "59": [
+      { "ref": "Hebreos 12:22-24", "es": ["han llegado al monte Sión, a la ciudad del Dios viviente, a la Jerusalén celestial"], "grc": ["προϲεληλυθατε ϲιων ορει και πολει θυ ζωντοϲ ιηλμ επουρανιω"] }
+    ],
+    "60": [
+      { "ref": "Romanos 8:19-23", "es": ["se unirá junto con los hijos de Dios a la gloriosa libertad de la muerte y la descomposición"], "grc": ["απο τηϲ δουλιαϲ τηϲ φθοραϲ ειϲ την ελευθεριαν τηϲ δοξηϲ"] },
+      { "ref": "Hebreos 12:26-28", "es": ["estamos recibiendo un reino inconmovible"], "grc": ["βαϲιλειαν αϲαλευτον παραλαμβανοντεϲ"] }
     ]
   }
 }

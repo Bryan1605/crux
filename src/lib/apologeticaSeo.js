@@ -83,17 +83,17 @@ export const APOLOGETICA_FASCICULOS = [
     clavesFile: 'dispensacionalismo-claves.json',
     doctrinaFile: 'dispensacionalismo-doctrina.json',
     bilingualDoctrina: false,
-    expectedCount: 50,
-    expectedBlocks: 6,
+    expectedCount: 60,
+    expectedBlocks: 7,
     seo: brand => ({
-      title: `Dispensacionalismo: 50 preguntas, solo con la Biblia — ${brand}`,
+      title: `Dispensacionalismo: 60 preguntas, solo con la Biblia — ${brand}`,
       description:
-        'Para hermanos y estudiantes dispensacionalistas: 50 preguntas sobre Israel y la Iglesia, el Nuevo Pacto, «esta generación», el rapto pretribulacional y el milenio, además de citas literales de J. Dwight Pentecost examinadas con la Escritura.'
+        'Para hermanos y estudiantes dispensacionalistas: 60 preguntas sobre Israel y la Iglesia, el Nuevo Pacto, «esta generación», el rapto pretribulacional, la teocracia milenaria, el templo y sacerdocio de Sadoc y la supremacía sobre los gentiles, además de 43 citas literales de J. Dwight Pentecost examinadas con la Escritura.'
     }),
     search: {
-      title: 'Dispensacionalismo — 50 preguntas, solo con la Biblia',
-      desc: '50 preguntas con el texto griego del Codex Sinaiticus frente a la NTV y contraste doctrinal con «Eventos del Porvenir» de J. Dwight Pentecost.',
-      tags: ['dispensacionalismo', 'apologética', 'escatología', 'rapto', 'milenio', 'codex sinaiticus'],
+      title: 'Dispensacionalismo — 60 preguntas, solo con la Biblia',
+      desc: '60 preguntas con el texto griego del Codex Sinaiticus frente a la NTV y contraste doctrinal (43 citas) con «Eventos del Porvenir» de J. Dwight Pentecost sobre el Milenio, la teocracia, el templo y los gentiles.',
+      tags: ['dispensacionalismo', 'apologética', 'escatología', 'rapto', 'milenio', 'teocracia', 'codex sinaiticus'],
       extra: [
         'israel y la iglesia',
         'nuevo pacto',
@@ -103,7 +103,20 @@ export const APOLOGETICA_FASCICULOS = [
         'esta generacion',
         'monte de los olivos',
         'trono de david',
-        'sacrificios mileniales'
+        'sacrificios mileniales',
+        'teocracia',
+        'teocracia milenaria',
+        'supremacia de israel',
+        'gentiles siervos',
+        'david regente',
+        'vara de hierro',
+        'porcion santa',
+        'nueva jerusalen',
+        'templo milenario',
+        'hijos de sadoc',
+        'sacerdocio milenario',
+        'vida diaria milenio',
+        'reverso del pentecostes'
       ]
     }
   }

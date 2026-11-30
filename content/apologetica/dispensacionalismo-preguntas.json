@@ -2791,6 +2791,634 @@
           "claveRefs": []
         }
       ]
+    },
+    {
+      "id": "VII",
+      "titulo": "La teocracia milenaria y la supremacía sobre los gentiles",
+      "desde": 51,
+      "hasta": 60,
+      "preguntas": [
+        {
+          "n": 51,
+          "texto": "Mientras el dispensacionalismo enseña que en el milenio Israel será exaltado políticamente y las naciones gentiles quedarán como «siervos de Israel», ¿qué revela Pablo en Efesios 3:6 y Colosenses 3:11 sobre la posición de judíos y gentiles en la herencia de Cristo?",
+          "clave": "«Tanto los judíos como los gentiles que creen la Buena Noticia gozan por igual de las riquezas heredadas por los hijos de Dios. Ambos pueblos forman parte del mismo cuerpo» (Efesios 3:6), y en la nueva creación «no importa si uno es judío o gentil… Cristo es lo único que importa, y él vive en todos nosotros» (Colosenses 3:11). No existe ciudadanía inferior ni servidumbre étnica dentro del cuerpo del Mesías.",
+          "refs": [
+            {
+              "libro": "efesios",
+              "cap": 3,
+              "desde": 6,
+              "hasta": 6,
+              "label": "Efesios 3:6",
+              "ntv": [
+                {
+                  "n": 6,
+                  "text": "Y el plan de Dios consiste en lo siguiente: tanto los judíos como los gentiles que creen la Buena Noticia gozan por igual de las riquezas heredadas por los hijos de Dios. Ambos pueblos forman parte del mismo cuerpo y ambos disfrutan de la promesa de las bendiciones porque pertenecen a Cristo Jesús."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 6,
+                  "grc": "ειναι τα εθνη ϲυνκληρονομα και ϲυνϲωμα και ϲυνμετοχα τηϲ επαγγελιαϲ εν ‹χω› ‹ιυ› δια του ευαγγελιου"
+                }
+              ],
+              "pagina": "84.5v"
+            },
+            {
+              "libro": "colosenses",
+              "cap": 3,
+              "desde": 11,
+              "hasta": 11,
+              "label": "Colosenses 3:11",
+              "ntv": [
+                {
+                  "n": 11,
+                  "text": "En esta vida nueva, no importa si uno es judío o gentil, si está o no circuncidado, si es inculto, incivilizado, esclavo o libre. Cristo es lo único que importa, y él vive en todos nosotros."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 11,
+                  "grc": "οπου ουκ ενι ελλ‹η› και ϊουδαιοϲ περιτομη και ακροβυϲτια βαρβαροϲ ϲκυθηϲ δουλοϲ ελευθεροϲ αλλα §0 παντα και εν παϲιν ‹χϲ›"
+                }
+              ],
+              "pagina": "85.1v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 52,
+          "texto": "El sistema milenario sostiene que durante mil años nacerán pecadores mortales y que «cualquier acto abierto contra la autoridad del Rey será castigado con la muerte física»; pero según 1 Corintios 15:54-55 y Apocalipsis 21:4, ¿sigue existiendo la muerte después de la transformación en la resurrección?",
+          "clave": "Pablo afirma que precisamente cuando nuestros cuerpos mortales sean transformados en la venida de Cristo se cumple: «La muerte es devorada en victoria» (1 Corintios 15:54), y la consumación definitiva proclama que «no habrá más muerte ni tristeza ni llanto ni dolor» (Apocalipsis 21:4). Una edad posterior a la resurrección donde los hombres siguen pecando y muriendo ejecutados contradice el triunfo final sobre la muerte.",
+          "refs": [
+            {
+              "libro": "1-corintios",
+              "cap": 15,
+              "desde": 54,
+              "hasta": 55,
+              "label": "1 Corintios 15:54-55",
+              "ntv": [
+                {
+                  "n": 54,
+                  "text": "Entonces, cuando nuestros cuerpos mortales hayan sido transformados en cuerpos que nunca morirán, se cumplirá la siguiente Escritura: La muerte es devorada en victoria."
+                },
+                {
+                  "n": 55,
+                  "text": "Oh muerte, ¿dónde está tu victoria? Oh muerte, ¿dónde está tu aguijón?."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 54,
+                  "grc": "οταν δε §0 το θνητον τουτο ενδυϲηται τ‹η› αθαναϲιαν τοτε γενηϲεται ο λογοϲ ο γεγραμμενοϲ κατεποθη ο θανατοϲ ειϲ νικοϲ"
+                },
+                {
+                  "n": 55,
+                  "grc": "§0που §2ϲου §4θανατε §6το §8νικοϲ §10που §12ϲου §14θανατε §16το §18κεντρον"
+                }
+              ],
+              "pagina": "83.5v"
+            },
+            {
+              "libro": "apocalipsis",
+              "cap": 21,
+              "desde": 4,
+              "hasta": 4,
+              "label": "Apocalipsis 21:4",
+              "ntv": [
+                {
+                  "n": 4,
+                  "text": "Él les secará toda lágrima de los ojos, y no habrá más muerte ni tristeza ni llanto ni dolor. Todas esas cosas ya no existirán más."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 4,
+                  "grc": "και εξαλιψει παν §0δρακυ εκ των οφθαλμων αυτων και ο θανατοϲ ουκ εϲται ετι ουτε κραυγη ουτε πενθοϲ ουκ εϲται §2οτι τα §4προβατα απηλθεν"
+                }
+              ],
+              "pagina": "91.1r"
+            }
+          ],
+          "claveRefs": [
+            {
+              "libro": "1-corintios",
+              "cap": 15,
+              "desde": 54,
+              "hasta": 54,
+              "label": "1 Corintios 15:54"
+            }
+          ]
+        },
+        {
+          "n": 53,
+          "texto": "Según Eventos del Porvenir, David resucitado reinará sobre Palestina como «príncipe» terrenal que «dividirá la tierra que se le asignará entre su descendencia fiel»; frente a esa imagen, ¿qué enseñó Jesús sobre los resucitados en Lucas 20:34-36?",
+          "clave": "Jesús distingue tajantemente esta edad presente de la resurrección: «El matrimonio es para las personas aquí en la tierra; pero en el mundo que vendrá, los que sean dignos de ser levantados de los muertos no se casarán, ni se darán en casamiento, ni volverán a morir». Un cuerpo resucitado que engendra descendencia terrenal y ofrece sacrificios por sí mismo contradice las palabras explícitas del Señor.",
+          "refs": [
+            {
+              "libro": "lucas",
+              "cap": 20,
+              "desde": 34,
+              "hasta": 36,
+              "label": "Lucas 20:34-36",
+              "ntv": [
+                {
+                  "n": 34,
+                  "text": "Jesús respondió: —El matrimonio es para las personas aquí en la tierra;"
+                },
+                {
+                  "n": 35,
+                  "text": "pero en el mundo que vendrá, los que sean dignos de ser levantados de los muertos no se casarán, ni se darán en casamiento,"
+                },
+                {
+                  "n": 36,
+                  "text": "ni volverán a morir. En este sentido, serán como ángeles. Ellos son hijos de Dios e hijos de la resurrección."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 34,
+                  "grc": "και ειπεν αυτοιϲ ο ‹ιϲ› οι υϊοι του αιωνοϲ τουτου γαμου ϲι και γαμιϲκονται"
+                },
+                {
+                  "n": 35,
+                  "grc": "οι δε καταξιωθεντεϲ του αιωνοϲ εκεινου τυχειν και τηϲ αναϲταϲεωϲ τηϲ εκ νεκρων ουτε γαμουϲιν ουτε γαμιζονται"
+                },
+                {
+                  "n": 36,
+                  "grc": "ουτε γαρ αποθανιν ετι δυνανται ϊϲαγγελοι γαρ §0εϲιν και ϋϊοι §3‹θυ› ειϲιν τηϲ αναϲταϲεωϲ ϋϊοι οντεϲ ˙"
+                }
+              ],
+              "pagina": "79.4r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 54,
+          "texto": "Cuando autores dispensacionalistas afirman que en el milenio «la distinción entre Israel y los gentiles se reanudará» como «judaísmo restablecido», ¿cómo califica Pablo en Gálatas 2:18 el intento de volver a levantar el viejo muro legal ya derribado?",
+          "clave": "«Más bien, soy un pecador si vuelvo a construir el viejo sistema de la ley que ya eché abajo» (Gálatas 2:18; literalmente en griego, «si lo que destruí, esto mismo vuelvo a edificar, prevaricador me constituyo»). Restaurar la separación entre judío y gentil tras la cruz contradice el corazón del Evangelio.",
+          "refs": [
+            {
+              "libro": "galatas",
+              "cap": 2,
+              "desde": 18,
+              "hasta": 18,
+              "label": "Gálatas 2:18",
+              "ntv": [
+                {
+                  "n": 18,
+                  "text": "Más bien, soy un pecador si vuelvo a construir el viejo sistema de la ley que ya eché abajo."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 18,
+                  "grc": "ει γαρ α κατελυϲα ταυτα παλιν οικοδομω παραβατ‹η› εμαυτον ϲυνιϲτανω"
+                }
+              ],
+              "pagina": "84.3r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 55,
+          "texto": "El dispensacionalismo enseña que en el milenio los gentiles «sólo serán bendecidos por medio de los judíos y mediante la subordinación a ellos»; frente a esa mediación escalonada, ¿qué enseñan Romanos 10:12-13 y Efesios 2:18 sobre el acceso de judíos y gentiles a Dios?",
+          "clave": "«No hay diferencia entre los judíos y los gentiles en ese sentido. Ambos tienen al mismo Señor, quien da con generosidad a todos los que lo invocan» (Romanos 10:12), y «Ahora todos podemos tener acceso al Padre por medio del mismo Espíritu Santo gracias a lo que Cristo hizo por nosotros» (Efesios 2:18). Cristo no establece una cadena teocrática de mediación étnica.",
+          "refs": [
+            {
+              "libro": "romanos",
+              "cap": 10,
+              "desde": 12,
+              "hasta": 13,
+              "label": "Romanos 10:12-13",
+              "ntv": [
+                {
+                  "n": 12,
+                  "text": "No hay diferencia entre los judíos y los gentiles en ese sentido. Ambos tienen al mismo Señor, quien da con generosidad a todos los que lo invocan."
+                },
+                {
+                  "n": 13,
+                  "text": "Pues todo el que invoque el nombre del SEÑOR será salvo."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 12,
+                  "grc": "ου γαρ εϲτιν διαϲτολη · ϊουδαιου τε και ελληνοϲ · ο γαρ αυτοϲ ‹κϲ› παντων · πλουτων ειϲ πανταϲ τουϲ επικαλουμενουϲ αυτ‹ο› ·"
+                },
+                {
+                  "n": 13,
+                  "grc": "παϲ γαρ οϲ αν επικαλεϲηται το ονομα ‹κυ› ϲωθηϲεται ·"
+                }
+              ],
+              "pagina": "82.5r"
+            },
+            {
+              "libro": "efesios",
+              "cap": 2,
+              "desde": 18,
+              "hasta": 18,
+              "label": "Efesios 2:18",
+              "ntv": [
+                {
+                  "n": 18,
+                  "text": "Ahora todos podemos tener acceso al Padre por medio del mismo Espíritu Santo gracias a lo que Cristo hizo por nosotros."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 18,
+                  "grc": "οτι δι αυτου §0οι §2αμφοτεροι §4εν §6ενι §8εχομεν την προϲαγωγην οι §10αμφοτ̣εροι εν ενι ‹πν›ι προϲ τον πατερα"
+                }
+              ],
+              "pagina": "84.5r"
+            }
+          ],
+          "claveRefs": [
+            {
+              "libro": "romanos",
+              "cap": 10,
+              "desde": 12,
+              "hasta": 12,
+              "label": "Romanos 10:12"
+            }
+          ]
+        },
+        {
+          "n": 56,
+          "texto": "Al separar a la humanidad salvada en una Esposa celestial suspendida en el aire sobre Palestina y súbditos mortales abajo en la tierra, ¿qué afirman Juan 10:16 y Efesios 4:4-6 acerca del número de rebaños, cuerpos y esperanzas en el plan de Dios?",
+          "clave": "Jesús prometió unir a sus ovejas judías y gentiles en «un solo rebaño con un solo pastor» (Juan 10:16), y Pablo declara siete veces la unidad absoluta de la redención: «hay un solo cuerpo y un solo Espíritu, tal como ustedes fueron llamados a una misma esperanza gloriosa para el futuro» (Efesios 4:4). La Escritura desconoce dos pueblos con dos esperanzas paralelas.",
+          "refs": [
+            {
+              "libro": "juan",
+              "cap": 10,
+              "desde": 16,
+              "hasta": 16,
+              "label": "Juan 10:16",
+              "ntv": [
+                {
+                  "n": 16,
+                  "text": "Además, tengo otras ovejas que no están en este redil, también las debo traer. Ellas escucharán mi voz, y habrá un solo rebaño con un solo pastor."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 16,
+                  "grc": "και αλλα προβατα εχω · ἁ ουκ εϲτιν εκ τηϲ αυληϲ ταυτηϲ · κακεινα δει με αγαγιν · και τηϲ φωνηϲ μου ακουϲωϲιν · και §0γενηϲεται μια ποιμνη · ειϲ ποιμην ·"
+                }
+              ],
+              "pagina": "80.7v"
+            },
+            {
+              "libro": "efesios",
+              "cap": 4,
+              "desde": 4,
+              "hasta": 6,
+              "label": "Efesios 4:4-6",
+              "ntv": [
+                {
+                  "n": 4,
+                  "text": "Pues hay un solo cuerpo y un solo Espíritu, tal como ustedes fueron llamados a una misma esperanza gloriosa para el futuro."
+                },
+                {
+                  "n": 5,
+                  "text": "Hay un solo Señor, una sola fe, un solo bautismo,"
+                },
+                {
+                  "n": 6,
+                  "text": "y un solo Dios y Padre de todos, quien está sobre todos y en todos, y vive por medio de todos."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 4,
+                  "grc": "εν ϲωμα και εν ‹πν›α καθωϲ και εκληθητε εν μια ελπιδι τηϲ κληϲεωϲ ϋμων"
+                },
+                {
+                  "n": 5,
+                  "grc": "ειϲ ‹κϲ› μια πιϲτιϲ εν βαπτιϲμα"
+                },
+                {
+                  "n": 6,
+                  "grc": "ειϲ ‹θϲ› και πατηρ παντ‹ω› ο επι παντων και δια παντων και εν παϲιν"
+                }
+              ],
+              "pagina": "84.5v"
+            }
+          ],
+          "claveRefs": [
+            {
+              "libro": "efesios",
+              "cap": 4,
+              "desde": 4,
+              "hasta": 4,
+              "label": "Efesios 4:4"
+            }
+          ]
+        },
+        {
+          "n": 57,
+          "texto": "El esquema de Ezequiel leído literalmente exige para el milenio sacerdotes sadoquitas, observancia obligatoria de lunas nuevas, sábados, Pascua y peregrinación anual para la fiesta de los Tabernáculos; pero según Colosenses 2:16-17 y Gálatas 4:9-11, ¿qué son esas ordenanzas frente a Cristo?",
+          "clave": "Pablo enseña que días santos, lunas nuevas y días de descanso «son sólo sombras de la realidad que vendrá. Y Cristo mismo es esa realidad» (Colosenses 2:17), y advierte a quienes regresan a observar «ciertos días o meses, estaciones o años» que están volviendo atrás como esclavos (Gálatas 4:9-11).",
+          "refs": [
+            {
+              "libro": "colosenses",
+              "cap": 2,
+              "desde": 16,
+              "hasta": 17,
+              "label": "Colosenses 2:16-17",
+              "ntv": [
+                {
+                  "n": 16,
+                  "text": "Por lo tanto, no permitan que nadie los condene por lo que comen o beben, o porque no celebran ciertos días santos ni ceremonias por luna nueva ni los días de descanso."
+                },
+                {
+                  "n": 17,
+                  "text": "Pues esas reglas son sólo sombras de la realidad que vendrá. Y Cristo mismo es esa realidad."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 16,
+                  "grc": "μη ουν τιϲ ϋμαϲ κρινετω εν βρωϲι η εν ποϲει η ‹ε› μερει εορτηϲ η νουμηνιαϲ η ϲαββατων"
+                },
+                {
+                  "n": 17,
+                  "grc": "α εϲτιν ϲκια των μελλοντ‹ω› το δε ϲωμα §0του ‹χυ›"
+                }
+              ],
+              "pagina": "85.1v"
+            },
+            {
+              "libro": "galatas",
+              "cap": 4,
+              "desde": 9,
+              "hasta": 11,
+              "label": "Gálatas 4:9-11",
+              "ntv": [
+                {
+                  "n": 9,
+                  "text": "Así que ahora que conocen a Dios (o mejor dicho, ahora que Dios los conoce a ustedes), ¿por qué quieren retroceder y convertirse otra vez en esclavos de los débiles e inútiles principios espirituales de este mundo?"
+                },
+                {
+                  "n": 10,
+                  "text": "Pretenden ganarse el favor de Dios al cumplir con ciertos días o meses, estaciones o años."
+                },
+                {
+                  "n": 11,
+                  "text": "Temo por ustedes. Quizá todo el arduo trabajo que hice entre ustedes fue en vano."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 9,
+                  "grc": "ν‹υ› δε γνοντεϲ ‹θν› μαλλον δε γνωϲθεντεϲ υπο ‹θυ› πωϲ επιϲτρεφετε παλιν επι τα αϲθενη και πτωχα ϲτοιχια οιϲ παλ‹ι› ανωθεν δουλευϲε θελετε"
+                },
+                {
+                  "n": 10,
+                  "grc": "ημεραϲ παρατηρειϲθε και μηναϲ και καιρουϲ και ενιαυτουϲ"
+                },
+                {
+                  "n": 11,
+                  "grc": "φοβουμαι ϋμαϲ μη πωϲ εικη κεκοπιακα ειϲ ϋμαϲ"
+                }
+              ],
+              "pagina": "84.3v"
+            }
+          ],
+          "claveRefs": [
+            {
+              "libro": "colosenses",
+              "cap": 2,
+              "desde": 17,
+              "hasta": 17,
+              "label": "Colosenses 2:17"
+            }
+          ]
+        },
+        {
+          "n": 58,
+          "texto": "Mientras el dispensacionalismo cifra la consumación de las promesas a Abraham en poseer una franja geopolítica de Oriente Medio con una «porción santa» medida en kilómetros, ¿cómo describen Romanos 4:13 y Hebreos 11:13-16 la herencia que buscaba Abraham?",
+          "clave": "Pablo llama literalmente a la promesa de Abraham «dar toda la tierra [το κοϲμον ειναι κληρονομον] a Abraham y a sus descendientes» (Romanos 4:13), y Hebreos explica que los patriarcas vivieron como extranjeros en Canaán porque «buscaban un lugar mejor, una patria celestial. Por eso… les ha preparado una ciudad» (Hebreos 11:16).",
+          "refs": [
+            {
+              "libro": "romanos",
+              "cap": 4,
+              "desde": 13,
+              "hasta": 13,
+              "label": "Romanos 4:13",
+              "ntv": [
+                {
+                  "n": 13,
+                  "text": "Obviamente, la promesa que Dios hizo de dar toda la tierra a Abraham y a sus descendientes no se basaba en la obediencia de Abraham a la ley sino en una relación correcta con Dios, la cual viene por la fe."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 13,
+                  "grc": "ου γαρ δια νομου η επαγγελια τω αβρααμ §0 τω ϲπερματι αυτου το κληρονομ‹ο› αυτον ειναι κοϲμου αλλα δια δικαιοϲυνηϲ πιϲτεωϲ ·"
+                }
+              ],
+              "pagina": "82.2v"
+            },
+            {
+              "libro": "hebreos",
+              "cap": 11,
+              "desde": 13,
+              "hasta": 16,
+              "label": "Hebreos 11:13-16",
+              "ntv": [
+                {
+                  "n": 13,
+                  "text": "Todas estas personas murieron aún creyendo lo que Dios les había prometido. Y aunque no recibieron lo prometido lo vieron desde lejos y lo aceptaron con gusto. Coincidieron en que eran extranjeros y nómadas aquí en este mundo."
+                },
+                {
+                  "n": 14,
+                  "text": "Es obvio que quienes se expresan así esperan tener su propio país."
+                },
+                {
+                  "n": 15,
+                  "text": "Si hubieran añorado el país del que salieron, bien podrían haber regresado."
+                },
+                {
+                  "n": 16,
+                  "text": "Sin embargo, buscaban un lugar mejor, una patria celestial. Por eso, Dios no se avergüenza de ser llamado el Dios de ellos, pues les ha preparado una ciudad."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 13,
+                  "grc": "κατα πιϲτιν απεθανον ουτοι παντεϲ §0μη §2κομιϲαμενοι ταϲ επαγγελιαϲ αλλα πορρωθεν αυταϲ ϊδοντεϲ και αϲπαϲαμενοι και ομολογηϲαντεϲ οτι ξενοι και παρεπιδημοι ειϲιν επι τηϲ γηϲ"
+                },
+                {
+                  "n": 14,
+                  "grc": "οι γαρ τοιαυτα λεγ‹ο›τεϲ εμφανιζουϲ‹ι› οτι πατριδα επιζητουϲιν ·"
+                },
+                {
+                  "n": 15,
+                  "grc": "και ει μεν εκεινηϲ §0μνημονευουϲιν αφ ηϲ §2εξεβηϲαν ειχον ‹α› καιρον ανακαμψαι"
+                },
+                {
+                  "n": 16,
+                  "grc": "νυν δε κριττονοϲ ορεγονται τουτ εϲτιν επουρανιου διο ουκ επεϲχυνεται αυτουϲ ο ‹θϲ› ‹θϲ› επικαλειϲθαι αυτων ητοιμαϲεν γαρ αυτοιϲ πολιν"
+                }
+              ],
+              "pagina": "85.8v"
+            }
+          ],
+          "claveRefs": [
+            {
+              "libro": "hebreos",
+              "cap": 11,
+              "desde": 16,
+              "hasta": 16,
+              "label": "Hebreos 11:16"
+            }
+          ]
+        },
+        {
+          "n": 59,
+          "texto": "Si la glorificación del monte Sión y la Nueva Jerusalén perteneciera apenas a una futura capital teocrática terrenal de mil años, ¿a qué ciudad y a qué monte Sión declara Hebreos 12:22-24 que ya han llegado hoy los creyentes?",
+          "clave": "«En cambio, ustedes han llegado al monte Sión, a la ciudad del Dios viviente, a la Jerusalén celestial… y a Jesús, el mediador del nuevo pacto» (Hebreos 12:22-24). En el tiempo perfecto griego («habéis llegado», προϲεληλυθατε), la Jerusalén verdadera de la promesa ya es la realidad presente de la Iglesia en Cristo.",
+          "refs": [
+            {
+              "libro": "hebreos",
+              "cap": 12,
+              "desde": 22,
+              "hasta": 24,
+              "label": "Hebreos 12:22-24",
+              "ntv": [
+                {
+                  "n": 22,
+                  "text": "En cambio, ustedes han llegado al monte Sión, a la ciudad del Dios viviente, a la Jerusalén celestial, y a incontables miles de ángeles que se han reunido llenos de gozo."
+                },
+                {
+                  "n": 23,
+                  "text": "Ustedes han llegado a la congregación de los primogénitos de Dios, cuyos nombres están escritos en el cielo. Ustedes han llegado a Dios mismo, quien es el juez sobre todas las cosas. Ustedes han llegado a los espíritus de los justos, que están en el cielo y que ya han sido perfeccionados."
+                },
+                {
+                  "n": 24,
+                  "text": "Ustedes han llegado a Jesús, el mediador del nuevo pacto entre Dios y la gente, y también a la sangre rociada, que habla de perdón en lugar de clamar por venganza como la sangre de Abel."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 22,
+                  "grc": "αλλα προϲεληλυθατε ϲιων ορει και πολει ‹θυ› ζωντοϲ ϊ‹ηλ›μ επουρανιω και μυριαϲιν αγγελων πανηγυρει"
+                },
+                {
+                  "n": 23,
+                  "grc": "και εκκληϲια πρωτοτοκων απογεγραμμεν‹ω› εν ουρανοιϲ και κριτη ‹θω› παντ‹ω› και §0π‹ν›αϲι §2τελιων §4δεδικαιωμενοιϲ"
+                },
+                {
+                  "n": 24,
+                  "grc": "και διαθηκηϲ νεαϲ μεϲιτη ‹ιυ› και αιματι ραντιϲμου κριττον λαλουντι παρα τον αβελ"
+                }
+              ],
+              "pagina": "86.1r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 60,
+          "texto": "Frente a una era milenaria intermedia donde la creación sigue sujeta al pecado y estalla una rebelión mundial final, ¿cuándo vinculan Romanos 8:19-23 y Hebreos 12:26-28 la redención de nuestro cuerpo, la libertad de la creación y el reino inconmovible?",
+          "clave": "La creación entera espera precisamente «el día futuro en que Dios revelará quiénes son verdaderamente sus hijos» —el día de la resurrección de nuestros cuerpos (Romanos 8:19-23)— para quedar libre de la descomposición; y tras la única sacudida final de cielos y tierra sólo permanece el «reino inconmovible» eterno (Hebreos 12:26-28).",
+          "refs": [
+            {
+              "libro": "romanos",
+              "cap": 8,
+              "desde": 19,
+              "hasta": 23,
+              "label": "Romanos 8:19-23",
+              "ntv": [
+                {
+                  "n": 19,
+                  "text": "Pues toda la creación espera con anhelo el día futuro en que Dios revelará quiénes son verdaderamente sus hijos."
+                },
+                {
+                  "n": 20,
+                  "text": "Contra su propia voluntad, toda la creación quedó sujeta a la maldición de Dios. Sin embargo, con gran esperanza,"
+                },
+                {
+                  "n": 21,
+                  "text": "la creación espera el día en que se unirá junto con los hijos de Dios a la gloriosa libertad de la muerte y la descomposición."
+                },
+                {
+                  "n": 22,
+                  "text": "Pues sabemos que, hasta el día de hoy, toda la creación gime de angustia como si tuviera dolores de parto;"
+                },
+                {
+                  "n": 23,
+                  "text": "y los creyentes también gemimos —aunque tenemos al Espíritu de Dios en nosotros como una muestra anticipada de la gloria futura— porque anhelamos que nuestro cuerpo sea liberado del pecado y el sufrimiento. Nosotros también deseamos con una esperanza ferviente que llegue el día en que Dios nos dé todos nuestros derechos como sus hijos adoptivos, incluido el nuevo cuerpo que nos prometió."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 19,
+                  "grc": "η γαρ αποκαραδοκια τηϲ κτιϲεωϲ · την αποκαλυψιν των ϋϊων του ‹θυ› απεκδεχεται ·"
+                },
+                {
+                  "n": 20,
+                  "grc": "τη γαρ ματαιοτητι η κτιϲιϲ ϋπεταγη · ουχ εκουϲα · αλλα δια τον υποταξαντα εφ ελπιδι ·"
+                },
+                {
+                  "n": 21,
+                  "grc": "διοτι και αυτη η κτιϲιϲ ελευθερωθηϲεται απο τηϲ δουλιαϲ §0τηϲ §2φθοραϲ · ειϲ την ελευθεριαν τηϲ δοξηϲ των τεκνων του ‹θυ› · :–"
+                },
+                {
+                  "n": 22,
+                  "grc": "οιδαμεν ˙ γαρ οτι παϲα η κτιϲιϲ ϲυϲτεναζει και ϲυνωδινει αχρι του νυν ·"
+                },
+                {
+                  "n": 23,
+                  "grc": "ου μονον δε αλλα και αυτοι την απαρχην του ‹πν›ϲ εχοντεϲ · ημειϲ και αυτοι εν εαυτοιϲ ϲτεναζομεν · ϋϊοθεϲιαν απεκδεχομενοι την απολυτρωϲιν του ϲωματοϲ ημων ·"
+                }
+              ],
+              "pagina": "82.4r"
+            },
+            {
+              "libro": "hebreos",
+              "cap": 12,
+              "desde": 26,
+              "hasta": 28,
+              "label": "Hebreos 12:26-28",
+              "ntv": [
+                {
+                  "n": 26,
+                  "text": "Cuando Dios habló desde el monte Sinaí, su voz hizo temblar la tierra, pero ahora él hace otra promesa: Una vez más, haré temblar no sólo la tierra, sino también los cielos."
+                },
+                {
+                  "n": 27,
+                  "text": "Eso significa que toda la creación será agitada y removida, para que sólo permanezcan las cosas inconmovibles."
+                },
+                {
+                  "n": 28,
+                  "text": "Ya que estamos recibiendo un reino inconmovible, seamos agradecidos y agrademos a Dios adorándolo con santo temor y reverencia,"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 26,
+                  "grc": "ου η φωνη την γ‹η› εϲαλευϲεν τοτε ν‹υ› δε επηγγελται λεγ‹ω› ετι απαξ εγω ϲιϲω ου μονον την γ‹η› αλλα και τον ουραν‹ο›"
+                },
+                {
+                  "n": 27,
+                  "grc": "το δε ετι απαξ δηλοι την των ϲαλευομενων §0 μεταθεϲιν ωϲ πεποιημενων ϊνα μινη τα μη ϲαλευομενα"
+                },
+                {
+                  "n": 28,
+                  "grc": "διο βαϲιλειαν αϲαλευτον παραλαμβανοντεϲ εχομ‹ε› χαριν δι ηϲ λατρευομεν ευαρεϲτωϲ τω ‹θω› μετα ευλαβιαϲ και §0δεουϲ"
+                }
+              ],
+              "pagina": "86.1r"
+            }
+          ],
+          "claveRefs": []
+        }
+      ]
     }
   ]
 }

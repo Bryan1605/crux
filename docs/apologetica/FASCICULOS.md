@@ -9,7 +9,7 @@
 | I | Shincheonji | `shincheonji` | 100 (10 bloques) | «¿Qué cree Shincheonji?» (Lee Man-hee, bilingüe) | Publicado |
 | II | Adventismo | `adventismo` | 100 (10 bloques) | «¿Qué enseña el Adventismo?» (8 partes + patrística) | Publicado |
 | III | Catolicismo Romano Papista | `catolicismo-romano` | — | — | Próximamente |
-| IV | Dispensacionalismo | `dispensacionalismo` | 50 (6 bloques) | «¿Qué enseña el dispensacionalismo?» (Pentecost, 24 citas) | Publicado |
+| IV | Dispensacionalismo | `dispensacionalismo` | 60 (7 bloques) | «¿Qué enseña el dispensacionalismo?» (7 partes · Pentecost, 43 citas · 20 preguntas) | Publicado |
 | V | Gnósticos | `gnosticos` | — | — | Próximamente |
 | VI | Islam | `islam` | — | — | Próximamente |
 | VII | Mormonismo · Santos de los Últimos Días | `mormonismo` | — | — | Próximamente |

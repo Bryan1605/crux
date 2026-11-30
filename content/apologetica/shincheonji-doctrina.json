@@ -2,7 +2,7 @@
   "version": 1,
   "fuente": {
     "archivo": "wiki/06-apologetica/shincheonji/teologia-scj-vs-ortodoxia-y-reforma.md",
-    "actualizado": "2026-11-14",
+    "actualizado": "2026-11-30",
     "nota": "Las citas en inglés son literales del libro (texto del escaneo de Internet Archive, sin el ruido del OCR ni la marca de agua). El español es una traducción de Crux hecha sobre ese inglés. `node scripts/check-shincheonji-lee.mjs` comprueba cada cita contra el texto del libro."
   },
   "libro": {
@@ -52,15 +52,26 @@
           "en": "Since the holy spirit is indeed a spirit, he speaks and works through a person just as a person blows a trumpet.",
           "es": "Como el espíritu santo es en verdad un espíritu, habla y obra por medio de una persona, así como una persona toca una trompeta.",
           "nota": "En la nota 5 del libro: la palabra coreana para «espíritu» es shin, que significa «dios, ser divino o espíritu»."
+        },
+        {
+          "paginas": [513],
+          "en": "When God created the heavens and the earth, he said, “Let us make humankind in our image, after our likeness,” (Gn 1:26). The word “us” in this verse refers both to God and to his angels that participated in the work of creation.",
+          "es": "Cuando Dios creó los cielos y la tierra, dijo: «Hagamos al ser humano a nuestra imagen, conforme a nuestra semejanza» (Gn 1:26). La palabra «nuestra» en este versículo se refiere tanto a Dios como a sus ángeles que participaron en la obra de la creación."
+        },
+        {
+          "paginas": [32],
+          "en": "Since Satan means divider and opposer, it should be obvious that anyone who breaks away from us and opposes us is Satan.",
+          "es": "Puesto que Satanás significa divisor y opositor, debería ser obvio que cualquiera que se separa de nosotros y se opone a nosotros es Satanás."
         }
       ],
       "leeNota": "En el libro no aparecen ni la palabra «Trinity» ni la doctrina de la Trinidad: cero resultados en todo el texto.",
       "significa": {
-        "texto": "El esquema de Lee es: un Dios-espíritu que «viene» a habitar en un hombre escogido. Primero en Jesús, y hoy, por medio del «espíritu del abogado», en el pastor prometido. Se parece mucho a ideas que la iglesia ya rechazó:",
+        "texto": "El esquema de Lee es: un Dios-espíritu que «viene» a habitar en un hombre escogido (primero en Jesús y hoy en el pastor prometido), rodeado de espíritus santos o malignos en guerra dualista. Se parece mucho a ideas que la iglesia ya rechazó:",
         "puntos": [
           "Adopcionismo o monarquianismo dinámico (Pablo de Samosata, s. III): Jesús es un hombre en quien habitó el poder de Dios.",
           "Separación de «dos seres» después de la ascensión: niega que el Hijo sea eternamente uno con el Padre en la misma esencia.",
-          "El Espíritu Santo como «un espíritu» entre muchos, comparable a los ángeles: niega que el Espíritu sea Dios."
+          "El Espíritu Santo como «un espíritu» entre muchos, comparable a los ángeles: niega que el Espíritu sea Dios.",
+          "Los ángeles como cocreadores en Génesis 1:26 y un dualismo espiritual donde todo el que disiente de Shincheonji queda identificado con Satanás."
         ]
       },
       "confiesa": {
@@ -76,7 +87,7 @@
         "cita": { "ref": "Juan 1:1", "texto": "En el principio la Palabra ya existía. La Palabra estaba con Dios, y la Palabra era Dios." },
         "puntos": [
           { "ref": "Mt 28:19", "refs": ["Mateo 28:19"], "texto": "un solo nombre para el Padre, el Hijo y el Espíritu Santo." },
-          { "ref": "Jn 1:1, 14", "refs": ["Juan 1:1", "Juan 1:14"], "texto": "la Palabra era Dios y se hizo hombre. No «vino a habitar» en un hombre ya existente." },
+          { "ref": "Jn 1:1, 3, 14", "refs": ["Juan 1:1", "Juan 1:3", "Juan 1:14"], "texto": "la Palabra era Dios, «Dios creó todas las cosas por medio de él, y nada fue creado sin él», y se hizo hombre. Los ángeles no son cocreadores.", "cita": ["Dios creó todas las cosas por medio de él, y nada fue creado sin él"] },
           { "ref": "Jn 17:5", "refs": ["Juan 17:5"], "texto": "el Hijo compartía la gloria del Padre antes de que existiera el mundo: no es un pastor escogido en el tiempo." },
           { "ref": "Hch 5:3-4", "refs": ["Hechos 5:3-4"], "texto": "mentir al Espíritu Santo es mentir a Dios." },
           { "ref": "2 Co 13:14", "refs": ["2 Corintios 13:14"], "texto": "bendición con el Señor Jesucristo, Dios y el Espíritu Santo." }
@@ -178,11 +189,24 @@
           "paginas": [442],
           "en": "Today, which is the time of the second coming, nothing is more important for Christians than finding the pastor who acts as the advocate because he speaks on behalf of the spirit of truth.",
           "es": "Hoy, que es el tiempo de la segunda venida, nada es más importante para los cristianos que encontrar al pastor que actúa como el abogado, porque habla en nombre del espíritu de verdad."
+        },
+        {
+          "paginas": [165],
+          "en": "When the end of the age (i.e., the time of the second coming of Jesus) comes, it is no longer enough just to know God and Jesus. Believers must also know the pastor promised in the New Testament.",
+          "es": "Cuando llega el fin de la era (es decir, el tiempo de la segunda venida de Jesús), ya no basta solo con conocer a Dios y a Jesús. Los creyentes deben conocer también al pastor prometido en el Nuevo Testamento."
+        },
+        {
+          "paginas": [487],
+          "en": "The one who overcomes can only receive the white stone after he fights and overcomes his enemies, who are the Nicolaitans (Satan). … Only the one who receives the white stone knows the name written on it, which is why only the one who receives the white stone can reveal this mystery. Thus, it is only by finding the one who overcomes, that others are able to know the new name written on the stone.",
+          "es": "El que vence solo puede recibir la piedrecita blanca después de luchar y vencer a sus enemigos, que son los nicolaítas (Satanás). … Solo el que recibe la piedrecita blanca conoce el nombre escrito en ella, por lo cual solo el que recibe la piedrecita blanca puede revelar este misterio. Así, es solo hallando al que vence que otros pueden conocer el nombre nuevo escrito en la piedra."
         }
       ],
       "significa": {
-        "texto": "Es el punto más grave. El libro aplica la promesa del Consolador a un solo hombre, el pastor prometido. Si sus palabras son las del Espíritu, no se le puede contradecir sin contradecir a Dios.",
-        "puntos": []
+        "texto": "Es el punto más grave. El libro aplica la promesa del Consolador y la «piedra blanca» de Apocalipsis 2:17 a un solo hombre, el pastor prometido. Conocer a Dios y a Jesús «ya no basta», y sus palabras se equiparan a las del Espíritu de modo que nadie puede contradecirle sin contradecir a Dios.",
+        "puntos": [
+          "El «abogado espiritual» queda subordinado al «abogado físico» como único canal de revelación hoy.",
+          "La promesa de la piedra blanca de Ap 2:17, dada a «todos los que salgan vencedores», se convierte en credencial exclusiva de autoridad judicial para Lee."
+        ]
       },
       "confiesa": {
         "ortodoxia": [
@@ -198,7 +222,9 @@
           { "ref": "Hch 2:17", "refs": ["Hechos 2:17"], "texto": "Dios derrama su Espíritu sobre toda la gente.", "cita": ["sobre toda la gente"] },
           { "ref": "1 Jn 2:27", "refs": ["1 Juan 2:27"], "texto": "«no necesitan que nadie les enseñe lo que es la verdad».", "cita": ["no necesitan que nadie les enseñe lo que es la verdad"] },
           { "ref": "Ro 8:9", "refs": ["Romanos 8:9"], "texto": "todo el que es de Cristo tiene su Espíritu." },
-          { "ref": "Ef 1:13", "refs": ["Efesios 1:13"], "texto": "los creyentes recibieron el Espíritu «cuando creyeron en Cristo».", "cita": ["cuando creyeron en Cristo"] }
+          { "ref": "Ef 1:13", "refs": ["Efesios 1:13"], "texto": "los creyentes recibieron el Espíritu «cuando creyeron en Cristo».", "cita": ["cuando creyeron en Cristo"] },
+          { "ref": "1 Ti 2:5", "refs": ["1 Timoteo 2:5"], "texto": "«hay sólo un Dios y sólo un Mediador que puede reconciliar a la humanidad con Dios, y es el hombre Cristo Jesús»: no hay un tercer mediador prometido.", "cita": ["hay sólo un Dios y sólo un Mediador"] },
+          { "ref": "Ap 2:17", "refs": ["Apocalipsis 2:17"], "texto": "la piedra blanca es promesa para «todos los que salgan vencedores», no un secreto reservado a un solo pastor.", "cita": ["A todos los que salgan vencedores"] }
         ]
       }
     },
@@ -240,11 +266,35 @@
           "paginas": [485, 486],
           "en": "God's family in the physical world is comprised of the 144,000 people of the twelve tribes of Shincheonji, who are sealed by God's seal, and the multitude who come out of the great tribulation … Their dwelling place is Shincheonji, which is the paradise of heaven where they will live together forever.",
           "es": "La familia de Dios en el mundo físico la forman los 144.000 de las doce tribus de Shincheonji, sellados con el sello de Dios, y la multitud que sale de la gran tribulación … Su morada es Shincheonji, que es el paraíso del cielo, donde vivirán juntos para siempre."
+        },
+        {
+          "paginas": [458],
+          "en": "From the moment Jesus began to preach the gospel, however, physical food was no longer the appropriate type of Passover meal. Jesus himself became the Passover lamb (1 Cor 5:7), and since that time, Jesus' words became the true spiritual Passover meal.",
+          "es": "Sin embargo, desde el momento en que Jesús comenzó a predicar el evangelio, el alimento físico dejó de ser el tipo apropiado de cena de Pascua. Jesús mismo se convirtió en el cordero de la Pascua (1 Co 5:7), y desde aquel tiempo, las palabras de Jesús llegaron a ser la verdadera cena espiritual de Pascua."
+        },
+        {
+          "paginas": [204],
+          "en": "This word from the book is opened at the second coming of the Lord. This is the new wine, and it is Jesus' flesh and blood that must be eaten in the new Passover. … Anyone who eats this flesh and blood will be saved and will attain eternal life by coming out of Babylon (Jn 6:51-58).",
+          "es": "Esta palabra del libro se abre en la segunda venida del Señor. Este es el vino nuevo, y es la carne y la sangre de Jesús que deben comerse en la nueva Pascua. … Todo el que coma esta carne y esta sangre será salvo y alcanzará la vida eterna al salir de Babilonia (Jn 6:51-58)."
+        },
+        {
+          "paginas": [506],
+          "en": "In the time of Revelation's fulfillment, some believers receive the mark (666) of the beast's name (Rv 13:11-18). … People who receive the mark of the beast are those who listen to the teachings of the beast, receive them into their hearts, and believe them. These people will suffer eternally in the fiery lake of burning sulfur.",
+          "es": "En el tiempo del cumplimiento del Apocalipsis, algunos creyentes reciben la marca (666) del nombre de la bestia (Ap 13:11-18). … Las personas que reciben la marca de la bestia son quienes escuchan las enseñanzas de la bestia, las reciben en su corazón y las creen. Estas personas sufrirán eternamente en el lago de fuego que arde con azufre."
+        },
+        {
+          "paginas": [513],
+          "en": "Believers must take up the word as their true teacher. Just belonging to a church that claims to be orthodox is not enough. There is no salvation for those who refuse to participate in the wedding banquet of Jesus. Their faith is ultimately futile.",
+          "es": "Los creyentes deben tomar la palabra como su verdadero maestro. No basta con pertenecer a una iglesia que afirma ser ortodoxa. No hay salvación para quienes se niegan a participar en el banquete de bodas de Jesús. Su fe es, en definitiva, vana."
         }
       ],
       "significa": {
-        "texto": "Lee afirma la cruz, pero luego añade condiciones: seguir al pastor prometido, pertenecer a las doce tribus, entender la «traición, destrucción y salvación» y estar dentro de la «ciudad santa». Es la misma estructura que Pablo combate en Gálatas: Cristo más algo.",
-        "puntos": []
+        "texto": "Lee afirma la cruz, pero luego la vacía al añadir condiciones y redefinir la Nueva Pascua y la Cena del Señor: ya no se trata de descansar por fe en Cristo crucificado ni de anunciar su muerte en el pan y la copa, sino de comer el «rollo abierto» que solo enseña Lee, creer el esquema «traición, destrucción y salvación», salir de las iglesias históricas (identificadas con Babilonia y la marca 666) e inscribirse en Shincheonji.",
+        "puntos": [
+          "La fe en el evangelio histórico y la pertenencia a una iglesia ortodoxa se declaran «fe vana».",
+          "La «carne y sangre» de Jesús en la Pascua se redefinen como la aceptación de la revelación interpretativa de Shincheonji.",
+          "El temor al lago de fuego por la «marca 666» se usa para que el adepto rechace escuchar a cualquier otro pastor."
+        ]
       },
       "confiesa": {
         "ortodoxia": [
@@ -254,7 +304,7 @@
         "reforma": [
           "Solus Christus, sola gratia, sola fide.",
           "Westminster XI.1: Dios justifica «imputándoles la obediencia y la satisfacción de Cristo, recibiéndolo a él y su justicia por la fe».",
-          "Heidelberg, preg. 60: soy justo ante Dios «solo por una fe verdadera en Jesucristo… sin ningún mérito mío»."
+          "Heidelberg, preg. 60 y 75: soy justo ante Dios «solo por una fe verdadera en Jesucristo… sin ningún mérito mío», y en la Santa Cena Cristo nos alimenta con su cuerpo crucificado y su sangre derramada, no con un mensaje escatológico posterior."
         ]
       },
       "biblia": {
@@ -263,6 +313,8 @@
           { "ref": "Hch 16:31", "refs": ["Hechos 16:31"], "texto": "«Cree en el Señor Jesús y serás salvo».", "cita": ["Cree en el Señor Jesús y serás salvo"] },
           { "ref": "Jn 6:29", "refs": ["Juan 6:29"], "texto": "la obra que Dios quiere es creer en el enviado, que es Jesús." },
           { "ref": "Lc 23:43", "refs": ["Lucas 23:43"], "texto": "el ladrón de la cruz, sin curso ni sello: «hoy estarás conmigo en el paraíso».", "cita": ["hoy estarás conmigo en el paraíso"] },
+          { "ref": "1 Co 11:26; Mt 26:29", "refs": ["1 Corintios 11:26", "Mateo 26:29"], "texto": "en la Cena «anuncian la muerte del Señor hasta que él vuelva»; Jesús dijo que no volvería a beber vino hasta beberlo nuevo «con ustedes en el reino de mi Padre», no en un rollo secreto en Corea.", "cita": ["anuncian la muerte del Señor hasta que él vuelva"] },
+          { "ref": "1 Jn 5:11-12", "refs": ["1 Juan 5:11", "1 Juan 5:12"], "texto": "«El que tiene al Hijo tiene la vida; el que no tiene al Hijo de Dios no tiene la vida»: la vida eterna está en Cristo mismo.", "cita": ["El que tiene al Hijo tiene la vida"] },
           { "ref": "Gl 1:6-9; 3:1-3", "refs": ["Gálatas 1:6-9", "Gálatas 3:1-3"], "texto": "añadir condiciones al evangelio es otro evangelio." },
           { "ref": "Ro 10:13", "refs": ["Romanos 10:13"], "texto": "«todo el que invoque el nombre del SEÑOR será salvo». En la p. 160 Lee dice que invocarlo no basta.", "cita": ["todo el que invoque el nombre del SEÑOR será salvo"] }
         ]
@@ -288,16 +340,34 @@
           "en": "The events in this chapter occur in a single place called the tabernacle of heaven. They do not take place all over the world.",
           "es": "Los acontecimientos de este capítulo ocurren en un único lugar llamado el tabernáculo del cielo. No ocurren en todo el mundo.",
           "nota": "El capítulo es Apocalipsis 13."
+        },
+        {
+          "paginas": [3],
+          "en": "Prophecies concern future events. Prophecies are written in figurative language and are always fulfilled according to the logic of betrayal, destruction, and salvation. New Testament prophecies, in particular, use the names of people and places mentioned in the Old Testament figuratively.",
+          "es": "Las profecías conciernen a acontecimientos futuros. Las profecías están escritas en lenguaje figurado y se cumplen siempre según la lógica de traición, destrucción y salvación. Las profecías del Nuevo Testamento, en particular, usan de manera figurada los nombres de personas y lugares mencionados en el Antiguo Testamento."
+        },
+        {
+          "paginas": [504],
+          "en": "No one who is consumed by a literal understanding of the Bible can understand the words that Jesus spoke figuratively. These people cannot be a part of God's kingdom; they are outsiders. In other words, they become wicked beasts that can never receive forgiveness for their sins (Mk 4:10-13).",
+          "es": "Nadie que esté absorbido por una comprensión literal de la Biblia puede entender las palabras que Jesús habló de manera figurada. Estas personas no pueden ser parte del reino de Dios; son los de afuera. En otras palabras, se convierten en bestias malvadas que nunca pueden recibir el perdón de sus pecados (Mc 4:10-13)."
+        },
+        {
+          "paginas": [22],
+          "en": "In Mt 24, the people who belong to God fight against the people controlled by Satan. … In the midst of this event, only those who understand what is happening and escape to Mt. Zion will be saved.",
+          "es": "En Mt 24, las personas que pertenecen a Dios luchan contra las personas controladas por Satanás. … En medio de este acontecimiento, solo quienes entienden lo que está pasando y huyen al monte Sion serán salvos."
         }
       ],
       "significa": {
-        "texto": "Si solo un hombre conoce el sentido de la Escritura, la Biblia deja de ser la autoridad: lo es su intérprete.",
-        "puntos": []
+        "texto": "Lee divide toda la Escritura en cuatro categorías (historia, enseñanzas, profecía y cumplimiento), somete toda profecía a la fórmula fija «traición, destrucción y salvación» y declara que quien lee la Biblia literalmente queda excluido del perdón como «bestia malvada». Si solo un hombre en el monte Sion (Shincheonji) posee la clave del sentido figurado, la Biblia deja de ser la autoridad real: lo es su intérprete.",
+        "puntos": [
+          "Los nombres bíblicos (Sion, Babilonia, Éufrates, los siete candelabros) pierden su anclaje histórico y teológico para convertirse en códigos locales de Corea del Sur.",
+          "Desarmar la lectura literal e histórico-gramatical impide que el creyente contraste las afirmaciones de Lee con el texto bíblico."
+        ]
       },
       "confiesa": {
         "ortodoxia": [],
         "reforma": [
-          "Sola Scriptura. Westminster I.6: todo lo necesario para la salvación está en la Escritura, «a la cual nada se ha de añadir en ningún tiempo, ni por nuevas revelaciones del Espíritu, ni por tradiciones de los hombres»."
+          "Sola Scriptura. Westminster I.6 y I.9: todo lo necesario para la salvación está en la Escritura, «a la cual nada se ha de añadir en ningún tiempo, ni por nuevas revelaciones del Espíritu, ni por tradiciones de los hombres», y la regla infalible de interpretación es la Escritura misma, no un vidente privado."
         ]
       },
       "biblia": {
@@ -305,6 +375,7 @@
           { "ref": "Heb 1:1-2", "refs": ["Hebreos 1:1-2"], "texto": "Dios habló «en estos últimos días» por medio del Hijo.", "cita": ["en estos últimos días"] },
           { "ref": "Jud 3", "refs": ["Judas 1:3"], "texto": "la fe fue confiada «una vez y para siempre».", "cita": ["una vez y para siempre"] },
           { "ref": "2 P 1:20", "refs": ["2 Pedro 1:20"], "texto": "ninguna profecía surgió de la comprensión personal." },
+          { "ref": "Mt 24:35", "refs": ["Mateo 24:35"], "texto": "«El cielo y la tierra desaparecerán, pero mis palabras no desaparecerán jamás»: la Escritura permanece inteligible para el pueblo de Dios.", "cita": ["El cielo y la tierra desaparecerán, pero mis palabras no desaparecerán jamás"] },
           { "ref": "Ap 1:3; 22:10", "refs": ["Apocalipsis 1:3", "Apocalipsis 22:10"], "texto": "el libro se entregó abierto a las iglesias: «No selles las palabras proféticas de este libro».", "cita": ["No selles las palabras proféticas de este libro"] }
         ]
       }
@@ -344,11 +415,30 @@
           "en": "In addition, 1984 was the year the universe completed its orbit and returned to its point of origin. It is the first year of the sexagenary cycle.",
           "es": "Además, 1984 fue el año en que el universo completó su órbita y volvió a su punto de origen. Es el primer año del ciclo sexagenario.",
           "nota": "El libro explica en nota que el ciclo sexagenario viene del sistema cíclico chino de sesenta combinaciones."
+        },
+        {
+          "paginas": [106],
+          "en": "After New Spiritual Israel is created, the spirits of the martyrs, who sacrificed their lives for God and Jesus, unite with those who refused to worship the beast and its image or to receive its mark. These people are the twelve tribes (i.e., the 144,000) in the physical world that are mentioned in Rv 7 and Rv 14. Once they are together they reign with Christ for 1,000 years. This is called the first resurrection (Rv 20:4-6).",
+          "es": "Después de que se crea el Nuevo Israel Espiritual, los espíritus de los mártires, que sacrificaron su vida por Dios y por Jesús, se unen con quienes rehusaron adorar a la bestia y a su imagen o recibir su marca. Estas personas son las doce tribus (es decir, los 144.000) en el mundo físico que se mencionan en Ap 7 y Ap 14. Una vez que están juntos, reinan con Cristo durante 1.000 años. Esto se llama la primera resurrección (Ap 20:4-6)."
+        },
+        {
+          "paginas": [252],
+          "en": "Who are those who sit on thrones and have been given the authority to judge? They are the twelve apostles (Mt 19:28; Lk 22:30), who died as martyrs. They, along with the twelve tribe leaders who are created today, sit on the twelve thrones of New Spiritual Israel and rule over its twelve tribes (Rv 7:4, 14:1-5).",
+          "es": "¿Quiénes son los que se sientan en tronos y han recibido autoridad para juzgar? Son los doce apóstoles (Mt 19:28; Lc 22:30), que murieron como mártires. Ellos, junto con los doce líderes de tribu que son creados hoy, se sientan en los doce tronos del Nuevo Israel Espiritual y gobiernan sobre sus doce tribus (Ap 7:4; 14:1-5)."
+        },
+        {
+          "paginas": [524],
+          "en": "We believe our spirits will live even if our bodies die, and that we will be transformed and live eternally if the resurrection takes place while we are still physically alive (Jn 11:25-27). … I pray that everyone would understand this concept and participate in the first resurrection (i.e., the unification of spirits and flesh), which Jesus promised. Jesus died to accomplish this work, and now he has become a spirit to work within us (Jn 14:20; Rv 3:20).",
+          "es": "Creemos que nuestros espíritus vivirán aunque nuestros cuerpos mueran, y que seremos transformados y viviremos eternamente si la resurrección tiene lugar mientras todavía estamos vivos físicamente (Jn 11:25-27). … Ruego que todos entiendan este concepto y participen en la primera resurrección (es decir, la unificación de espíritus y carne), que Jesús prometió. Jesús murió para llevar a cabo esta obra, y ahora se ha convertido en un espíritu para obrar dentro de nosotros (Jn 14:20; Ap 3:20)."
         }
       ],
       "significa": {
-        "texto": "La resurrección deja de ser la del cuerpo: es la unión de almas de muertos con cuerpos de vivos, y la nueva creación es un lugar concreto. El año fundacional se apoya en un ciclo del calendario chino, no en la Escritura.",
-        "puntos": []
+        "texto": "La resurrección deja de ser la resurrección corporal de los muertos: para Lee consiste en que las almas de los mártires y los doce apóstoles desciendan y se unan dentro de los cuerpos vivos de los 144.000 y de los doce líderes de tribu de Shincheonji para vivir eternamente sin morir en la «ciudad del milenio». Además, el año fundacional (1984) se justifica con un ciclo del calendario chino, no con la Escritura.",
+        "puntos": [
+          "Los muertos «no vuelven a la vida» en sus cuerpos: solo sus espíritus entran en miembros vivos de Shincheonji.",
+          "Los doce tronos apostólicos se transfieren a los doce líderes administrativos de las tribus de Shincheonji en Corea.",
+          "Se promete inmortalidad física en la carne actual a quienes alcancen la unificación espíritu-carne."
+        ]
       },
       "confiesa": {
         "ortodoxia": ["Credo de los Apóstoles: «creo en la resurrección de la carne»."],
@@ -359,8 +449,171 @@
           { "ref": "1 Co 15:42-44", "refs": ["1 Corintios 15:42-44"], "texto": "lo que se siembra es lo mismo que resucita, transformado." },
           { "ref": "Lc 24:39; Jn 20:27", "refs": ["Lucas 24:39", "Juan 20:27"], "texto": "Jesús resucitado tiene cuerpo, carne y huesos." },
           { "ref": "Jn 5:28-29", "refs": ["Juan 5:28-29"], "texto": "«todos los que están en las tumbas oirán la voz del Hijo de Dios».", "cita": ["todos los que están en las tumbas oirán la voz del Hijo de Dios"] },
+          { "ref": "Ap 20:4-6", "refs": ["Apocalipsis 20:4", "Apocalipsis 20:5", "Apocalipsis 20:6"], "texto": "los mártires «Volvieron a la vida, y reinaron con Cristo durante mil años», y el resto de los muertos volverá a vivir tras los mil años: es resurrección real de muertos, no fusión dentro de vivos.", "cita": ["Volvieron a la vida, y reinaron con Cristo durante mil años"] },
           { "ref": "Ap 21:1-4", "refs": ["Apocalipsis 21:1-4"], "texto": "en el nuevo cielo y la nueva tierra «no habrá más muerte».", "cita": ["no habrá más muerte"] },
           { "ref": "Dt 18:10-12; Is 47:13", "refs": ["Deuteronomio 18:10-12", "Isaías 47:13"], "texto": "fundar una fecha en los astros o en los horóscopos es lo que la Escritura prohíbe." }
+        ]
+      }
+    },
+    {
+      "id": "VII",
+      "titulo": "Creación, Adán pre-adamita y el Sábado quebrantado",
+      "lee": [
+        {
+          "paginas": [57, 58],
+          "en": "Most scholars say that the Earth's first life forms existed about 3.8 billion years ago and that the first primitive humans existed roughly 5 million years ago. … They are no longer in conflict if we accept that Adam was not the first human.",
+          "es": "La mayoría de los eruditos dicen que las primeras formas de vida de la Tierra existieron hace unos 3.800 millones de años y que los primeros humanos primitivos existieron hace aproximadamente 5 millones de años. … Ya no están en conflicto si aceptamos que Adán no fue el primer ser humano."
+        },
+        {
+          "paginas": [61],
+          "en": "Since I explained why Adam was not the first human, it should now be clear that God chose Adam from among the many people God had created. He chose Adam and gave him the breath of life so that he could be with him. … What, then, is the breath of life that God gave to Adam? It is God's word. Anyone without God's word is merely flesh",
+          "es": "Ya que expliqué por qué Adán no fue el primer ser humano, ahora debería quedar claro que Dios escogió a Adán de entre las muchas personas que Dios había creado. Escogió a Adán y le dio el aliento de vida para poder estar con él. … ¿Qué es, entonces, el aliento de vida que Dios dio a Adán? Es la palabra de Dios. Cualquiera sin la palabra de Dios es meramente carne"
+        },
+        {
+          "paginas": [88, 90],
+          "en": "These passages make it clear that the tree of life is a person who has become wise and righteous through God's word of life. … Because the tree of life in the spiritual world descends on and unites with Shincheonji (Rv 21:1-2), all nations must find Shincheonji to obtain healing and eternal life.",
+          "es": "Estos pasajes dejan claro que el árbol de la vida es una persona que se ha vuelto sabia y justa mediante la palabra de vida de Dios. … Porque el árbol de la vida en el mundo espiritual desciende y se une con Shincheonji (Ap 21:1-2), todas las naciones deben encontrar a Shincheonji para obtener sanidad y vida eterna."
+        },
+        {
+          "paginas": [91, 92],
+          "en": "God did not plant the tree of the knowledge of good and evil. … Although God's words are the fruit of the tree of life that give life to our spirits, Satan's words are the fruit of the tree of the knowledge of good and evil.",
+          "es": "Dios no plantó el árbol del conocimiento del bien y del mal. … Aunque las palabras de Dios son el fruto del árbol de la vida que da vida a nuestros espíritus, las palabras de Satanás son el fruto del árbol del conocimiento del bien y del mal."
+        },
+        {
+          "paginas": [171],
+          "en": "God, who created the spiritual realm, also created the physical realm over six days, and rested on the seventh. His rest was broken, however, by Adam's sin. … People have continuously disobeyed God ever since the sabbath was broken in Adam's time. This is why God was never able to rest and why he had to repeatedly carry out the work of re-creation.",
+          "es": "Dios, que creó el ámbito espiritual, también creó el ámbito físico en seis días y reposó en el séptimo. Sin embargo, su reposo fue quebrantado por el pecado de Adán. … La gente ha desobedecido continuamente a Dios desde que el sábado fue quebrantado en tiempos de Adán. Por eso Dios nunca pudo descansar y tuvo que realizar repetidamente la obra de recreación."
+        }
+      ],
+      "significa": {
+        "texto": "Lee reinterpreta Génesis 1–3 como un manual de reclutamiento pastoral: Adán no es el primer hombre sino un pastor elegido entre poblaciones pre-adamitas, el «aliento de vida» es solo doctrina, los dos árboles del Edén son pastores rivales (y el del conocimiento del bien y del mal no lo plantó Dios sino el diablo), y Dios habría estado 6.000 años sin reposo sabático hasta la aparición de Shincheonji.",
+        "puntos": [
+          "Si había humanidad y muerte antes de Adán, se deshace el argumento de Pablo en Romanos 5:12–19 sobre el pecado y la muerte entrando por un solo hombre.",
+          "Alegorizar el árbol de la vida para identificarlo con Shincheonji convierte una promesa escatológica universal en exclusivismo institucional."
+        ]
+      },
+      "confiesa": {
+        "ortodoxia": [
+          "Niceno-Constantinopolitano: Dios Padre es «Creador del cielo y de la tierra, de todo lo visible y lo invisible».",
+          "Consenso patrístico (Ireneo, Agustín): Adán fue creado cabeza histórica del linaje humano, y todo árbol del Edén procede de la creación buena de Dios."
+        ],
+        "reforma": [
+          "Westminster IV.2 y VI.1-3: Dios creó al hombre y a la mujer a su imagen como primeros padres y «raíz de todo el género humano»; la culpa y la muerte pasaron a toda su posteridad por generación ordinaria."
+        ]
+      },
+      "biblia": {
+        "cita": { "ref": "Génesis 2:7", "texto": "Luego el SEÑOR Dios formó al hombre del polvo de la tierra. Sopló aliento de vida en la nariz del hombre, y el hombre se convirtió en un ser viviente." },
+        "puntos": [
+          { "ref": "1 Co 15:45", "refs": ["1 Corintios 15:45"], "texto": "Pablo confirma literalmente que «El primer hombre, Adán, se convirtió en ser viviente».", "cita": ["El primer hombre, Adán, se convirtió en ser viviente"] },
+          { "ref": "Ro 5:12", "refs": ["Romanos 5:12"], "texto": "«Cuando Adán pecó, el pecado entró en el mundo. El pecado de Adán introdujo la muerte»: no había humanidad caída pre-adamita.", "cita": ["Cuando Adán pecó, el pecado entró en el mundo"] },
+          { "ref": "Gn 2:9, 17", "refs": ["Génesis 2:9", "Génesis 2:17"], "texto": "fue «El SEÑOR Dios» quien puso en el huerto «el árbol de la vida y el árbol del conocimiento del bien y del mal», no el diablo.", "cita": ["En medio del huerto puso el árbol de la vida"] },
+          { "ref": "Col 2:16-17; Heb 4:9-10", "refs": ["Colosenses 2:16", "Colosenses 2:17", "Hebreos 4:9", "Hebreos 4:10"], "texto": "los días de descanso eran sombra cuya realidad es Cristo; «Así que todavía hay un descanso especial en espera para el pueblo de Dios», cumplido en él y no en Corea.", "cita": ["Así que todavía hay un descanso especial en espera para el pueblo de Dios"] }
+        ]
+      }
+    },
+    {
+      "id": "VIII",
+      "titulo": "Los Tres Tipos de Israel y el fin de la Iglesia histórica",
+      "lee": [
+        {
+          "paginas": [514, 515],
+          "en": "Let us learn about Israel and the twelve tribes. There are three types of Israel: Physical Israel, Spiritual Israel, and New Spiritual Israel. … New Spiritual Israel is created after Spiritual Israel is judged and comes to an end. The end of Spiritual Israel is prophesied figuratively when Rv 6 says that the sun and the moon in heaven become dark and the stars fall to the earth.",
+          "es": "Aprendamos acerca de Israel y las doce tribus. Hay tres tipos de Israel: el Israel Físico, el Israel Espiritual y el Nuevo Israel Espiritual. … El Nuevo Israel Espiritual es creado después de que el Israel Espiritual es juzgado y llega a su fin. El fin del Israel Espiritual se profetiza figuradamente cuando Ap 6 dice que el sol y la luna en el cielo se oscurecen y las estrellas caen a la tierra."
+        },
+        {
+          "paginas": [132],
+          "en": "Before he returns, however, Spiritual Israel, which was created through the seed of the word sown by Jesus, must betray its covenant (2 Thes 2:1-4). Revelation 2 and 3 contain detailed prophecies about the events of this betrayal of the first heaven (i.e., God's chosen people of Spiritual Israel—Christians).",
+          "es": "Sin embargo, antes de que él regrese, el Israel Espiritual, que fue creado mediante la semilla de la palabra sembrada por Jesús, debe traicionar su pacto (2 Ts 2:1-4). Apocalipsis 2 y 3 contienen profecías detalladas sobre los acontecimientos de esta traición del primer cielo (es decir, el pueblo escogido de Dios del Israel Espiritual: los cristianos)."
+        },
+        {
+          "paginas": [217, 218],
+          "en": "The beast that receives great power from the dragon invades the tabernacle of God's chosen people, defeats them, and rules over the holy tabernacle for 42 months (Rv 11:2). … The tabernacle of heaven in this chapter refers to the church of the seven golden lampstands.",
+          "es": "La bestia que recibe gran poder del dragón invade el tabernáculo del pueblo escogido de Dios, los derrota y gobierna sobre el santo tabernáculo durante 42 meses (Ap 11:2). … El tabernáculo del cielo en este capítulo se refiere a la iglesia de los siete candelabros de oro."
+        },
+        {
+          "paginas": [165],
+          "en": "All other pastors, in charge of caring for sheep, are general pastors in the same position as the Jewish pastors (leaders) at the time of the first coming. When the promised pastor comes, these general pastors should hand the sheep they have cared for over to him. … Just because a church has a cross on it and claims to believe in Jesus does not make it the church promised in the Bible. General churches, which are not the promised church, have names created by men and hold services that convey a man-made gospel.",
+          "es": "Todos los demás pastores, encargados de cuidar ovejas, son pastores generales en la misma posición que los pastores (líderes) judíos en el tiempo de la primera venida. Cuando viene el pastor prometido, estos pastores generales deben entregarle las ovejas que han cuidado. … El hecho de que una iglesia tenga una cruz y diga creer en Jesús no la convierte en la iglesia prometida en la Biblia. Las iglesias generales, que no son la iglesia prometida, tienen nombres creados por hombres y celebran cultos que transmiten un evangelio hecho por hombres."
+        },
+        {
+          "paginas": [166],
+          "en": "The only theological seminary Jesus promised is the place where the pastor, who eats the scroll opened by Jesus (Rv 10), teaches the words of that scroll without cost according to the Bible (Rv 21:6). Revelation 14:1-5 calls this place Mt. Zion.",
+          "es": "El único seminario teológico que Jesús prometió es el lugar donde el pastor, que come el rollo abierto por Jesús (Ap 10), enseña las palabras de ese rollo sin costo según la Biblia (Ap 21:6). Apocalipsis 14:1-5 llama a este lugar el monte Sion."
+        }
+      ],
+      "significa": {
+        "texto": "La historia entera de la Iglesia cristiana (a la que Lee llama «Israel Espiritual») queda declarada cerrada, traidora y destruida en Apocalipsis 6, mientras el escenario entero de Apocalipsis 2–3 y 13 se reduce al conflicto de un templo en Gwacheon (Corea del Sur). Desde esa ruptura, toda iglesia histórica queda rebajada a «evangelio hecho por hombres» y sus pastores deben ceder sus congregaciones a Shincheonji.",
+        "puntos": [
+          "Contradice frontalmente la promesa de Cristo en Mt 16:18 de que las puertas del Hades no prevalecerían contra su iglesia.",
+          "Justifica el proselitismo encubierto dentro de otras congregaciones al enseñar que los pastores cristianos deben «entregar sus ovejas» al pastor prometido."
+        ]
+      },
+      "confiesa": {
+        "ortodoxia": [
+          "Niceno-Constantinopolitano: «Creemos en la Iglesia, que es una, santa, católica y apostólica»."
+        ],
+        "reforma": [
+          "Westminster XXV.5: «Siempre habrá una Iglesia sobre la tierra para adorar a Dios conforme a su voluntad»."
+        ]
+      },
+      "biblia": {
+        "cita": { "ref": "Mateo 16:18", "texto": "Ahora te digo que tú eres Pedro (que quiere decir «roca»), y sobre esta roca edificaré mi iglesia, y el poder de la muerte no la conquistará." },
+        "puntos": [
+          { "ref": "Ef 3:21", "refs": ["Efesios 3:21"], "texto": "«¡Gloria a él en la iglesia y en Cristo Jesús por todas las generaciones desde hoy y para siempre!»: la iglesia no caduca tras 2.000 años.", "cita": ["¡Gloria a él en la iglesia y en Cristo Jesús por todas las generaciones desde hoy y para siempre!"] },
+          { "ref": "Jn 10:16", "refs": ["Juan 10:16"], "texto": "«habrá un solo rebaño con un solo pastor»: Jesús no abdica su cayado en un pastor coreano.", "cita": ["habrá un solo rebaño con un solo pastor"] },
+          { "ref": "Gá 1:8", "refs": ["Gálatas 1:8"], "texto": "quien predica otro evangelio distinto del apostólico queda bajo anatema, no como «nuevo Israel».", "cita": ["les predica otra Buena Noticia diferente de la que nosotros les hemos predicado, que le caiga la maldición de Dios"] },
+          { "ref": "Mt 24:35", "refs": ["Mateo 24:35"], "texto": "las palabras de Cristo no desaparecen ni quedan reemplazadas por un nuevo dispensacionalismo sectario." }
+        ]
+      }
+    },
+    {
+      "id": "IX",
+      "titulo": "Polémica contra las iglesias históricas, el calvinismo y el Hades",
+      "lee": [
+        {
+          "paginas": [542],
+          "en": "We at Shincheonji Church of Jesus do not acknowledge as orthodox the methods or doctrines of Calvinism that seek to convert others by force and seize ecclesiastical authority by unsavory means. … Calvinism also insists on predestination, but Shincheonji does not acknowledge predestination as truth.",
+          "es": "Nosotros en la Iglesia de Jesús Shincheonji no reconocemos como ortodoxos los métodos ni las doctrinas del calvinismo que buscan convertir a otros por la fuerza y apoderarse de la autoridad eclesiástica por medios turbios. … El calvinismo también insiste en la predestinación, pero Shincheonji no reconoce la predestinación como verdad."
+        },
+        {
+          "paginas": [541],
+          "en": "Those who have left the twelve tribes of Shincheonji have created sects among us. They left their positions of authority and their homes. They have opposed us claiming that Shincheonji fears them because they have united with the pastors who work for the conversion education program. They have united with the world, and this action has revealed to whom they belong.",
+          "es": "Quienes han dejado las doce tribus de Shincheonji han creado sectas entre nosotros. Dejaron sus puestos de autoridad y sus hogares. Se han opuesto a nosotros afirmando que Shincheonji les teme porque se han unido con los pastores que trabajan en el programa de educación para la conversión. Se han unido con el mundo, y esta acción ha revelado a quién pertenecen."
+        },
+        {
+          "paginas": [104],
+          "en": "Since Jesus ascended to God in the spiritual realm he has been working toward this end, but he has also been working to deliver the gospel to the spirits in prison (1 Pt 3:18-19). He has been doing this so that despite the judgment their flesh has received because of their sins, their spirits may live just as God does (1 Pt 4:6). … Those spirits who receive salvation by accepting the gospel after death will also come with the Lord (1 Thes 4:13-14, 5:1-9).",
+          "es": "Desde que Jesús ascendió a Dios en el ámbito espiritual ha estado trabajando hacia este fin, pero también ha estado trabajando para entregar el evangelio a los espíritus encarcelados (1 P 3:18-19). Ha estado haciendo esto para que, a pesar del juicio que recibió su carne a causa de sus pecados, sus espíritus puedan vivir tal como Dios vive (1 P 4:6). … Aquellos espíritus que reciben la salvación aceptando el evangelio después de la muerte también vendrán con el Señor (1 Ts 4:13-14; 5:1-9)."
+        },
+        {
+          "paginas": [546],
+          "en": "After Jesus returned to the Father, he even went to preach the gospel to the spirits of those who had died since the time of Adam (1 Pt 3:18-19). Through the twelve disciples, the spirits of the martyrs, and through Jesus preaching the gospel in the spiritual world, Christianity has proclaimed the gospel in heaven, on earth, and even to the spirits in Hades—the world of the dead.",
+          "es": "Después de que Jesús regresó al Padre, incluso fue a predicar el evangelio a los espíritus de quienes habían muerto desde los tiempos de Adán (1 P 3:18-19). Por medio de los doce discípulos, los espíritus de los mártires y la predicación del evangelio de Jesús en el mundo espiritual, el cristianismo ha proclamado el evangelio en el cielo, en la tierra e incluso a los espíritus en el Hades, el mundo de los muertos."
+        }
+      ],
+      "significa": {
+        "texto": "En el tramo final del libro, Lee ataca abiertamente a las iglesias históricas y reformadas (rechazando la predestinación y estigmatizando la apologética cristiana como «cacería de miembros»), blinda al grupo declarando pertenecientes al mundo/Satanás a los exmiembros, y enseña además una segunda oportunidad de salvación después de la muerte para los espíritus en el Hades.",
+        "puntos": [
+          "Confunde el discernimiento teológico (1 Jn 4:1) con persecución ilegítima para vacunar al miembro frente a cualquier examen externo.",
+          "Atribuye una segunda oportunidad de conversión en el Hades tras la muerte, en contra de la enseñanza bíblica de que el juicio sigue a una sola muerte."
+        ]
+      },
+      "confiesa": {
+        "ortodoxia": [
+          "Consenso patrístico y ecuménico: tras la muerte no hay segunda conversión ni tránsito entre el lugar de condenación y el seno de Abraham (Lc 16:26)."
+        ],
+        "reforma": [
+          "Westminster III.1-5 y XXXII.1: Dios ha decretado libremente cuanto sucede y ha elegido en Cristo a su pueblo desde antes de la fundación del mundo; tras la muerte las almas son recibidas en el cielo o echadas al infierno sin lugar intermedio ni predicación de segunda oportunidad."
+        ]
+      },
+      "biblia": {
+        "cita": { "ref": "Hebreos 9:27", "texto": "Y así como cada persona está destinada a morir una sola vez y después vendrá el juicio" },
+        "puntos": [
+          { "ref": "Lc 16:26", "refs": ["Lucas 16:26"], "texto": "entre los salvos y los perdidos «hay un gran abismo que nos separa» que nadie puede cruzar después de morir.", "cita": ["hay un gran abismo que nos separa"] },
+          { "ref": "Ro 8:29-30", "refs": ["Romanos 8:29", "Romanos 8:30"], "texto": "la predestinación no es invento de Calvino: «Dios conoció a los suyos de antemano y los eligió para que llegaran a ser como su Hijo».", "cita": ["Dios conoció a los suyos de antemano y los eligió para que llegaran a ser como su Hijo"] },
+          { "ref": "1 Jn 4:1", "refs": ["1 Juan 4:1"], "texto": "examinar la doctrina no es «cacería»: la Escritura manda «no les crean a todos los que afirman hablar de parte del Espíritu».", "cita": ["no les crean a todos los que afirman hablar de parte del Espíritu"] },
+          { "ref": "1 Jn 2:19", "refs": ["1 Juan 2:19"], "texto": "salir de un grupo humano no equivale a ser de Satanás; quien abandona un error doctrinal busca la fidelidad a la Escritura." },
+          { "ref": "2 Ti 3:16-17", "refs": ["2 Timoteo 3:16", "2 Timoteo 3:17"], "texto": "«Toda la Escritura es inspirada por Dios» y basta para probar toda enseñanza.", "cita": ["Toda la Escritura es inspirada por Dios"] }
         ]
       }
     }
@@ -369,11 +622,20 @@
     { "pagina": 436, "ref": "Jn 1:1, 14", "texto": "Si Dios «vino a su pastor escogido, Jesús», ¿Jesús es Dios o es un hombre en quien Dios habitó? ¿Qué dice Juan 1:14: «la Palabra se hizo hombre»?" },
     { "pagina": 544, "ref": "Jn 17:5", "texto": "Si después de la ascensión «Dios y Jesús se separaron como dos seres», ¿cómo compartía el Hijo la gloria del Padre «antes de que existiera el mundo»?" },
     { "pagina": 85, "ref": "Heb 1:1-2", "texto": "Si Jesús es uno más en la serie de «un pastor por generación», ¿por qué Hebreos dice que en el Hijo Dios habló su palabra final?" },
+    { "pagina": 513, "ref": "Jn 1:3", "texto": "Si el «nosotros» de Génesis 1:26 incluye a los ángeles en la creación, ¿por qué Juan 1:3 afirma que sin el Verbo nada fue creado?" },
     { "pagina": 441, "ref": "Hch 5:3-4", "texto": "Si el espíritu santo es «un espíritu» comparable a los ángeles, ¿por qué mentirle es mentir a Dios?" },
     { "pagina": 544, "ref": "Jn 14:16-17", "texto": "Si escuchar al que vence es escuchar al Espíritu, ¿por qué Jesús prometió el Espíritu «a ustedes», sus discípulos, y «para siempre»?" },
+    { "pagina": 487, "ref": "Ap 2:17", "texto": "Si la piedrecita blanca da autoridad exclusiva a un solo hombre, ¿por qué Jesús la promete «a todos los que salgan vencedores»?" },
     { "pagina": 160, "ref": "Ro 10:13", "texto": "Lee dice que invocar el nombre del Señor no basta; Pablo dice que «todo el que invoque el nombre del SEÑOR será salvo». ¿A quién creemos?" },
     { "pagina": 81, "ref": "Hch 4:12", "texto": "Si para la vida eterna hay que «encontrar al pastor prometido», ¿qué significa que no hay «ningún otro nombre»?" },
+    { "pagina": 204, "ref": "1 Co 11:26", "texto": "Si comer la carne y beber la sangre de Jesús en la Pascua es aceptar el rollo abierto en Corea, ¿por qué Pablo dice que en el pan y la copa «anuncian la muerte del Señor hasta que él vuelva»?" },
+    { "pagina": 506, "ref": "Gá 1:8", "texto": "¿Con qué base bíblica se equipara la enseñanza de cualquier pastor ajeno a Shincheonji con la marca 666 que condena al lago de fuego?" },
+    { "pagina": 504, "ref": "Ap 22:10", "texto": "Si quien entiende la Biblia literalmente se convierte en «bestia malvada» sin perdón, ¿por qué el ángel mandó a Juan: «No selles las palabras proféticas de este libro»?" },
+    { "pagina": 58, "ref": "Ro 5:12", "texto": "Si había millones de humanos antes de Adán y Adán fue solo un pastor escogido, ¿cómo entró la muerte al mundo por el pecado de un solo hombre?" },
+    { "pagina": 515, "ref": "Mt 16:18", "texto": "Si «Israel Espiritual» (la Iglesia) traicionó y fue destruido en Apocalipsis 6, ¿falló la promesa de Cristo de que el poder de la muerte no conquistaría su iglesia?" },
     { "pagina": 210, "ref": "1 Co 15:42-44", "texto": "Si los cuerpos muertos «no vuelven a la vida», ¿qué es lo que se siembra y lo que resucita?" },
+    { "pagina": 252, "ref": "Mt 19:28", "texto": "¿Dónde enseña la Escritura que los doce apóstoles compartan los doce tronos con doce líderes de tribu creados en Corea?" },
+    { "pagina": 104, "ref": "Heb 9:27", "texto": "Si los espíritus reciben salvación predicándoles en el Hades después de morir, ¿por qué Hebreos enseña que cada persona muere una sola vez y después viene el juicio?" },
     { "pagina": 45, "ref": "Dt 18:10", "texto": "¿Desde cuándo el calendario de Dios depende del ciclo sexagenario chino?" }
   ]
 }

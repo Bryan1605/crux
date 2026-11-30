@@ -47,11 +47,11 @@ export const APOLOGETICA_EXAMS = [
     estado: 'disponible',
     href: '/apologetica/dispensacionalismo',
     badge: 'Disponible',
-    tag: '50 preguntas de cotejo',
-    desc: 'Israel y la Iglesia, los pactos bíblicos, el rapto pretribulacional y el milenio en el Codex Sinaiticus frente a la NTV, además de 24 citas de Eventos del Porvenir.',
+    tag: '60 preguntas de cotejo',
+    desc: 'Israel y la Iglesia, los pactos bíblicos, el rapto pretribulacional, la teocracia milenaria, el templo y la supremacía sobre los gentiles en el Codex Sinaiticus frente a la NTV, además de 43 citas de Eventos del Porvenir.',
     footLeft: 'Cotejo exegético',
-    footRight: '6 temas · 24 citas',
-    cta: 'Abrir las 50 preguntas'
+    footRight: '7 temas · 43 citas',
+    cta: 'Abrir las 60 preguntas'
   },
   {
     id: 'gnosticos',

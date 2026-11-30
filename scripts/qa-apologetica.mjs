@@ -6,8 +6,8 @@
  *   - Adventismo: 10 bloques y 100 preguntas, 100 % en NTV y Codex sincronizado,
  *     checkClaves 100/100, doctrina en 8 partes con citas primarias oficiales y
  *     sección patrística sobre el sábado y el Día del Señor.
- *   - Dispensacionalismo: 6 bloques y 50 preguntas, checkClaves 50/50 y doctrina
- *     de Pentecost (24 citas).
+ *   - Dispensacionalismo: 7 bloques y 60 preguntas, checkClaves 60/60 y doctrina
+ *     de Pentecost (7 partes, 43 citas, 20 preguntas finales).
  * - Página (1280px y 390px): tarjetas activas en portada, preguntas, griego + NTV,
  *   resaltes, notas LXX, avisos AT sin Codex, pestañas doctrinales y 0 errores JS / 0 overflow.
  */
@@ -40,7 +40,7 @@ const loadBook = (map, dir, libro) => {
 // ------------------------------------------------------------------ datos
 for (const spec of [
   { slug: 'adventismo', bloques: 10, preguntas: 100 },
-  { slug: 'dispensacionalismo', bloques: 6, preguntas: 50 }
+  { slug: 'dispensacionalismo', bloques: 7, preguntas: 60 }
 ]) {
   const { slug } = spec;
   const data = readJson(`../content/apologetica/${slug}-preguntas.json`);
@@ -148,12 +148,13 @@ const dispDoctrina = readJson('../content/apologetica/dispensacionalismo-doctrin
 const malDocNtv = checkDoctrinaNtv(dispDoctrina);
 const totalCitasDisp = dispDoctrina.partes.reduce((n, p) => n + p.citas.length, 0);
 check(
-  'dispensacionalismo doctrina: 6 partes, 24 citas de Pentecost y citas NTV literales',
-  dispDoctrina.partes.length === 6 &&
-    totalCitasDisp === 24 &&
+  'dispensacionalismo doctrina: 7 partes, 43 citas de Pentecost, 20 preguntas y citas NTV literales',
+  dispDoctrina.partes.length === 7 &&
+    totalCitasDisp === 43 &&
+    (dispDoctrina.preguntas?.length || 0) === 20 &&
     dispDoctrina.partes.every(p => p.citas.every(c => c.es && c.paginas?.length)) &&
     malDocNtv.length === 0,
-  malDocNtv.slice(0, 4).join(' | ') || `${totalCitasDisp} citas`
+  malDocNtv.slice(0, 4).join(' | ') || `${dispDoctrina.partes.length} partes · ${totalCitasDisp} citas · ${dispDoctrina.preguntas?.length || 0} preguntas`
 );
 
 // ------------------------------------------------------------------ navegador
@@ -305,8 +306,8 @@ try {
       over: document.documentElement.scrollWidth - window.innerWidth
     }));
     check(
-      `dispensacionalismo ${w}px: 6 bloques, 50 preguntas y pestañas`,
-      resDisp?.status() < 400 && /50 preguntas/.test(dispInfo.h1 || '') && dispInfo.bloques === 6 && dispInfo.q === 50 && dispInfo.tabs
+      `dispensacionalismo ${w}px: 7 bloques, 60 preguntas y pestañas`,
+      resDisp?.status() < 400 && /60 preguntas/.test(dispInfo.h1 || '') && dispInfo.bloques === 7 && dispInfo.q === 60 && dispInfo.tabs
     );
     check(
       `dispensacionalismo ${w}px: notas de numeración LXX (Jer 38, Sal 109, Joel 3) y aviso Dn 9`,
@@ -322,25 +323,33 @@ try {
     const doc = await pDisp.evaluate(() => ({
       url: location.search,
       visible: !document.getElementById('scj-panel-doctrina').hidden,
+      partes: document.querySelectorAll('#scj-panel-doctrina .scj-parte').length,
       citas: document.querySelectorAll('#scj-panel-doctrina .scj-lee').length,
       singleCol: document.querySelectorAll('#scj-panel-doctrina .scj-pair--single').length,
       firstQuote: document.querySelector('#parte-I .scj-en')?.textContent || '',
       firstPage: document.querySelector('#parte-I .scj-lab span:last-child')?.textContent || '',
+      teocraciaQuote: document.querySelector('#parte-V')?.textContent || '',
+      supremaciaQuote: document.querySelector('#parte-VI')?.textContent || '',
+      temploSadocQuote: document.querySelector('#parte-VII')?.textContent || '',
       preguntasFinales: document.querySelectorAll('#preguntas-libro li').length,
       over: document.documentElement.scrollWidth - window.innerWidth
     }));
     check(
-      `dispensacionalismo ${w}px: pestaña «¿Qué enseña?» abre 24 citas de Pentecost y 12 preguntas`,
+      `dispensacionalismo ${w}px: pestaña «¿Qué enseña?» abre 7 partes, 43 citas de Pentecost y 20 preguntas`,
       doc.url.includes('vista=doctrina') &&
         doc.visible &&
-        doc.citas === 24 &&
-        doc.singleCol === 24 &&
+        doc.partes === 7 &&
+        doc.citas === 43 &&
+        doc.singleCol === 43 &&
         /En Rom 9:4/.test(doc.firstQuote) &&
         /^pp?\. \d/.test(doc.firstPage) &&
-        doc.preguntasFinales === 12 &&
+        /David será designado regente/.test(doc.teocraciaQuote) &&
+        /siervos de Israel/.test(doc.supremaciaQuote) &&
+        /hijos de Sadoc/.test(doc.temploSadocQuote) &&
+        doc.preguntasFinales === 20 &&
         doc.over <= 1 &&
         dispErr.length === 0,
-      `${doc.citas} citas · ${doc.firstPage} · ${doc.over}px`
+      `${doc.partes} partes · ${doc.citas} citas · ${doc.firstPage} · ${doc.preguntasFinales} preg · ${doc.over}px`
     );
     await pDisp.close();
   }

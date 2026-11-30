@@ -291,6 +291,62 @@ export default {
           clave: '«No vi ningún templo en la ciudad, porque el Señor Dios Todopoderoso y el Cordero son el templo». Como explicó Jesús mismo en el camino a Emaús, las Escrituras de Moisés y de todos los profetas hablaban acerca de Él: Cristo es la verdadera tierra prometida, el verdadero Israel fiel, el Sacerdote, el Sacrificio y el Templo eterno de Dios.'
         }
       ]
+    },
+    {
+      id: 'VII',
+      titulo: 'La teocracia milenaria y la supremacía sobre los gentiles',
+      preguntas: [
+        {
+          n: 51,
+          texto: 'Mientras el dispensacionalismo enseña que en el milenio Israel será exaltado políticamente y las naciones gentiles quedarán como «siervos de Israel», ¿qué revela Pablo en Efesios 3:6 y Colosenses 3:11 sobre la posición de judíos y gentiles en la herencia de Cristo?',
+          clave: '«Tanto los judíos como los gentiles que creen la Buena Noticia gozan por igual de las riquezas heredadas por los hijos de Dios. Ambos pueblos forman parte del mismo cuerpo» (Efesios 3:6), y en la nueva creación «no importa si uno es judío o gentil… Cristo es lo único que importa, y él vive en todos nosotros» (Colosenses 3:11). No existe ciudadanía inferior ni servidumbre étnica dentro del cuerpo del Mesías.'
+        },
+        {
+          n: 52,
+          texto: 'El sistema milenario sostiene que durante mil años nacerán pecadores mortales y que «cualquier acto abierto contra la autoridad del Rey será castigado con la muerte física»; pero según 1 Corintios 15:54-55 y Apocalipsis 21:4, ¿sigue existiendo la muerte después de la transformación en la resurrección?',
+          clave: 'Pablo afirma que precisamente cuando nuestros cuerpos mortales sean transformados en la venida de Cristo se cumple: «La muerte es devorada en victoria» (1 Corintios 15:54), y la consumación definitiva proclama que «no habrá más muerte ni tristeza ni llanto ni dolor» (Apocalipsis 21:4). Una edad posterior a la resurrección donde los hombres siguen pecando y muriendo ejecutados contradice el triunfo final sobre la muerte.'
+        },
+        {
+          n: 53,
+          texto: 'Según Eventos del Porvenir, David resucitado reinará sobre Palestina como «príncipe» terrenal que «dividirá la tierra que se le asignará entre su descendencia fiel»; frente a esa imagen, ¿qué enseñó Jesús sobre los resucitados en Lucas 20:34-36?',
+          clave: 'Jesús distingue tajantemente esta edad presente de la resurrección: «El matrimonio es para las personas aquí en la tierra; pero en el mundo que vendrá, los que sean dignos de ser levantados de los muertos no se casarán, ni se darán en casamiento, ni volverán a morir». Un cuerpo resucitado que engendra descendencia terrenal y ofrece sacrificios por sí mismo contradice las palabras explícitas del Señor.'
+        },
+        {
+          n: 54,
+          texto: 'Cuando autores dispensacionalistas afirman que en el milenio «la distinción entre Israel y los gentiles se reanudará» como «judaísmo restablecido», ¿cómo califica Pablo en Gálatas 2:18 el intento de volver a levantar el viejo muro legal ya derribado?',
+          clave: '«Más bien, soy un pecador si vuelvo a construir el viejo sistema de la ley que ya eché abajo» (Gálatas 2:18; literalmente en griego, «si lo que destruí, esto mismo vuelvo a edificar, prevaricador me constituyo»). Restaurar la separación entre judío y gentil tras la cruz contradice el corazón del Evangelio.'
+        },
+        {
+          n: 55,
+          texto: 'El dispensacionalismo enseña que en el milenio los gentiles «sólo serán bendecidos por medio de los judíos y mediante la subordinación a ellos»; frente a esa mediación escalonada, ¿qué enseñan Romanos 10:12-13 y Efesios 2:18 sobre el acceso de judíos y gentiles a Dios?',
+          clave: '«No hay diferencia entre los judíos y los gentiles en ese sentido. Ambos tienen al mismo Señor, quien da con generosidad a todos los que lo invocan» (Romanos 10:12), y «Ahora todos podemos tener acceso al Padre por medio del mismo Espíritu Santo gracias a lo que Cristo hizo por nosotros» (Efesios 2:18). Cristo no establece una cadena teocrática de mediación étnica.'
+        },
+        {
+          n: 56,
+          texto: 'Al separar a la humanidad salvada en una Esposa celestial suspendida en el aire sobre Palestina y súbditos mortales abajo en la tierra, ¿qué afirman Juan 10:16 y Efesios 4:4-6 acerca del número de rebaños, cuerpos y esperanzas en el plan de Dios?',
+          clave: 'Jesús prometió unir a sus ovejas judías y gentiles en «un solo rebaño con un solo pastor» (Juan 10:16), y Pablo declara siete veces la unidad absoluta de la redención: «hay un solo cuerpo y un solo Espíritu, tal como ustedes fueron llamados a una misma esperanza gloriosa para el futuro» (Efesios 4:4). La Escritura desconoce dos pueblos con dos esperanzas paralelas.'
+        },
+        {
+          n: 57,
+          texto: 'El esquema de Ezequiel leído literalmente exige para el milenio sacerdotes sadoquitas, observancia obligatoria de lunas nuevas, sábados, Pascua y peregrinación anual para la fiesta de los Tabernáculos; pero según Colosenses 2:16-17 y Gálatas 4:9-11, ¿qué son esas ordenanzas frente a Cristo?',
+          clave: 'Pablo enseña que días santos, lunas nuevas y días de descanso «son sólo sombras de la realidad que vendrá. Y Cristo mismo es esa realidad» (Colosenses 2:17), y advierte a quienes regresan a observar «ciertos días o meses, estaciones o años» que están volviendo atrás como esclavos (Gálatas 4:9-11).'
+        },
+        {
+          n: 58,
+          texto: 'Mientras el dispensacionalismo cifra la consumación de las promesas a Abraham en poseer una franja geopolítica de Oriente Medio con una «porción santa» medida en kilómetros, ¿cómo describen Romanos 4:13 y Hebreos 11:13-16 la herencia que buscaba Abraham?',
+          clave: 'Pablo llama literalmente a la promesa de Abraham «dar toda la tierra [το κοϲμον ειναι κληρονομον] a Abraham y a sus descendientes» (Romanos 4:13), y Hebreos explica que los patriarcas vivieron como extranjeros en Canaán porque «buscaban un lugar mejor, una patria celestial. Por eso… les ha preparado una ciudad» (Hebreos 11:16).'
+        },
+        {
+          n: 59,
+          texto: 'Si la glorificación del monte Sión y la Nueva Jerusalén perteneciera apenas a una futura capital teocrática terrenal de mil años, ¿a qué ciudad y a qué monte Sión declara Hebreos 12:22-24 que ya han llegado hoy los creyentes?',
+          clave: '«En cambio, ustedes han llegado al monte Sión, a la ciudad del Dios viviente, a la Jerusalén celestial… y a Jesús, el mediador del nuevo pacto» (Hebreos 12:22-24). En el tiempo perfecto griego («habéis llegado», προϲεληλυθατε), la Jerusalén verdadera de la promesa ya es la realidad presente de la Iglesia en Cristo.'
+        },
+        {
+          n: 60,
+          texto: 'Frente a una era milenaria intermedia donde la creación sigue sujeta al pecado y estalla una rebelión mundial final, ¿cuándo vinculan Romanos 8:19-23 y Hebreos 12:26-28 la redención de nuestro cuerpo, la libertad de la creación y el reino inconmovible?',
+          clave: 'La creación entera espera precisamente «el día futuro en que Dios revelará quiénes son verdaderamente sus hijos» —el día de la resurrección de nuestros cuerpos (Romanos 8:19-23)— para quedar libre de la descomposición; y tras la única sacudida final de cielos y tierra sólo permanece el «reino inconmovible» eterno (Hebreos 12:26-28).'
+        }
+      ]
     }
   ]
 };

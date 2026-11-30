@@ -95,8 +95,8 @@ for (const p of doctrina.partes) {
 }
 check('«¿Qué cree?»: cada cita y frase atribuida a la NTV está en la NTV', malNtv.length === 0, malNtv.slice(0, 4).join(' | '));
 check(
-  '«¿Qué cree?»: 6 partes y cada cita de Lee con inglés, español y página',
-  doctrina.partes.length === 6 && doctrina.partes.every(p => p.lee.length && p.lee.every(c => c.en && c.es && c.paginas.length)),
+  '«¿Qué cree?»: 9 partes y cada cita de Lee con inglés, español y página',
+  doctrina.partes.length === 9 && doctrina.partes.every(p => p.lee.length && p.lee.every(c => c.en && c.es && c.paginas.length)),
   `${doctrina.partes.reduce((n, p) => n + p.lee.length, 0)} citas`
 );
 
