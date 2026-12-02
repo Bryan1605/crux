@@ -14,6 +14,7 @@ import { seriesForStudy } from '../data/series';
 import { FUNDAMENTOS_SLUG } from '../data/fundamentosDoctrina';
 import { PERSONAJES } from '../data/personajes';
 import { ogImageForRoute } from '../lib/og';
+import { markStudyRead } from '../lib/readingProgress';
 import { AUTHOR_ID, articleSchema, breadcrumbSchema, pageGraphSchema } from '../lib/schema';
 import { SITE_URL, useSite, useSeo } from '../lib/site';
 
@@ -77,7 +78,9 @@ export default function EstudioDetalle() {
   }, [site, study, studyTitle, studyDesc, studyImage, crumbs]);
 
   useEffect(() => {
-    if (!study || slug === FUNDAMENTOS_SLUG) {
+    if (!study) return undefined;
+    markStudyRead(study.slug);
+    if (slug === FUNDAMENTOS_SLUG) {
       setDoc({ status: 'idle', html: '' });
       return undefined;
     }

@@ -13,6 +13,7 @@ import { parseFrontmatter } from '../lib/frontmatter';
 import { renderProse } from '../lib/markdown';
 import { PERSONAJES, personajeBySlug } from '../data/personajes';
 import { ogImageForRoute } from '../lib/og';
+import { markStudyRead } from '../lib/readingProgress';
 import { AUTHOR_ID, articleSchema, breadcrumbSchema, pageGraphSchema } from '../lib/schema';
 import { SITE_URL, useSite, useSeo } from '../lib/site';
 
@@ -79,6 +80,7 @@ export default function Personaje() {
   const [lightboxIndex, setLightboxIndex] = useState(null);
 
   useEffect(() => {
+    if (personaje?.slug) markStudyRead(personaje.slug);
     if (!personaje?.estudio) {
       setDoc({ status: 'idle', html: '' });
       return undefined;

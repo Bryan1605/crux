@@ -902,3 +902,31 @@
     transition: none;
   }
 }
+
+.estudio__progress {
+  margin-top: var(--sp-3);
+  max-width: 24rem;
+}
+
+.estudio__progress-label {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-bottom: 0.35rem;
+}
+
+.estudio__progress-track {
+  height: 4px;
+  border-radius: 999px;
+  background: var(--border);
+  overflow: hidden;
+}
+
+.estudio__progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: #dab26c;
+  transition: width 0.25s ease;
+}
