@@ -2,7 +2,7 @@
 title: "El Fariseo y el Publicano"
 category: "09-parabolas"
 subcategory: "Gracia"
-description: "Jesús narra esta parábola dirigida específicamente a quienes «confiaban en su propia justicia» (πεποιθότας ἐφ' ἑαυτοῖς ὅτι εἰσὶν δίκαιοι, pepoithotas ep' heautois hoti eisin dikaioi). El…"
+description: "El fariseo, de pie, oraba así consigo mismo: \"¡Dios, te doy gracias porque no soy como los demás, que son codiciosos, deshonestos, adúlteros."
 passage: "Lucas 18:9-14"
 tags: ["parabola", "gracia"]
 aliases: []

@@ -1,8 +1,9 @@
 ---
 title: "Testigos de Jehová — Charles Taze Russell"
+seoTitle: "Testigos de Jehová: historia y Juan 1:1 | Crux"
+description: "Análisis histórico de Charles Taze Russell y la Watchtower junto a Juan 1:1-3 y Colosenses 1:16-17: por qué la Escritura afirma la deidad eterna de Cristo."
 category: "06-apologetica"
 subcategory: "Origenes Usa"
-description: "El mercado libre religioso de EE. UU., garantizado por la Primera Enmienda, permitió que cualquier grupo fundara su propia iglesia sin patrocinio estatal. El Segundo Gran Avivamiento generó…"
 passage: "Juan 1:1-3"
 tags: ["apologetica/secta", "origen/usa", "testigos-de-jehova"]
 aliases: ["Testigos de Jehová", "Watchtower", "Atalaya", "Charles Taze Russell"]

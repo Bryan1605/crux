@@ -1,8 +1,10 @@
 ---
 title: "¿Puede un hijo de Dios mejorar por su conducta el regalo de la Salvación?"
+h1Busqueda: "¿Se puede perder la salvación por la conducta?"
+seoTitle: "Salvación por gracia: ¿la conducta añade? | Crux"
+description: "¿Puede la conducta humana mejorar la salvación? Efesios 2:8-9 y Romanos 11:6 muestran que la gracia es regalo completo y excluye todo mérito u obra posterior."
 category: "01-fundamentos"
 subcategory: "Salvación"
-description: "No. La salvación no es un premio ni un salario — es un regalo. Un regalo no se mejora con lo que el receptor hace. Si pudieras mejorarlo con tu conducta, ya no sería un regalo sino una…"
 passage: "Efesios 2:8-9"
 tags: ["fundamento", "doctrina/soteriologia"]
 aliases: []

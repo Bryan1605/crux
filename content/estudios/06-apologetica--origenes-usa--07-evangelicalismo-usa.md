@@ -2,7 +2,7 @@
 title: "Evangelicalismo Estadounidense — El Evangelio y su empaque cultural-político"
 category: "06-apologetica"
 subcategory: "Origenes Usa"
-description: "Los Grandes Avivamientos crearon el molde religioso del país: predicación masiva, conversión emotiva y un cristianismo orientado a la experiencia individual. Ese molde resultó fértil: del…"
+description: "Los Grandes Avivamientos crearon el molde religioso del país: predicación masiva, conversión emotiva y un cristianismo orientado a la experiencia individual."
 passage: "Juan 18:36"
 tags: ["apologetica/movimiento", "origen/usa", "evangelicalismo"]
 aliases: ["Evangelicalismo", "Neoevangelicalismo", "Fundamentalismo", "Nacionalismo cristiano"]

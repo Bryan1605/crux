@@ -137,6 +137,51 @@ export function breadcrumbSchema(items = [], pageUrl, { origin = SITE_URL } = {}
   };
 }
 
+/** Nodo FAQPage para bloques de preguntas con respuesta literal. */
+export function faqPageSchema(preguntas = [], pageUrl, { inLanguage = 'es', origin = SITE_URL } = {}) {
+  if (!Array.isArray(preguntas) || !preguntas.length) return null;
+  const resolved = canonicalPageUrl(pageUrl || '/', origin);
+  return {
+    '@type': 'FAQPage',
+    '@id': `${resolved}#faq`,
+    url: resolved,
+    inLanguage,
+    mainEntity: preguntas.map(p => {
+      const refs = Array.isArray(p.refs) ? p.refs.map(r => r.label).filter(Boolean).join(', ') : '';
+      const answerText = refs ? `${p.clave} (Textos: ${refs}).` : String(p.clave || '');
+      return {
+        '@type': 'Question',
+        name: String(p.texto || ''),
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: answerText
+        }
+      };
+    })
+  };
+}
+
+/** Nodo VideoObject para vídeos alojados e incrustados en /videos/. */
+export function videoObjectSchema(video, pageUrl, { inLanguage = 'es', origin = SITE_URL } = {}) {
+  if (!video?.id) return null;
+  const base = origin.replace(/\/$/, '');
+  const resolvedPage = canonicalPageUrl(pageUrl || '/videos/', base);
+  return {
+    '@type': 'VideoObject',
+    '@id': `${resolvedPage}#video-${video.id}`,
+    name: String(video.title || ''),
+    description: String(video.description || ''),
+    thumbnailUrl: [absoluteUrl(video.thumbnail || `/img/videos/${video.id}.webp`, base)],
+    uploadDate: String(video.date || ''),
+    embedUrl: `https://www.youtube-nocookie.com/embed/${video.id}`,
+    contentUrl: `https://www.youtube.com/watch?v=${video.id}`,
+    ...(video.duration ? { duration: video.duration } : {}),
+    ...(video.transcript ? { transcript: video.transcript } : {}),
+    publisher: { '@id': `${base}/#organization` },
+    inLanguage
+  };
+}
+
 /** Empaqueta varios nodos en un único grafo JSON-LD Schema.org. */
 export function graphSchema(nodes = []) {
   return {

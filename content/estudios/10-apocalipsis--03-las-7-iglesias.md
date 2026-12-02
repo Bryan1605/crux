@@ -1,7 +1,7 @@
 ---
 title: "Las 7 Iglesias del Apocalipsis"
 category: "10-apocalipsis"
-description: "Juan escribio a siete comunidades reales en la provincia romana de Asia (actual Turquia occidental). Cada ciudad tenia un templo dedicado al culto imperial romano. La proximity geografica…"
+description: "Juan escribio a siete comunidades reales en la provincia romana de Asia (actual Turquia occidental). Cada ciudad tenia un templo dedicado al culto imperial romano."
 passage: "Apocalipsis 2:1-3:22"
 tags: ["apocalipsis", "iglesias", "efeso", "esmirna", "pergamo", "tiatira"]
 aliases: []

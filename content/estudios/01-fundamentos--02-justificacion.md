@@ -1,8 +1,9 @@
 ---
 title: "Justificación"
+seoTitle: "Justificación por la fe: Romanos 3 y 5 | Crux"
+description: "Qué significa ser justificado ante Dios según Romanos 3:21-26 y 5:1: no es reforma moral gradual, sino el veredicto legal definitivo de justicia en Cristo."
 category: "01-fundamentos"
 subcategory: "Salvación"
-description: "Justificación es el acto legal por el cual Dios declara justo al pecador que cree en Jesucristo. No es un proceso de \"volverse justo\" — es una declaración judicial inmediata. Dios no hace…"
 passage: "Romanos 3:22-24"
 tags: ["fundamento"]
 aliases: []

@@ -2,7 +2,7 @@
 title: "La Dracma Perdida"
 category: "09-parabolas"
 subcategory: "Gracia"
-description: "Jesús narra esta parábola inmediatamente después de la de la oveja perdida (Lucas 15:1-10). Los fariseos y escribas criticaban su trato con publicanos y pecadores. La dracma (δραχμή,…"
+description: "Jesús narra esta parábola inmediatamente después de la de la oveja perdida (Lucas 15:1-10). Los fariseos y escribas criticaban su trato con publicanos y pecadores."
 passage: "Lucas 15:8-10"
 tags: ["parabola", "gracia"]
 aliases: []

@@ -2,7 +2,7 @@
 title: "La Parábola del Fuego — Clase Shincheonji"
 category: "06-apologetica"
 subcategory: "Shincheonji"
-description: "Clase del nivel introductorio (Lección 21) que explica Lucas 12:49 (\"Fuego vine a echar en la tierra\"). Shincheonji enseña que el \"fuego\" es la palabra de juicio de Dios, entregada a través…"
+description: "Clase del nivel introductorio (Lección 21) que explica Lucas 12:49 (\"Fuego vine a echar en la tierra\")."
 passage: "Lucas 12:49"
 tags: ["shincheonji/clase", "hermeneutica/alegorica", "doctrina/herejia"]
 aliases: ["Parábola del Fuego", "Fuego como palabra de juicio"]

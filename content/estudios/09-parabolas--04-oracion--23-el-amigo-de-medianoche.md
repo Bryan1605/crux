@@ -2,7 +2,7 @@
 title: "El Amigo de Medianoche"
 category: "09-parabolas"
 subcategory: "Oracion"
-description: "En la cultura del antiguo Medio Oriente, la hospitalidad era un deber sagrado. Un huésped inesperado a medianoche requería pan, pero el anfitrión no tenía provisiones. Pedir prestado a un…"
+description: "En la cultura del antiguo Medio Oriente, la hospitalidad era un deber sagrado (Lucas 11:5-8)."
 passage: "Lucas 11:5-8"
 tags: ["parabola", "oracion", "perseverancia", "luke"]
 aliases: []

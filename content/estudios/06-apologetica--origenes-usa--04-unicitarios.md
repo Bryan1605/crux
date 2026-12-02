@@ -2,7 +2,7 @@
 title: "Pentecostalismo Unicitario — «Solo Jesús» (Modalismo)"
 category: "06-apologetica"
 subcategory: "Origenes Usa"
-description: "El pentecostalismo nació del avivamiento de la calle Azusa (Azusa Street, Los Ángeles, 1906), bajo el liderazgo de William Seymour. Las reuniones multirraciales y la práctica del habla en…"
+description: "El pentecostalismo nació del avivamiento de la calle Azusa (Azusa Street, Los Ángeles, 1906), bajo el liderazgo de William Seymour (Mateo 28:19)."
 passage: "Mateo 28:19"
 tags: ["apologetica/secta", "origen/usa", "unicitarios"]
 aliases: ["Modalismo", "Pentecostalismo unicitario", "UPCI", "Sabelianismo"]

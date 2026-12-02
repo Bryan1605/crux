@@ -1,7 +1,9 @@
 ---
 title: "Plan práctico: Vencer la lujuria"
+h1Busqueda: "Cómo vencer la lujuria según la Biblia"
+seoTitle: "Vencer la lujuria: plan bíblico práctico | Crux"
+description: "Plan bíblico desde 1 Corintios 6:18, Job 31:1 y Mateo 5:28-30 para vencer la lujuria: huir de la tentación, renovar la mente y caminar en el Espíritu."
 category: "05-estudios"
-description: "Basado exclusivamente en la NTV (Nueva Traducción Viviente)."
 tags: ["estudio", "santificacion"]
 aliases: []
 published: "2026-09-26"

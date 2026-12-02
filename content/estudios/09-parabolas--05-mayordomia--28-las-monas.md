@@ -2,7 +2,7 @@
 title: "Las Minas"
 category: "09-parabolas"
 subcategory: "Mayordomia"
-description: "Una \"mina\" (μνᾶ / mna) equivalía a 100 denarios, aproximadamente 4 meses de salario (cf. Mt 20:2). A diferencia de los talentos, aquí todos reciben la misma cantidad (una mina cada uno).…"
+description: "Pero los ciudadanos de su país lo odiaron y enviaron una embajada detrás de él diciendo: \"No queremos que este hombre reine sobre nosotros.\"."
 passage: "Lucas 19:12-27"
 tags: ["parabola", "mayordomia"]
 aliases: []

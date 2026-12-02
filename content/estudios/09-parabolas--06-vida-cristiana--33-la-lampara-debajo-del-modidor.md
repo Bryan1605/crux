@@ -2,7 +2,7 @@
 title: "La lámpara debajo del almud"
 category: "09-parabolas"
 subcategory: "Vida Cristiana"
-description: "Mateo sitúa la parábola en el Sermón del Monte, como continuación de la imagen de la sal y la luz. En casas palestinas, la lámpara era un disco de arcilla con aceite y mecha. El almud…"
+description: "Mateo sitúa la parábola en el Sermón del Monte, como continuación de la imagen de la sal y la luz (Mateo 5:14-15)."
 passage: "Mateo 5:14-15"
 tags: ["parabola", "vida-cristiana"]
 aliases: []

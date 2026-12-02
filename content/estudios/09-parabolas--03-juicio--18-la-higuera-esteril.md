@@ -2,7 +2,7 @@
 title: "La Higuera Estéril"
 category: "09-parabolas"
 subcategory: "Juicio"
-description: "Jesús pronuncia esta parábola en respuesta a una pregunta sobre la masacre de galileos por Poncio Pilato (Lc 13:1-5). La gente asesinada no era más pecadora que los demás, y Jesús advierte:…"
+description: "Jesús pronuncia esta parábola en respuesta a una pregunta sobre la masacre de galileos por Poncio Pilato (Lc 13:1-5) (Lucas 13:6-9)."
 passage: "Lucas 13:6-9"
 tags: ["parabola", "juicio"]
 aliases: []

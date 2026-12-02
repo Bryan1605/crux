@@ -1,14 +1,17 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 
+import autor from '../../content/autor.json';
+import JsonLd from '../components/JsonLd';
 import { VIDEOS } from '../data/videos';
 import { STUDIES } from '../data/estudios';
 import { BIBLE_BOOKS, NT_BOOKS, OT_BOOKS } from '../data/exegesis';
-import { useSite, useSeo } from '../lib/site';
+import { assetUrl } from '../lib/assets';
+import { pageGraphSchema, videoObjectSchema } from '../lib/schema';
+import { SITE_URL, useSite, useSeo } from '../lib/site';
 
 import './Videos.css';
 
-const thumb = id => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
 const embed = id => `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
 
 export default function Videos() {
@@ -17,6 +20,15 @@ export default function Videos() {
   const dialogRef = useRef(null);
 
   useSeo({ title: `${site.marca.nombre} — Videos`, description: site.seo.description });
+  const jsonLd = useMemo(
+    () =>
+      pageGraphSchema({
+        site,
+        autor,
+        extra: VIDEOS.map(v => videoObjectSchema(v, `${SITE_URL}/videos/`))
+      }),
+    [site]
+  );
 
   useEffect(() => {
     if (!active) return undefined;
@@ -34,6 +46,7 @@ export default function Videos() {
 
   return (
     <main id="main" className="videos-page">
+      <JsonLd data={jsonLd} />
       <header className="page-head">
         <div className="container">
           <p className="eyebrow">Clases en video</p>
@@ -76,7 +89,11 @@ export default function Videos() {
               {VIDEOS.map(v => (
                 <article key={v.id} id={v.id} className="card video-card">
                   <div className="video-card__thumb">
-                    <img src={thumb(v.id)} alt={`Miniatura de ${v.title}`.slice(0, 125)} loading="lazy" />
+                    <img
+                      src={assetUrl(v.thumbnail || `/img/videos/${v.id}.webp`)}
+                      alt={`Miniatura de ${v.title}`.slice(0, 125)}
+                      loading="lazy"
+                    />
                     <span className="video-card__play" aria-hidden="true">
                       ▶
                     </span>
@@ -88,6 +105,12 @@ export default function Videos() {
                     </button>
                   </h2>
                   {v.description && <p className="card__desc">{v.description}</p>}
+                  {v.transcript && (
+                    <details className="video-card__transcript">
+                      <summary>Transcripción</summary>
+                      <p>{v.transcript}</p>
+                    </details>
+                  )}
                 </article>
               ))}
             </div>

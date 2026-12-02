@@ -10,6 +10,7 @@ import JsonLd from '../components/JsonLd';
 import ScrapbookGallery from '../components/ScrapbookGallery/ScrapbookGallery';
 import BibleCta from '../components/BibleCta';
 import { studyBySlug, STUDIES, STUDY_CATEGORIES } from '../data/estudios';
+import { seriesForStudy } from '../data/series';
 import { FUNDAMENTOS_SLUG } from '../data/fundamentosDoctrina';
 import { PERSONAJES } from '../data/personajes';
 import { ogImageForRoute } from '../lib/og';
@@ -31,7 +32,7 @@ export default function EstudioDetalle() {
   const study = studyBySlug(slug);
   const [doc, setDoc] = useState({ status: 'idle', html: '' });
 
-  const studyTitle = study ? `${study.title} — ${site.marca.nombre}` : `${site.marca.nombre} — Estudio`;
+  const studyTitle = study ? study.seoTitle || `${study.title} — ${site.marca.nombre}` : `${site.marca.nombre} — Estudio`;
   const studyDesc = study ? study.description : site.seo.description;
   const studyImage = study ? ogImageForRoute(`/estudio/${study.slug}`) : site.seo.ogImage;
 
@@ -126,6 +127,7 @@ export default function EstudioDetalle() {
 
   const category = STUDY_CATEGORIES.find(c => c.id === study.category);
   const related = STUDIES.filter(s => s.category === study.category && s.slug !== slug).slice(0, 6);
+  const memberSeries = seriesForStudy(slug);
   const isFundamentosShowcase = slug === FUNDAMENTOS_SLUG;
 
   return (
@@ -161,7 +163,10 @@ export default function EstudioDetalle() {
               <p className="eyebrow">
                 {study.subcategory ? `${study.categoryLabel} · ${study.subcategory}` : study.categoryLabel}
               </p>
-              <h1>{study.title}</h1>
+              <h1>{study.h1Busqueda || study.title}</h1>
+              {study.h1Busqueda && (
+                <p className="study-detail__subtitle">{study.title}</p>
+              )}
               <p className="lead">{study.description}</p>
 
               <div className="study-detail__facts">
@@ -236,6 +241,42 @@ export default function EstudioDetalle() {
             </div>
           </>
         )}
+
+        {memberSeries.map(({ serie, index, total, prev, next }) => (
+          <aside className="study-series" key={serie.slug} aria-label={`Serie ${serie.title}`}>
+            <div className="study-series__head">
+              <div>
+                <p className="eyebrow">
+                  Serie · Parte {index + 1} de {total}
+                </p>
+                <h2>
+                  <Link to={`/series/${serie.slug}/`}>{serie.title}</Link>
+                </h2>
+              </div>
+              <Link className="study-series__all" to={`/series/${serie.slug}/`}>
+                Ver serie completa →
+              </Link>
+            </div>
+            {(prev || next) && (
+              <nav className="study-series__nav" aria-label={`Anterior y siguiente en ${serie.title}`}>
+                {prev ? (
+                  <Link className="study-series__step" to={`/estudio/${prev.slug}/`}>
+                    <span>← Anterior</span>
+                    <strong>{prev.h1Busqueda || prev.title}</strong>
+                  </Link>
+                ) : (
+                  <span />
+                )}
+                {next && (
+                  <Link className="study-series__step study-series__step--next" to={`/estudio/${next.slug}/`}>
+                    <span>Siguiente →</span>
+                    <strong>{next.h1Busqueda || next.title}</strong>
+                  </Link>
+                )}
+              </nav>
+            )}
+          </aside>
+        ))}
 
         <BibleCta
           passage={study.passage}

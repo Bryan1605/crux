@@ -1,8 +1,9 @@
 ---
 title: "Perdón"
+seoTitle: "Perdón bíblico: qué es y cómo funciona | Crux"
+description: "Qué es el perdón bíblico según 1 Juan 1:9 y Efesios 1:7: Dios quita la culpa y la deuda del pecado mediante la sangre de Cristo y restaura la relación con Él."
 category: "01-fundamentos"
 subcategory: "Salvación"
-description: "Perdón es Dios quitando la culpa y la deuda del pecado completamente, basado en el sacrificio de Cristo, restaurando la relación rota."
 passage: "1 Juan 1:9"
 tags: ["fundamento"]
 aliases: []

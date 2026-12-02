@@ -2,7 +2,7 @@
 title: "Vino nuevo en odres nuevos"
 category: "09-parabolas"
 subcategory: "Vida Cristiana"
-description: "Los tres sinópticos sitúan esta parábola en el contexto de la llamada de Leví (Mateo) y el debate sobre el ayuno. Los odres (ἀσκοί / askoi) eran de cuero de cabra o carnero, usados para…"
+description: "Los tres sinópticos sitúan esta parábola en el contexto de la llamada de Leví (Mateo) y el debate sobre el ayuno (Mateo 9:16-17)."
 passage: "Mateo 9:16-17"
 tags: ["parabola", "vida-cristiana"]
 aliases: []

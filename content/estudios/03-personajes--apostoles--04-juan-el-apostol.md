@@ -2,7 +2,7 @@
 title: "Juan el apóstol — El discípulo a quien Jesús amaba"
 category: "03-personajes"
 subcategory: "Apostoles"
-description: "Juan es uno de los doce, hijo de Zebedeo y hermano de Santiago (Mateo 4:21; Marcos 1:19). [NTV] La NTV lo identifica siempre como parte del par \"Santiago y Juan, hijos de Zebedeo\" o \"los…"
+description: "Juan es uno de los doce, hijo de Zebedeo y hermano de Santiago (Mateo 4:21; Marcos 1:19) (Juan 21:20-24)."
 passage: "Juan 21:20-24"
 tags: ["personaje/apostol", "estudio"]
 aliases: ["Juan", "Juan el apóstol", "Juan hijo de Zebedeo", "El discípulo a quien Jesús amaba"]

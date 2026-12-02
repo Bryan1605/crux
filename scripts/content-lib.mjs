@@ -83,6 +83,8 @@ export function buildIndex(contentDir) {
       studies.push({
         slug,
         title: data.title || slug,
+        h1Busqueda: data.h1Busqueda || '',
+        seoTitle: data.seoTitle || '',
         category: data.category || 'sin-categoria',
         categoryLabel: cat ? cat.label : data.category || 'Sin categoría',
         categoryShort: cat ? cat.short : '',

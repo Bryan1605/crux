@@ -1,8 +1,9 @@
 ---
 title: "La kenosis — Cristo se despojó a sí mismo (Filipenses 2:5-11)"
+seoTitle: "Kenosis de Cristo: Filipenses 2:5-11 | Crux"
+description: "Exégesis de Filipenses 2:5-11 sobre la kenosis: Cristo no abandonó su deidad al encarnarse, sino que tomó forma de siervo hasta obedecer en la cruz por amor."
 category: "01-fundamentos"
 subcategory: "Cristo"
-description: "Kenosis viene del griego κένωσις (kenōsis), que significa \"vaciamiento, despojamiento\". Describe el acto voluntario de Cristo de dejar a un lado los privilegios de Su deidad para tomar…"
 passage: "Filipenses 2:5-8"
 tags: ["fundamento", "doctrina/cristologia"]
 aliases: []

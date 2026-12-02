@@ -1,7 +1,8 @@
 ---
 title: "Refutación a Judaizantes — Estudio Exegético-Histórico"
+seoTitle: "Refutación a judaizantes: Gálatas 1–5 | Crux"
+description: "Estudio exegético e histórico de Gálatas 1:6-9 y Hechos 15 contra el legalismo judaizante: por qué exigir la circuncisión o la Ley anula la gracia de Cristo."
 category: "06-apologetica"
-description: "Los judaizantes (del latín iudaizare, \"vivir como judío\") son aquellos que enseñan que los creyentes en Cristo deben observar la Ley de Moisés —circuncisión, sábado, leyes alimentarias,…"
 passage: "Gálatas 1:6-9"
 tags: ["apologetica", "judaizantes", "ley-mosaica", "sabado", "alimentacion", "circuncision"]
 aliases: []

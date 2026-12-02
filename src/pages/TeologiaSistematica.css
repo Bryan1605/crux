@@ -2227,3 +2227,63 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+.teo-ctrl--back,
+.teo-item__btn,
+.teo-pager__btn {
+  text-decoration: none;
+}
+
+.teo-all-index {
+  padding: var(--sp-7) 0 var(--sp-8);
+  border-top: 1px solid var(--border);
+  background: var(--bg-alt);
+}
+
+.teo-all-index__head {
+  margin-bottom: var(--sp-5);
+}
+
+.teo-all-index__head h2 {
+  margin: 0 0 var(--sp-2);
+}
+
+.teo-all-index__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--sp-5);
+}
+
+.teo-all-index__col {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  padding: var(--sp-5);
+}
+
+.teo-all-index__col h3 {
+  font-size: 1rem;
+  margin: 0 0 var(--sp-3);
+  color: var(--vol-accent, var(--text));
+}
+
+.teo-all-index__col ol {
+  margin: 0;
+  padding-left: 1.25rem;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.teo-all-index__col a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.teo-all-index__col a:hover {
+  color: var(--text);
+}

@@ -1,7 +1,7 @@
 ---
 title: "Legalismo y Mandamientos Modernos"
 category: "05-estudios"
-description: "Una de las greatest amenazas para la iglesia contemporánea no es el pecado obvio, sino el legalismo disfrazado de piedad. Grupos religiosos imponen mandamientos humanos sobre conversos…"
+description: "Una de las greatest amenazas para la iglesia contemporánea no es el pecado obvio, sino el legalismo disfrazado de piedad (Colosenses 2:16-17)."
 passage: "Colosenses 2:16-17"
 tags: ["estudio", "legalismo", "gracia", "libertad-cristiana", "adiaphora"]
 aliases: []

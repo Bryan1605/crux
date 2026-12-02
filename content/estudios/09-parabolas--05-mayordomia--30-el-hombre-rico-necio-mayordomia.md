@@ -2,7 +2,7 @@
 title: "El Hombre Rico Necio"
 category: "09-parabolas"
 subcategory: "Mayordomia"
-description: "En el judaísmo del Segundo Templo, la riqueza era vista frecuentemente como señal de bendición divina (cf. Dt 28:1-14). Jesús desafía esta ecuación teológica. El contexto inmediato es un…"
+description: "Pero Dios le dijo: '¡Necio! (Lucas 12:16-21)."
 passage: "Lucas 12:16-21"
 tags: ["parabola", "mayordomia"]
 aliases: []

@@ -2,7 +2,7 @@
 title: "Andrés — El primero en seguir, el que lleva a otros"
 category: "03-personajes"
 subcategory: "Apostoles"
-description: "Andrés es uno de los doce, hermano de Simón Pedro (Juan 1:40). [NTV] La NTV lo presenta como uno de los dos discípulos de Juan el Bautista que siguieron a Jesús después de oír: \"¡Miren!…"
+description: "Andrés es uno de los doce, hermano de Simón Pedro (Juan 1:40) (Juan 1:40-42)."
 passage: "Juan 1:40-42"
 tags: ["personaje/apostol", "estudio"]
 aliases: ["Andrés", "Andrés hermano de Pedro"]

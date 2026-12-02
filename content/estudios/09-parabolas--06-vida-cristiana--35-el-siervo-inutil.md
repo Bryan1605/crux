@@ -2,7 +2,7 @@
 title: "El siervo inútil"
 category: "09-parabolas"
 subcategory: "Vida Cristiana"
-description: "Esta parábola es exclusiva de Lucas. El contexto inmediato (Lc 17:1-6) trata el escándalo, el perdón ilimitado y la fe como grano de mostaza. Jesús la usa para enseñar humildad y servicio…"
+description: "Esta parábola es exclusiva de Lucas. El contexto inmediato (Lc 17:1-6) trata el escándalo, el perdón ilimitado y la fe como grano de mostaza."
 passage: "Lucas 17:7-10"
 tags: ["parabola", "vida-cristiana"]
 aliases: []

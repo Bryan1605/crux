@@ -2,7 +2,7 @@
 title: "El Hombre Rico y Lázaro"
 category: "09-parabolas"
 subcategory: "Juicio"
-description: "Esta es la única parábola de Jesús en la que el personaje recibe un nombre propio: Lázaro (Lazaros, griego derivado del hebreo Eliezer, \"Dios es mi ayuda\"). En el judaísmo del Segundo…"
+description: "Esta es la única parábola de Jesús en la que el personaje recibe un nombre propio: Lázaro (Lazaros, griego derivado del hebreo Eliezer, \"Dios es mi ayuda\")."
 passage: "Lucas 16:19-31"
 tags: ["parabola", "juicio"]
 aliases: []

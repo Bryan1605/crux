@@ -81,9 +81,20 @@ function contentGuard() {
       };
       const readJson = name => JSON.parse(fs.readFileSync(path.join(CONTENT, `${name}.json`), 'utf8'));
 
-      for (const name of ['videos', 'slides', 'versiculos', 'anuncios', 'site', 'categorias', 'concilios', 'narraciones', 'obras-patristica']) {
+      for (const name of ['slides', 'versiculos', 'anuncios', 'site', 'categorias', 'concilios', 'narraciones', 'obras-patristica']) {
         const file = path.join(CONTENT, `${name}.json`);
         if (fs.existsSync(file)) check(name, () => readJson(name));
+      }
+
+      const videosFile = path.join(CONTENT, 'videos.json');
+      if (fs.existsSync(videosFile)) {
+        try {
+          validate('videos', readJson('videos'), undefined, {
+            imageExists: rel => fs.existsSync(path.join(PUBLIC, rel))
+          });
+        } catch (e) {
+          errors.push(`content/videos.json → ${e.message}`);
+        }
       }
 
       const autorFile = path.join(CONTENT, 'autor.json');
@@ -182,10 +193,29 @@ function contentGuard() {
       // Regenerar el índice de estudios y el de búsqueda para que nunca queden desincronizados.
       try {
         const idx = writeIndexes(CONTENT);
+        const seenDesc = new Set();
         for (const s of idx.studies || []) {
+          const effH1 = (s.h1Busqueda || s.title || '').trim().toLowerCase();
+          if (!effH1 || effH1 === s.slug.toLowerCase()) {
+            errors.push(`content/estudios/${s.slug}.md → el H1 efectivo no puede ser igual al nombre de archivo`);
+          }
           if (!/^\d{4}-\d{2}-\d{2}$/.test(s.published || '') || !/^\d{4}-\d{2}-\d{2}$/.test(s.updated || '')) {
             errors.push(`content/estudios/${s.slug}.md → faltan fechas published/updated válidas (AAAA-MM-DD)`);
           }
+          const desc = (s.description || '').trim();
+          if (desc.includes('…') || desc.includes('...')) {
+            errors.push(`content/estudios/${s.slug}.md → description truncada con puntos suspensivos`);
+          }
+          if (desc && seenDesc.has(desc)) {
+            errors.push(`content/estudios/${s.slug}.md → description duplicada`);
+          }
+          if (desc) seenDesc.add(desc);
+        }
+        const seriesFile = path.join(CONTENT, 'series.json');
+        if (fs.existsSync(seriesFile)) {
+          validate('series', JSON.parse(fs.readFileSync(seriesFile, 'utf8')), undefined, {
+            studySlugs: new Set((idx.studies || []).map(s => s.slug))
+          });
         }
       } catch (e) {
         errors.push(`No se pudieron regenerar los índices (estudios/búsqueda) → ${e.message}`);

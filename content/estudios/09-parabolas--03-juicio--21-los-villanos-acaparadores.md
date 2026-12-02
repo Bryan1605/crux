@@ -2,7 +2,7 @@
 title: "Los labradores malvados"
 category: "09-parabolas"
 subcategory: "Juicio"
-description: "Esta parábola se pronuncia en la última semana de Jesús, en el Templo de Jerusalén. Los tres relatos sinópticos presentan variaciones: Mateo añade la parábola de los viñadores (vv. 43-44);…"
+description: "Esta parábola se pronuncia en la última semana de Jesús, en el Templo de Jerusalén (Mateo 21:33-41)."
 passage: "Mateo 21:33-41"
 tags: ["parabola", "juicio"]
 aliases: []

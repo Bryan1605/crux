@@ -2,7 +2,7 @@
 title: "Síntesis — Los 7 patrones comunes"
 category: "06-apologetica"
 subcategory: "Origenes Usa"
-description: "La Primera Enmienda (1791) eliminó la religión establecida, creando el primer \"libre mercado\" religioso del mundo: cualquier fundador podía crear su movimiento y competir. Se sumó el…"
+description: "La Primera Enmienda (1791) eliminó la religión establecida, creando el primer \"libre mercado\" religioso del mundo (Hebreos 13:9)."
 passage: "Hebreos 13:9"
 tags: ["apologetica/sintesis", "origen/usa"]
 aliases: ["Síntesis de orígenes estadounidenses", "7 patrones de sectas"]

@@ -2,7 +2,7 @@
 title: "Los Dos Deudores"
 category: "09-parabolas"
 subcategory: "Gracia"
-description: "Jesús está en la casa de Simón, un fariseo, cuando una mujer «pecadora» (ἡ ἁμαρτωλός, hē hamartolos) entra, llora, lava los pies de Jesús con sus lágrimas, los seca con su cabello, los unta…"
+description: "Jesús está en la casa de Simón, un fariseo, cuando una mujer «pecadora» (ἡ ἁμαρτωλός, hē hamartolos) entra, llora, lava los pies de Jesús con sus lágrimas."
 passage: "Lucas 7:41-43"
 tags: ["parabola", "gracia"]
 aliases: []

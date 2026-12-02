@@ -2,7 +2,7 @@
 title: "Los dos hijos"
 category: "09-parabolas"
 subcategory: "Vida Cristiana"
-description: "Jesús pronuncia esta parábola en el templo, después de su entrada triunfal en Jerusalén (Mt 21:1-11) y después de que los sumos sacerdotes le cuestionen su autoridad (Mt 21:23-27). La…"
+description: "Jesús pronuncia esta parábola en el templo, después de su entrada triunfal en Jerusalén (Mt 21 (Mateo 21:28-32)."
 passage: "Mateo 21:28-32"
 tags: ["parabola", "vida-cristiana"]
 aliases: []

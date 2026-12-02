@@ -1,7 +1,9 @@
 ---
 title: "La Trinidad y el «rescate correspondiente» — refutación con la patrística"
+h1Busqueda: "La Trinidad y el rescate correspondiente frente a la patrística"
+seoTitle: "Trinidad y rescate correspondiente: patrística | Crux"
+description: "Refutación con 1 Timoteo 2:5-6, Hebreos 2:14 y Padres de la Iglesia de los siglos I–III a la objeción del «rescate correspondiente» contra la deidad de Cristo."
 category: "06-apologetica"
-description: "Un argumento frecuente de los Testigos de Jehová (y de otros antitrinitarios) sostiene que Jesús no puede ser Dios porque:"
 passage: "1 Timoteo 2:5-6"
 tags: ["apologetica", "trinidad", "deidad-de-cristo", "testigos-de-jehova", "patristica", "codices"]
 aliases: []

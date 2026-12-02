@@ -1,3 +1,5 @@
+import { useParams } from 'react-router-dom';
+
 import data from '../../content/apologetica/shincheonji-preguntas.json';
 import clavesData from '../../content/apologetica/shincheonji-claves.json';
 import doctrina from '../../content/apologetica/shincheonji-doctrina.json';
@@ -9,7 +11,7 @@ import ApologeticaFasciculo from './ApologeticaFasciculo';
  */
 const COPY = {
   eyebrow: 'Para miembros y estudiantes de Shincheonji',
-  h1Line1: '100 preguntas,',
+  h1Line1: '100 preguntas a Shincheonji,',
   h1Line2: 'solo con la Biblia',
   lead:
     'Shincheonji invita a un examen público de 100 preguntas sobre el Apocalipsis. Aquí tienes otras 100, y se responden de una sola manera: leyendo el versículo. Lo tienes delante, en el griego en que se escribió y en español, para que lo compruebes tú.',
@@ -31,7 +33,8 @@ const COPY = {
   )
 };
 
-export default function Shincheonji() {
+export default function Shincheonji({ routeMode = 'auto' }) {
+  const { bloque } = useParams();
   return (
     <ApologeticaFasciculo
       slug="shincheonji"
@@ -40,6 +43,9 @@ export default function Shincheonji() {
       doctrina={doctrina}
       copy={COPY}
       altLang={{ label: 'Read in English', to: '/en/apologetics/shincheonji' }}
+      splitMode
+      bloqueParam={bloque || ''}
+      doctrinaRoute={routeMode === 'doctrina'}
     />
   );
 }

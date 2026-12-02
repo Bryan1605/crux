@@ -2,7 +2,7 @@
 title: "La Red en el Mar"
 category: "09-parabolas"
 subcategory: "Reino"
-description: "Jesús la contó en el discurso de parábolas, probablemente dentro de la casa con sus discípulos (cf. Mt 13:36). La \"red para pescar\" (σαγήνην / sagḗnēn) era una red de arrastre o barredera,…"
+description: "Jesús la contó en el discurso de parábolas, probablemente dentro de la casa con sus discípulos (cf. Mt 13:36) (Mateo 13:47-50)."
 passage: "Mateo 13:47-50"
 tags: ["parabola", "reino"]
 aliases: []

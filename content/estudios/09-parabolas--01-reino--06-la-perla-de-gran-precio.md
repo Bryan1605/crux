@@ -2,7 +2,7 @@
 title: "La Perla de Gran Precio"
 category: "09-parabolas"
 subcategory: "Reino"
-description: "Jesús la contó inmediatamente después de la parábola del tesoro escondido (Mt 13:44), como una segunda ilustración sobre el valor supremo del Reino. Los mercaderes de perlas (μαργαρίτης /…"
+description: "Jesús la contó inmediatamente después de la parábola del tesoro escondido (Mt 13:44), como una segunda ilustración sobre el valor supremo del Reino."
 passage: "Mateo 13:45-46"
 tags: ["parabola", "reino"]
 aliases: []

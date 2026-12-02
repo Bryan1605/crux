@@ -1,8 +1,9 @@
 ---
 title: "La resurrección de Cristo — centralidad, evidencia y significado"
+seoTitle: "Resurrección de Cristo: 1 Corintios 15 | Crux"
+description: "Centralidad y evidencia histórica de la resurrección corporal de Jesús en 1 Corintios 15:1-20: por qué sin tumba vacía no hay perdón ni fe salvadora viva."
 category: "01-fundamentos"
 subcategory: "Cristo"
-description: "La resurrección de Cristo significa que Jesús realmente volvió a la vida después de haber estado muerto. No fue una reanimación temporal (como Lázaro, que volvió a morir), sino una…"
 passage: "1 Corintios 15:17"
 tags: ["fundamento", "doctrina/cristologia"]
 aliases: []

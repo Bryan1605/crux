@@ -2,7 +2,7 @@
 title: "Mateo — El cobrador de impuestos que dejó todo"
 category: "03-personajes"
 subcategory: "Apostoles"
-description: "Mateo aparece en las cuatro listas de los Doce (Mateo 10:3; Marcos 3:18; Lucas 6:15; Hechos 1:13). [NTV] En la primera de esas listas aparece con su antiguo oficio: \"Mateo (el cobrador de…"
+description: "En los otros dos sinópticos, el llamado del mismo hombre lleva otro nombre: \"Leví\" (Marcos 2:14; Lucas 5:27). [NTV] (Mateo 9:9-13)."
 passage: "Mateo 9:9-13"
 tags: ["personaje/apostol", "estudio"]
 aliases: ["Mateo", "Mateo el cobrador de impuestos", "Leví"]

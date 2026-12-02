@@ -1,7 +1,7 @@
 ---
 title: "Juan el Bautista"
 category: "03-personajes"
-description: "Juan el Bautista es el profeta que preparó el camino para el Mesías, bautizó a Jesús y fue ejecutado por Herodes Antipas. Jesús lo llamó el hombre más grande nacido de mujer (Mateo 11:11).…"
+description: "Juan el Bautista es el profeta que preparó el camino para el Mesías, bautizó a Jesús y fue ejecutado por Herodes Antipas (Mateo 11:2-11)."
 passage: "Mateo 11:2-11"
 tags: ["personaje/profeta", "personaje/nuevo-testamento", "apologetica/sectas", "patristica/ireneo"]
 aliases: ["Juan el Bautista", "Juan el Bautizador", "Juan", "Precursor"]

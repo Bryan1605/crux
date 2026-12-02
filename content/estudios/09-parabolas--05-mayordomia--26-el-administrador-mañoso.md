@@ -2,7 +2,7 @@
 title: "El Administrador Mañoso"
 category: "09-parabolas"
 subcategory: "Mayordomia"
-description: "En el mundo greco-romano, los administradores (οἰκονόμος / oikonomos) manejaban los asuntos económicos de un señor ausente. Tenían autoridad sobre deudas y contratos. Era común que cobraran…"
+description: "El administrador se puso a pensar: '¿Qué voy a hacer ahora que mi señor me quita la administración? Cavar no tengo fuerzas, y mendigar me da vergüenza."
 passage: "Lucas 16:1-13"
 tags: ["parabola", "mayordomia"]
 aliases: []

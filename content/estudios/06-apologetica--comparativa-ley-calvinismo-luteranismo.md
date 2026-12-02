@@ -1,5 +1,6 @@
 ---
 title: "Complemento: Judaizantes vs. Calvinismo vs. Luteranismo"
+h1Busqueda: "Ley y gracia: judaizantes frente a calvinismo y luteranismo"
 category: "06-apologetica"
 description: "Archivo complementario de Refutación a Judaizantes. Compara la posición del estudio con las dos principales tradiciones de la Reforma Protestante."
 passage: "Gálatas 1:6-9"

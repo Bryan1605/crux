@@ -42,7 +42,36 @@
 }
 
 .video-card .card__desc {
-  padding-bottom: var(--sp-5);
+  padding-bottom: var(--sp-4);
+}
+
+.video-card__transcript {
+  position: relative;
+  z-index: 2;
+  margin: 0 var(--sp-5) var(--sp-5);
+  border-top: 1px solid var(--border);
+  padding-top: var(--sp-2);
+}
+
+.video-card__transcript summary {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  cursor: pointer;
+  color: var(--muted);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.video-card__transcript summary:hover {
+  color: var(--text);
+}
+
+.video-card__transcript p {
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.55;
 }
 
 .video-card .card__title {

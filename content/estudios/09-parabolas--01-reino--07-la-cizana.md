@@ -2,7 +2,7 @@
 title: "La Cizaña"
 category: "09-parabolas"
 subcategory: "Reino"
-description: "Jesús la contó el mismo día que la parábola del sembrador, pero esta vez dentro de la casa con sus discípulos (Mt 13:36). La \"maleza\" o \"cizaña\" (ζιζάνιον / zizánion) es probablemente el…"
+description: "Jesús la contó el mismo día que la parábola del sembrador, pero esta vez dentro de la casa con sus discípulos (Mt 13:36) (Mateo 13:24-30)."
 passage: "Mateo 13:24-30"
 tags: ["parabola", "reino"]
 aliases: []

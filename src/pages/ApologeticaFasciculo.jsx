@@ -1,17 +1,24 @@
 import { useEffect, useMemo, useState } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
+import { Link, Navigate, useSearchParams } from 'react-router-dom';
 
 import autor from '../../content/autor.json';
 import { BOOK_BY_ID, WITNESS_ATTRIBUTION, exegesisPath, ntvPath } from '../data/exegesis';
-import { APOLOGETICA_FASCICULOS, apologeticaSeo } from '../lib/apologeticaSeo';
+import {
+  APOLOGETICA_FASCICULOS,
+  apologeticaSeo,
+  shincheonjiBloqueSeo,
+  shincheonjiDoctrinaSeo
+} from '../lib/apologeticaSeo';
 import AuthorByline from '../components/AuthorByline';
+import Breadcrumb from '../components/Breadcrumb';
 import JsonLd from '../components/JsonLd';
 import { greekMarks, spanishMarks } from '../lib/claves';
 import { splitOverline } from '../lib/greek';
 import { ogImageForRoute } from '../lib/og';
-import { AUTHOR_ID, articleSchema, pageGraphSchema } from '../lib/schema';
+import { AUTHOR_ID, articleSchema, breadcrumbSchema, faqPageSchema, pageGraphSchema } from '../lib/schema';
 import { SITE_URL, useSeo, useSite } from '../lib/site';
 import ApologeticaDoctrina from './ApologeticaDoctrina';
+import NotFound from './NotFound';
 
 import './Shincheonji.css';
 
@@ -355,10 +362,30 @@ export default function ApologeticaFasciculo({
   doctrina = null,
   copy,
   lang = 'es',
-  altLang = null
+  altLang = null,
+  splitMode = false,
+  bloqueParam = '',
+  doctrinaRoute = false
 }) {
   const site = useSite();
-  const seoMeta = apologeticaSeo(slug, site.marca.nombre);
+  const [params, setParams] = useSearchParams();
+  const blocks = data.bloques || [];
+  const isSplitHub = splitMode && !bloqueParam && !doctrinaRoute;
+  const isSplitBlock = splitMode && Boolean(bloqueParam);
+  const isSplitDoctrina = splitMode && doctrinaRoute;
+  const activeIndex = isSplitBlock
+    ? blocks.findIndex(b => b.id.toLowerCase() === String(bloqueParam).toLowerCase())
+    : -1;
+  const activeBlock = activeIndex >= 0 ? blocks[activeIndex] : null;
+  const invalidSplitBlock = isSplitBlock && !activeBlock;
+
+  const baseSeo = apologeticaSeo(slug, site.marca.nombre);
+  const seoMeta = isSplitDoctrina
+    ? shincheonjiDoctrinaSeo()
+    : activeBlock
+      ? shincheonjiBloqueSeo(activeBlock)
+      : baseSeo;
+
   const fasc = APOLOGETICA_FASCICULOS.find(f => f.slug === slug);
   const pubDate =
     slug === 'shincheonji-en'
@@ -367,28 +394,55 @@ export default function ApologeticaFasciculo({
   const updDate = data.fuente?.actualizado || fasc?.updated || pubDate;
   const pagePath = seoMeta.path || (slug === 'shincheonji-en' ? '/en/apologetics/shincheonji' : `/apologetica/${slug}`);
   const ogImg = seoMeta.ogImage || ogImageForRoute(pagePath);
-  useSeo({ type: 'article', ...seoMeta, ogImage: ogImg });
+
+  const crumbs = useMemo(() => {
+    if (!splitMode) return null;
+    if (activeBlock) {
+      return [
+        { label: 'Inicio', to: '/' },
+        { label: 'Apologética', to: '/estudio/?cat=06-apologetica' },
+        { label: 'Shincheonji', to: '/apologetica/shincheonji/' },
+        { label: `${activeBlock.id}. ${activeBlock.titulo}`, to: `${pagePath}/` }
+      ];
+    }
+    if (isSplitDoctrina) {
+      return [
+        { label: 'Inicio', to: '/' },
+        { label: 'Apologética', to: '/estudio/?cat=06-apologetica' },
+        { label: 'Shincheonji', to: '/apologetica/shincheonji/' },
+        { label: '¿Qué cree Shincheonji?', to: '/apologetica/shincheonji/doctrina/' }
+      ];
+    }
+    return [
+      { label: 'Inicio', to: '/' },
+      { label: 'Apologética', to: '/estudio/?cat=06-apologetica' },
+      { label: 'Shincheonji', to: '/apologetica/shincheonji/' }
+    ];
+  }, [splitMode, activeBlock, isSplitDoctrina, pagePath]);
+
+  useSeo({ type: 'article', ...seoMeta, ogImage: ogImg, noIndex: invalidSplitBlock });
   const jsonLd = useMemo(() => {
+    if (invalidSplitBlock) return null;
     const url = `${SITE_URL}${pagePath}/`;
-    return pageGraphSchema({
-      site,
-      autor,
-      lang,
-      extra: [
-        articleSchema({
-          titulo: seoMeta.title,
-          descripcion: seoMeta.description,
-          url,
-          imagen: ogImg,
-          publicado: pubDate,
-          actualizado: updDate,
-          autorId: AUTHOR_ID,
-          inLanguage: lang
-        })
-      ]
-    });
-  }, [site, lang, pagePath, seoMeta, ogImg, pubDate, updDate]);
-  const [params, setParams] = useSearchParams();
+    const extra = [
+      articleSchema({
+        titulo: seoMeta.title,
+        descripcion: seoMeta.description,
+        url,
+        imagen: ogImg,
+        publicado: pubDate,
+        actualizado: updDate,
+        autorId: AUTHOR_ID,
+        inLanguage: lang
+      })
+    ];
+    if (crumbs?.length) extra.push(breadcrumbSchema(crumbs, url));
+    if (activeBlock?.preguntas?.length) {
+      extra.push(faqPageSchema(activeBlock.preguntas, url, { inLanguage: lang }));
+    }
+    return pageGraphSchema({ site, autor, lang, extra });
+  }, [invalidSplitBlock, site, lang, pagePath, seoMeta, ogImg, pubDate, updDate, crumbs, activeBlock]);
+
   const ui = UI[lang] || UI.es;
   const hasDoctrina = Boolean(doctrina);
   const vista = hasDoctrina && params.get('vista') === 'doctrina' ? 'doctrina' : 'preguntas';
@@ -417,7 +471,7 @@ export default function ApologeticaFasciculo({
   useEffect(() => {
     const id = window.location.hash.slice(1);
     if (!id) return;
-    if (hasDoctrina) {
+    if (!splitMode && hasDoctrina) {
       const enDoctrina = /^(parte-|preguntas-)/.test(id);
       if (enDoctrina !== (vista === 'doctrina')) {
         setVista(enDoctrina ? 'doctrina' : 'preguntas');
@@ -429,6 +483,13 @@ export default function ApologeticaFasciculo({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  if (isSplitHub && hasDoctrina && params.get('vista') === 'doctrina') {
+    return <Navigate to="/apologetica/shincheonji/doctrina/" replace />;
+  }
+  if (invalidSplitBlock) {
+    return <NotFound />;
+  }
+
   const keyNav = e => {
     if (!hasDoctrina) return;
     if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
@@ -439,11 +500,15 @@ export default function ApologeticaFasciculo({
     }
   };
 
-  const preguntasContenido = (
+  const prevBlock = isSplitBlock && activeIndex > 0 ? blocks[activeIndex - 1] : null;
+  const nextBlock =
+    isSplitBlock && activeIndex >= 0 && activeIndex < blocks.length - 1 ? blocks[activeIndex + 1] : null;
+
+  const preguntasContenido = !splitMode ? (
     <div className="scj-layout">
       <nav className="scj-side" aria-label={ui.navTopicsAria}>
         <ul>
-          {data.bloques.map(b => (
+          {blocks.map(b => (
             <li key={b.id}>
               <a href={`#bloque-${b.id}`}>
                 <span>
@@ -459,7 +524,7 @@ export default function ApologeticaFasciculo({
       </nav>
 
       <div className="scj-blocks">
-        {data.bloques.map(b => (
+        {blocks.map(b => (
           <section key={b.id} id={`bloque-${b.id}`} className="scj-block" aria-labelledby={`bloque-${b.id}-t`}>
             <h2 id={`bloque-${b.id}-t`}>
               {b.id}. {b.titulo}
@@ -472,168 +537,325 @@ export default function ApologeticaFasciculo({
         ))}
       </div>
     </div>
-  );
+  ) : null;
 
   const altHref = altLang
-    ? vista === 'doctrina'
+    ? vista === 'doctrina' || isSplitDoctrina
       ? `${altLang.to}?vista=doctrina`
       : altLang.to
     : null;
+
+  const eyebrowText = activeBlock
+    ? `Bloque ${activeBlock.id} de ${blocks.length} · Preguntas ${activeBlock.desde}–${activeBlock.hasta} a Shincheonji`
+    : isSplitDoctrina
+      ? 'Análisis doctrinal · Shincheonji'
+      : copy.eyebrow;
+
+  const leadText = activeBlock
+    ? `Preguntas ${activeBlock.desde}–${activeBlock.hasta} sobre ${activeBlock.titulo}, respondidas solo con la Biblia en el griego del Codex Sinaiticus y en la NTV, sin recortes.`
+    : isSplitDoctrina
+      ? 'Análisis documental de lo que enseña Shincheonji: 9 temas y 63 citas literales de The Creation of Heaven and Earth de Lee Man-hee contrastadas con la Biblia y los credos históricos.'
+      : copy.lead;
 
   return (
     <main id="main" className="scj-page" lang={lang}>
       <JsonLd data={jsonLd} />
       <header className="scj-head">
         <div className="container">
+          {crumbs && <Breadcrumb items={crumbs} />}
           <div className="scj-head__top">
-            <p className="eyebrow">{copy.eyebrow}</p>
+            <p className="eyebrow">{eyebrowText}</p>
             {altLang && (
               <Link className="scj-lang-switch" to={altHref} hrefLang={lang === 'en' ? 'es' : 'en'}>
                 {altLang.label}
               </Link>
             )}
           </div>
-          <h1>
-            {copy.h1Line1}
-            <br />
-            {copy.h1Line2}
-          </h1>
-          <p className="lead">{copy.lead}</p>
+          {activeBlock ? (
+            <h1>
+              {activeBlock.id}. {activeBlock.titulo} — Preguntas {activeBlock.desde}–{activeBlock.hasta} a Shincheonji
+            </h1>
+          ) : isSplitDoctrina ? (
+            <h1>¿Qué cree Shincheonji?</h1>
+          ) : (
+            <h1>
+              {copy.h1Line1}
+              <br />
+              {copy.h1Line2}
+            </h1>
+          )}
+          <p className="lead">{leadText}</p>
           <AuthorByline published={pubDate} updated={updDate} lang={lang} />
-          <ul className="scj-chips" aria-label={ui.chipsAria}>
-            {chips.map(c => (
-              <li key={c}>{c}</li>
-            ))}
-          </ul>
+          {(isSplitHub || !splitMode) && (
+            <ul className="scj-chips" aria-label={ui.chipsAria}>
+              {chips.map(c => (
+                <li key={c}>{c}</li>
+              ))}
+            </ul>
+          )}
+          {(isSplitBlock || isSplitDoctrina) && (
+            <nav className="scj-subnav" aria-label="Navegación del examen a Shincheonji">
+              <Link className="scj-chip" to="/apologetica/shincheonji/">
+                ← Todas las preguntas (hub)
+              </Link>
+              {isSplitBlock && hasDoctrina && (
+                <Link className="scj-chip" to="/apologetica/shincheonji/doctrina/">
+                  ¿Qué cree Shincheonji?
+                </Link>
+              )}
+              {isSplitDoctrina && (
+                <Link className="scj-chip" to="/apologetica/shincheonji/preguntas/i/">
+                  Ir al bloque I (1–10) →
+                </Link>
+              )}
+            </nav>
+          )}
         </div>
       </header>
 
       <div className="container">
-        <div className="scj-intro">
-          <section className="scj-card" aria-labelledby="scj-como">
-            <h2 id="scj-como">{ui.howTitle}</h2>
-            <ol className="scj-steps">
-              <li>
-                <span aria-hidden="true">1</span>
-                <div>
-                  <strong>{ui.step1Label}</strong>
-                  {copy.step1}
+        {(isSplitHub || !splitMode) && (
+          <div className="scj-intro">
+            <section className="scj-card" aria-labelledby="scj-como">
+              <h2 id="scj-como">{ui.howTitle}</h2>
+              <ol className="scj-steps">
+                <li>
+                  <span aria-hidden="true">1</span>
+                  <div>
+                    <strong>{ui.step1Label}</strong>
+                    {copy.step1}
+                  </div>
+                </li>
+                <li>
+                  <span aria-hidden="true">2</span>
+                  <div>
+                    <strong>{ui.step2Label}</strong>
+                    {ui.step2Body}
+                  </div>
+                </li>
+                <li>
+                  <span aria-hidden="true">3</span>
+                  <div>
+                    <strong>{ui.step3Label}</strong>
+                    {ui.step3Body}
+                  </div>
+                </li>
+              </ol>
+              <p className="scj-berea">
+                {ui.bereaPre}
+                <Link to={ntvPath(ui.bereaHref)}>{ui.bereaRef}</Link>).
+              </p>
+              {copy.bereaExtra}
+              {data.reglas.length > 0 && (
+                <div className="scj-rules">
+                  <h3>{ui.rulesTitle}</h3>
+                  <ol>
+                    {data.reglas.map(r => (
+                      <li key={r}>{r}</li>
+                    ))}
+                  </ol>
                 </div>
-              </li>
-              <li>
-                <span aria-hidden="true">2</span>
+              )}
+            </section>
+
+            <section className="scj-card scj-card--codex" aria-labelledby="scj-codex">
+              <h2 id="scj-codex">{ui.codexTitle}</h2>
+              <p>
+                {ui.codexLeadBefore}
+                <strong>{ui.codexLeadStrong}</strong>
+                {ui.codexLeadAfter}
+              </p>
+              <dl className="scj-facts">
                 <div>
-                  <strong>{ui.step2Label}</strong>
-                  {ui.step2Body}
+                  <dt>{ui.fact1Dt}</dt>
+                  <dd>{ui.fact1Dd}</dd>
                 </div>
-              </li>
-              <li>
-                <span aria-hidden="true">3</span>
                 <div>
-                  <strong>{ui.step3Label}</strong>
-                  {ui.step3Body}
+                  <dt>{ui.fact2Dt}</dt>
+                  <dd>{ui.fact2Dd}</dd>
                 </div>
-              </li>
-            </ol>
-            <p className="scj-berea">
-              {ui.bereaPre}
-              <Link to={ntvPath(ui.bereaHref)}>{ui.bereaRef}</Link>).
-            </p>
-            {copy.bereaExtra}
-            {data.reglas.length > 0 && (
-              <div className="scj-rules">
-                <h3>{ui.rulesTitle}</h3>
-                <ol>
-                  {data.reglas.map(r => (
-                    <li key={r}>{r}</li>
-                  ))}
-                </ol>
+                <div>
+                  <dt>{ui.fact3Dt}</dt>
+                  <dd>{ui.fact3Dd}</dd>
+                </div>
+              </dl>
+              <p>
+                {ui.codexLinkBefore}
+                <a href="https://www.codexsinaiticus.org/" target="_blank" rel="noopener noreferrer">
+                  codexsinaiticus.org
+                </a>
+                {ui.codexLinkAfter}
+              </p>
+              <div className="scj-legend">
+                <h3>{ui.legendTitle}</h3>
+                <ul>
+                  <li>{ui.legend1}</li>
+                  <li>
+                    {ui.legendSacraPrefix}{' '}
+                    <span lang="grc" className="scj-grc-inline">
+                      <span className="scj-ns">θϲ</span>
+                    </span>{' '}
+                    = {ui.legendGod},{' '}
+                    <span lang="grc" className="scj-grc-inline">
+                      <span className="scj-ns">ιϲ</span>
+                    </span>{' '}
+                    = {ui.legendJesus},{' '}
+                    <span lang="grc" className="scj-grc-inline">
+                      <span className="scj-ns">πνα</span>
+                    </span>{' '}
+                    = {ui.legendSpirit}.
+                  </li>
+                  <li>
+                    {ui.legendSigmaBefore}
+                    <span lang="grc" className="scj-grc-inline">
+                      ϲ
+                    </span>
+                    {ui.legendSigmaAfter}
+                  </li>
+                  <li>
+                    {ui.legendOverlineBefore}
+                    <span lang="grc" className="scj-grc-inline">
+                      π<span className="scj-ns">α</span>τα
+                    </span>
+                    {ui.legendOverlineAfter}
+                  </li>
+                  <li>
+                    {ui.legendDiaeresisBefore}
+                    <span lang="grc" className="scj-grc-inline">
+                      ι
+                    </span>
+                    {ui.legendDiaeresisMid}
+                    <span lang="grc" className="scj-grc-inline">
+                      υ
+                    </span>{' '}
+                    (
+                    <span lang="grc" className="scj-grc-inline">
+                      ϊ, ϋ
+                    </span>
+                    ){ui.legendDiaeresisAfter}
+                  </li>
+                </ul>
               </div>
+            </section>
+          </div>
+        )}
+
+        {isSplitHub ? (
+          <>
+            <section className="scj-index" aria-labelledby="scj-index-t">
+              <div className="scj-index__head">
+                <h2 id="scj-index-t">Los {blocks.length} bloques de preguntas (1–{data.total || 100})</h2>
+                <p className="scj-block__count">10 preguntas por página con Codex Sinaiticus, NTV y FAQPage</p>
+              </div>
+              <div className="scj-index__grid">
+                {blocks.map(b => (
+                  <Link
+                    key={b.id}
+                    className="scj-index__card"
+                    to={`/apologetica/shincheonji/preguntas/${b.id.toLowerCase()}/`}
+                  >
+                    <span className="scj-index__num">Bloque {b.id}</span>
+                    <strong>{b.titulo}</strong>
+                    <span className="scj-index__range">{ui.questionsRange(b.desde, b.hasta)}</span>
+                  </Link>
+                ))}
+              </div>
+            </section>
+
+            {hasDoctrina && (
+              <aside className="scj-doctrina-banner" aria-labelledby="scj-doctrina-banner-t">
+                <div>
+                  <h3 id="scj-doctrina-banner-t">{copy.tabDoctrina || '¿Qué cree Shincheonji?'}</h3>
+                  <p>
+                    Contraste documental de las {doctrina.partes.reduce((n, p) => n + p.lee.length, 0)} citas literales
+                    de <em>The Creation of Heaven and Earth</em> de Lee Man-hee con la Biblia y los credos históricos.
+                  </p>
+                </div>
+                <Link className="scj-chip" to="/apologetica/shincheonji/doctrina/">
+                  Abrir análisis doctrinal →
+                </Link>
+              </aside>
             )}
-          </section>
+          </>
+        ) : isSplitBlock && activeBlock ? (
+          <>
+            <div id="scj-panel-preguntas" className="scj-layout">
+              <nav className="scj-side" aria-label={ui.navTopicsAria}>
+                <ul>
+                  {blocks.map(b => (
+                    <li key={b.id}>
+                      <Link
+                        to={`/apologetica/shincheonji/preguntas/${b.id.toLowerCase()}/`}
+                        aria-current={b.id === activeBlock.id ? 'page' : undefined}
+                      >
+                        <span>
+                          {b.id}. {b.titulo}
+                        </span>
+                        <span className="scj-side__range">
+                          {b.desde}–{b.hasta}
+                        </span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
 
-          <section className="scj-card scj-card--codex" aria-labelledby="scj-codex">
-            <h2 id="scj-codex">{ui.codexTitle}</h2>
-            <p>
-              {ui.codexLeadBefore}
-              <strong>{ui.codexLeadStrong}</strong>
-              {ui.codexLeadAfter}
-            </p>
-            <dl className="scj-facts">
-              <div>
-                <dt>{ui.fact1Dt}</dt>
-                <dd>{ui.fact1Dd}</dd>
+              <div className="scj-blocks">
+                <section id={`bloque-${activeBlock.id}`} className="scj-block" aria-labelledby={`bloque-${activeBlock.id}-t`}>
+                  <h2 id={`bloque-${activeBlock.id}-t`}>
+                    {activeBlock.id}. {activeBlock.titulo}
+                  </h2>
+                  <p className="scj-block__count">{ui.questionsRange(activeBlock.desde, activeBlock.hasta)}</p>
+                  {activeBlock.preguntas.map(p => (
+                    <Question key={p.n} p={p} claveLista={claves[String(p.n)]} ui={ui} lang={lang} />
+                  ))}
+                </section>
               </div>
-              <div>
-                <dt>{ui.fact2Dt}</dt>
-                <dd>{ui.fact2Dd}</dd>
-              </div>
-              <div>
-                <dt>{ui.fact3Dt}</dt>
-                <dd>{ui.fact3Dd}</dd>
-              </div>
-            </dl>
-            <p>
-              {ui.codexLinkBefore}
-              <a href="https://www.codexsinaiticus.org/" target="_blank" rel="noopener noreferrer">
-                codexsinaiticus.org
-              </a>
-              {ui.codexLinkAfter}
-            </p>
-            <div className="scj-legend">
-              <h3>{ui.legendTitle}</h3>
-              <ul>
-                <li>{ui.legend1}</li>
-                <li>
-                  {ui.legendSacraPrefix}{' '}
-                  <span lang="grc" className="scj-grc-inline">
-                    <span className="scj-ns">θϲ</span>
-                  </span>{' '}
-                  = {ui.legendGod},{' '}
-                  <span lang="grc" className="scj-grc-inline">
-                    <span className="scj-ns">ιϲ</span>
-                  </span>{' '}
-                  = {ui.legendJesus},{' '}
-                  <span lang="grc" className="scj-grc-inline">
-                    <span className="scj-ns">πνα</span>
-                  </span>{' '}
-                  = {ui.legendSpirit}.
-                </li>
-                <li>
-                  {ui.legendSigmaBefore}
-                  <span lang="grc" className="scj-grc-inline">
-                    ϲ
-                  </span>
-                  {ui.legendSigmaAfter}
-                </li>
-                <li>
-                  {ui.legendOverlineBefore}
-                  <span lang="grc" className="scj-grc-inline">
-                    π<span className="scj-ns">α</span>τα
-                  </span>
-                  {ui.legendOverlineAfter}
-                </li>
-                <li>
-                  {ui.legendDiaeresisBefore}
-                  <span lang="grc" className="scj-grc-inline">
-                    ι
-                  </span>
-                  {ui.legendDiaeresisMid}
-                  <span lang="grc" className="scj-grc-inline">
-                    υ
-                  </span>{' '}
-                  (
-                  <span lang="grc" className="scj-grc-inline">
-                    ϊ, ϋ
-                  </span>
-                  ){ui.legendDiaeresisAfter}
-                </li>
-              </ul>
             </div>
-          </section>
-        </div>
 
-        {hasDoctrina ? (
+            <nav className="scj-pager" aria-label="Bloque anterior y siguiente">
+              {prevBlock ? (
+                <Link
+                  className="scj-pager__link"
+                  to={`/apologetica/shincheonji/preguntas/${prevBlock.id.toLowerCase()}/`}
+                >
+                  <span className="scj-pager__dir">← Bloque anterior</span>
+                  <strong>
+                    {prevBlock.id}. {prevBlock.titulo}
+                  </strong>
+                  <span className="scj-index__range">{ui.questionsRange(prevBlock.desde, prevBlock.hasta)}</span>
+                </Link>
+              ) : (
+                <Link className="scj-pager__link" to="/apologetica/shincheonji/">
+                  <span className="scj-pager__dir">← Índice</span>
+                  <strong>Introducción y los 10 bloques</strong>
+                </Link>
+              )}
+
+              {nextBlock ? (
+                <Link
+                  className="scj-pager__link scj-pager__link--next"
+                  to={`/apologetica/shincheonji/preguntas/${nextBlock.id.toLowerCase()}/`}
+                >
+                  <span className="scj-pager__dir">Bloque siguiente →</span>
+                  <strong>
+                    {nextBlock.id}. {nextBlock.titulo}
+                  </strong>
+                  <span className="scj-index__range">{ui.questionsRange(nextBlock.desde, nextBlock.hasta)}</span>
+                </Link>
+              ) : (
+                <Link className="scj-pager__link scj-pager__link--next" to="/apologetica/shincheonji/doctrina/">
+                  <span className="scj-pager__dir">Siguiente lectura →</span>
+                  <strong>{copy.tabDoctrina || '¿Qué cree Shincheonji?'}</strong>
+                </Link>
+              )}
+            </nav>
+          </>
+        ) : isSplitDoctrina && hasDoctrina ? (
+          <div id="scj-panel-doctrina">
+            <ApologeticaDoctrina doctrina={doctrina} lang={lang} />
+          </div>
+        ) : hasDoctrina ? (
           <>
             <div className="scj-tabs" id="scj-tabs" role="tablist" aria-label={ui.tabsAria}>
               {[

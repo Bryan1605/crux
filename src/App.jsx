@@ -31,6 +31,7 @@ import Videos from './pages/Videos';
 import Concilios from './pages/Concilios';
 import Buscar from './pages/Buscar';
 import Temas from './pages/Temas';
+import SerieDetalle from './pages/SerieDetalle';
 import Autor from './pages/Autor';
 import NotFound from './pages/NotFound';
 
@@ -136,6 +137,14 @@ export default function App() {
               </Suspense>
             }
           />
+          <Route
+            path="/teologia/:tomo/:capitulo"
+            element={
+              <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
+                <TeologiaSistematica />
+              </Suspense>
+            }
+          />
           <Route path="/estudio/personajes/:slug" element={<Personaje />} />
           <Route path="/estudio/:slug" element={<EstudioDetalle />} />
           <Route path="/biblia" element={<Biblia />} />
@@ -163,12 +172,29 @@ export default function App() {
           <Route path="/concilios" element={<Concilios />} />
           <Route path="/buscar" element={<Buscar />} />
           <Route path="/temas" element={<Temas />} />
+          <Route path="/series/:slug" element={<SerieDetalle />} />
           <Route path="/autor" element={<Autor />} />
           <Route
             path="/apologetica/shincheonji"
             element={
               <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
                 <Shincheonji />
+              </Suspense>
+            }
+          />
+          <Route
+            path="/apologetica/shincheonji/preguntas/:bloque"
+            element={
+              <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
+                <Shincheonji />
+              </Suspense>
+            }
+          />
+          <Route
+            path="/apologetica/shincheonji/doctrina"
+            element={
+              <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
+                <Shincheonji routeMode="doctrina" />
               </Suspense>
             }
           />

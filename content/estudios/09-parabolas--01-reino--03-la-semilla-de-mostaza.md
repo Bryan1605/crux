@@ -2,7 +2,7 @@
 title: "La Semilla de Mostaza"
 category: "09-parabolas"
 subcategory: "Reino"
-description: "Jesús la contó después de la parábola de la cizaña (Mt 13:24-30), en el mismo discurso de parábolas junto al Mar de Galilea. La mostaza negra (Sinapis nigra) era común en Palestina: sus…"
+description: "Jesús la contó después de la parábola de la cizaña (Mt 13:24-30), en el mismo discurso de parábolas junto al Mar de Galilea (Mateo 13:31-32)."
 passage: "Mateo 13:31-32"
 tags: ["parabola", "reino"]
 aliases: []

@@ -17,11 +17,15 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
+import { marked } from 'marked';
+
 import { OG_IMAGE, autorData, escapeHtml, siteConfig, siteRoutes } from '../scripts/routes-lib.mjs';
 import {
   articleSchema,
   breadcrumbSchema,
-  pageGraphSchema
+  faqPageSchema,
+  pageGraphSchema,
+  videoObjectSchema
 } from '../src/lib/schema.js';
 import { SITE_URL } from '../src/lib/siteUrl.js';
 
@@ -107,17 +111,53 @@ function headFor(route, { origin }) {
   const crumbNode = route.breadcrumbs?.length
     ? breadcrumbSchema(route.breadcrumbs, url, { origin })
     : null;
+  const faqNode = route.faqItems?.length
+    ? faqPageSchema(route.faqItems, url, { inLanguage: lang, origin })
+    : null;
+  const baseOrigin = origin.replace(/\/$/, '');
+  const itemListNode = route.seriesItems?.length
+    ? {
+        '@type': 'ItemList',
+        '@id': `${url}#itemlist`,
+        name: route.breadcrumbs?.[route.breadcrumbs.length - 1]?.label || route.title,
+        numberOfItems: route.seriesItems.length,
+        itemListElement: route.seriesItems.map((item, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          url: `${baseOrigin}/estudio/${item.slug}/`,
+          name: item.h1Busqueda || item.title
+        }))
+      }
+    : null;
+
+  const videoNodes = Array.isArray(route.videos)
+    ? route.videos.map(v => videoObjectSchema(v, url, { inLanguage: lang, origin })).filter(Boolean)
+    : [];
 
   const jsonld = pageGraphSchema({
     site,
     autor,
     lang,
-    extra: [pageNode, crumbNode],
+    extra: [pageNode, crumbNode, faqNode, itemListNode, ...videoNodes],
     origin
   });
 
   tags.push(`<script type="application/ld+json">${escapeJson(jsonld)}</script>`);
   return tags.join('\n    ');
+}
+
+function rootHtmlFor(route) {
+  if (route.prerenderHtml) return route.prerenderHtml;
+  if (route.prerenderFile) {
+    const file = path.join(process.cwd(), 'public', route.prerenderFile.replace(/^\//, ''));
+    if (fs.existsSync(file)) {
+      const md = fs.readFileSync(file, 'utf8');
+      const body = marked.parse(md);
+      const heading = route.prerenderTitle || route.title;
+      return `<main id="main" class="teo-reader"><article class="container teo-folio"><header class="teo-folio__head"><h1>${escapeHtml(heading)}</h1></header><div class="teo-prose">${body}</div></article></main>`;
+    }
+  }
+  return '';
 }
 
 /** Sustituye el idioma, título y descripción del armazón por los de la ruta. */
@@ -128,7 +168,9 @@ function htmlFor(shell, route, options) {
     /<meta\s+name="description"[\s\S]*?\/>/,
     `<meta name="description" content="${escapeHtml(route.description)}" />`
   );
-  return withDescription.replace('</head>', `  ${headFor(route, options)}\n  </head>`);
+  const withHead = withDescription.replace('</head>', `  ${headFor(route, options)}\n  </head>`);
+  const body = rootHtmlFor(route);
+  return body ? withHead.replace('<div id="root"></div>', `<div id="root">${body}</div>`) : withHead;
 }
 
 export default function prerender({ origin = SITE_URL } = {}) {

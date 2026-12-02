@@ -87,11 +87,12 @@ function kickerForRoute(route) {
   if (p === '/exegesis/guia') return 'EXÉGESIS Y LENGUAS BÍBLICAS';
   if (p.startsWith('/apologetica/')) return 'APOLOGÉTICA · PREGUNTAS CON LA BIBLIA';
   if (p.startsWith('/en/apologetics/')) return 'APOLOGETICS · ONLY WITH THE BIBLE';
-  if (p === '/teologia') return 'TEOLOGÍA SISTEMÁTICA';
+  if (p.startsWith('/teologia')) return 'TEOLOGÍA SISTEMÁTICA';
   if (p.startsWith('/biblia')) return 'BIBLIOTECA BÍBLICA';
   if (p === '/exegesis') return 'CODEX SINAITICUS FRENTE A LA NTV';
   if (p === '/concilios') return 'HISTORIA DE LA IGLESIA';
   if (p === '/temas') return 'MAPA DE TEMAS';
+  if (p.startsWith('/series/')) return 'SERIE DE ESTUDIO';
   if (p === '/videos') return 'VIDEOS';
   return 'CRUX ESTUDIOS';
 }

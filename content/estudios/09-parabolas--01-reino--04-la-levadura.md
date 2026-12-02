@@ -2,7 +2,7 @@
 title: "La Levadura"
 category: "09-parabolas"
 subcategory: "Reino"
-description: "Jesús la contó inmediatamente después de la parábola de la semilla de mostaza (Mt 13:31-32), como una segunda ilustración sobre el crecimiento del Reino. Las tres medidas de harina (σάτα…"
+description: "En esta parábola, el simbolismo es positivo: la levadura transforma toda la masa silenciosamente (Mateo 13:33)."
 passage: "Mateo 13:33"
 tags: ["parabola", "reino"]
 aliases: []

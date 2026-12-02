@@ -1,8 +1,10 @@
 ---
 title: "¿De qué son salvos los hijos de Dios?"
+h1Busqueda: "¿De qué nos salva Dios? Efesios 2:1-5 explicado"
+seoTitle: "¿De qué nos salva Dios?: Efesios 2:1-5 | Crux"
+description: "Qué abarca la salvación según Efesios 2:1-5 y Romanos 5:9: rescate de la muerte espiritual, del poder del pecado, de la ira venidera y del dominio de Satanás."
 category: "01-fundamentos"
 subcategory: "Salvación"
-description: "Los hijos de Dios son salvos de la muerte espiritual, el poder del pecado, la ira de Dios, la condenación eterna y el dominio del diablo. La salvación no es solo \"ir al cielo\" — es un…"
 passage: "Efesios 2:1-5"
 tags: ["fundamento", "doctrina/soteriologia"]
 aliases: []

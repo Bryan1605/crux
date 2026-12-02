@@ -1,8 +1,10 @@
 ---
 title: "Información por la razón vs. Información por revelación"
+h1Busqueda: "Información frente a revelación: ¿cómo habla Dios hoy?"
+seoTitle: "Razón frente a revelación: 1 Corintios 2 | Crux"
+description: "Diferencia entre conocimiento natural y revelación espiritual en 1 Corintios 2:9-14: por qué la mente sin el Espíritu no discierne las verdades del Evangelio."
 category: "01-fundamentos"
 subcategory: "La Escritura"
-description: "La información por la razón es el conocimiento que el ser humano puede obtener por su capacidad intelectual natural. La información por revelación es el conocimiento que el Espíritu Santo…"
 passage: "1 Corintios 2:9-14"
 tags: ["fundamento"]
 aliases: []

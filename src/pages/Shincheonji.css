@@ -261,9 +261,14 @@
 }
 
 .scj-side a:hover,
-.scj-side a:focus-visible {
+.scj-side a:focus-visible,
+.scj-side a[aria-current='page'] {
   background: var(--panel);
   color: var(--text);
+}
+
+.scj-side a[aria-current='page'] {
+  border-left: 2px solid var(--scj-gold);
 }
 
 .scj-side__range {
@@ -481,6 +486,8 @@
 }
 
 .scj-chip {
+  display: inline-flex;
+  align-items: center;
   min-height: 44px;
   padding: 0 1rem;
   border: 1px solid var(--border);
@@ -489,6 +496,7 @@
   color: var(--text);
   font: inherit;
   font-size: 0.88rem;
+  text-decoration: none;
   cursor: pointer;
 }
 
@@ -825,4 +833,142 @@
 
 .scj-patr-hist {
   margin-bottom: var(--sp-4);
+}
+
+.scj-index {
+  margin: var(--sp-6) 0;
+}
+
+.scj-index__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  margin-bottom: var(--sp-4);
+}
+
+.scj-index__head h2 {
+  margin: 0;
+}
+
+.scj-index__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: var(--sp-3);
+}
+
+.scj-index__card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: var(--sp-4);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--panel);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.scj-index__card:hover {
+  border-color: var(--border-strong);
+  background: var(--panel-hover);
+}
+
+.scj-index__num {
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--scj-gold);
+}
+
+.scj-index__card strong {
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+}
+
+.scj-index__range {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.scj-doctrina-banner {
+  margin-top: var(--sp-5);
+  padding: var(--sp-5);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-md);
+  background: var(--panel);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-4);
+}
+
+.scj-doctrina-banner h3 {
+  margin: 0 0 0.35rem;
+}
+
+.scj-doctrina-banner p {
+  margin: 0;
+  color: var(--muted);
+  max-width: 60ch;
+}
+
+.scj-subnav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+  margin: var(--sp-4) 0;
+}
+
+.scj-pager {
+  margin-top: var(--sp-6);
+  padding-top: var(--sp-5);
+  border-top: 1px solid var(--border);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--sp-4);
+}
+
+.scj-pager__link {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: var(--sp-4);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--panel);
+  text-decoration: none;
+  color: inherit;
+}
+
+.scj-pager__link:hover {
+  border-color: var(--border-strong);
+  background: var(--panel-hover);
+}
+
+.scj-pager__link--next {
+  text-align: right;
+  align-items: flex-end;
+}
+
+.scj-pager__dir {
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+
+@media (max-width: 720px) {
+  .scj-pager {
+    grid-template-columns: 1fr;
+  }
+
+  .scj-pager__link--next {
+    text-align: left;
+    align-items: flex-start;
+  }
 }

@@ -2,7 +2,7 @@
 title: "El escriba instruido"
 category: "09-parabolas"
 subcategory: "Vida Cristiana"
-description: "Mateo sitúa esta parábola al final del discurso en parábolas (cap. 13). Los escribas (γραμματεῖς / grammateis) eran los expertos en la Ley de Moisés, formados en las escuelas sinagogales.…"
+description: "Mateo sitúa esta parábola al final del discurso en parábolas (cap. 13) (Mateo 13:51-52)."
 passage: "Mateo 13:51-52"
 tags: ["parabola", "vida-cristiana"]
 aliases: []

@@ -1,8 +1,9 @@
 ---
 title: "El Hijo Pródigo"
+seoTitle: "El hijo pródigo: exégesis de Lucas 15 | Crux"
+description: "Estudio de Lucas 15:11-32 sobre los dos hijos perdidos y el padre compasivo: qué enseña Jesús a los fariseos sobre el arrepentimiento y el orgullo religioso."
 category: "09-parabolas"
 subcategory: "Gracia"
-description: "Jesús narra esta parábola — la más conocida del NT — a los fariseos y escribas que criticaban su trato con pecadores (Lc 15:1-2). El derecho del primogénito (Deut 21:17) daba doble…"
 passage: "Lucas 15:11-32"
 tags: ["parabola", "gracia"]
 aliases: []

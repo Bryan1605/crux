@@ -18,16 +18,24 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { APOLOGETICA_FASCICULOS, SHINCHEONJI_EN_PATH, shincheonjiEnSeo } from '../src/lib/apologeticaSeo.js';
+import {
+  APOLOGETICA_FASCICULOS,
+  SHINCHEONJI_EN_PATH,
+  shincheonjiBloqueSeo,
+  shincheonjiDoctrinaSeo,
+  shincheonjiEnSeo
+} from '../src/lib/apologeticaSeo.js';
 import { autorSeo } from '../src/lib/autorSeo.js';
 import { GUIA_DATES, guiaLecturaSeo } from '../src/lib/guiaSeo.js';
 import { hebreoSeo } from '../src/lib/hebreoSeo.js';
 import { libroSeo, librosIndexSeo } from '../src/lib/librosSeo.js';
 import { ogImageForRoute } from '../src/lib/og.js';
-import { teologiaSeo } from '../src/lib/teologiaSeo.js';
+import { seriesSeo } from '../src/lib/seriesSeo.js';
+import { TEOLOGIA_DEFAULT_DATES, teologiaCapituloSeo, teologiaSeo } from '../src/lib/teologiaSeo.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CONTENT = path.join(ROOT, 'content');
+const PUBLIC = path.join(ROOT, 'public');
 
 /** JSON de `content/`, o `fallback` si no existe o está mal formado. */
 function readJson(file, fallback) {
@@ -87,6 +95,15 @@ export function videosLista() {
   return readJson('videos.json', []);
 }
 
+/** Catálogo de Teología Sistemática (`public/textos/teologia/index.json`). */
+export function teologiaIndex() {
+  try {
+    return JSON.parse(fs.readFileSync(path.join(PUBLIC, 'textos', 'teologia', 'index.json'), 'utf8'));
+  } catch {
+    return { tomos: [] };
+  }
+}
+
 /**
  * Imagen de previsualización al compartir (1200×630, JPEG).
  * Se genera con `npm run og` y se publica desde `public/`.
@@ -144,6 +161,10 @@ export function siteRoutes() {
       ...teologiaSeo(brand),
       type: 'website',
       ogImage: OG_IMAGE,
+      breadcrumbs: [
+        { label: 'Inicio', to: '/' },
+        { label: 'Teología Sistemática', to: '/teologia/' }
+      ],
       indexable: true
     },
     {
@@ -221,6 +242,7 @@ export function siteRoutes() {
       title: `${brand} — Videos`,
       description: seo.description || '',
       type: 'website',
+      videos,
       indexable: videos.length > 0
     },
     {
@@ -235,7 +257,7 @@ export function siteRoutes() {
   for (const s of studies) {
     routes.push({
       path: `/estudio/${s.slug}`,
-      title: `${s.title} — ${brand}`,
+      title: s.seoTitle || `${s.title} — ${brand}`,
       description: s.description || seo.description || '',
       type: 'article',
       ogImage: OG_IMAGE,
@@ -266,10 +288,57 @@ export function siteRoutes() {
         ogImage: OG_IMAGE,
         published: f.published,
         lastmod: f.updated,
-        ...(f.slug === 'shincheonji' ? { alternates: scjAlternates } : {}),
+        ...(f.slug === 'shincheonji'
+          ? {
+              alternates: scjAlternates,
+              breadcrumbs: [
+                { label: 'Inicio', to: '/' },
+                { label: 'Apologética', to: '/estudio/?cat=06-apologetica' },
+                { label: 'Shincheonji', to: '/apologetica/shincheonji/' }
+              ]
+            }
+          : {}),
         indexable: true
       });
     }
+  }
+  const scjData = readJson('apologetica/shincheonji-preguntas.json', { bloques: [] });
+  for (const b of scjData.bloques || []) {
+    const bSlug = String(b.id || '').toLowerCase();
+    const bPath = `/apologetica/shincheonji/preguntas/${bSlug}`;
+    routes.push({
+      path: bPath,
+      ...shincheonjiBloqueSeo(b),
+      lang: 'es',
+      type: 'article',
+      published: '2026-11-10',
+      lastmod: scjData.fuente?.actualizado || '2026-11-10',
+      breadcrumbs: [
+        { label: 'Inicio', to: '/' },
+        { label: 'Apologética', to: '/estudio/?cat=06-apologetica' },
+        { label: 'Shincheonji', to: '/apologetica/shincheonji/' },
+        { label: `${b.id}. ${b.titulo}`, to: `${bPath}/` }
+      ],
+      faqItems: b.preguntas || [],
+      indexable: true
+    });
+  }
+  if (fs.existsSync(path.join(CONTENT, 'apologetica', 'shincheonji-doctrina.json'))) {
+    routes.push({
+      path: '/apologetica/shincheonji/doctrina',
+      ...shincheonjiDoctrinaSeo(),
+      lang: 'es',
+      type: 'article',
+      published: '2026-11-10',
+      lastmod: scjData.fuente?.actualizado || '2026-11-10',
+      breadcrumbs: [
+        { label: 'Inicio', to: '/' },
+        { label: 'Apologética', to: '/estudio/?cat=06-apologetica' },
+        { label: 'Shincheonji', to: '/apologetica/shincheonji/' },
+        { label: '¿Qué cree Shincheonji?', to: '/apologetica/shincheonji/doctrina/' }
+      ],
+      indexable: true
+    });
   }
   if (fs.existsSync(path.join(CONTENT, 'apologetica', 'shincheonji-preguntas-en.json'))) {
     routes.push({
@@ -319,6 +388,48 @@ export function siteRoutes() {
         { label: 'Personajes', to: `/estudio/?cat=${personajesCat}` },
         { label: p.nombre, to: `/estudio/personajes/${p.slug}/` }
       ],
+      indexable: true
+    });
+  }
+
+  for (const tomo of teologiaIndex().tomos || []) {
+    for (const cap of tomo.chapters || []) {
+      const capPath = `/teologia/${tomo.id}/${cap.urlSlug}`;
+      routes.push({
+        path: capPath,
+        ...teologiaCapituloSeo(tomo, cap, brand),
+        type: 'article',
+        published: cap.published || TEOLOGIA_DEFAULT_DATES.published,
+        lastmod: cap.updated || TEOLOGIA_DEFAULT_DATES.updated,
+        breadcrumbs: [
+          { label: 'Inicio', to: '/' },
+          { label: 'Teología Sistemática', to: '/teologia/' },
+          { label: tomo.shortLabel || `Tomo ${tomo.num}`, to: `/teologia/?tomo=${tomo.id}` },
+          { label: cap.title, to: `${capPath}/` }
+        ],
+        prerenderFile: cap.file,
+        prerenderTitle: cap.title,
+        indexable: true
+      });
+    }
+  }
+
+  const studyMap = new Map(studies.map(s => [s.slug, s]));
+  for (const sr of readJson('series.json', [])) {
+    if (!sr?.slug) continue;
+    const items = (sr.estudios || []).map(slug => studyMap.get(slug)).filter(Boolean);
+    routes.push({
+      path: `/series/${sr.slug}`,
+      ...seriesSeo(sr, brand),
+      type: 'article',
+      published: sr.published,
+      lastmod: sr.updated || sr.published,
+      breadcrumbs: [
+        { label: 'Inicio', to: '/' },
+        { label: 'Temas', to: '/temas/' },
+        { label: sr.title, to: `/series/${sr.slug}/` }
+      ],
+      seriesItems: items,
       indexable: true
     });
   }

@@ -102,28 +102,52 @@ check(
 
 // ------------------------------------------------------------------ página
 const browser = await puppeteer.launch({ executablePath: CHROME, headless: true });
+const totalLee = doctrina.partes.reduce((n, p) => n + p.lee.length, 0);
 try {
   for (const [w, h] of [[1280, 900], [390, 844]]) {
     const page = await browser.newPage();
     await page.setViewport({ width: w, height: h, isMobile: w < 800, hasTouch: w < 800 });
     const errors = [];
     page.on('pageerror', e => errors.push(e.message));
-    const res = await page.goto(URL_PAGE, { waitUntil: 'networkidle2', timeout: 60000 });
-    await page.waitForSelector('.scj-q', { timeout: 30000 });
-    // GitHub Pages sirve el SPA con un 404 en rutas sin prerender; aquí debe ser 200.
-    check(`${w}px: la página responde`, Boolean(res) && res.status() < 400, String(res?.status()));
+
+    // 1. Hub: sin duplicar preguntas, 10 tarjetas de bloque y enlace a doctrina.
+    const resHub = await page.goto(`${URL_PAGE}/`, { waitUntil: 'networkidle2', timeout: 60000 });
+    await page.waitForSelector('.scj-index__card', { timeout: 30000 });
+    check(`${w}px: el hub responde`, Boolean(resHub) && resHub.status() < 400, String(resHub?.status()));
 
     const head = await page.evaluate(() => ({
       h1: document.querySelector('h1')?.textContent.replace(/\s+/g, ' ').trim(),
       preguntas: document.querySelectorAll('.scj-q').length,
-      bloques: document.querySelectorAll('#scj-panel-preguntas .scj-block').length,
+      tarjetas: document.querySelectorAll('.scj-index__card').length,
       codex: Boolean(document.querySelector('.scj-card--codex')),
+      doctrinaLink: Boolean(document.querySelector('a[href*="/apologetica/shincheonji/doctrina"]')),
       over: document.documentElement.scrollWidth - window.innerWidth,
       title: document.title
     }));
-    check(`${w}px: título, 10 bloques y 100 preguntas`, /100 preguntas/.test(head.h1) && head.bloques === 10 && head.preguntas === 100, `${head.bloques} bloques · ${head.preguntas} preguntas`);
+    check(
+      `${w}px: hub con H1 de 100 preguntas, 10 bloques en índice y 0 preguntas duplicadas`,
+      /100 preguntas/.test(head.h1) && head.tarjetas === 10 && head.preguntas === 0 && head.doctrinaLink,
+      `${head.tarjetas} bloques · ${head.preguntas} preguntas en hub`
+    );
     check(`${w}px: explica qué es el Codex Sinaiticus`, head.codex);
-    check(`${w}px: sin scroll horizontal`, head.over <= 1, `${head.over}px`);
+    check(`${w}px: sin scroll horizontal en hub`, head.over <= 1, `${head.over}px`);
+
+    // 2. Bloque I: 10 preguntas, FAQPage JSON-LD, Mt 28:19 y 2 Co 13:14.
+    const resB1 = await page.goto(`${URL_PAGE}/preguntas/i/`, { waitUntil: 'networkidle2', timeout: 60000 });
+    await page.waitForSelector('.scj-q', { timeout: 30000 });
+    check(`${w}px: bloque I responde`, Boolean(resB1) && resB1.status() < 400, String(resB1?.status()));
+
+    const b1Info = await page.evaluate(() => {
+      const ld = [...document.querySelectorAll('script[type="application/ld+json"]')].map(s => s.textContent).join('\n');
+      return {
+        preguntas: document.querySelectorAll('.scj-q').length,
+        hasFaq: /"FAQPage"/.test(ld),
+        hasNext: Boolean(document.querySelector('.scj-pager a[href*="/preguntas/ii"]')),
+        over: document.documentElement.scrollWidth - window.innerWidth
+      };
+    });
+    check(`${w}px: bloque I muestra 10 preguntas y FAQPage`, b1Info.preguntas === 10 && b1Info.hasFaq && b1Info.hasNext, `${b1Info.preguntas} preguntas · FAQPage=${b1Info.hasFaq}`);
+    check(`${w}px: bloque I sin scroll horizontal`, b1Info.over <= 1, `${b1Info.over}px`);
 
     // Pregunta 1 (NT): griego + NTV, respuesta cerrada, enlaces.
     await page.evaluate(() => document.getElementById('p-1').scrollIntoView());
@@ -145,14 +169,8 @@ try {
       es: [...document.querySelectorAll('#p-1 .scj-es mark')].map(m => m.textContent.trim()),
       total: document.querySelectorAll('.scj-pair mark').length
     }));
-    check(`${w}px: Mt 28:19 resalta «ειϲ το ονομα» y «en el nombre»`, marcas.grc.includes('ειϲ το ονομα') && marcas.es.includes('en el nombre'), `${marcas.grc.join(', ')} · ${marcas.es.join(', ')} · ${marcas.total} resaltes en la página`);
+    check(`${w}px: Mt 28:19 resalta «ειϲ το ονομα» y «en el nombre»`, marcas.grc.includes('ειϲ το ονομα') && marcas.es.includes('en el nombre'), `${marcas.grc.join(', ')} · ${marcas.es.join(', ')} · ${marcas.total} resaltes en el bloque`);
     check(`${w}px: enlaces a Exégesis y al manuscrito`, q1.exegesis && q1.manuscrito);
-
-    // Pregunta 81 (AT sin Codex): aviso honesto, la NTV sí sale.
-    await page.evaluate(() => document.getElementById('p-81').scrollIntoView());
-    await page.waitForFunction(() => document.querySelector('#p-81 .scj-es'), { timeout: 20000 });
-    const q81 = await page.evaluate(() => document.getElementById('p-81').textContent);
-    check(`${w}px: Dt 18 avisa que el Codex no lo conserva y que el original es hebreo`, /no conserva este pasaje/.test(q81) && /hebreo/.test(q81));
 
     // Pregunta 9: 2 Co 13:14 (NTV) = 13:13 en griego.
     await page.evaluate(() => document.getElementById('p-9').scrollIntoView());
@@ -160,41 +178,37 @@ try {
     const q9 = await page.evaluate(() => ({ t: document.getElementById('p-9').textContent, g: document.querySelector('#p-9 .scj-grc').textContent }));
     check(`${w}px: 2 Co 13:14 muestra el griego del 13:13 con su nota`, /13:13/.test(q9.t) && /χαριϲ/.test(q9.g));
 
-    // El índice de temas lleva al bloque y este no se desplaza al llegar.
-    await page.evaluate(() => window.scrollTo(0, 0));
-    await page.evaluate(() => document.querySelector('a[href="#bloque-IX"]').click());
-    // El scroll es suave: se espera a que llegue (con la máquina cargada tarda más).
-    await page
-      .waitForFunction(() => Math.abs(document.getElementById('bloque-IX').getBoundingClientRect().top) < 260, { timeout: 8000 })
-      .catch(() => {});
-    await wait(300);
-    const salto = await page.evaluate(() => Math.round(document.getElementById('bloque-IX').getBoundingClientRect().top));
-    check(`${w}px: el índice lleva al tema IX y queda arriba`, salto >= 0 && salto < 260, `${salto}px desde arriba`);
-
     await page.click('#p-1 summary');
     const opened = await page.evaluate(() => document.querySelector('#p-1 details').open && /singular/.test(document.querySelector('#p-1 details').textContent));
     check(`${w}px: «Lo que dice el texto» abre la clave`, opened);
 
-    // Pestaña «¿Qué cree Shincheonji?»: se abre, cambia la URL y muestra las citas.
-    await page.evaluate(() => window.scrollTo(0, 0));
-    await page.click('#scj-tab-doctrina');
-    await wait(500);
+    // 3. Bloque IX: pregunta 81 (AT sin Codex): aviso honesto, la NTV sí sale.
+    const resB9 = await page.goto(`${URL_PAGE}/preguntas/ix/`, { waitUntil: 'networkidle2', timeout: 60000 });
+    await page.waitForFunction(() => document.querySelector('#p-81 .scj-es'), { timeout: 20000 });
+    const q81 = await page.evaluate(() => ({
+      text: document.getElementById('p-81').textContent,
+      over: document.documentElement.scrollWidth - window.innerWidth
+    }));
+    check(`${w}px: Dt 18 en bloque IX avisa que el Codex no lo conserva y que el original es hebreo`, Boolean(resB9) && resB9.status() < 400 && /no conserva este pasaje/.test(q81.text) && /hebreo/.test(q81.text));
+    check(`${w}px: bloque IX sin scroll horizontal`, q81.over <= 1, `${q81.over}px`);
+
+    // 4. Ruta «¿Qué cree Shincheonji?» (/apologetica/shincheonji/doctrina/): 63 citas literales.
+    const resDoc = await page.goto(`${URL_PAGE}/doctrina/`, { waitUntil: 'networkidle2', timeout: 60000 });
+    await page.waitForSelector('#scj-panel-doctrina .scj-lee', { timeout: 30000 });
     const doc = await page.evaluate(() => ({
-      url: location.search,
-      visible: !document.getElementById('scj-panel-doctrina').hidden,
-      preguntasOcultas: document.getElementById('scj-panel-preguntas').hidden,
+      statusOk: true,
       citas: document.querySelectorAll('#scj-panel-doctrina .scj-lee').length,
       ingles: document.querySelector('#parte-I .scj-en')?.textContent || '',
       pagina: document.querySelector('#parte-I .scj-lab span:last-child')?.textContent || '',
       over: document.documentElement.scrollWidth - window.innerWidth
     }));
     check(
-      `${w}px: la pestaña «¿Qué cree Shincheonji?» abre las ${doctrina.partes.reduce((n, p) => n + p.lee.length, 0)} citas de Lee`,
-      doc.url.includes('vista=doctrina') && doc.visible && doc.preguntasOcultas && doc.citas === doctrina.partes.reduce((n, p) => n + p.lee.length, 0),
-      `${doc.citas} citas · ${doc.url}`
+      `${w}px: /doctrina/ muestra las ${totalLee} citas de Lee`,
+      Boolean(resDoc) && resDoc.status() < 400 && doc.citas === totalLee,
+      `${doc.citas} citas`
     );
     check(`${w}px: cada cita va en inglés con su página`, /God is spirit, not flesh/.test(doc.ingles) && /^pp?\. \d/.test(doc.pagina), `${doc.pagina}`);
-    check(`${w}px: la pestaña no provoca scroll horizontal`, doc.over <= 1, `${doc.over}px`);
+    check(`${w}px: /doctrina/ no provoca scroll horizontal`, doc.over <= 1, `${doc.over}px`);
     check(`${w}px: sin errores de JavaScript`, errors.length === 0, errors.slice(0, 2).join(' | '));
     await page.close();
   }

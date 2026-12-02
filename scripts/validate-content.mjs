@@ -180,6 +180,16 @@ export function validateEstudio(raw, slug) {
   // raw ya viene parseado (frontmatter + body) por content-api
   const fm = raw.data || {};
   required(fm, 'title', 'string', `estudio/${slug}`);
+  if ('h1Busqueda' in fm && fm.h1Busqueda !== '') {
+    const h1 = required(fm, 'h1Busqueda', 'string', `estudio/${slug}`).trim();
+    if (!h1) throw new Error(`estudio/${slug}: h1Busqueda vacío`);
+    if (h1.toLowerCase() === slug.toLowerCase()) {
+      throw new Error(`estudio/${slug}: h1Busqueda no puede ser igual al nombre de archivo`);
+    }
+  }
+  if ('seoTitle' in fm && fm.seoTitle !== '') {
+    required(fm, 'seoTitle', 'string', `estudio/${slug}`);
+  }
   if (fm.portada && !isString(fm.portada)) throw new Error(`estudio/${slug}: portada debe ser texto`);
   if (fm.portada && !fm.portada.startsWith('/')) {
     throw new Error(`estudio/${slug}: portada debe empezar por /`);
@@ -198,7 +208,7 @@ export function validateEstudio(raw, slug) {
   return true;
 }
 
-export function validateVideos(obj) {
+export function validateVideos(obj, _slug, ctx = {}) {
   if (!isArray(obj)) throw new Error('videos: debe ser array');
   for (const [i, v] of obj.entries()) {
     required(v, 'id', 'string', `videos[${i}]`);
@@ -209,6 +219,15 @@ export function validateVideos(obj) {
     if (v.id && !/^[A-Za-z0-9_-]{11}$/.test(v.id)) {
       throw new Error(`videos[${i}]: id no parece ID de YouTube (11 chars)`);
     }
+    const thumb = required(v, 'thumbnail', 'string', `videos[${i}]`);
+    if (!thumb.startsWith('/img/videos/') || !thumb.endsWith('.webp')) {
+      throw new Error(`videos[${i}]: thumbnail debe empezar por /img/videos/ y terminar en .webp`);
+    }
+    if (ctx.imageExists && !ctx.imageExists(thumb)) {
+      throw new Error(`videos[${i}]: no existe public${thumb}`);
+    }
+    optional(v, 'transcript', 'string', `videos[${i}]`, '');
+    optional(v, 'duration', 'string', `videos[${i}]`, '');
   }
   return true;
 }
@@ -740,10 +759,53 @@ export function validateAutor(obj, _slug, ctx = {}) {
   return true;
 }
 
+export function validateSeries(arr, _slug, ctx = {}) {
+  const label = 'series';
+  if (!Array.isArray(arr) || !arr.length) {
+    throw new Error(`${label}: debe ser un array no vacío`);
+  }
+  const seen = new Set();
+  for (const [i, item] of arr.entries()) {
+    const at = `${label}[${i}]`;
+    if (!isObject(item)) throw new Error(`${at}: debe ser objeto`);
+    const slug = required(item, 'slug', 'string', at).trim();
+    if (!/^[a-z0-9-]+$/.test(slug)) {
+      throw new Error(`${at}: "slug" (${slug}) debe usar solo minúsculas, números y guiones`);
+    }
+    if (seen.has(slug)) throw new Error(`${at}: slug repetido "${slug}"`);
+    seen.add(slug);
+    if (!required(item, 'title', 'string', at).trim()) throw new Error(`${at}: "title" vacío`);
+    if (!required(item, 'seoTitle', 'string', at).trim()) throw new Error(`${at}: "seoTitle" vacío`);
+    const desc = required(item, 'description', 'string', at).trim();
+    if (!desc) throw new Error(`${at}: "description" vacío`);
+    if (desc.includes('…') || desc.includes('...')) {
+      throw new Error(`${at}: "description" truncada con puntos suspensivos`);
+    }
+    if (!required(item, 'intro', 'string', at).trim()) throw new Error(`${at}: "intro" vacío`);
+    for (const k of ['published', 'updated']) {
+      const v = required(item, k, 'string', at);
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(v)) throw new Error(`${at}: "${k}" debe tener formato AAAA-MM-DD`);
+    }
+    const estudios = required(item, 'estudios', 'array', at);
+    if (!estudios.length) throw new Error(`${at}: "estudios" vacío`);
+    const seenStudies = new Set();
+    for (const st of estudios) {
+      if (!isString(st) || !st.trim()) throw new Error(`${at}: elemento de "estudios" vacío`);
+      if (seenStudies.has(st)) throw new Error(`${at}: estudio repetido "${st}"`);
+      seenStudies.add(st);
+      if (ctx.studySlugs && !ctx.studySlugs.has(st)) {
+        throw new Error(`${at}: estudio inexistente "${st}"`);
+      }
+    }
+  }
+  return true;
+}
+
 // --- mapa para content-api ---
 export const VALIDATORS = {
   site: validateSite,
   autor: validateAutor,
+  series: validateSeries,
   categorias: validateCategorias,
   temas: validateTemas,
   estudio: validateEstudio,

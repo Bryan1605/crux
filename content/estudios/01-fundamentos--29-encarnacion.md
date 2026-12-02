@@ -1,8 +1,9 @@
 ---
 title: "La encarnación — por qué Jesús tuvo que ser 100% Dios y 100% hombre"
+seoTitle: "Encarnación de Cristo: Dios y hombre | Crux"
+description: "Por qué Jesús tuvo que ser verdadero Dios y verdadero hombre según Juan 1:14, Filipenses 2:6-7 y Hebreos 2:14-17 para mediar el rescate ante Dios Padre."
 category: "01-fundamentos"
 subcategory: "Cristo"
-description: "La encarnación significa que Dios el Hijo se hizo hombre. Jesús no dejó de ser Dios para volverse hombre; siendo Dios, añadió la naturaleza humana. Desde el momento de la concepción, Jesús…"
 passage: "Juan 1:14"
 tags: ["fundamento"]
 aliases: []

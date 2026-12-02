@@ -2,7 +2,7 @@
 title: "El siervo fiel"
 category: "09-parabolas"
 subcategory: "Vida Cristiana"
-description: "Mateo sitúa esta parábola en el Monte de los Olivos, durante el discurso escatológico (Mt 24-25). En una casa palestina, el siervo encargado (μαθητευθείς, Lucas 12:44) tenía autoridad sobre…"
+description: "Mateo sitúa esta parábola en el Monte de los Olivos, durante el discurso escatológico (Mt 24-25) (Mateo 24:42-51)."
 passage: "Mateo 24:42-51"
 tags: ["parabola", "vida-cristiana"]
 aliases: []

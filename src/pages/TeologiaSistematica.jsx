@@ -1,12 +1,16 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { useNavigate, useSearchParams } from 'react-router-dom';
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { gsap } from 'gsap';
 import { motion } from 'motion/react';
 
+import autor from '../../content/autor.json';
+import AuthorByline from '../components/AuthorByline';
+import Breadcrumb from '../components/Breadcrumb';
 import ChapterMediaStage from '../components/ChapterMediaStage';
 import ChapterMotionAid from '../components/ChapterMotionAid';
 import CountUp from '../components/CountUp/CountUp';
 import DosSiglosDiagram from '../components/DosSiglosDiagram';
+import JsonLd from '../components/JsonLd';
 import ScriptureDrawer from '../components/ScriptureDrawer';
 import SynopticComparator from '../components/SynopticComparator';
 import WitnessGallery from '../components/WitnessGallery';
@@ -14,8 +18,10 @@ import { getChapterMedia } from '../data/teologiaMedia';
 import { assetUrl } from '../lib/assets';
 import { findPlainBibleRefs, parseBibleRef } from '../lib/bibleRefs';
 import { renderProse } from '../lib/markdown';
-import { useSeo, useSite } from '../lib/site';
-import { teologiaSeo } from '../lib/teologiaSeo';
+import { ogImageForRoute } from '../lib/og';
+import { AUTHOR_ID, articleSchema, breadcrumbSchema, pageGraphSchema } from '../lib/schema';
+import { SITE_URL, useSeo, useSite } from '../lib/site';
+import { TEOLOGIA_DEFAULT_DATES, teologiaCapituloSeo, teologiaSeo } from '../lib/teologiaSeo';
 
 import './TeologiaSistematica.css';
 
@@ -211,8 +217,8 @@ function FolioReader({
   setPaper,
   fontSize,
   setFontSize,
-  onClose,
-  onOpenChapter
+  crumbs,
+  jsonLd
 }) {
   const navigate = useNavigate();
   const [state, setState] = useState({ status: 'loading', html: '' });
@@ -367,6 +373,7 @@ function FolioReader({
       className={`teo-reader teo-papel--${paper}`}
       style={{ '--teo-accent': volume.accent, '--teo-fs': `${fontSize}px` }}
     >
+      <JsonLd data={jsonLd} />
       <div className="teo-reader__bar">
         <div
           className="teo-reader__progress"
@@ -374,10 +381,10 @@ function FolioReader({
           aria-hidden="true"
         />
         <div className="container teo-reader__bar-inner">
-          <button type="button" className="teo-ctrl teo-ctrl--back" onClick={onClose}>
+          <Link className="teo-ctrl teo-ctrl--back" to={`/teologia/?tomo=${volume.id}`}>
             <Icon name="back" />
             <span>Índice de tomos</span>
-          </button>
+          </Link>
 
           <div className="teo-reader__crumb" aria-label="Ubicación del capítulo">
             <span>Tomo {volume.num}</span>
@@ -463,6 +470,7 @@ function FolioReader({
 
         <article className="teo-folio">
           <header className="teo-folio__head">
+            <Breadcrumb items={crumbs} />
             <h1>{chapter.title}</h1>
             {chapter.subtitle && <p className="teo-folio__sub">{chapter.subtitle}</p>}
             <div className="teo-folio__meta">
@@ -474,6 +482,10 @@ function FolioReader({
               <span aria-hidden="true">·</span>
               <span>{chapter.words.toLocaleString('es-ES')} palabras</span>
             </div>
+            <AuthorByline
+              published={chapter.published || TEOLOGIA_DEFAULT_DATES.published}
+              updated={chapter.updated || TEOLOGIA_DEFAULT_DATES.updated}
+            />
           </header>
 
           <ChapterMediaStage media={chapterMedia} />
@@ -495,9 +507,9 @@ function FolioReader({
           {state.status === 'error' && (
             <div className="teo-folio__state">
               <p>No se pudo cargar este capítulo. Comprueba tu conexión e inténtalo de nuevo.</p>
-              <button type="button" className="btn btn--ghost" onClick={onClose}>
+              <Link className="btn btn--ghost" to={`/teologia/?tomo=${volume.id}`}>
                 Volver al índice
-              </button>
+              </Link>
             </div>
           )}
 
@@ -514,31 +526,29 @@ function FolioReader({
 
           <nav className="teo-pager" aria-label="Navegación entre capítulos">
             {prevItem ? (
-              <button
-                type="button"
+              <Link
                 className="teo-pager__btn"
-                onClick={() => onOpenChapter(prevItem.tomo.id, prevItem.chapter.slug)}
+                to={`/teologia/${prevItem.tomo.id}/${prevItem.chapter.urlSlug}/`}
               >
                 <span className="teo-pager__dir">
                   <Icon name="back" /> Capítulo anterior · Tomo {prevItem.tomo.num}
                 </span>
                 <strong>{prevItem.chapter.title}</strong>
-              </button>
+              </Link>
             ) : (
               <div />
             )}
 
             {nextItem && (
-              <button
-                type="button"
+              <Link
                 className="teo-pager__btn teo-pager__btn--next"
-                onClick={() => onOpenChapter(nextItem.tomo.id, nextItem.chapter.slug)}
+                to={`/teologia/${nextItem.tomo.id}/${nextItem.chapter.urlSlug}/`}
               >
                 <span className="teo-pager__dir">
                   Siguiente capítulo · Tomo {nextItem.tomo.num} <Icon name="next" />
                 </span>
                 <strong>{nextItem.chapter.title}</strong>
-              </button>
+              </Link>
             )}
           </nav>
         </article>
@@ -558,6 +568,8 @@ function FolioReader({
 
 export default function TeologiaSistematica() {
   const site = useSite();
+  const navigate = useNavigate();
+  const { tomo: routeTomo, capitulo: routeCap } = useParams();
   const [searchParams, setSearchParams] = useSearchParams();
   const [catalog, setCatalog] = useState(null);
   const [loadError, setLoadError] = useState(false);
@@ -572,8 +584,8 @@ export default function TeologiaSistematica() {
   const heroRef = useRef(null);
   const catalogSectionRef = useRef(null);
 
-  const paramTomo = searchParams.get('tomo') || 'tomo-1';
-  const paramDoc = searchParams.get('doc') || '';
+  const paramTomo = routeTomo || searchParams.get('tomo') || 'tomo-1';
+  const paramDoc = routeCap || searchParams.get('doc') || '';
 
   useEffect(() => {
     writePref(PAPER_KEY, paper);
@@ -620,25 +632,87 @@ export default function TeologiaSistematica() {
     const vol =
       catalog.tomos.find(t => t.id === paramTomo) || catalog.tomos[0] || null;
     const chap =
-      paramDoc && vol ? vol.chapters.find(c => c.slug === paramDoc) || null : null;
+      paramDoc && vol
+        ? vol.chapters.find(c => c.urlSlug === paramDoc || c.slug === paramDoc) || null
+        : null;
     return { volume: vol, chapter: chap };
   }, [catalog, paramTomo, paramDoc]);
 
   const baseSeo = teologiaSeo(site.marca.nombre);
+  const capSeo = useMemo(
+    () =>
+      activeSelection.chapter && activeSelection.volume
+        ? teologiaCapituloSeo(activeSelection.volume, activeSelection.chapter, site.marca.nombre)
+        : null,
+    [activeSelection.chapter, activeSelection.volume, site.marca.nombre]
+  );
+
+  const chapterOgImage = useMemo(() => {
+    if (activeSelection.chapter && activeSelection.volume) {
+      return ogImageForRoute(`/teologia/${activeSelection.volume.id}/${activeSelection.chapter.urlSlug}`);
+    }
+    return ogImageForRoute('/teologia');
+  }, [activeSelection.chapter, activeSelection.volume]);
+
   useSeo(
-    activeSelection.chapter
+    capSeo
       ? {
-          title: `${activeSelection.chapter.title} — ${site.marca.nombre}`,
-          description: activeSelection.chapter.thesis || baseSeo.description,
-          ogImage: site.seo?.ogImage,
+          ...capSeo,
+          ogImage: chapterOgImage,
           type: 'article'
         }
       : {
           ...baseSeo,
-          ogImage: site.seo?.ogImage,
+          ogImage: chapterOgImage,
           type: 'website'
         }
   );
+
+  const crumbs = useMemo(() => {
+    if (activeSelection.chapter && activeSelection.volume) {
+      const vol = activeSelection.volume;
+      const chap = activeSelection.chapter;
+      return [
+        { label: 'Inicio', to: '/' },
+        { label: 'Teología Sistemática', to: '/teologia/' },
+        { label: vol.shortLabel || `Tomo ${vol.num}`, to: `/teologia/?tomo=${vol.id}` },
+        { label: chap.title, to: `/teologia/${vol.id}/${chap.urlSlug}/`, current: true }
+      ];
+    }
+    return [
+      { label: 'Inicio', to: '/' },
+      { label: 'Teología Sistemática', to: '/teologia/', current: true }
+    ];
+  }, [activeSelection.chapter, activeSelection.volume]);
+
+  const jsonLd = useMemo(() => {
+    if (activeSelection.chapter && activeSelection.volume && capSeo) {
+      const vol = activeSelection.volume;
+      const chap = activeSelection.chapter;
+      const pageUrl = `${SITE_URL}/teologia/${vol.id}/${chap.urlSlug}/`;
+      return pageGraphSchema({
+        site,
+        autor,
+        extra: [
+          articleSchema({
+            titulo: capSeo.title,
+            descripcion: capSeo.description,
+            url: pageUrl,
+            imagen: chapterOgImage,
+            publicado: chap.published || TEOLOGIA_DEFAULT_DATES.published,
+            actualizado: chap.updated || TEOLOGIA_DEFAULT_DATES.updated,
+            autorId: AUTHOR_ID
+          }),
+          breadcrumbSchema(crumbs, pageUrl)
+        ]
+      });
+    }
+    return pageGraphSchema({
+      site,
+      autor,
+      extra: [breadcrumbSchema(crumbs, `${SITE_URL}/teologia/`)]
+    });
+  }, [site, activeSelection.chapter, activeSelection.volume, capSeo, chapterOgImage, crumbs]);
 
   // Entrada cinética editorial del hero (solo cuando no está abierto el lector)
   useEffect(() => {
@@ -681,10 +755,13 @@ export default function TeologiaSistematica() {
   }, [catalog, activeSelection.chapter]);
 
   const openChapter = useCallback(
-    (tomoId, slug) => {
-      setSearchParams({ tomo: tomoId, doc: slug });
+    (tomoId, slugOrUrl) => {
+      const vol = catalog?.tomos?.find(t => t.id === tomoId);
+      const chap = vol?.chapters?.find(c => c.urlSlug === slugOrUrl || c.slug === slugOrUrl);
+      const targetSlug = chap?.urlSlug || slugOrUrl;
+      navigate(`/teologia/${tomoId}/${targetSlug}/`);
     },
-    [setSearchParams]
+    [catalog, navigate]
   );
 
   const selectVolume = useCallback(
@@ -693,10 +770,6 @@ export default function TeologiaSistematica() {
     },
     [setSearchParams]
   );
-
-  const closeReader = useCallback(() => {
-    setSearchParams({ tomo: activeSelection.volume?.id || 'tomo-1' });
-  }, [activeSelection.volume, setSearchParams]);
 
   const filteredItems = useMemo(() => {
     if (!catalog) return [];
@@ -746,8 +819,8 @@ export default function TeologiaSistematica() {
         setPaper={setPaper}
         fontSize={fontSize}
         setFontSize={setFontSize}
-        onClose={closeReader}
-        onOpenChapter={openChapter}
+        crumbs={crumbs}
+        jsonLd={jsonLd}
       />
     );
   }
@@ -756,6 +829,7 @@ export default function TeologiaSistematica() {
 
   return (
     <main id="main" className="teo-page">
+      <JsonLd data={jsonLd} />
       <header ref={heroRef} className="teo-hero">
         {catalog.heroImage && (
           <div className="teo-hero__media" aria-hidden="true">
@@ -773,19 +847,13 @@ export default function TeologiaSistematica() {
                 Obra doctrinal en tres tomos sobre el amilenialismo reformado y el preterismo parcial ortodoxo: la estructura bíblica de los Dos Siglos aplicada desde la teología sistemática hasta el Apocalipsis completo y el Discurso del Monte de los Olivos.
               </p>
               <div className="teo-hero__actions">
-                <button
-                  type="button"
+                <Link
                   className="btn btn--primary teo-btn"
-                  onClick={() =>
-                    openChapter(
-                      catalog.tomos[0].id,
-                      catalog.tomos[0].chapters[0].slug
-                    )
-                  }
+                  to={`/teologia/${catalog.tomos[0].id}/${catalog.tomos[0].chapters[0].urlSlug}/`}
                 >
                   <Icon name="book" />
                   <span>Comenzar por el Bloque I</span>
-                </button>
+                </Link>
                 <button
                   type="button"
                   className="btn btn--ghost teo-btn"
@@ -903,14 +971,13 @@ export default function TeologiaSistematica() {
                 <span>{activeVol.chapterCount} entregas redactadas</span>
                 <span aria-hidden="true">·</span>
                 <span>~{activeVol.minutes} min de lectura completa</span>
-                <button
-                  type="button"
+                <Link
                   className="btn btn--ghost teo-btn"
-                  onClick={() => openChapter(activeVol.id, activeVol.chapters[0].slug)}
+                  to={`/teologia/${activeVol.id}/${activeVol.chapters[0].urlSlug}/`}
                 >
                   <span>Abrir {activeVol.chapters[0].code}</span>
                   <Icon name="arrowRight" />
-                </button>
+                </Link>
               </div>
             </div>
           </article>
@@ -960,10 +1027,9 @@ export default function TeologiaSistematica() {
                   className="teo-item"
                   style={{ '--vol-accent': tomo.accent }}
                 >
-                  <button
-                    type="button"
+                  <Link
                     className="teo-item__btn"
-                    onClick={() => openChapter(tomo.id, chapter.slug)}
+                    to={`/teologia/${tomo.id}/${chapter.urlSlug}/`}
                   >
                     <div className="teo-item__code">
                       {searchAll && <span>Tomo {tomo.num} · </span>}
@@ -984,11 +1050,40 @@ export default function TeologiaSistematica() {
                         <Icon name="arrowRight" />
                       </span>
                     </div>
-                  </button>
+                  </Link>
                 </li>
               ))}
             </ol>
           )}
+        </div>
+      </section>
+
+      <section className="teo-all-index" aria-labelledby="teo-all-index-heading">
+        <div className="container">
+          <div className="teo-all-index__head">
+            <h2 id="teo-all-index-heading">Todos los capítulos ({catalog.totals.chapters})</h2>
+            <p className="muted">Acceso directo por tomo a cada capítulo completo.</p>
+          </div>
+          <div className="teo-all-index__grid">
+            {catalog.tomos.map(tomo => (
+              <div
+                key={tomo.id}
+                className="teo-all-index__col"
+                style={{ '--vol-accent': tomo.accent }}
+              >
+                <h3>
+                  Tomo {tomo.num} · {tomo.title}
+                </h3>
+                <ol>
+                  {tomo.chapters.map(ch => (
+                    <li key={ch.id}>
+                      <Link to={`/teologia/${tomo.id}/${ch.urlSlug}/`}>{ch.title}</Link>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
     </main>
