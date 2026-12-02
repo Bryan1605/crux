@@ -20,6 +20,7 @@ import path from 'node:path';
 import { OG_IMAGE, autorData, escapeHtml, siteConfig, siteRoutes } from '../scripts/routes-lib.mjs';
 import {
   articleSchema,
+  breadcrumbSchema,
   pageGraphSchema
 } from '../src/lib/schema.js';
 import { SITE_URL } from '../src/lib/siteUrl.js';
@@ -103,11 +104,15 @@ function headFor(route, { origin }) {
               isPartOf: { '@id': websiteId }
             };
 
+  const crumbNode = route.breadcrumbs?.length
+    ? breadcrumbSchema(route.breadcrumbs, url, { origin })
+    : null;
+
   const jsonld = pageGraphSchema({
     site,
     autor,
     lang,
-    extra: pageNode ? [pageNode] : [],
+    extra: [pageNode, crumbNode],
     origin
   });
 

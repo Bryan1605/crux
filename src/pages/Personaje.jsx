@@ -7,11 +7,12 @@ import ScrapbookGallery from '../components/ScrapbookGallery/ScrapbookGallery';
 import Lightbox from '../components/Lightbox/Lightbox';
 import CycleTimeline from '../components/CycleTimeline/CycleTimeline';
 import AuthorByline from '../components/AuthorByline';
+import Breadcrumb from '../components/Breadcrumb';
 import JsonLd from '../components/JsonLd';
 import { parseFrontmatter } from '../lib/frontmatter';
 import { renderProse } from '../lib/markdown';
 import { PERSONAJES, personajeBySlug } from '../data/personajes';
-import { AUTHOR_ID, articleSchema, pageGraphSchema } from '../lib/schema';
+import { AUTHOR_ID, articleSchema, breadcrumbSchema, pageGraphSchema } from '../lib/schema';
 import { SITE_URL, useSite, useSeo } from '../lib/site';
 
 import './Estudio.css';
@@ -37,6 +38,19 @@ export default function Personaje() {
     type: 'article'
   });
 
+  const crumbs = useMemo(
+    () =>
+      personaje
+        ? [
+            { label: 'Inicio', to: '/' },
+            { label: 'Estudio', to: '/estudio/' },
+            { label: 'Personajes', to: `/estudio/?cat=${personajesCat}` },
+            { label: personaje.nombre, to: `/estudio/personajes/${personaje.slug}/`, current: true }
+          ]
+        : [],
+    [personaje, personajesCat]
+  );
+
   const jsonLd = useMemo(() => {
     if (!personaje) return null;
     const url = `${SITE_URL}/estudio/personajes/${personaje.slug}/`;
@@ -52,10 +66,11 @@ export default function Personaje() {
           publicado: personaje.published || personaje.updated,
           actualizado: personaje.updated || personaje.published,
           autorId: AUTHOR_ID
-        })
+        }),
+        breadcrumbSchema(crumbs, url)
       ]
     });
-  }, [site, personaje, pTitle, pDesc]);
+  }, [site, personaje, pTitle, pDesc, crumbs]);
 
   const [doc, setDoc] = useState({ status: 'idle', html: '' });
   const [lightboxIndex, setLightboxIndex] = useState(null);
@@ -115,15 +130,7 @@ export default function Personaje() {
     <main id="main" className="study-detail personaje">
       <JsonLd data={jsonLd} />
       <article className="container">
-        <nav className="breadcrumb" aria-label="Migas de pan">
-          <Link to="/">Inicio</Link>
-          <span aria-hidden="true">/</span>
-          <Link to="/estudio">Estudio</Link>
-          <span aria-hidden="true">/</span>
-          <Link to={`/estudio?cat=${personajesCat}`}>Personajes</Link>
-          <span aria-hidden="true">/</span>
-          <span aria-current="page">{personaje.nombre}</span>
-        </nav>
+        <Breadcrumb items={crumbs} />
 
         <header className="study-detail__head">
           <p className="eyebrow">Personajes · {personaje.epoca}</p>

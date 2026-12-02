@@ -3,11 +3,12 @@ import { Link, useParams } from 'react-router-dom';
 
 import autor from '../../content/autor.json';
 import AuthorByline from '../components/AuthorByline';
+import Breadcrumb from '../components/Breadcrumb';
 import JsonLd from '../components/JsonLd';
 import { BOOK_BY_ID } from '../data/exegesis';
 import { BOOKS_WITH_TRAD, CANON_LABEL, FUENTES, bloquesDe, libroById } from '../data/libros';
 import { libroSeo } from '../lib/librosSeo';
-import { AUTHOR_ID, articleSchema, pageGraphSchema } from '../lib/schema';
+import { AUTHOR_ID, articleSchema, breadcrumbSchema, pageGraphSchema } from '../lib/schema';
 import { SITE_URL, useSite, useSeo } from '../lib/site';
 import NotFound from './NotFound';
 
@@ -46,6 +47,18 @@ export default function LibroFicha() {
   // Sin ficha no hay página: NotFound pone su propio título (un título vacío aquí no lo pisa).
   useSeo(seo ? { ...seo, type: 'article' } : {});
 
+  const crumbs = useMemo(
+    () =>
+      ficha
+        ? [
+            { label: 'Inicio', to: '/' },
+            { label: 'Libros', to: '/biblia/libros/' },
+            { label: ficha.title, to: `/biblia/libros/${ficha.id}/`, current: true }
+          ]
+        : [],
+    [ficha]
+  );
+
   const jsonLd = useMemo(() => {
     if (!ficha || !seo) return null;
     const url = `${SITE_URL}/biblia/libros/${ficha.id}/`;
@@ -61,10 +74,11 @@ export default function LibroFicha() {
           publicado: ficha.published || ficha.updated,
           actualizado: ficha.updated || ficha.published,
           autorId: AUTHOR_ID
-        })
+        }),
+        breadcrumbSchema(crumbs, url)
       ]
     });
-  }, [site, ficha, seo]);
+  }, [site, ficha, seo, crumbs]);
 
   if (!ficha) return <NotFound />;
 
@@ -87,13 +101,7 @@ export default function LibroFicha() {
       <JsonLd data={jsonLd} />
       <header className="page-head">
         <div className="container">
-          <nav className="breadcrumb" aria-label="Migas de pan">
-            <Link to="/">Inicio</Link>
-            <span aria-hidden="true">/</span>
-            <Link to="/biblia/libros">Libros</Link>
-            <span aria-hidden="true">/</span>
-            <span aria-current="page">{ficha.title}</span>
-          </nav>
+          <Breadcrumb items={crumbs} />
           <p className="eyebrow">
             Ficha del libro · {ficha.testament === 'AT' ? 'Antiguo Testamento' : 'Nuevo Testamento'}
           </p>

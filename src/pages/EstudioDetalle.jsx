@@ -5,13 +5,14 @@ import autor from '../../content/autor.json';
 import { parseFrontmatter } from '../lib/frontmatter';
 import { renderProse } from '../lib/markdown';
 import AuthorByline from '../components/AuthorByline';
+import Breadcrumb from '../components/Breadcrumb';
 import JsonLd from '../components/JsonLd';
 import ScrapbookGallery from '../components/ScrapbookGallery/ScrapbookGallery';
 import BibleCta from '../components/BibleCta';
 import { studyBySlug, STUDIES, STUDY_CATEGORIES } from '../data/estudios';
 import { FUNDAMENTOS_SLUG } from '../data/fundamentosDoctrina';
 import { PERSONAJES } from '../data/personajes';
-import { AUTHOR_ID, articleSchema, pageGraphSchema } from '../lib/schema';
+import { AUTHOR_ID, articleSchema, breadcrumbSchema, pageGraphSchema } from '../lib/schema';
 import { SITE_URL, useSite, useSeo } from '../lib/site';
 
 import './Estudio.css';
@@ -40,6 +41,18 @@ export default function EstudioDetalle() {
     type: 'article'
   });
 
+  const crumbs = useMemo(
+    () =>
+      study
+        ? [
+            { label: 'Inicio', to: '/' },
+            { label: 'Estudio', to: '/estudio/' },
+            { label: study.categoryLabel, to: `/estudio/?cat=${study.category}` }
+          ]
+        : [],
+    [study]
+  );
+
   const jsonLd = useMemo(() => {
     if (!study) return null;
     const url = `${SITE_URL}/estudio/${study.slug}/`;
@@ -55,10 +68,11 @@ export default function EstudioDetalle() {
           publicado: study.published || study.updated,
           actualizado: study.updated || study.published,
           autorId: AUTHOR_ID
-        })
+        }),
+        breadcrumbSchema(crumbs, url)
       ]
     });
-  }, [site, study, studyTitle, studyDesc, studyImage]);
+  }, [site, study, studyTitle, studyDesc, studyImage, crumbs]);
 
   useEffect(() => {
     if (!study || slug === FUNDAMENTOS_SLUG) {
@@ -117,13 +131,7 @@ export default function EstudioDetalle() {
     <main id="main" className="study-detail">
       <JsonLd data={jsonLd} />
       <article className="container">
-        <nav className="breadcrumb" aria-label="Migas de pan">
-          <Link to="/">Inicio</Link>
-          <span aria-hidden="true">/</span>
-          <Link to="/estudio">Estudio</Link>
-          <span aria-hidden="true">/</span>
-          <Link to={`/estudio?cat=${study.category}`}>{study.categoryLabel}</Link>
-        </nav>
+        <Breadcrumb items={crumbs} />
 
         {isFundamentosShowcase ? (
           <Suspense

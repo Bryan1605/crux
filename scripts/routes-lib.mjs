@@ -182,6 +182,12 @@ export function siteRoutes() {
       ogImage: OG_IMAGE,
       published: GUIA_DATES.published,
       lastmod: GUIA_DATES.updated,
+      breadcrumbs: [
+        { label: 'Inicio', to: '/' },
+        { label: 'Biblia', to: '/biblia/' },
+        { label: 'Exégesis comparada', to: '/exegesis/' },
+        { label: 'Guía de lectura', to: '/exegesis/guia/' }
+      ],
       indexable: true
     },
     {
@@ -203,6 +209,10 @@ export function siteRoutes() {
       ...autorSeo(autorData(), brand),
       type: 'website',
       ogImage: OG_IMAGE,
+      breadcrumbs: [
+        { label: 'Inicio', to: '/' },
+        { label: 'Autor', to: '/autor/' }
+      ],
       indexable: true
     },
     {
@@ -230,6 +240,11 @@ export function siteRoutes() {
       ogImage: OG_IMAGE,
       published: s.published || s.updated,
       lastmod: s.updated,
+      breadcrumbs: [
+        { label: 'Inicio', to: '/' },
+        { label: 'Estudio', to: '/estudio/' },
+        { label: s.categoryLabel, to: `/estudio/?cat=${s.category}` }
+      ],
       indexable: true
     });
   }
@@ -278,10 +293,16 @@ export function siteRoutes() {
       ogImage: OG_IMAGE,
       published: l.published || l.updated,
       lastmod: l.updated,
+      breadcrumbs: [
+        { label: 'Inicio', to: '/' },
+        { label: 'Libros', to: '/biblia/libros/' },
+        { label: l.title, to: `/biblia/libros/${l.id}/` }
+      ],
       indexable: true
     });
   }
 
+  const personajesCat = site.personajesCategoryId || '03-personajes';
   for (const p of fichas) {
     routes.push({
       path: `/estudio/personajes/${p.slug}`,
@@ -291,6 +312,12 @@ export function siteRoutes() {
       ogImage: OG_IMAGE,
       published: p.published || p.updated,
       lastmod: p.updated,
+      breadcrumbs: [
+        { label: 'Inicio', to: '/' },
+        { label: 'Estudio', to: '/estudio/' },
+        { label: 'Personajes', to: `/estudio/?cat=${personajesCat}` },
+        { label: p.nombre, to: `/estudio/personajes/${p.slug}/` }
+      ],
       indexable: true
     });
   }

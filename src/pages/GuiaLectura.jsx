@@ -4,11 +4,12 @@ import { Link, useSearchParams } from 'react-router-dom';
 import autor from '../../content/autor.json';
 import BibleCta from '../components/BibleCta';
 import AuthorByline from '../components/AuthorByline';
+import Breadcrumb from '../components/Breadcrumb';
 import JsonLd from '../components/JsonLd';
 import { BOOK_BY_ID } from '../data/exegesis';
 import { GREEK_GUIDE, HEBREW_GUIDE } from '../data/guiaLectura';
 import { GUIA_DATES, guiaLecturaSeo } from '../lib/guiaSeo';
-import { AUTHOR_ID, articleSchema, pageGraphSchema } from '../lib/schema';
+import { AUTHOR_ID, articleSchema, breadcrumbSchema, pageGraphSchema } from '../lib/schema';
 import { SITE_URL, useSeo, useSite } from '../lib/site';
 
 import './Estudio.css';
@@ -486,6 +487,26 @@ export default function GuiaLectura() {
 
   const guiaSeo = guiaLecturaSeo(site.marca.nombre);
   useSeo({ type: 'article', ...guiaSeo });
+  const fromHebreoTop = params.get('origen') === 'hebreo';
+  const rawBackTop = params.get('volver') || '';
+  const backBookTop = BOOK_BY_ID.get(rawBackTop);
+  const backCapTop = Math.max(1, Number(params.get('cap')) || 1);
+  const backHrefTop = fromHebreoTop
+    ? backBookTop && backBookTop.testament === 'AT' && !backBookTop.codexOnly
+      ? `/biblia/hebreo?libro=${backBookTop.id}&cap=${backCapTop}`
+      : '/biblia/hebreo/'
+    : backBookTop
+      ? `/exegesis?libro=${backBookTop.id}&cap=${backCapTop}`
+      : '/exegesis/';
+  const crumbs = useMemo(
+    () => [
+      { label: 'Inicio', to: '/' },
+      { label: 'Biblia', to: '/biblia/' },
+      { label: fromHebreoTop ? 'Biblia Hebrea' : 'Exégesis comparada', to: backHrefTop },
+      { label: 'Guía de lectura', to: '/exegesis/guia/', current: true }
+    ],
+    [fromHebreoTop, backHrefTop]
+  );
   const jsonLd = useMemo(
     () =>
       pageGraphSchema({
@@ -500,10 +521,11 @@ export default function GuiaLectura() {
             publicado: GUIA_DATES.published,
             actualizado: GUIA_DATES.updated,
             autorId: AUTHOR_ID
-          })
+          }),
+          breadcrumbSchema(crumbs, `${SITE_URL}/exegesis/guia/`)
         ]
       }),
-    [site, guiaSeo.title, guiaSeo.description]
+    [site, guiaSeo.title, guiaSeo.description, crumbs]
   );
 
   const langParam = params.get('lengua');
@@ -582,15 +604,7 @@ export default function GuiaLectura() {
       <JsonLd data={jsonLd} />
       <header className="page-head guia__head">
         <div className="container">
-          <nav className="breadcrumb" aria-label="Migas de pan">
-            <Link to="/">Inicio</Link>
-            <span aria-hidden="true">/</span>
-            <Link to="/biblia">Biblia</Link>
-            <span aria-hidden="true">/</span>
-            <Link to={backHref}>{fromHebreo ? 'Biblia Hebrea' : 'Exégesis comparada'}</Link>
-            <span aria-hidden="true">/</span>
-            <span aria-current="page">Guía de lectura</span>
-          </nav>
+          <Breadcrumb items={crumbs} />
 
           <div className="guia__top-actions">
             <Link className="btn btn--ghost guia-btn" to={backHref}>

@@ -1,11 +1,10 @@
-import { Fragment, useMemo } from 'react';
-import { Link } from 'react-router-dom';
-
+import { useMemo } from 'react';
 import autor from '../../content/autor.json';
+import Breadcrumb from '../components/Breadcrumb';
 import JsonLd from '../components/JsonLd';
 import { assetUrl } from '../lib/assets';
 import { autorSeo } from '../lib/autorSeo';
-import { AUTHOR_ID, WEBSITE_ID, pageGraphSchema } from '../lib/schema';
+import { AUTHOR_ID, WEBSITE_ID, breadcrumbSchema, pageGraphSchema } from '../lib/schema';
 import { SITE_URL, useSeo, useSite } from '../lib/site';
 
 import './Estudio.css';
@@ -32,6 +31,13 @@ export default function Autor() {
   useSeo({ ...seo, type: 'website' });
 
   const pageUrl = `${SITE_URL}/autor/`;
+  const crumbs = useMemo(
+    () => [
+      { label: 'Inicio', to: '/' },
+      { label: 'Autor', to: '/autor/', current: true }
+    ],
+    []
+  );
   const jsonLd = useMemo(
     () =>
       pageGraphSchema({
@@ -47,34 +53,19 @@ export default function Autor() {
             inLanguage: 'es',
             mainEntity: { '@id': AUTHOR_ID },
             isPartOf: { '@id': WEBSITE_ID }
-          }
+          },
+          breadcrumbSchema(crumbs, pageUrl)
         ]
       }),
-    [site, pageUrl, seo.title, seo.description]
+    [site, pageUrl, seo.title, seo.description, crumbs]
   );
-
-  const crumbs = [
-    { label: 'Inicio', to: '/' },
-    { label: 'Autor', to: '/autor/' }
-  ];
 
   return (
     <main id="main" className="autor-page">
       <JsonLd data={jsonLd} />
       <header className="page-head">
         <div className="container">
-          <nav className="breadcrumb" aria-label="Migas de pan">
-            {crumbs.map((c, i) => (
-              <Fragment key={c.to}>
-                {i > 0 && <span aria-hidden="true">/</span>}
-                {i === crumbs.length - 1 ? (
-                  <span aria-current="page">{c.label}</span>
-                ) : (
-                  <Link to={c.to}>{c.label}</Link>
-                )}
-              </Fragment>
-            ))}
-          </nav>
+          <Breadcrumb items={crumbs} />
 
           <div className="autor-head">
             {autor.foto && (
