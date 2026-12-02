@@ -18,7 +18,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { APOLOGETICA_FASCICULOS } from '../src/lib/apologeticaSeo.js';
+import { APOLOGETICA_FASCICULOS, SHINCHEONJI_EN_PATH, shincheonjiEnSeo } from '../src/lib/apologeticaSeo.js';
 import { guiaLecturaSeo } from '../src/lib/guiaSeo.js';
 import { hebreoSeo } from '../src/lib/hebreoSeo.js';
 import { libroSeo, librosIndexSeo } from '../src/lib/librosSeo.js';
@@ -219,10 +219,34 @@ export function siteRoutes() {
   }
 
   // Apologética: fascículos publicados («Preguntas con la Biblia»).
+  const scjAlternates = [
+    { hreflang: 'es', path: '/apologetica/shincheonji' },
+    { hreflang: 'en', path: SHINCHEONJI_EN_PATH },
+    { hreflang: 'x-default', path: '/apologetica/shincheonji' }
+  ];
   for (const f of APOLOGETICA_FASCICULOS) {
     if (fs.existsSync(path.join(CONTENT, 'apologetica', f.preguntasFile))) {
-      routes.push({ path: f.path, ...f.seo(brand), type: 'article', ogImage: OG_IMAGE, indexable: true });
+      routes.push({
+        path: f.path,
+        ...f.seo(brand),
+        lang: 'es',
+        type: 'article',
+        ogImage: OG_IMAGE,
+        ...(f.slug === 'shincheonji' ? { alternates: scjAlternates } : {}),
+        indexable: true
+      });
     }
+  }
+  if (fs.existsSync(path.join(CONTENT, 'apologetica', 'shincheonji-preguntas-en.json'))) {
+    routes.push({
+      path: SHINCHEONJI_EN_PATH,
+      ...shincheonjiEnSeo(brand),
+      lang: 'en',
+      type: 'article',
+      ogImage: '/img/og/shincheonji-en.jpg',
+      alternates: scjAlternates,
+      indexable: true
+    });
   }
 
   // Índice de libros y una ruta por ficha que exista (no se publican fichas vacías).

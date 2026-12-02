@@ -7,11 +7,20 @@
  */
 
 export const SHINCHEONJI_PATH = '/apologetica/shincheonji';
+export const SHINCHEONJI_EN_PATH = '/en/apologetics/shincheonji';
 
 export const shincheonjiSeo = brand => ({
   title: `100 preguntas, solo con la Biblia — ${brand}`,
   description:
     'Para miembros y estudiantes de Shincheonji: 100 preguntas que se responden leyendo el versículo, en el griego del Codex Sinaiticus y en español, sin recortes.'
+});
+
+export const shincheonjiEnSeo = brand => ({
+  title: `100 questions, only with the Bible — ${brand}`,
+  description:
+    'For Shincheonji members and Bible students: 100 questions answered simply by reading the verse in Codex Sinaiticus Greek and English (WEB), plus 63 verbatim quotes from Lee Man-hee examined against Scripture.',
+  ogImage: '/img/og/shincheonji-en.jpg',
+  type: 'article'
 });
 
 export const APOLOGETICA_FASCICULOS = [
@@ -125,6 +134,7 @@ export const APOLOGETICA_FASCICULOS = [
 export const FASCICULO_BY_SLUG = new Map(APOLOGETICA_FASCICULOS.map(f => [f.slug, f]));
 
 export const apologeticaSeo = (slug, brand) => {
+  if (slug === 'shincheonji-en') return shincheonjiEnSeo(brand);
   const f = FASCICULO_BY_SLUG.get(slug);
   return f ? f.seo(brand) : { title: brand, description: '' };
 };

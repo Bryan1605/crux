@@ -14,8 +14,68 @@ import { exegesisPath } from '../data/exegesis';
 
 const pages = list => (list.length > 1 ? `pp. ${list.join(', ')}` : `p. ${list[0]}`);
 
-function Quote({ c }) {
+const DOC_UI = {
+  es: {
+    partLabel: id => `Parte ${id}`,
+    citesDefault: 'Lo que enseña Lee',
+    whatMeans: 'Qué significa esto',
+    patristicsDefault: 'Lo que testifican los Padres y la historia',
+    historyDefault: 'Precisiones históricas',
+    patristicSource: 'Fuente:',
+    patristicBook: 'Biblia Patrística',
+    churchConfesses: 'Lo que confiesa la iglesia',
+    ancientCreeds: 'Credos antiguos',
+    reformation: 'Reforma',
+    bibleSays: 'Lo que dice la Biblia',
+    bibleTrans: 'NTV',
+    navPartsAria: 'Partes del estudio',
+    introDefault: 'Lo que enseña Lee, con su libro en la mano',
+    questionsNavDefault: 'Preguntas con su libro',
+    questionsTitleDefault: 'Preguntas con su libro en la mano',
+    questionsIntroDefault:
+      'Cada pregunta indica la página del libro de Lee y el pasaje de la Biblia, para leerlos juntos.',
+    toBeFair: 'Para ser justos:'
+  },
+  en: {
+    partLabel: id => `Part ${id}`,
+    citesDefault: 'What Lee teaches',
+    whatMeans: 'What this means',
+    patristicsDefault: 'What the Church Fathers and history testify',
+    historyDefault: 'Historical notes',
+    patristicSource: 'Source:',
+    patristicBook: 'Patristic Bible',
+    churchConfesses: 'What the church confesses',
+    ancientCreeds: 'Ancient creeds',
+    reformation: 'Reformation',
+    bibleSays: 'What the Bible says',
+    bibleTrans: 'WEB',
+    navPartsAria: 'Sections of the study',
+    introDefault: 'What Lee teaches, with his own book in hand',
+    questionsNavDefault: 'Questions from his book',
+    questionsTitleDefault: 'Questions with his book in hand',
+    questionsIntroDefault:
+      'Each question gives the page number in Lee’s book alongside the Bible passage, so you can read them side by side.',
+    toBeFair: 'To be fair:'
+  }
+};
+
+function Quote({ c, lang = 'es' }) {
   const pag = pages(c.paginas);
+  if (lang === 'en') {
+    const label = c.obra || 'English · The Creation of Heaven and Earth';
+    return (
+      <figure className="scj-pair scj-pair--single scj-lee">
+        <blockquote className="scj-col scj-col--en" lang="en">
+          <p className="scj-lab">
+            <span>{label}</span>
+            <span>{pag}</span>
+          </p>
+          <p className="scj-en">“{c.en || c.es}”</p>
+          {c.nota && <p className="scj-lee__nota">{c.nota}</p>}
+        </blockquote>
+      </figure>
+    );
+  }
   if (!c.en) {
     const base = c.obra || 'Español · texto del libro';
     const label = c.autorCitado ? `${base} (citando a ${c.autorCitado})` : base;
@@ -109,25 +169,27 @@ function Patristica({ patristica }) {
   );
 }
 
-function Parte({ p, etiquetas }) {
+function Parte({ p, etiquetas, ui, lang }) {
   const { ortodoxia = [], reforma = [] } = p.confiesa || {};
   const citas = p.citas || p.lee || [];
   const citasNota = p.citasNota || p.leeNota;
+  const openQ = lang === 'en' ? '“' : '«';
+  const closeQ = lang === 'en' ? '”' : '»';
 
   return (
     <section id={`parte-${p.id}`} className="scj-block scj-parte" aria-labelledby={`parte-${p.id}-t`}>
-      <p className="scj-block__count">Parte {p.id}</p>
+      <p className="scj-block__count">{ui.partLabel(p.id)}</p>
       <h2 id={`parte-${p.id}-t`}>{p.titulo}</h2>
 
-      <h3>{etiquetas.citas || 'Lo que enseña Lee'}</h3>
+      <h3>{etiquetas.citas || ui.citesDefault}</h3>
       {citas.map(c => (
-        <Quote key={`${c.paginas.join('-')}-${(c.en || c.es).slice(0, 24)}`} c={c} />
+        <Quote key={`${c.paginas.join('-')}-${(c.en || c.es).slice(0, 24)}`} c={c} lang={lang} />
       ))}
       {citasNota && <p className="scj-doc-note">{citasNota}</p>}
 
       {p.significa?.texto && (
         <>
-          <h3>Qué significa esto</h3>
+          <h3>{ui.whatMeans}</h3>
           <p>{p.significa.texto}</p>
           {p.significa.puntos?.length > 0 && (
             <ul className="scj-doc-list">
@@ -143,11 +205,11 @@ function Parte({ p, etiquetas }) {
 
       {(ortodoxia.length > 0 || reforma.length > 0) && (
         <>
-          <h3>Lo que confiesa la iglesia</h3>
+          <h3>{ui.churchConfesses}</h3>
           <div className="scj-confiesa">
             {ortodoxia.length > 0 && (
               <div>
-                <h4>Credos antiguos</h4>
+                <h4>{ui.ancientCreeds}</h4>
                 <ul>
                   {ortodoxia.map(t => (
                     <li key={t}>{t}</li>
@@ -157,7 +219,7 @@ function Parte({ p, etiquetas }) {
             )}
             {reforma.length > 0 && (
               <div>
-                <h4>Reforma</h4>
+                <h4>{ui.reformation}</h4>
                 <ul>
                   {reforma.map(t => (
                     <li key={t}>{t}</li>
@@ -171,19 +233,24 @@ function Parte({ p, etiquetas }) {
 
       {p.biblia && (
         <>
-          <h3>Lo que dice la Biblia</h3>
+          <h3>{ui.bibleSays}</h3>
           {p.biblia.cita && (
             <blockquote className="scj-doc-verse">
-              <p>«{p.biblia.cita.texto}»</p>
+              <p>
+                {openQ}
+                {p.biblia.cita.texto}
+                {closeQ}
+              </p>
               <footer>
-                <Link to={exegesisPath(p.biblia.cita.ref)}>{p.biblia.cita.ref}</Link> · NTV
+                <Link to={exegesisPath(p.biblia.cita.esRef || p.biblia.cita.ref)}>{p.biblia.cita.ref}</Link> ·{' '}
+                {ui.bibleTrans}
               </footer>
             </blockquote>
           )}
           <ul className="scj-doc-list">
             {p.biblia.puntos.map(b => (
               <li key={b.ref}>
-                <Link to={exegesisPath(b.refs[0])}>{b.ref}</Link>: {b.texto}
+                <Link to={exegesisPath(b.esRefs?.[0] || b.refs[0])}>{b.ref}</Link>: {b.texto}
               </li>
             ))}
           </ul>
@@ -193,19 +260,19 @@ function Parte({ p, etiquetas }) {
   );
 }
 
-export default function ApologeticaDoctrina({ doctrina }) {
+export default function ApologeticaDoctrina({ doctrina, lang = 'es' }) {
+  const ui = DOC_UI[lang] || DOC_UI.es;
   const { libro, etiquetas = {} } = doctrina;
-  const bilingue = doctrina.partes.some(p => (p.citas || p.lee || []).some(c => Boolean(c.en)));
-  const introTitulo = etiquetas.introTitulo || 'Lo que enseña Lee, con su libro en la mano';
+  const bilingue = lang !== 'en' && doctrina.partes.some(p => (p.citas || p.lee || []).some(c => Boolean(c.en)));
+  const introTitulo = etiquetas.introTitulo || ui.introDefault;
   const preguntasId = etiquetas.preguntasId || 'preguntas-lee';
-  const preguntasNav = etiquetas.preguntasNav || 'Preguntas con su libro';
-  const preguntasTitulo = etiquetas.preguntasTitulo || 'Preguntas con su libro en la mano';
-  const preguntasIntro =
-    etiquetas.preguntasIntro || 'Cada pregunta indica la página del libro de Lee y el pasaje de la Biblia, para leerlos juntos.';
+  const preguntasNav = etiquetas.preguntasNav || ui.questionsNavDefault;
+  const preguntasTitulo = etiquetas.preguntasTitulo || ui.questionsTitleDefault;
+  const preguntasIntro = etiquetas.preguntasIntro || ui.questionsIntroDefault;
 
   return (
     <div className="scj-layout">
-      <nav className="scj-side" aria-label="Partes del estudio">
+      <nav className="scj-side" aria-label={ui.navPartsAria}>
         <ul>
           {doctrina.partes.map(p => (
             <li key={p.id}>
@@ -229,44 +296,60 @@ export default function ApologeticaDoctrina({ doctrina }) {
       <div className="scj-blocks">
         <section className="scj-card scj-doc-intro" aria-labelledby="scj-doc-t">
           <h2 id="scj-doc-t">{introTitulo}</h2>
-          {doctrina.obras?.length > 0 ? (
+          {lang === 'en' ? (
             <>
               <p>
-                Todas las citas proceden literalmente de publicaciones oficiales de la denominación, con indicación de
-                la obra y el número de página impreso para que puedas buscarlas y comprobarlas directamente (en obras en
-                inglés, se muestra el original junto a la traducción de Crux):
+                Every quote below comes verbatim from {libro.autor}’s book <em>{libro.titulo}</em> ({libro.edicion}), his
+                most comprehensive doctrinal work, with exact page numbers so you can look them up and verify them
+                yourself.
               </p>
-              <ul className="scj-doc-list">
-                {doctrina.obras.map(o => (
-                  <li key={`${o.titulo}-${o.edicion}`}>
-                    <strong>{o.autor}:</strong> <em>{o.titulo}</em> ({o.edicion}).
-                  </li>
-                ))}
-              </ul>
+              <p>
+                After each part, you will see what that teaching means, what the historic Christian church has always
+                confessed, and what the Bible says.
+              </p>
             </>
-          ) : bilingue ? (
-            <p>
-              Todas las citas son del libro de {libro.autor} <em>{libro.titulo}</em> ({libro.edicion}), su obra
-              doctrinal más completa. A un lado está el texto tal como está impreso en inglés, con su página; al otro,
-              nuestra traducción al español. Busca la página en el libro y compruébalo.
-            </p>
           ) : (
-            <p>
-              Todas las citas son del libro de {libro.autor} <em>{libro.titulo}</em> ({libro.edicion}). Se reproducen
-              textualmente con su número de página para que puedas buscarlas en el libro y comprobarlas directamente.
-            </p>
+            <>
+              {doctrina.obras?.length > 0 ? (
+                <>
+                  <p>
+                    Todas las citas proceden literalmente de publicaciones oficiales de la denominación, con indicación
+                    de la obra y el número de página impreso para que puedas buscarlas y comprobarlas directamente (en
+                    obras en inglés, se muestra el original junto a la traducción de Crux):
+                  </p>
+                  <ul className="scj-doc-list">
+                    {doctrina.obras.map(o => (
+                      <li key={`${o.titulo}-${o.edicion}`}>
+                        <strong>{o.autor}:</strong> <em>{o.titulo}</em> ({o.edicion}).
+                      </li>
+                    ))}
+                  </ul>
+                </>
+              ) : bilingue ? (
+                <p>
+                  Todas las citas son del libro de {libro.autor} <em>{libro.titulo}</em> ({libro.edicion}), su obra
+                  doctrinal más completa. A un lado está el texto tal como está impreso en inglés, con su página; al
+                  otro, nuestra traducción al español. Busca la página en el libro y compruébalo.
+                </p>
+              ) : (
+                <p>
+                  Todas las citas son del libro de {libro.autor} <em>{libro.titulo}</em> ({libro.edicion}). Se reproducen
+                  textualmente con su número de página para que puedas buscarlas en el libro y comprobarlas directamente.
+                </p>
+              )}
+              <p>
+                Después de cada parte verás qué significa esa enseñanza, lo que la iglesia ha confesado siempre y lo
+                que dice la Biblia.
+              </p>
+            </>
           )}
-          <p>
-            Después de cada parte verás qué significa esa enseñanza, lo que la iglesia ha confesado siempre y lo que
-            dice la Biblia.
-          </p>
           <p className="scj-doc-note">
-            <strong>Para ser justos:</strong> {doctrina.equidad}
+            <strong>{ui.toBeFair}</strong> {doctrina.equidad}
           </p>
         </section>
 
         {doctrina.partes.map(p => (
-          <Parte key={p.id} p={p} etiquetas={etiquetas} />
+          <Parte key={p.id} p={p} etiquetas={etiquetas} ui={ui} lang={lang} />
         ))}
 
         {doctrina.preguntas?.length > 0 && (
@@ -277,7 +360,8 @@ export default function ApologeticaDoctrina({ doctrina }) {
               {doctrina.preguntas.map(q => (
                 <li key={`${q.obra || ''}-${q.pagina}-${q.ref}-${q.texto.slice(0, 16)}`}>
                   <span className="scj-doc-questions__ref">
-                    {q.obra ? `${q.obra} · ` : ''}p. {q.pagina} · <Link to={exegesisPath(q.ref)}>{q.ref}</Link>
+                    {q.obra ? `${q.obra} · ` : ''}p. {q.pagina} ·{' '}
+                    <Link to={exegesisPath(q.esRef || q.ref)}>{q.ref}</Link>
                   </span>
                   {q.texto}
                 </li>

@@ -11,6 +11,7 @@ import { useSite } from './lib/site';
 const Admin = import.meta.env.DEV ? lazy(() => import('./pages/Admin/Admin')) : null;
 // Las páginas de apologética llevan su propio JSON (~30–50 KB): se cargan solo al entrar.
 const Shincheonji = lazy(() => import('./pages/Shincheonji'));
+const ShincheonjiEn = lazy(() => import('./pages/ShincheonjiEn'));
 const Adventismo = lazy(() => import('./pages/Adventismo'));
 const Dispensacionalismo = lazy(() => import('./pages/Dispensacionalismo'));
 const GuiaLectura = lazy(() => import('./pages/GuiaLectura'));
@@ -154,6 +155,14 @@ export default function App() {
             element={
               <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
                 <Shincheonji />
+              </Suspense>
+            }
+          />
+          <Route
+            path="/en/apologetics/shincheonji"
+            element={
+              <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
+                <ShincheonjiEn />
               </Suspense>
             }
           />

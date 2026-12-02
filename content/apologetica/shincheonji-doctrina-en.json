@@ -1,0 +1,985 @@
+{
+  "version": 1,
+  "fuente": {
+    "archivo": "content/apologetica/shincheonji-doctrina.json",
+    "actualizado": "2026-12-01",
+    "nota": "All Lee Man-hee quotes are verbatim from the 2nd English edition of The Creation of Heaven and Earth (2014), with all scan watermarks stripped and verified against the Spanish edition data."
+  },
+  "libro": {
+    "autor": "Lee Man-hee",
+    "titulo": "The Creation of Heaven and Earth",
+    "edicion": "2nd English edition, Shincheonji Press, 2014; Korean edition, 2007",
+    "archivo": "Internet Archive: book-the-creation-of-heaven-earth-readable"
+  },
+  "etiquetas": {
+    "introTitulo": "What Lee teaches, with his own book in hand",
+    "citas": "What Lee teaches",
+    "preguntasId": "preguntas-lee",
+    "preguntasNav": "Questions from his book",
+    "preguntasTitulo": "Questions with his book in hand",
+    "preguntasIntro": "Each question gives the page number in Lee's book alongside the Bible passage so you can compare them directly."
+  },
+  "equidad": "Lee also affirms several historic Christian truths: the virgin birth, the cross as atonement, and Jesus' bodily resurrection on the third day (pp. 74–77, 482). The issue is not that he denies everything, but what he adds and redefines: who Jesus is, who the Spirit is, and what is required to be saved.",
+  "partes": [
+    {
+      "id": "I",
+      "titulo": "God and the Trinity",
+      "lee": [
+        {
+          "paginas": [25, 27],
+          "en": "God is spirit, not flesh. … The name of the only God is Jehovah."
+        },
+        {
+          "paginas": [436],
+          "en": "God, who promised to come to the earth in the Old Testament (Is 19:1, 20; Hos 2), came as he promised to his one chosen pastor—Jesus."
+        },
+        {
+          "paginas": [436],
+          "en": "As the one who was chosen by God, Jesus served the spirit of God, and spoke God's words on his behalf (Jn 14:8-10, 12:44-45, 14:24)."
+        },
+        {
+          "paginas": [543],
+          "en": "When Jesus said, “I and the Father are one,” in Jn 10:30, he was referring to the fact that the spirit of God was in his physical body (Jn 14:10)."
+        },
+        {
+          "paginas": [544],
+          "en": "After Jesus ascended to heaven, however, God and Jesus were separated as two beings in the spiritual world."
+        },
+        {
+          "paginas": [31],
+          "en": "Thus, when the angel that sinned appeared, the spiritual world was divided in two—into the world of the holy spirits and the world of the evil spirits."
+        },
+        {
+          "paginas": [441],
+          "en": "Since the holy spirit is indeed a spirit, he speaks and works through a person just as a person blows a trumpet.",
+          "nota": "Footnote 5 of the book explains that the Korean word for “spirit” is shin, meaning “god, divine being, or spirit.”"
+        },
+        {
+          "paginas": [513],
+          "en": "When God created the heavens and the earth, he said, “Let us make humankind in our image, after our likeness,” (Gn 1:26). The word “us” in this verse refers both to God and to his angels that participated in the work of creation."
+        },
+        {
+          "paginas": [32],
+          "en": "Since Satan means divider and opposer, it should be obvious that anyone who breaks away from us and opposes us is Satan."
+        }
+      ],
+      "leeNota": "Neither the word “Trinity” nor the doctrine of the Trinity appears anywhere in the book: zero occurrences across all 595 pages.",
+      "significa": {
+        "texto": "Lee's framework is a single spirit-God who “comes” to indwell a chosen human vessel (first Jesus, and today the promised pastor), surrounded by holy or evil spirits locked in dualistic conflict. This echoes early teachings the historic church rejected:",
+        "puntos": [
+          "Adoptionism or dynamic monarchianism (Paul of Samosata, 3rd century): Jesus is treated as a man indwelt by God's spirit or power.",
+          "Separation into “two beings” after the ascension: denies that the Son is eternally one with the Father in the same divine essence.",
+          "The Holy Spirit reduced to “a spirit” among many, comparable to angels: denies the full deity and personhood of the Spirit.",
+          "Angels treated as co-creators in Genesis 1:26, combined with a spiritual dualism that labels anyone who leaves or opposes Shincheonji as Satan."
+        ]
+      },
+      "confiesa": {
+        "ortodoxia": [
+          "Nicene-Constantinopolitan Creed: Jesus Christ is “God from God, Light from Light, true God from true God, begotten, not made, of one Being with the Father”; the Holy Spirit is “the Lord, the giver of life… who with the Father and the Son is worshiped and glorified.”"
+        ],
+        "reforma": [
+          "Westminster Confession II.3: “In the unity of the Godhead there be three persons, of one substance, power, and eternity: God the Father, God the Son, and God the Holy Ghost.”",
+          "Heidelberg Catechism, Q. 25: there is only one God because he has revealed himself that “these three distinct persons are the one, true, eternal God.”"
+        ]
+      },
+      "biblia": {
+        "cita": {
+          "ref": "John 1:1",
+          "esRef": "Juan 1:1",
+          "texto": "In the beginning was the Word, and the Word was with God, and the Word was God."
+        },
+        "puntos": [
+          {
+            "ref": "Mt 28:19",
+            "refs": ["Matthew 28:19"],
+            "esRefs": ["Mateo 28:19"],
+            "texto": "one singular name for the Father, the Son, and the Holy Spirit."
+          },
+          {
+            "ref": "Jn 1:1, 3, 14",
+            "refs": ["John 1:1", "John 1:3", "John 1:14"],
+            "esRefs": ["Juan 1:1", "Juan 1:3", "Juan 1:14"],
+            "texto": "the Word was God, “All things were made through him. Without him, nothing was made that has been made,” and became flesh. Angels are not co-creators.",
+            "cita": ["All things were made through him. Without him, nothing was made that has been made."]
+          },
+          {
+            "ref": "Jn 17:5",
+            "refs": ["John 17:5"],
+            "esRefs": ["Juan 17:5"],
+            "texto": "the Son shared the Father's glory before the world existed—not a pastor chosen later in history."
+          },
+          {
+            "ref": "Acts 5:3-4",
+            "refs": ["Acts 5:3-4"],
+            "esRefs": ["Hechos 5:3-4"],
+            "texto": "to lie to the Holy Spirit is to lie to God."
+          },
+          {
+            "ref": "2 Cor 13:14",
+            "refs": ["2 Corinthians 13:14"],
+            "esRefs": ["2 Corintios 13:14"],
+            "texto": "trinitarian blessing in the Lord Jesus Christ, God, and the Holy Spirit."
+          }
+        ]
+      }
+    },
+    {
+      "id": "II",
+      "titulo": "Christ",
+      "lee": [
+        {
+          "paginas": [74],
+          "en": "Jesus, however, was conceived by the spirit in the body of a virgin. … For this reason, Jesus is the son of God and not the son of an ordinary man; he was born of God's seed."
+        },
+        {
+          "paginas": [85],
+          "en": "God has chosen a single pastor in every generation of the last 6,000 years of biblical history, from the time of Adam until today."
+        },
+        {
+          "paginas": [81],
+          "en": "God was with Jacob because he overcame. God was with Jesus because he overcame. In the same way, God will be with the one who overcomes, who is promised in Revelation."
+        },
+        {
+          "paginas": [80],
+          "en": "He will also sit with Jesus on his throne.",
+          "nota": "“He” refers to “the one who overcomes.”"
+        },
+        {
+          "paginas": [544],
+          "en": "Through whom does Jesus fulfill these prophecies? The prophecies will be fulfilled through the one who overcomes (Rv 2-3, 12, 15, 21:6-7) promised by Jesus."
+        },
+        {
+          "paginas": [436],
+          "en": "The first advocate is Jesus (1 Jn 2:1), and because Jesus said he would send another advocate (Jn 14:16-17, 26), the other advocate must not be Jesus."
+        },
+        {
+          "paginas": [427],
+          "en": "This means that the holy spirit who acts as the spiritual advocate is inside the chosen pastor who is the physical advocate (Jn 14:16-17)."
+        }
+      ],
+      "significa": {
+        "texto": "For Lee, Jesus is the sixth in a chain of chosen pastors, anointed because he “overcame,” whose work has to be completed by a successor. His second coming is not personal and visible, but his spirit working inside the promised pastor.",
+        "puntos": []
+      },
+      "confiesa": {
+        "ortodoxia": [
+          "Definition of Chalcedon (451): “one and the same Christ… truly God and truly man… in two natures, without confusion, without change, without division, without separation.”",
+          "Apostles' Creed: “from there he will come to judge the living and the dead.”"
+        ],
+        "reforma": [
+          "Westminster Confession VIII.2: “The Son of God, the second person in the Trinity, being very and eternal God… did, when the fullness of time was come, take upon him man's nature.”",
+          "Heidelberg Catechism, Q. 17–18: our mediator must be at the same time true man and true God."
+        ]
+      },
+      "biblia": {
+        "cita": {
+          "ref": "Colossians 2:9",
+          "esRef": "Colosenses 2:9",
+          "texto": "For in him all the fullness of the Deity dwells bodily,"
+        },
+        "puntos": [
+          {
+            "ref": "Jn 8:58",
+            "refs": ["John 8:58"],
+            "esRefs": ["Juan 8:58"],
+            "texto": "“before Abraham came into existence, I AM.”",
+            "cita": ["before Abraham came into existence, I AM."]
+          },
+          {
+            "ref": "Phil 2:6-7",
+            "refs": ["Philippians 2:6-7"],
+            "esRefs": ["Filipenses 2:6-7"],
+            "texto": "“existing in the form of God”: the Son is God before taking human nature.",
+            "cita": ["existing in the form of God"]
+          },
+          {
+            "ref": "Heb 1:3, 8",
+            "refs": ["Hebrews 1:3", "Hebrews 1:8"],
+            "esRefs": ["Hebreos 1:3", "Hebreos 1:8"],
+            "texto": "the Son is the exact image of God's substance, and the Father addresses him as “O God”.",
+            "cita": ["O God"]
+          },
+          {
+            "ref": "Heb 7:24-25",
+            "refs": ["Hebrews 7:24-25"],
+            "esRefs": ["Hebreos 7:24-25"],
+            "texto": "he “has his priesthood unchangeable” because he lives forever—it passes to no one else.",
+            "cita": ["has his priesthood unchangeable"]
+          },
+          {
+            "ref": "Acts 1:11",
+            "refs": ["Acts 1:11"],
+            "esRefs": ["Hechos 1:11"],
+            "texto": "he will come back “in the same way” as he went into the sky: visibly and bodily.",
+            "cita": ["in the same way"]
+          },
+          {
+            "ref": "Rev 3:21",
+            "refs": ["Revelation 3:21"],
+            "esRefs": ["Apocalipsis 3:21"],
+            "texto": "the promise of sitting with him on his throne is for “He who overcomes,” not for one exclusive modern leader.",
+            "cita": ["He who overcomes"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "III",
+      "titulo": "The Holy Spirit",
+      "lee": [
+        {
+          "paginas": [437],
+          "en": "The spirit of the advocate that Jesus sends to this earth chooses a pastor through whom to work."
+        },
+        {
+          "paginas": [440],
+          "en": "Just as God, who is also a spirit, worked through Jesus' flesh, the spirit of the truth, who acts as our advocate, dwells within and speaks through the promised pastor (Jn 14:16-17; Rv 19:9-10, 22:8-9, 16)."
+        },
+        {
+          "paginas": [441],
+          "en": "Just as Jesus and God are one (Jn 10:30), the pastor to whom the spirit of the advocate comes unites with that spirit."
+        },
+        {
+          "paginas": [544],
+          "en": "Therefore, the words of the one who overcomes are the words of the holy spirit within him; listening to the words of the one who overcomes is listening to the words of and being taught by the holy spirit within him."
+        },
+        {
+          "paginas": [442],
+          "en": "Today, which is the time of the second coming, nothing is more important for Christians than finding the pastor who acts as the advocate because he speaks on behalf of the spirit of truth."
+        },
+        {
+          "paginas": [165],
+          "en": "When the end of the age (i.e., the time of the second coming of Jesus) comes, it is no longer enough just to know God and Jesus. Believers must also know the pastor promised in the New Testament."
+        },
+        {
+          "paginas": [487],
+          "en": "The one who overcomes can only receive the white stone after he fights and overcomes his enemies, who are the Nicolaitans (Satan). … Only the one who receives the white stone knows the name written on it, which is why only the one who receives the white stone can reveal this mystery. Thus, it is only by finding the one who overcomes, that others are able to know the new name written on the stone."
+        }
+      ],
+      "significa": {
+        "texto": "This is the most serious claim in the book. Lee applies Jesus' promise of the Advocate (Helper) and the “white stone” of Revelation 2:17 to one single man—the promised pastor. Knowing God and Jesus is declared “no longer enough,” and Lee's own words are equated with the words of the Holy Spirit so no one can question him without supposedly opposing God.",
+        "puntos": [
+          "The “spiritual advocate” is subordinated to a “physical advocate” as the sole channel of truth today.",
+          "The promise of the white stone in Revelation 2:17—given to everyone who overcomes—is turned into Lee's exclusive credential of judicial authority."
+        ]
+      },
+      "confiesa": {
+        "ortodoxia": [
+          "Nicene-Constantinopolitan Creed: the Holy Spirit is “the Lord, the giver of life,” worshiped and glorified with the Father and the Son—never a created spirit or an angelic messenger."
+        ],
+        "reforma": [
+          "Westminster Confession XX.2 & I.6: God alone is Lord of the conscience, and nothing is to be added to Scripture “at any time, whether by new revelations of the Spirit, or traditions of men.”"
+        ]
+      },
+      "biblia": {
+        "puntos": [
+          {
+            "ref": "Jn 14:16-17",
+            "refs": ["John 14:16-17"],
+            "esRefs": ["Juan 14:16-17"],
+            "texto": "the Counselor is promised “with you,” the disciples, “forever”—not waiting for one man in the twentieth century.",
+            "cita": ["with you forever"]
+          },
+          {
+            "ref": "Acts 2:17",
+            "refs": ["Acts 2:17"],
+            "esRefs": ["Hechos 2:17"],
+            "texto": "God pours out his Spirit “on all flesh,” not through a single bottleneck.",
+            "cita": ["on all flesh"]
+          },
+          {
+            "ref": "1 Jn 2:27",
+            "refs": ["1 John 2:27"],
+            "esRefs": ["1 Juan 2:27"],
+            "texto": "“you don’t need for anyone to teach you” because the Spirit himself abides in believers.",
+            "cita": ["you don’t need for anyone to teach you"]
+          },
+          {
+            "ref": "Rom 8:9",
+            "refs": ["Romans 8:9"],
+            "esRefs": ["Romanos 8:9"],
+            "texto": "everyone who belongs to Christ has his Spirit."
+          },
+          {
+            "ref": "Eph 1:13",
+            "refs": ["Ephesians 1:13"],
+            "esRefs": ["Efesios 1:13"],
+            "texto": "believers were sealed with the Holy Spirit “having also believed” in Christ.",
+            "cita": ["having also believed, you were sealed"]
+          },
+          {
+            "ref": "1 Tim 2:5",
+            "refs": ["1 Timothy 2:5"],
+            "esRefs": ["1 Timoteo 2:5"],
+            "texto": "“there is one God, and one mediator between God and men, the man Christ Jesus”: Scripture leaves no room for a third promised mediator.",
+            "cita": ["there is one God, and one mediator"]
+          },
+          {
+            "ref": "Rev 2:17",
+            "refs": ["Revelation 2:17"],
+            "esRefs": ["Apocalipsis 2:17"],
+            "texto": "the white stone is promised to “him who overcomes” among the churches, not as a hidden monopoly belonging to one pastor.",
+            "cita": ["To him who overcomes"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "IV",
+      "titulo": "Salvation",
+      "lee": [
+        {
+          "paginas": [482],
+          "en": "Only the cross and Jesus' blood can resolve sin, and only those who believe in the cross can be atoned."
+        },
+        {
+          "paginas": [160],
+          "en": "Many people think they are saved just by believing in Jesus. Salvation, however, does not come just by calling on the name of the Lord. Salvation is given only to those who act according to God's will (Mt 7:21)."
+        },
+        {
+          "paginas": [160],
+          "en": "Ultimately, people who fail to follow the one promised pastor sent by Jesus do not really believe in Jesus (Jn 13:20). They claim to be believers, but the God they believe in is a figment of their own imaginations."
+        },
+        {
+          "paginas": [81],
+          "en": "At the end of the age, believers must find the promised pastor, the one who overcomes, in order to attain eternal life and enter the kingdom of heaven."
+        },
+        {
+          "paginas": [155],
+          "en": "At this time of judgment, only those who are born again of the water and the spirit inside the holy city are saved."
+        },
+        {
+          "paginas": [512],
+          "en": "Christians must believe that Jesus' promised return occurs according to this logic of betrayal, destruction, and salvation before they can receive that salvation by finding the place where Jesus' promises have been fulfilled."
+        },
+        {
+          "paginas": [485, 486],
+          "en": "God's family in the physical world is comprised of the 144,000 people of the twelve tribes of Shincheonji, who are sealed by God's seal, and the multitude who come out of the great tribulation … Their dwelling place is Shincheonji, which is the paradise of heaven where they will live together forever."
+        },
+        {
+          "paginas": [458],
+          "en": "From the moment Jesus began to preach the gospel, however, physical food was no longer the appropriate type of Passover meal. Jesus himself became the Passover lamb (1 Cor 5:7), and since that time, Jesus' words became the true spiritual Passover meal."
+        },
+        {
+          "paginas": [204],
+          "en": "This word from the book is opened at the second coming of the Lord. This is the new wine, and it is Jesus' flesh and blood that must be eaten in the new Passover. … Anyone who eats this flesh and blood will be saved and will attain eternal life by coming out of Babylon (Jn 6:51-58)."
+        },
+        {
+          "paginas": [506],
+          "en": "In the time of Revelation's fulfillment, some believers receive the mark (666) of the beast's name (Rv 13:11-18). … People who receive the mark of the beast are those who listen to the teachings of the beast, receive them into their hearts, and believe them. These people will suffer eternally in the fiery lake of burning sulfur."
+        },
+        {
+          "paginas": [513],
+          "en": "Believers must take up the word as their true teacher. Just belonging to a church that claims to be orthodox is not enough. There is no salvation for those who refuse to participate in the wedding banquet of Jesus. Their faith is ultimately futile."
+        }
+      ],
+      "significa": {
+        "texto": "Lee affirms the cross in words, then empties it in practice by adding conditions and redefining the New Covenant Passover and the Lord's Supper: salvation is no longer resting by faith in Christ crucified, nor proclaiming his death in the bread and cup, but eating the “opened scroll” taught exclusively by Lee, accepting the formula of “betrayal, destruction, and salvation,” leaving historic churches (equated with Babylon and the mark 666), and joining Shincheonji.",
+        "puntos": [
+          "Faith in the historic gospel and membership in an orthodox church are dismissed as “futile” faith.",
+          "Jesus' “flesh and blood” in the Passover are redefined as accepting Shincheonji's interpretive revelation.",
+          "Fear of eternal torment for receiving “666” is used to stop members from listening to any outside pastor."
+        ]
+      },
+      "confiesa": {
+        "ortodoxia": [
+          "Nicene-Constantinopolitan Creed: “we acknowledge one baptism for the forgiveness of sins.”",
+          "Apostles' Creed: “I believe in… the forgiveness of sins.”"
+        ],
+        "reforma": [
+          "Solus Christus, sola gratia, sola fide.",
+          "Westminster Confession XI.1: God justifies sinners “by imputing the obedience and satisfaction of Christ unto them, they receiving and resting on him and his righteousness by faith.”",
+          "Heidelberg Catechism, Q. 60 & 75: I am righteous before God “only by true faith in Jesus Christ… without any merit of my own,” and in the Lord's Supper Christ feeds us with his crucified body and shed blood—not with a later eschatological code."
+        ]
+      },
+      "biblia": {
+        "cita": {
+          "ref": "Ephesians 2:8",
+          "esRef": "Efesios 2:8",
+          "texto": "for by grace you have been saved through faith, and that not of yourselves; it is the gift of God,"
+        },
+        "puntos": [
+          {
+            "ref": "Acts 16:31",
+            "refs": ["Acts 16:31"],
+            "esRefs": ["Hechos 16:31"],
+            "texto": "“Believe in the Lord Jesus Christ, and you will be saved”.",
+            "cita": ["Believe in the Lord Jesus Christ, and you will be saved"]
+          },
+          {
+            "ref": "Jn 6:29",
+            "refs": ["John 6:29"],
+            "esRefs": ["Juan 6:29"],
+            "texto": "the work God requires is believing in the one he sent—Jesus."
+          },
+          {
+            "ref": "Lk 23:43",
+            "refs": ["Luke 23:43"],
+            "esRefs": ["Lucas 23:43"],
+            "texto": "the thief on the cross, with no Bible course or institutional seal: “today you will be with me in Paradise.”",
+            "cita": ["today you will be with me in Paradise."]
+          },
+          {
+            "ref": "1 Cor 11:26; Mt 26:29",
+            "refs": ["1 Corinthians 11:26", "Matthew 26:29"],
+            "esRefs": ["1 Corintios 11:26", "Mateo 26:29"],
+            "texto": "in the Lord's Supper “you proclaim the Lord’s death until he comes”; Jesus said he would drink the fruit of the vine anew “with you in my Father’s Kingdom,” not through a secret scroll in Korea.",
+            "cita": ["you proclaim the Lord’s death until he comes."]
+          },
+          {
+            "ref": "1 Jn 5:11-12",
+            "refs": ["1 John 5:11", "1 John 5:12"],
+            "esRefs": ["1 Juan 5:11", "1 Juan 5:12"],
+            "texto": "“He who has the Son has the life. He who doesn’t have God’s Son doesn’t have the life”—eternal life is in Christ himself.",
+            "cita": ["He who has the Son has the life."]
+          },
+          {
+            "ref": "Gal 1:6-9; 3:1-3",
+            "refs": ["Galatians 1:6-9", "Galatians 3:1-3"],
+            "esRefs": ["Gálatas 1:6-9", "Gálatas 3:1-3"],
+            "texto": "adding extra requirements to the gospel is a different gospel."
+          },
+          {
+            "ref": "Rom 10:13",
+            "refs": ["Romans 10:13"],
+            "esRefs": ["Romanos 10:13"],
+            "texto": "“Whoever will call on the name of the Lord will be saved.” On p. 160, Lee directly says calling on his name is not enough.",
+            "cita": ["Whoever will call on the name of the Lord will be saved."]
+          }
+        ]
+      }
+    },
+    {
+      "id": "V",
+      "titulo": "Revelation and Scripture",
+      "lee": [
+        {
+          "paginas": [83],
+          "en": "Only the one who comes in the position of Apostle John knows the true identity of these seven stars (angels), the real location of the church of the seven golden lampstands, and the true identity of the Nicolaitans. He knows the secrets of the seven stars and the church of the seven golden lampstands and the truth about the Nicolaitans because Jesus has shown and explained everything to him alone."
+        },
+        {
+          "paginas": [224],
+          "en": "It is only taught at Mt. Zion because the one person who witnessed the fulfillment of the New Testament prophecies (including Revelation) is at Mt. Zion.",
+          "nota": "What is “only taught” there is the “new song” of Revelation 14."
+        },
+        {
+          "paginas": [219],
+          "en": "The events in this chapter occur in a single place called the tabernacle of heaven. They do not take place all over the world.",
+          "nota": "The chapter being discussed is Revelation 13."
+        },
+        {
+          "paginas": [3],
+          "en": "Prophecies concern future events. Prophecies are written in figurative language and are always fulfilled according to the logic of betrayal, destruction, and salvation. New Testament prophecies, in particular, use the names of people and places mentioned in the Old Testament figuratively."
+        },
+        {
+          "paginas": [504],
+          "en": "No one who is consumed by a literal understanding of the Bible can understand the words that Jesus spoke figuratively. These people cannot be a part of God's kingdom; they are outsiders. In other words, they become wicked beasts that can never receive forgiveness for their sins (Mk 4:10-13)."
+        },
+        {
+          "paginas": [22],
+          "en": "In Mt 24, the people who belong to God fight against the people controlled by Satan. … In the midst of this event, only those who understand what is happening and escape to Mt. Zion will be saved."
+        }
+      ],
+      "significa": {
+        "texto": "Lee divides the entire Bible into four categories (history, teachings, prophecy, and fulfillment), forces every prophecy through the fixed mold of “betrayal, destruction, and salvation,” and declares that anyone who reads the Bible literally becomes a “wicked beast” who can never receive forgiveness. Once only one man at Mt. Zion (Shincheonji) holds the key to the figurative meaning, Scripture stops being the real authority—its interpreter becomes the authority.",
+        "puntos": [
+          "Biblical names (Zion, Babylon, Euphrates, the seven lampstands) are detached from their historical and theological context and turned into local codes for South Korea.",
+          "Discrediting literal and grammatical-historical reading prevents believers from testing Lee's claims against Scripture itself."
+        ]
+      },
+      "confiesa": {
+        "ortodoxia": [],
+        "reforma": [
+          "Sola Scriptura. Westminster Confession I.6 & I.9: the whole counsel of God concerning salvation is set down in Scripture, “unto which nothing at any time is to be added, whether by new revelations of the Spirit, or traditions of men,” and the infallible rule of interpretation of Scripture is Scripture itself—not a private seer."
+        ]
+      },
+      "biblia": {
+        "puntos": [
+          {
+            "ref": "Heb 1:1-2",
+            "refs": ["Hebrews 1:1-2"],
+            "esRefs": ["Hebreos 1:1-2"],
+            "texto": "God spoke “at the end of these days” by his Son.",
+            "cita": ["at the end of these days"]
+          },
+          {
+            "ref": "Jude 3",
+            "refs": ["Jude 1:3"],
+            "esRefs": ["Judas 1:3"],
+            "texto": "the faith was “once for all delivered to the saints.”",
+            "cita": ["once for all delivered to the saints"]
+          },
+          {
+            "ref": "2 Pet 1:20",
+            "refs": ["2 Peter 1:20"],
+            "esRefs": ["2 Pedro 1:20"],
+            "texto": "no prophecy of Scripture is of private interpretation."
+          },
+          {
+            "ref": "Mt 24:35",
+            "refs": ["Matthew 24:35"],
+            "esRefs": ["Mateo 24:35"],
+            "texto": "“Heaven and earth will pass away, but my words will not pass away”: Scripture remains clear and trustworthy for God's people without needing a secret 1984 key.",
+            "cita": ["Heaven and earth will pass away, but my words will not pass away."]
+          },
+          {
+            "ref": "Rev 1:3; 22:10",
+            "refs": ["Revelation 1:3", "Revelation 22:10"],
+            "esRefs": ["Apocalipsis 1:3", "Apocalipsis 22:10"],
+            "texto": "the book was delivered open to the churches: “Don’t seal up the words of the prophecy of this book”.",
+            "cita": ["Don’t seal up the words of the prophecy of this book"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "VI",
+      "titulo": "The Church and the Last Things",
+      "lee": [
+        {
+          "paginas": [85],
+          "en": "That place is Mt. Zion (Rv 14)—the new heaven and new earth, which is Shincheonji (Rv 21)."
+        },
+        {
+          "paginas": [210],
+          "en": "Their dead physical bodies do not come to life again because no one can inherit God's kingdom through physical flesh and blood alone."
+        },
+        {
+          "paginas": [210],
+          "en": "The heavenly souls of the dead resurrect and are transformed by uniting with the bodies of the living."
+        },
+        {
+          "paginas": [522],
+          "en": "Just as Jesus said, the spirits of the martyrs will enter the hearts of those who have been transformed and unite with them."
+        },
+        {
+          "paginas": [521],
+          "en": "The tombs in this passage represent Jerusalem, which became a spiritual tomb at that time (Mt 23).",
+          "nota": "The passage Lee is commenting on is John 5:24-29."
+        },
+        {
+          "paginas": [45],
+          "en": "In addition, 1984 was the year the universe completed its orbit and returned to its point of origin. It is the first year of the sexagenary cycle.",
+          "nota": "A footnote in Lee's book explains that the sexagenary cycle comes from the Chinese cyclic numeral system of sixty combinations."
+        },
+        {
+          "paginas": [106],
+          "en": "After New Spiritual Israel is created, the spirits of the martyrs, who sacrificed their lives for God and Jesus, unite with those who refused to worship the beast and its image or to receive its mark. These people are the twelve tribes (i.e., the 144,000) in the physical world that are mentioned in Rv 7 and Rv 14. Once they are together they reign with Christ for 1,000 years. This is called the first resurrection (Rv 20:4-6)."
+        },
+        {
+          "paginas": [252],
+          "en": "Who are those who sit on thrones and have been given the authority to judge? They are the twelve apostles (Mt 19:28; Lk 22:30), who died as martyrs. They, along with the twelve tribe leaders who are created today, sit on the twelve thrones of New Spiritual Israel and rule over its twelve tribes (Rv 7:4, 14:1-5)."
+        },
+        {
+          "paginas": [524],
+          "en": "We believe our spirits will live even if our bodies die, and that we will be transformed and live eternally if the resurrection takes place while we are still physically alive (Jn 11:25-27). … I pray that everyone would understand this concept and participate in the first resurrection (i.e., the unification of spirits and flesh), which Jesus promised. Jesus died to accomplish this work, and now he has become a spirit to work within us (Jn 14:20; Rv 3:20)."
+        }
+      ],
+      "significa": {
+        "texto": "Resurrection is no longer the bodily raising of the dead: for Lee, the first resurrection means the spirits of dead martyrs and the twelve apostles descending into the living bodies of the 144,000 and Shincheonji's twelve tribe leaders so they can live eternally in the flesh inside the “city of the millennium.” Meanwhile, the movement's founding year (1984) is justified using a Chinese zodiac/sexagenary cycle rather than Scripture.",
+        "puntos": [
+          "Dead believers' physical bodies “do not come to life again”: instead, their spirits inhabit living Shincheonji members.",
+          "The twelve apostolic thrones are transferred to twelve administrative tribe leaders in Korea.",
+          "Physical immortality in the current body is promised to those who achieve this spirit–flesh unification."
+        ]
+      },
+      "confiesa": {
+        "ortodoxia": [
+          "Apostles' Creed: “I believe in… the resurrection of the body.”"
+        ],
+        "reforma": [
+          "Westminster Confession XXXII.2: the dead shall be raised up “with the selfsame bodies, and none other, although with different qualities.”"
+        ]
+      },
+      "biblia": {
+        "puntos": [
+          {
+            "ref": "1 Cor 15:42-44",
+            "refs": ["1 Corinthians 15:42-44"],
+            "esRefs": ["1 Corintios 15:42-44"],
+            "texto": "what is sown perishable is the very body raised imperishable and transformed."
+          },
+          {
+            "ref": "Lk 24:39; Jn 20:27",
+            "refs": ["Luke 24:39", "John 20:27"],
+            "esRefs": ["Lucas 24:39", "Juan 20:27"],
+            "texto": "the risen Jesus has a real body of flesh and bones."
+          },
+          {
+            "ref": "Jn 5:28-29",
+            "refs": ["John 5:28-29"],
+            "esRefs": ["Juan 5:28-29"],
+            "texto": "“all who are in the tombs will hear his voice” and come out.",
+            "cita": ["all who are in the tombs will hear his voice"]
+          },
+          {
+            "ref": "Rev 20:4-6",
+            "refs": ["Revelation 20:4", "Revelation 20:5", "Revelation 20:6"],
+            "esRefs": ["Apocalipsis 20:4", "Apocalipsis 20:5", "Apocalipsis 20:6"],
+            "texto": "the martyrs “lived and reigned with Christ for a thousand years,” while the rest of the dead did not live until the thousand years ended—this is resurrection of the dead, not spirits entering living bodies in Korea.",
+            "cita": ["They lived and reigned with Christ for a thousand years."]
+          },
+          {
+            "ref": "Rev 21:1-4",
+            "refs": ["Revelation 21:1-4"],
+            "esRefs": ["Apocalipsis 21:1-4"],
+            "texto": "in the new heaven and new earth “Death will be no more”.",
+            "cita": ["Death will be no more"]
+          },
+          {
+            "ref": "Deut 18:10-12; Isa 47:13",
+            "refs": ["Deuteronomy 18:10-12", "Isaiah 47:13"],
+            "esRefs": ["Deuteronomio 18:10-12", "Isaías 47:13"],
+            "texto": "anchoring God's timeline in cosmic orbits or astrological cycles is precisely what Scripture forbids."
+          }
+        ]
+      }
+    },
+    {
+      "id": "VII",
+      "titulo": "Creation, Pre-Adamite Humanity, and the Broken Sabbath",
+      "lee": [
+        {
+          "paginas": [57, 58],
+          "en": "Most scholars say that the Earth's first life forms existed about 3.8 billion years ago and that the first primitive humans existed roughly 5 million years ago. … They are no longer in conflict if we accept that Adam was not the first human."
+        },
+        {
+          "paginas": [61],
+          "en": "Since I explained why Adam was not the first human, it should now be clear that God chose Adam from among the many people God had created. He chose Adam and gave him the breath of life so that he could be with him. … What, then, is the breath of life that God gave to Adam? It is God's word. Anyone without God's word is merely flesh"
+        },
+        {
+          "paginas": [88, 90],
+          "en": "These passages make it clear that the tree of life is a person who has become wise and righteous through God's word of life. … Because the tree of life in the spiritual world descends on and unites with Shincheonji (Rv 21:1-2), all nations must find Shincheonji to obtain healing and eternal life."
+        },
+        {
+          "paginas": [91, 92],
+          "en": "God did not plant the tree of the knowledge of good and evil. … Although God's words are the fruit of the tree of life that give life to our spirits, Satan's words are the fruit of the tree of the knowledge of good and evil."
+        },
+        {
+          "paginas": [171],
+          "en": "God, who created the spiritual realm, also created the physical realm over six days, and rested on the seventh. His rest was broken, however, by Adam's sin. … People have continuously disobeyed God ever since the sabbath was broken in Adam's time. This is why God was never able to rest and why he had to repeatedly carry out the work of re-creation."
+        }
+      ],
+      "significa": {
+        "texto": "Lee turns Genesis 1–3 into a pastoral recruitment allegory: Adam was not the first human being, only a pastor chosen out of pre-existing humanity; the “breath of life” is merely teaching; Eden's two trees are rival pastors (with the tree of knowledge planted by the devil, not God); and God supposedly could not keep his Sabbath rest for 6,000 years until Shincheonji appeared.",
+        "puntos": [
+          "If human beings and death already existed before Adam, Paul's entire argument in Romans 5:12–19—that sin and death entered the world through one man—collapses.",
+          "Allegorizing the tree of life as Shincheonji converts a universal biblical promise into institutional exclusivity."
+        ]
+      },
+      "confiesa": {
+        "ortodoxia": [
+          "Nicene-Constantinopolitan Creed: God the Father is “Maker of heaven and earth, of all things visible and invisible.”",
+          "Patristic consensus (Irenaeus, Augustine): Adam was created as the historical head of humanity, and every tree in Eden came from God's good creation."
+        ],
+        "reforma": [
+          "Westminster Confession IV.2 & VI.1–3: God created man and woman as our first parents and “the root of all mankind,” and the guilt and death of Adam's first sin were conveyed to all their posterity by ordinary generation."
+        ]
+      },
+      "biblia": {
+        "cita": {
+          "ref": "Genesis 2:7",
+          "esRef": "Génesis 2:7",
+          "texto": "Yahweh God formed man from the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul."
+        },
+        "puntos": [
+          {
+            "ref": "1 Cor 15:45",
+            "refs": ["1 Corinthians 15:45"],
+            "esRefs": ["1 Corintios 15:45"],
+            "texto": "Paul literally affirms that “The first man, Adam, became a living soul.”",
+            "cita": ["The first man, Adam, became a living soul."]
+          },
+          {
+            "ref": "Rom 5:12",
+            "refs": ["Romans 5:12"],
+            "esRefs": ["Romanos 5:12"],
+            "texto": "“sin entered into the world through one man, and death through sin”—there was no pre-Adamite human world.",
+            "cita": ["sin entered into the world through one man"]
+          },
+          {
+            "ref": "Gen 2:9, 17",
+            "refs": ["Genesis 2:9", "Genesis 2:17"],
+            "esRefs": ["Génesis 2:9", "Génesis 2:17"],
+            "texto": "it was “Yahweh God” who made “the tree of life in the middle of the garden and the tree of the knowledge of good and evil” grow—not Satan.",
+            "cita": ["the tree of life in the middle of the garden and the tree of the knowledge of good and evil"]
+          },
+          {
+            "ref": "Col 2:16-17; Heb 4:9-10",
+            "refs": ["Colossians 2:16", "Colossians 2:17", "Hebrews 4:9", "Hebrews 4:10"],
+            "esRefs": ["Colosenses 2:16", "Colosenses 2:17", "Hebreos 4:9", "Hebreos 4:10"],
+            "texto": "Sabbath days were a shadow whose substance is Christ; “There remains therefore a Sabbath rest for the people of God,” fulfilled in him—not in South Korea.",
+            "cita": ["There remains therefore a Sabbath rest for the people of God."]
+          }
+        ]
+      }
+    },
+    {
+      "id": "VIII",
+      "titulo": "The Three Types of Israel and the End of the Historic Church",
+      "lee": [
+        {
+          "paginas": [514, 515],
+          "en": "Let us learn about Israel and the twelve tribes. There are three types of Israel: Physical Israel, Spiritual Israel, and New Spiritual Israel. … New Spiritual Israel is created after Spiritual Israel is judged and comes to an end. The end of Spiritual Israel is prophesied figuratively when Rv 6 says that the sun and the moon in heaven become dark and the stars fall to the earth."
+        },
+        {
+          "paginas": [132],
+          "en": "Before he returns, however, Spiritual Israel, which was created through the seed of the word sown by Jesus, must betray its covenant (2 Thes 2:1-4). Revelation 2 and 3 contain detailed prophecies about the events of this betrayal of the first heaven (i.e., God's chosen people of Spiritual Israel—Christians)."
+        },
+        {
+          "paginas": [217, 218],
+          "en": "The beast that receives great power from the dragon invades the tabernacle of God's chosen people, defeats them, and rules over the holy tabernacle for 42 months (Rv 11:2). … The tabernacle of heaven in this chapter refers to the church of the seven golden lampstands."
+        },
+        {
+          "paginas": [165],
+          "en": "All other pastors, in charge of caring for sheep, are general pastors in the same position as the Jewish pastors (leaders) at the time of the first coming. When the promised pastor comes, these general pastors should hand the sheep they have cared for over to him. … Just because a church has a cross on it and claims to believe in Jesus does not make it the church promised in the Bible. General churches, which are not the promised church, have names created by men and hold services that convey a man-made gospel."
+        },
+        {
+          "paginas": [166],
+          "en": "The only theological seminary Jesus promised is the place where the pastor, who eats the scroll opened by Jesus (Rv 10), teaches the words of that scroll without cost according to the Bible (Rv 21:6). Revelation 14:1-5 calls this place Mt. Zion."
+        }
+      ],
+      "significa": {
+        "texto": "The entire history of the Christian church—which Lee calls “Spiritual Israel”—is declared apostate, judged, and ended in Revelation 6, while all of Revelation 2–3 and 13 is shrunk down to a local conflict at a single temple in Gwacheon, South Korea. Every historic church is dismissed as preaching a “man-made gospel,” and Christian pastors are told to hand over their congregations to Shincheonji.",
+        "puntos": [
+          "Directly contradicts Christ's promise in Matthew 16:18 that the gates of Hades will never prevail against his church.",
+          "Provides the theological rationale for covert recruiting inside existing churches, since pastors are expected to surrender their sheep to the “promised pastor.”"
+        ]
+      },
+      "confiesa": {
+        "ortodoxia": [
+          "Nicene-Constantinopolitan Creed: “We believe in one holy catholic and apostolic Church.”"
+        ],
+        "reforma": [
+          "Westminster Confession XXV.5: “nevertheless, there shall be always a Church on earth to worship God according to his will.”"
+        ]
+      },
+      "biblia": {
+        "cita": {
+          "ref": "Matthew 16:18",
+          "esRef": "Mateo 16:18",
+          "texto": "I also tell you that you are Peter, and on this rock I will build my assembly, and the gates of Hades will not prevail against it."
+        },
+        "puntos": [
+          {
+            "ref": "Eph 3:21",
+            "refs": ["Ephesians 3:21"],
+            "esRefs": ["Efesios 3:21"],
+            "texto": "“to him be the glory in the assembly and in Christ Jesus to all generations forever and ever”: the church does not expire after 2,000 years.",
+            "cita": ["to him be the glory in the assembly and in Christ Jesus to all generations forever and ever."]
+          },
+          {
+            "ref": "Jn 10:16",
+            "refs": ["John 10:16"],
+            "esRefs": ["Juan 10:16"],
+            "texto": "“They will become one flock with one shepherd”—Jesus never abdicates his office as Good Shepherd to a Korean pastor.",
+            "cita": ["They will become one flock with one shepherd."]
+          },
+          {
+            "ref": "Gal 1:8",
+            "refs": ["Galatians 1:8"],
+            "esRefs": ["Gálatas 1:8"],
+            "texto": "anyone preaching another gospel besides the apostolic gospel falls under condemnation, not into a “new Israel.”",
+            "cita": ["let him be cursed."]
+          },
+          {
+            "ref": "Mt 24:35",
+            "refs": ["Matthew 24:35"],
+            "esRefs": ["Mateo 24:35"],
+            "texto": "Christ's words never pass away or get replaced by a sectarian three-stage dispensational scheme."
+          }
+        ]
+      }
+    },
+    {
+      "id": "IX",
+      "titulo": "Polemics Against Historic Churches, Calvinism, and Hades",
+      "lee": [
+        {
+          "paginas": [542],
+          "en": "We at Shincheonji Church of Jesus do not acknowledge as orthodox the methods or doctrines of Calvinism that seek to convert others by force and seize ecclesiastical authority by unsavory means. … Calvinism also insists on predestination, but Shincheonji does not acknowledge predestination as truth."
+        },
+        {
+          "paginas": [541],
+          "en": "Those who have left the twelve tribes of Shincheonji have created sects among us. They left their positions of authority and their homes. They have opposed us claiming that Shincheonji fears them because they have united with the pastors who work for the conversion education program. They have united with the world, and this action has revealed to whom they belong."
+        },
+        {
+          "paginas": [104],
+          "en": "Since Jesus ascended to God in the spiritual realm he has been working toward this end, but he has also been working to deliver the gospel to the spirits in prison (1 Pt 3:18-19). He has been doing this so that despite the judgment their flesh has received because of their sins, their spirits may live just as God does (1 Pt 4:6). … Those spirits who receive salvation by accepting the gospel after death will also come with the Lord (1 Thes 4:13-14, 5:1-9)."
+        },
+        {
+          "paginas": [546],
+          "en": "After Jesus returned to the Father, he even went to preach the gospel to the spirits of those who had died since the time of Adam (1 Pt 3:18-19). Through the twelve disciples, the spirits of the martyrs, and through Jesus preaching the gospel in the spiritual world, Christianity has proclaimed the gospel in heaven, on earth, and even to the spirits in Hades—the world of the dead."
+        }
+      ],
+      "significa": {
+        "texto": "Near the end of the book, Lee openly attacks historic Reformed and Protestant churches (rejecting predestination and framing theological discernment as “church member hunting”), insulates members by labeling former members as belonging to the world and Satan, and teaches post-mortem salvation for spirits accepting the gospel in Hades after death.",
+        "puntos": [
+          "Equates biblical testing of spirits (1 John 4:1) with illegitimate persecution so members dismiss any outside examination.",
+          "Introduces a second chance for salvation in Hades after physical death, contrary to Scripture's clear teaching that judgment follows one death."
+        ]
+      },
+      "confiesa": {
+        "ortodoxia": [
+          "Ecumenical and patristic consensus: after death there is no second conversion and no crossing between judgment and Abraham's side (Luke 16:26)."
+        ],
+        "reforma": [
+          "Westminster Confession III.1–5 & XXXII.1: God freely ordained whatever comes to pass and chose his people in Christ before the foundation of the world; after death souls immediately go to heaven or hell without any intermediate realm or second-chance preaching."
+        ]
+      },
+      "biblia": {
+        "cita": {
+          "ref": "Hebrews 9:27",
+          "esRef": "Hebreos 9:27",
+          "texto": "Inasmuch as it is appointed for men to die once, and after this, judgment,"
+        },
+        "puntos": [
+          {
+            "ref": "Lk 16:26",
+            "refs": ["Luke 16:26"],
+            "esRefs": ["Lucas 16:26"],
+            "texto": "between the saved and the lost “there is a great gulf fixed” that no one can cross after death.",
+            "cita": ["there is a great gulf fixed"]
+          },
+          {
+            "ref": "Rom 8:29-30",
+            "refs": ["Romans 8:29", "Romans 8:30"],
+            "esRefs": ["Romanos 8:29", "Romanos 8:30"],
+            "texto": "predestination was not invented by Calvin: “For whom he foreknew, he also predestined to be conformed to the image of his Son”.",
+            "cita": ["For whom he foreknew, he also predestined to be conformed to the image of his Son"]
+          },
+          {
+            "ref": "1 Jn 4:1",
+            "refs": ["1 John 4:1"],
+            "esRefs": ["1 Juan 4:1"],
+            "texto": "testing doctrine is not “member hunting”: Scripture commands, “don’t believe every spirit, but test the spirits”.",
+            "cita": ["don’t believe every spirit, but test the spirits"]
+          },
+          {
+            "ref": "1 Jn 2:19",
+            "refs": ["1 John 2:19"],
+            "esRefs": ["1 Juan 2:19"],
+            "texto": "leaving a human religious group does not make someone Satan's agent; leaving doctrinal error can be obedience to Scripture."
+          },
+          {
+            "ref": "2 Tim 3:16-17",
+            "refs": ["2 Timothy 3:16", "2 Timothy 3:17"],
+            "esRefs": ["2 Timoteo 3:16", "2 Timoteo 3:17"],
+            "texto": "“Every Scripture is God-breathed” and fully equips believers to test every teaching.",
+            "cita": ["Every Scripture is God-breathed"]
+          }
+        ]
+      }
+    }
+  ],
+  "preguntas": [
+    {
+      "pagina": 436,
+      "ref": "Jn 1:1, 14",
+      "esRef": "Juan 1:1",
+      "texto": "If God “came to his one chosen pastor—Jesus,” is Jesus truly God, or merely a man indwelt by God? Why does John 1:14 say “The Word became flesh”?"
+    },
+    {
+      "pagina": 544,
+      "ref": "Jn 17:5",
+      "esRef": "Juan 17:5",
+      "texto": "If after his ascension “God and Jesus were separated as two beings,” how did the Son share the Father's glory “before the world existed”?"
+    },
+    {
+      "pagina": 85,
+      "ref": "Heb 1:1-2",
+      "esRef": "Hebreos 1:1-2",
+      "texto": "If Jesus is just one more link in a chain of “a single pastor in every generation,” why does Hebrews say God spoke his final word “by his Son”?"
+    },
+    {
+      "pagina": 513,
+      "ref": "Jn 1:3",
+      "esRef": "Juan 1:3",
+      "texto": "If “us” in Genesis 1:26 includes angels as co-creators, why does John 1:3 state that without the Word nothing was made that has been made?"
+    },
+    {
+      "pagina": 441,
+      "ref": "Acts 5:3-4",
+      "esRef": "Hechos 5:3-4",
+      "texto": "If the Holy Spirit is merely “a spirit” comparable to angels, why does Scripture equate lying to the Holy Spirit with lying to God?"
+    },
+    {
+      "pagina": 544,
+      "ref": "Jn 14:16-17",
+      "esRef": "Juan 14:16-17",
+      "texto": "If listening to the one who overcomes is the only way to hear the Spirit, why did Jesus promise the Counselor “with you,” his disciples, “forever”?"
+    },
+    {
+      "pagina": 487,
+      "ref": "Rev 2:17",
+      "esRef": "Apocalipsis 2:17",
+      "texto": "If the white stone grants exclusive authority to one man alone, why does Jesus promise it “to him who overcomes” across the churches?"
+    },
+    {
+      "pagina": 160,
+      "ref": "Rom 10:13",
+      "esRef": "Romanos 10:13",
+      "texto": "Lee says salvation does not come by calling on the name of the Lord; Paul writes, “Whoever will call on the name of the Lord will be saved.” Whom should we believe?"
+    },
+    {
+      "pagina": 81,
+      "ref": "Acts 4:12",
+      "esRef": "Hechos 4:12",
+      "texto": "If reaching eternal life requires finding “the promised pastor,” what does Acts 4:12 mean by “no other name under heaven”?"
+    },
+    {
+      "pagina": 204,
+      "ref": "1 Cor 11:26",
+      "esRef": "1 Corintios 11:26",
+      "texto": "If eating Jesus' flesh and blood in the Passover means accepting an opened scroll in Korea, why does Paul say that in the bread and cup believers “proclaim the Lord’s death until he comes”?"
+    },
+    {
+      "pagina": 506,
+      "ref": "Gal 1:8",
+      "esRef": "Gálatas 1:8",
+      "texto": "On what biblical basis are the teachings of every pastor outside Shincheonji equated with the mark 666 that leads to the lake of fire?"
+    },
+    {
+      "pagina": 504,
+      "ref": "Rev 22:10",
+      "esRef": "Apocalipsis 22:10",
+      "texto": "If anyone who understands the Bible literally becomes a “wicked beast” who can never be forgiven, why did the angel tell John, “Don’t seal up the words of the prophecy of this book”?"
+    },
+    {
+      "pagina": 58,
+      "ref": "Rom 5:12",
+      "esRef": "Romanos 5:12",
+      "texto": "If millions of humans lived and died before Adam and Adam was only a chosen pastor, how did “sin enter into the world through one man, and death through sin”?"
+    },
+    {
+      "pagina": 515,
+      "ref": "Mt 16:18",
+      "esRef": "Mateo 16:18",
+      "texto": "If “Spiritual Israel” (the Christian church) betrayed God and ended in Revelation 6, did Christ's promise that “the gates of Hades will not prevail against it” fail?"
+    },
+    {
+      "pagina": 210,
+      "ref": "1 Cor 15:42-44",
+      "esRef": "1 Corintios 15:42-44",
+      "texto": "If dead physical bodies “do not come to life again,” what exactly is sown in dishonor and raised in glory?"
+    },
+    {
+      "pagina": 252,
+      "ref": "Mt 19:28",
+      "esRef": "Mateo 19:28",
+      "texto": "Where does Scripture teach that the twelve apostles share the twelve thrones with twelve administrative tribe leaders founded in Korea?"
+    },
+    {
+      "pagina": 104,
+      "ref": "Heb 9:27",
+      "esRef": "Hebreos 9:27",
+      "texto": "If spirits in Hades receive salvation by accepting the gospel after death, why does Hebrews state that it is appointed to die once and after this comes judgment?"
+    },
+    {
+      "pagina": 45,
+      "ref": "Deut 18:10",
+      "esRef": "Deuteronomio 18:10",
+      "texto": "Since when does God's prophetic calendar depend on the Chinese sexagenary cycle?"
+    }
+  ]
+}

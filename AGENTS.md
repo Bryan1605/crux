@@ -56,7 +56,7 @@ npm run dev        # http://localhost:5173/  (panel /admin solo en dev)
 
 ## Arquitectura (lo que no se ve en los nombres)
 
-- **SPA en GitHub Pages con subpath `/crux/`**. `BrowserRouter` usa `basename={import.meta.env.BASE_URL}`. Todo archivo estático debe pasar por `assetUrl()` de `src/lib/assets.js`; un `/img/...` crudo rompe en Pages.
+- **SPA estática con doble destino: Cloudflare Pages en el apex (BASE_PATH=/) y espejo en GitHub Pages con subpath /crux/.**
 - **Doble estrategia para rutas profundas**: `404.html` guarda la ruta en `sessionStorage` y `src/main.jsx` la restaura antes de montar el router. Además, `plugins/prerender.mjs` escribe `dist/<ruta>/index.html` para las rutas públicas con su título, descripción, canonical y OG.
 - **Rutas y SEO**: `scripts/routes-lib.mjs` es la fuente única. Al añadir una ruta hay que registrarla ahí; el `sitemap`, el prerender y `qa:prod` la leen. Los títulos/descripciones deben coincidir literalmente con `useSeo()`.
 - **Contenido**: `content/` se sirve por `plugins/content-api.mjs` (`/api/content/*`). Solo `configureServer` (dev) tiene escritura; en build no existe. `/admin` está gateado con `import.meta.env.DEV` en `src/App.jsx`.
@@ -72,7 +72,7 @@ npm run dev        # http://localhost:5173/  (panel /admin solo en dev)
 ## Gotchas
 
 1. **No ejecutes comandos de Web Crux desde `Portafolio/`**: son dos proyectos distintos.
-2. **`BASE_PATH` solo se define en CI**. En local es `/`; no lo hardcodees.
+2. **BASE_PATH solo se define en CI. En local es /; no lo hardcodees» pasa a: «BASE_PATH solo se define en CI: / en producción, /crux/ en el espejo. En local es /. No lo hardcodees y no lo uses para construir URLs canónicas.**
 3. **`assetUrl()` es obligatorio** para `/img/` y `/textos/`; los enlaces internos usan el router o el base.
 4. **`/admin` no existe en producción** y no tiene autenticación; no lo uses como API pública.
 5. **No borres ni reescribas contenido del usuario** sin revisar. Los backups del panel viven en `content/.history/` (ignorado).
@@ -93,3 +93,61 @@ npm run dev        # http://localhost:5173/  (panel /admin solo en dev)
 - Publicado: `npm run qa:prod`.
 - Reporta los comandos ejecutados y su resultado; no afirmes que está verde sin haberlo corrido.
 - Si cambias una decisión del proyecto bíblico, actualiza `docs/proyecto-biblico/ESTADO.md` y `DECISIONES.md`.
+
+## Despliegue y hosts
+
+- **Producción:** Cloudflare Pages, dominio apex `https://cruxestudios.com/`,
+  build con `BASE_PATH=/`. Es el único host canónico.
+- **Espejo:** GitHub Pages en `https://bryan1605.github.io/crux/`, build con
+  `BASE_PATH=/crux/`. Sirve para previsualizar rutas profundas sin desplegar a
+  producción; **no debe competir en el índice**.
+- **Regla de host:** el host canónico vive en una constante única
+  (`SITE_URL` en `src/lib/site.js`). Canonical, `og:url`, `og:image`,
+  `twitter:image`, `sitemap.xml`, `robots.txt` y todo `@id` de schema se
+  construyen sobre esa constante. **Prohibido derivarlos de `location`,
+  `BASE_URL` o `import.meta.env.BASE_URL`.**
+- **Espejo no indexable:** si `BASE_PATH !== '/'`, el prerender emite
+  `<meta name="robots" content="noindex, follow">` y conserva la canonical al
+  apex. Producción emite `index, follow`.
+- `BASE_PATH` solo existe en CI: `/` en el workflow de producción, `/crux/` en
+  el del espejo. Nunca se hardcodea.
+- `public/_headers` y `public/_redirects` son archivos de despliegue de
+  Cloudflare Pages y están versionados. **No añadas una reescritura catch-all
+  `/*` → `/index.html`**: las rutas públicas se prerenderizan y el catch-all
+  convertiría los 404 reales en 200.
+- El `404.html` con `sessionStorage` es solo para rutas no prerenderizadas.
+- **Analítica:** Cloudflare Web Analytics, sin cookies, inyectada por el borde.
+  No requiere banner ni ruta legal. No la quites ni la confundas con un
+  consentimiento pendiente.
+
+## SEO — reglas específicas
+
+1. **Ruta nueva = 5 registros.** `scripts/routes-lib.mjs`, `useSeo()` de la
+   vista, prerender, sitemap y navegación (en `content/site.json` si aplica).
+   Si falta uno, la tarea no está terminada.
+2. `title` y `description` de `routes-lib.mjs` y de `useSeo()` deben ser
+   **literalmente idénticos**. El QA compara.
+3. Toda ruta con contenido lleva `og:type="article"`. `website` solo en home,
+   índices, buscador y utilitarias.
+4. Una sola etiqueta `twitter:card` por documento.
+5. Toda imagen de contenido lleva `alt` descriptivo (sujeto + contexto, ≤125
+   caracteres). `alt=""` solo para decorativas. Toda referencia nueva a `/img/`
+   pasa por `assetUrl()` y el archivo debe existir antes de `qa:imagenes`.
+6. `description` escrita a mano, 150–160 caracteres, con un dato concreto.
+   Prohibido truncar con "…" y prohibido reutilizar una description.
+7. Un único bloque JSON-LD por página, construido en `src/lib/schema.js` y
+   montado con `<JsonLd />`. Nada de JSON-LD suelto en componentes.
+8. Campo nuevo en un JSON de `content/` = actualizar `contentGuard` en
+   `vite.config.js` **antes** de usarlo, o el build falla.
+9. No editar a mano `content/estudios.json` ni `content/busquedas.json`.
+10. Los enlaces internos se escriben con barra final, igual que el canonical y
+    el sitemap.
+11. Ningún cambio de SEO se da por bueno sin `npm run build` verde y
+    `qa:vistas` + `qa:enlaces` + `qa:a11y` ejecutados.
+12. Antes de tocar fichas, teología, traducciones o hebreo: leer
+    `docs/proyecto-biblico/README.md`.
+13. El sitemap no puede contener ni una URL de `bryan1605.github.io`.
+14. **Rutas en inglés (`/en/`):** usan secciones traducidas al inglés
+    (`/en/apologetics/shincheonji/`, nunca mezcladas con `/apologetica/`),
+    con `<html lang="en">`, `hreflang` recíproco (`es`, `en`, `x-default`) y
+    su propia `og:image`.

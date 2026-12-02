@@ -227,7 +227,7 @@ export function useSite() {
 /**
  * SEO por página: título, descripción, OG y Twitter.
  */
-export function useSeo({ title, description, ogImage }) {
+export function useSeo({ title, description, ogImage, type = 'website' }) {
   const site = useSite();
   useEffect(() => {
     const t = typeof title === 'function' ? title(site) : title;
@@ -268,12 +268,12 @@ export function useSeo({ title, description, ogImage }) {
     setOG('og:description', d);
     setOG('og:url', window.location.href);
     setOG('og:image', image);
-    setOG('og:type', 'website');
+    setOG('og:type', type);
     setOG('twitter:card', 'summary_large_image');
     setOG('twitter:title', t);
     setOG('twitter:description', d);
     setOG('twitter:image', image);
-  }, [site, title, description, ogImage]);
+  }, [site, title, description, ogImage, type]);
 }
 
 export default SITE;

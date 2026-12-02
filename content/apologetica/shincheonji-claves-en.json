@@ -1,0 +1,1252 @@
+{
+  "_nota": "English (WEB) and Codex Sinaiticus Greek highlight phrases for /en/apologetics/shincheonji. Every \"en\" phrase must match verbatim inside one verse of its \"web\" passage.",
+  "claves": {
+    "1": [
+      {
+        "ref": "Matthew 28:19",
+        "en": [
+          "in the name"
+        ],
+        "grc": [
+          "ειϲ το ονομα"
+        ]
+      }
+    ],
+    "2": [
+      {
+        "ref": "John 1:1",
+        "en": [
+          "the Word was God"
+        ],
+        "grc": [
+          "θϲ ην ο λογοϲ"
+        ]
+      },
+      {
+        "ref": "John 1:14",
+        "en": [
+          "The Word became flesh"
+        ],
+        "grc": [
+          "ο λογοϲ ϲαρξ εγενετο"
+        ]
+      }
+    ],
+    "3": [
+      {
+        "ref": "John 20:28",
+        "en": [
+          "My Lord and my God!"
+        ],
+        "grc": [
+          "ο κϲ μου και ο θϲ μου"
+        ]
+      }
+    ],
+    "4": [
+      {
+        "ref": "Isaiah 44:6",
+        "en": [
+          "I am the first, and I am the last"
+        ],
+        "grc": [
+          "εγω πρωτοϲ"
+        ]
+      },
+      {
+        "ref": "Revelation 1:17",
+        "en": [
+          "I am the first and the last"
+        ],
+        "grc": [
+          "εγω ειμι ο πρωτοϲ και ο εϲχατοϲ"
+        ]
+      },
+      {
+        "ref": "Revelation 22:13",
+        "en": [
+          "the First and the Last"
+        ],
+        "grc": [
+          "ο πρωτοϲ"
+        ]
+      }
+    ],
+    "5": [
+      {
+        "ref": "Hebrews 1:8",
+        "en": [
+          "Your throne, O God"
+        ],
+        "grc": [
+          "ο θρονοϲ ϲου ο θϲ"
+        ]
+      }
+    ],
+    "6": [
+      {
+        "ref": "Colossians 2:9",
+        "en": [
+          "all the fullness of the Deity dwells bodily"
+        ],
+        "grc": [
+          "παν το πληρωμα τηϲ θεοτητοϲ ϲωματικωϲ"
+        ]
+      }
+    ],
+    "7": [
+      {
+        "ref": "Isaiah 43:11",
+        "en": [
+          "there is no savior"
+        ],
+        "grc": [
+          "ουκ εϲιν παρεξʼ εμου ϲωζων"
+        ]
+      },
+      {
+        "ref": "Titus 2:13",
+        "en": [
+          "our great God and Savior, Jesus Christ"
+        ],
+        "grc": [
+          "του μεγαλου θυ και ϲωτηροϲ ημων χυ ιυ"
+        ]
+      }
+    ],
+    "8": [
+      {
+        "ref": "Acts 5:3-4",
+        "en": [
+          "lie to the Holy Spirit",
+          "You haven’t lied to men, but to God."
+        ],
+        "grc": [
+          "ψευϲαϲθαι ϲε το πνα το αγιον",
+          "ουκ εψευϲω ανθρωποιϲ αλλα τω θω"
+        ]
+      }
+    ],
+    "9": [
+      {
+        "ref": "2 Corinthians 13:14",
+        "en": [
+          "The grace of the Lord Jesus Christ",
+          "God’s love",
+          "the fellowship of the Holy Spirit"
+        ],
+        "grc": [
+          "η χαριϲ του κυ ιυ χυ",
+          "η αγαπη του θυ",
+          "η κοινωνια του αγιου πνϲ"
+        ]
+      }
+    ],
+    "10": [
+      {
+        "ref": "John 5:18",
+        "en": [
+          "making himself equal with God"
+        ],
+        "grc": [
+          "ϊϲο εαυτον ποιων τω θω"
+        ]
+      },
+      {
+        "ref": "John 10:30-33",
+        "en": [
+          "I and the Father are one",
+          "make yourself God"
+        ],
+        "grc": [
+          "εγω και ο πατηρ εν εϲμεν",
+          "ποιειϲ ϲεαυτον θν"
+        ]
+      }
+    ],
+    "11": [
+      {
+        "ref": "Hebrews 7:24-25",
+        "en": [
+          "has his priesthood unchangeable",
+          "he lives forever"
+        ],
+        "grc": [
+          "παντοτε ζων"
+        ]
+      }
+    ],
+    "12": [
+      {
+        "ref": "1 Timothy 2:5",
+        "en": [
+          "one mediator"
+        ],
+        "grc": [
+          "ειϲ και μεϲειτηϲ"
+        ]
+      }
+    ],
+    "13": [
+      {
+        "ref": "John 14:6",
+        "en": [
+          "I am the way",
+          "No one comes to the Father, except through me"
+        ],
+        "grc": [
+          "εγω ειμι η οδοϲ",
+          "ει μη δι εμου"
+        ]
+      }
+    ],
+    "14": [
+      {
+        "ref": "John 19:30",
+        "en": [
+          "It is finished."
+        ],
+        "grc": [
+          "τετελεϲται"
+        ]
+      },
+      {
+        "ref": "Hebrews 10:14",
+        "en": [
+          "perfected forever"
+        ],
+        "grc": [
+          "τετελιωκεν ειϲ το διηνεκεϲ"
+        ]
+      }
+    ],
+    "15": [
+      {
+        "ref": "Hebrews 1:1-2",
+        "en": [
+          "at the end of these days spoken to us by his Son"
+        ],
+        "grc": [
+          "ελαληϲεν ημιν εν υϊω"
+        ]
+      }
+    ],
+    "16": [
+      {
+        "ref": "Acts 4:12",
+        "en": [
+          "There is salvation in no one else",
+          "no other name"
+        ],
+        "grc": [
+          "ουκ εϲτιν εν αλλω ουδενι η ϲωτηρια",
+          "ετερον ονομα"
+        ]
+      }
+    ],
+    "17": [
+      {
+        "ref": "Matthew 28:20",
+        "en": [
+          "I am with you always, even to the end of the age."
+        ],
+        "grc": [
+          "εγω ειμι μεθ υμων παϲαϲ ταϲ ημεραϲ"
+        ]
+      }
+    ],
+    "18": [
+      {
+        "ref": "John 10:28-29",
+        "en": [
+          "They will never perish",
+          "no one will snatch them out of my hand"
+        ],
+        "grc": [
+          "ου μη αποληται ειϲ τον αιωνα",
+          "ου μη αρπαϲη τιϲ αυτα"
+        ]
+      }
+    ],
+    "19": [
+      {
+        "ref": "Colossians 1:18",
+        "en": [
+          "He is the head of the body, the assembly"
+        ],
+        "grc": [
+          "αυτοϲ εϲτιν η κεφαλη"
+        ]
+      }
+    ],
+    "20": [
+      {
+        "ref": "Revelation 3:21",
+        "en": [
+          "He who overcomes"
+        ],
+        "grc": [
+          "ο νικων"
+        ]
+      }
+    ],
+    "21": [
+      {
+        "ref": "John 14:16",
+        "en": [
+          "with you forever"
+        ],
+        "grc": [
+          "ειϲ τον αιωνα"
+        ]
+      }
+    ],
+    "22": [
+      {
+        "ref": "John 14:26",
+        "en": [
+          "will teach you all things"
+        ],
+        "grc": [
+          "ϋμαϲ διδαξει παντα"
+        ]
+      }
+    ],
+    "23": [
+      {
+        "ref": "John 16:14",
+        "en": [
+          "He will glorify me"
+        ],
+        "grc": [
+          "εκεινοϲ εμε δοξαϲει"
+        ]
+      }
+    ],
+    "24": [
+      {
+        "ref": "Ephesians 4:4",
+        "en": [
+          "one Spirit"
+        ],
+        "grc": [
+          "εν πνα"
+        ]
+      }
+    ],
+    "25": [
+      {
+        "ref": "Ephesians 1:13",
+        "en": [
+          "having also believed, you were sealed"
+        ],
+        "grc": [
+          "πιϲτευϲαντεϲ εϲφραγιϲθητε"
+        ]
+      }
+    ],
+    "26": [
+      {
+        "ref": "1 John 2:27",
+        "en": [
+          "you don’t need for anyone to teach you",
+          "his anointing teaches you concerning all things"
+        ],
+        "grc": [
+          "ου χριαν εχετε ϊνα τιϲ διδαϲκη ϋμαϲ"
+        ]
+      }
+    ],
+    "27": [
+      {
+        "ref": "Romans 8:9",
+        "en": [
+          "if any man doesn’t have the Spirit of Christ, he is not his."
+        ],
+        "grc": [
+          "ει δε τιϲ πνα χυ ουκ εχει ουτοϲ ουκ εϲτι αυτου"
+        ]
+      }
+    ],
+    "28": [
+      {
+        "ref": "Romans 8:16",
+        "en": [
+          "The Spirit himself testifies with our spirit that we are children of God"
+        ],
+        "grc": [
+          "αυτο το πνα ϲυνμαρτυρει"
+        ]
+      }
+    ],
+    "29": [
+      {
+        "ref": "Acts 2:38-39",
+        "en": [
+          "the promise is to you, and to your children, and to all who are far off"
+        ],
+        "grc": [
+          "ϋμιν γαρ εϲτιν η επαγγελια",
+          "παϲι τοιϲ ειϲ μακραν"
+        ]
+      }
+    ],
+    "30": [
+      {
+        "ref": "1 Corinthians 12:13",
+        "en": [
+          "in one Spirit we were all baptized into one body"
+        ],
+        "grc": [
+          "εν ενι πνι ημειϲ παντεϲ ειϲ εν ϲωμα εβαπτιϲθημεν"
+        ]
+      }
+    ],
+    "31": [
+      {
+        "ref": "Ephesians 2:8-9",
+        "en": [
+          "it is the gift of God",
+          "not of works, that no one would boast."
+        ],
+        "grc": [
+          "τη γαρ χαριτι εϲτε ϲεϲωϲμενοι",
+          "ουκ εξ εργων"
+        ]
+      }
+    ],
+    "32": [
+      {
+        "ref": "Romans 4:5",
+        "en": [
+          "believes in him who justifies the ungodly"
+        ],
+        "grc": [
+          "τον δικαιουτα τον αϲεβην"
+        ]
+      }
+    ],
+    "33": [
+      {
+        "ref": "Luke 23:42-43",
+        "en": [
+          "today you will be with me in Paradise."
+        ],
+        "grc": [
+          "ϲημερον μετ εμου εϲη εν τω παραδιϲω"
+        ]
+      }
+    ],
+    "34": [
+      {
+        "ref": "Luke 18:13-14",
+        "en": [
+          "God, be merciful to me, a sinner!",
+          "went down to his house justified"
+        ],
+        "grc": [
+          "ιλαϲθητι μοι τω αμαρτωλω",
+          "δεδικαιωμενοϲ"
+        ]
+      }
+    ],
+    "35": [
+      {
+        "ref": "Acts 10:4",
+        "en": [
+          "Your prayers and your gifts to the needy have gone up for a memorial before God."
+        ],
+        "grc": [
+          "αι προϲευχαι ϲου"
+        ]
+      }
+    ],
+    "36": [
+      {
+        "ref": "Acts 16:30-31",
+        "en": [
+          "Believe in the Lord Jesus Christ, and you will be saved"
+        ],
+        "grc": [
+          "πιϲτευϲαν επι το κν ιν και ϲωθηϲη"
+        ]
+      }
+    ],
+    "37": [
+      {
+        "ref": "John 6:28-29",
+        "en": [
+          "that you believe in him whom he has sent"
+        ],
+        "grc": [
+          "ϊνα πιϲτευηται ειϲ ον απεϲτιλεν εκεινοϲ"
+        ]
+      }
+    ],
+    "38": [
+      {
+        "ref": "1 John 5:13",
+        "en": [
+          "that you may know that you have eternal life"
+        ],
+        "grc": [
+          "ϊνα ειδητε οτι ζωην αιωνιον εχετε"
+        ]
+      }
+    ],
+    "39": [
+      {
+        "ref": "Romans 8:1",
+        "en": [
+          "no condemnation"
+        ],
+        "grc": [
+          "ουδεν αρα νυν κατακριμα"
+        ]
+      }
+    ],
+    "40": [
+      {
+        "ref": "Galatians 3:3",
+        "en": [
+          "completed in the flesh"
+        ],
+        "grc": [
+          "εναρξαμενοι πνι νυν ϲαρκι επιτελειϲθαι"
+        ]
+      }
+    ],
+    "41": [
+      {
+        "ref": "Mark 4:33-34",
+        "en": [
+          "he explained everything"
+        ],
+        "grc": [
+          "επελυεν παντα"
+        ]
+      }
+    ],
+    "42": [
+      {
+        "ref": "Matthew 13:38-39",
+        "en": [
+          "the field is the world",
+          "the reapers are angels"
+        ],
+        "grc": [
+          "ο δε αγροϲ εϲτιν ο κοϲμοϲ",
+          "οι δε θεριϲται αγγελοι ειϲιν"
+        ]
+      }
+    ],
+    "43": [
+      {
+        "ref": "Matthew 13:30",
+        "en": [
+          "First, gather up the darnel weeds"
+        ],
+        "grc": [
+          "ϲυλλεξατε πρωτον τα ζιζανια"
+        ]
+      },
+      {
+        "ref": "Matthew 13:40-43",
+        "en": [
+          "The Son of Man will send out his angels"
+        ],
+        "grc": [
+          "αποϲτελι ο υϲ του ανου τουϲ αγγελουϲ"
+        ]
+      }
+    ],
+    "44": [
+      {
+        "ref": "Mark 4:11",
+        "en": [
+          "To you is given the mystery of God’s Kingdom"
+        ],
+        "grc": [
+          "ϋμιν το μυϲτηριον δεδοται"
+        ]
+      }
+    ],
+    "45": [
+      {
+        "ref": "Jude 1:3",
+        "en": [
+          "the faith which was once for all delivered to the saints"
+        ],
+        "grc": [
+          "τη απαξ παραδοθειϲη τοιϲ αγιοιϲ πιϲτι"
+        ]
+      }
+    ],
+    "46": [
+      {
+        "ref": "2 Timothy 3:16-17",
+        "en": [
+          "Every Scripture is God-breathed",
+          "thoroughly equipped for every good work"
+        ],
+        "grc": [
+          "παϲα γραφη θεοπνευϲτοϲ",
+          "προϲ παν εργον αγαθο εξηρτιϲμενοϲ"
+        ]
+      }
+    ],
+    "47": [
+      {
+        "ref": "Revelation 1:20",
+        "en": [
+          "The seven lamp stands are seven assemblies."
+        ],
+        "grc": [
+          "επτα λυχνιαι επτα εκκληϲιαι ειϲιν"
+        ]
+      }
+    ],
+    "48": [
+      {
+        "ref": "Revelation 17:9-12",
+        "en": [
+          "The seven heads are seven mountains",
+          "The ten horns that you saw are ten kings"
+        ],
+        "grc": [
+          "αι επτα κεφαλαι επτα ορη ειϲι",
+          "δεκα βαϲιλειϲ ειϲιν"
+        ]
+      }
+    ],
+    "49": [
+      {
+        "ref": "2 Peter 1:20",
+        "en": [
+          "no prophecy of Scripture is of private interpretation"
+        ],
+        "grc": [
+          "παϲα προφητια γραφηϲ ιδιαϲ επιλυϲεωϲ ου γινεται"
+        ]
+      }
+    ],
+    "50": [
+      {
+        "ref": "Hosea 12:10",
+        "en": [
+          "multiplied visions",
+          "used parables"
+        ],
+        "grc": []
+      }
+    ],
+    "51": [
+      {
+        "ref": "Revelation 1:1-4",
+        "en": [
+          "things which must happen soon",
+          "the time is at hand",
+          "to the seven assemblies that are in Asia"
+        ],
+        "grc": [
+          "εν ταχει",
+          "ο γαρ καιροϲ εγγυϲ",
+          "ταιϲ επτα εκκληϲιαιϲ ταιϲ εν τη αϲια"
+        ]
+      }
+    ],
+    "52": [
+      {
+        "ref": "Revelation 22:10",
+        "en": [
+          "Don’t seal up the words of the prophecy of this book"
+        ],
+        "grc": [
+          "μη ϲφραγιϲηϲ τουϲ λογουϲ"
+        ]
+      }
+    ],
+    "53": [
+      {
+        "ref": "Revelation 5:5-9",
+        "en": [
+          "he who opens the book and its seven seals",
+          "You are worthy to take the book and to open its seals"
+        ],
+        "grc": [
+          "αξιοϲ ει λαβιν το βιβλιον"
+        ]
+      }
+    ],
+    "54": [
+      {
+        "ref": "Revelation 10:9-11",
+        "en": [
+          "You must prophesy again"
+        ],
+        "grc": [
+          "δι ϲε παλιν προφητευϲαι"
+        ]
+      }
+    ],
+    "55": [
+      {
+        "ref": "Revelation 22:18-19",
+        "en": [
+          "if anyone adds to them",
+          "If anyone takes away from the words of the book"
+        ],
+        "grc": [
+          "εαν τιϲ επιθηϲει",
+          "αν τιϲ αφελη απο των λογων"
+        ]
+      }
+    ],
+    "56": [
+      {
+        "ref": "Revelation 11:3-12",
+        "en": [
+          "my two witnesses",
+          "the breath of life from God entered into them",
+          "They went up into heaven in the cloud, and their enemies saw them."
+        ],
+        "grc": [
+          "τοιϲ δυϲιν μαρτυϲιν μου",
+          "ανεβηϲαν ειϲ τον ουνον εν τη νεφελη"
+        ]
+      }
+    ],
+    "57": [
+      {
+        "ref": "Revelation 12:11",
+        "en": [
+          "They overcame him because of the Lamb’s blood"
+        ],
+        "grc": [
+          "ουτοι ενικηϲαν αυτον δια το αιμα του αρνιου"
+        ]
+      }
+    ],
+    "58": [
+      {
+        "ref": "Revelation 6:12-17",
+        "en": [
+          "The kings of the earth",
+          "every slave and free person"
+        ],
+        "grc": [
+          "οι βαϲιλειϲ τηϲ γηϲ"
+        ]
+      }
+    ],
+    "59": [
+      {
+        "ref": "Revelation 7:9",
+        "en": [
+          "which no man could count"
+        ],
+        "grc": [
+          "οϲ αριθμηϲαι αυτο ουδιϲ εδυνατο"
+        ]
+      }
+    ],
+    "60": [
+      {
+        "ref": "Revelation 21:4",
+        "en": [
+          "Death will be no more"
+        ],
+        "grc": [
+          "ο θανατοϲ ουκ εϲται ετι"
+        ]
+      },
+      {
+        "ref": "Revelation 21:22",
+        "en": [
+          "I saw no temple in it"
+        ],
+        "grc": [
+          "ναο ουκ ειδον εν αυτη"
+        ]
+      }
+    ],
+    "61": [
+      {
+        "ref": "Acts 1:11",
+        "en": [
+          "will come back in the same way as you saw him going into the sky."
+        ],
+        "grc": [
+          "ουτωϲ ελευϲεται ον τροπον"
+        ]
+      }
+    ],
+    "62": [
+      {
+        "ref": "Revelation 1:7",
+        "en": [
+          "every eye will see him"
+        ],
+        "grc": [
+          "οψονται αυτον παρ οφθαλμοϲ"
+        ]
+      }
+    ],
+    "63": [
+      {
+        "ref": "Matthew 24:23-27",
+        "en": [
+          "don’t believe it",
+          "as the lightning flashes from the east, and is seen even to the west"
+        ],
+        "grc": [
+          "μη πιϲτευϲητε",
+          "ωϲπερ γαρ η αϲτραπη"
+        ]
+      }
+    ],
+    "64": [
+      {
+        "ref": "Matthew 24:30",
+        "en": [
+          "they will see the Son of Man coming on the clouds of the sky"
+        ],
+        "grc": [
+          "οψοντε το υν του ανου ερχομενον επι των νεφελων"
+        ]
+      }
+    ],
+    "65": [
+      {
+        "ref": "1 Thessalonians 4:16-17",
+        "en": [
+          "the Lord himself will descend from heaven",
+          "The dead in Christ will rise first"
+        ],
+        "grc": [
+          "αυτοϲ ο κϲ",
+          "οι νεκροι εν χω αναϲτηϲονται"
+        ]
+      }
+    ],
+    "66": [
+      {
+        "ref": "John 5:28-29",
+        "en": [
+          "all who are in the tombs will hear his voice"
+        ],
+        "grc": [
+          "παντεϲ οι εν τοιϲ μνημιοιϲ"
+        ]
+      }
+    ],
+    "67": [
+      {
+        "ref": "1 Corinthians 15:14-20",
+        "en": [
+          "your faith also is in vain",
+          "Christ has been raised from the dead"
+        ],
+        "grc": [
+          "νυνϊ δε χϲ εγηγερται εκ νεκρων"
+        ]
+      }
+    ],
+    "68": [
+      {
+        "ref": "1 Corinthians 15:51-52",
+        "en": [
+          "in the twinkling of an eye"
+        ],
+        "grc": [
+          "εν ατομω εν ριπη οφθαλμου"
+        ]
+      }
+    ],
+    "69": [
+      {
+        "ref": "Matthew 24:36",
+        "en": [
+          "no one knows of that day and hour"
+        ],
+        "grc": [
+          "ουδειϲ οιδε"
+        ]
+      }
+    ],
+    "70": [
+      {
+        "ref": "Hebrews 9:28",
+        "en": [
+          "will appear a second time"
+        ],
+        "grc": [
+          "εκ δευτερου"
+        ]
+      }
+    ],
+    "71": [
+      {
+        "ref": "Matthew 16:18",
+        "en": [
+          "the gates of Hades will not prevail against it"
+        ],
+        "grc": [
+          "πυλαι αδου ου κατιϲχυϲουϲιν αυτηϲ"
+        ]
+      }
+    ],
+    "72": [
+      {
+        "ref": "Hebrews 12:28",
+        "en": [
+          "a Kingdom that can’t be shaken"
+        ],
+        "grc": [
+          "βαϲιλειαν αϲαλευτον"
+        ]
+      }
+    ],
+    "73": [
+      {
+        "ref": "Galatians 3:28-29",
+        "en": [
+          "you are all one in Christ Jesus",
+          "you are Abraham’s offspring"
+        ],
+        "grc": [
+          "απαντεϲ γαρ ϋμειϲ εϲτε εν",
+          "του αβρααμ ϲπερμα εϲτε"
+        ]
+      }
+    ],
+    "74": [
+      {
+        "ref": "Ephesians 2:14-16",
+        "en": [
+          "one new man of the two",
+          "reconcile them both in one body"
+        ],
+        "grc": [
+          "ειϲ ενα καινον ανθρωπον"
+        ]
+      }
+    ],
+    "75": [
+      {
+        "ref": "Hebrews 12:22",
+        "en": [
+          "you have come to Mount Zion",
+          "the heavenly Jerusalem"
+        ],
+        "grc": [
+          "προϲεληλυθατε ϲιων ορει"
+        ]
+      }
+    ],
+    "76": [
+      {
+        "ref": "Revelation 14:5",
+        "en": [
+          "In their mouth was found no lie"
+        ],
+        "grc": [
+          "ουχ ευρεθη ψευδοϲ"
+        ]
+      }
+    ],
+    "77": [
+      {
+        "ref": "Revelation 7:5-8",
+        "en": [
+          "of the tribe of Judah",
+          "of the tribe of Reuben"
+        ],
+        "grc": [
+          "εκ φυληϲ ϊουδα",
+          "εκ φυληϲ ρουβην"
+        ]
+      }
+    ],
+    "78": [
+      {
+        "ref": "John 4:21-24",
+        "en": [
+          "neither in this mountain, nor in Jerusalem, will you worship the Father",
+          "in spirit and truth"
+        ],
+        "grc": [
+          "ουτε εν τω ορει τουτω ουτε εν ϊεροϲολυμοιϲ"
+        ]
+      }
+    ],
+    "79": [
+      {
+        "ref": "1 Peter 2:9",
+        "en": [
+          "you are a chosen race",
+          "a royal priesthood, a holy nation"
+        ],
+        "grc": [
+          "γενοϲ εκλεκτον βαϲιλιον ϊερατευμα εθνοϲ αγιον"
+        ]
+      }
+    ],
+    "80": [
+      {
+        "ref": "Acts 2:41-47",
+        "en": [
+          "about three thousand souls",
+          "The Lord added to the assembly day by day"
+        ],
+        "grc": [
+          "ψυχαι ωϲ τριϲχιλιαι",
+          "ο δε κϲ προϲετιθει"
+        ]
+      }
+    ],
+    "81": [
+      {
+        "ref": "Deuteronomy 18:21-22",
+        "en": [
+          "if the thing doesn’t follow, nor happen",
+          "that is the thing which Yahweh has not spoken"
+        ],
+        "grc": []
+      }
+    ],
+    "82": [
+      {
+        "ref": "Deuteronomy 13:1-3",
+        "en": [
+          "the sign or the wonder comes to pass",
+          "you shall not listen to the words of that prophet"
+        ],
+        "grc": []
+      }
+    ],
+    "83": [
+      {
+        "ref": "Galatians 1:8",
+        "en": [
+          "or an angel from heaven",
+          "let him be cursed"
+        ],
+        "grc": [
+          "αγγελοϲ εξ ουρανου",
+          "αναθεμα εϲτω"
+        ]
+      }
+    ],
+    "84": [
+      {
+        "ref": "John 5:31-32",
+        "en": [
+          "If I testify about myself, my witness is not valid."
+        ],
+        "grc": [
+          "εαν εγω μαρτυρω περι εμαυτου"
+        ]
+      }
+    ],
+    "85": [
+      {
+        "ref": "Matthew 7:15-20",
+        "en": [
+          "By their fruits you will know them."
+        ],
+        "grc": [
+          "απο των καρπων αυτων επιγνωϲεϲθε αυτουϲ"
+        ]
+      }
+    ],
+    "86": [
+      {
+        "ref": "1 Timothy 3:2-7",
+        "en": [
+          "without reproach",
+          "not greedy for money",
+          "must have good testimony from those who are outside"
+        ],
+        "grc": [
+          "ανεπιλημπτον",
+          "αφιλαργυρον"
+        ]
+      }
+    ],
+    "87": [
+      {
+        "ref": "Matthew 23:8-10",
+        "en": [
+          "one is your teacher",
+          "one is your master, the Christ"
+        ],
+        "grc": [
+          "ειϲ γαρ εϲτιν ϋμων ο καθηγητηϲ ο χϲ"
+        ]
+      }
+    ],
+    "88": [
+      {
+        "ref": "Hebrews 9:27",
+        "en": [
+          "it is appointed for men to die once"
+        ],
+        "grc": [
+          "αποκειται τοιϲ ανθρωποιϲ απαξ αποθανειν"
+        ]
+      }
+    ],
+    "89": [
+      {
+        "ref": "Matthew 24:45",
+        "en": [
+          "Who then is the faithful and wise servant"
+        ],
+        "grc": [
+          "ο πιϲτοϲ δουλοϲ και φρονιμοϲ"
+        ]
+      },
+      {
+        "ref": "Luke 12:41-48",
+        "en": [
+          "are you telling this parable to us, or to everybody?",
+          "To whomever much is given, of him will much be required"
+        ],
+        "grc": [
+          "η και προϲ πανταϲ",
+          "παντι ω εδοθη πολυ"
+        ]
+      }
+    ],
+    "90": [
+      {
+        "ref": "2 Corinthians 11:13-15",
+        "en": [
+          "even Satan masquerades as an angel of light"
+        ],
+        "grc": [
+          "ο ϲαταναϲ μεταϲχηματιζεται ειϲ αγγελον φωτοϲ"
+        ]
+      }
+    ],
+    "91": [
+      {
+        "ref": "2 Corinthians 4:2",
+        "en": [
+          "we have renounced the hidden things of shame"
+        ],
+        "grc": [
+          "απειπαμεθα τα κρυπτα τηϲ αιϲχυνηϲ"
+        ]
+      }
+    ],
+    "92": [
+      {
+        "ref": "Ephesians 4:25",
+        "en": [
+          "putting away falsehood"
+        ],
+        "grc": [
+          "αποθεμενοι το ψευδοϲ"
+        ]
+      }
+    ],
+    "93": [
+      {
+        "ref": "Proverbs 12:22",
+        "en": [
+          "Lying lips are an abomination to Yahweh"
+        ],
+        "grc": [
+          "βδελυγμα κω · χιλη ψευδη"
+        ]
+      }
+    ],
+    "94": [
+      {
+        "ref": "1 Timothy 5:8",
+        "en": [
+          "has denied the faith"
+        ],
+        "grc": [
+          "την πιϲτιν ηρνηται"
+        ]
+      }
+    ],
+    "95": [
+      {
+        "ref": "Exodus 20:12",
+        "en": [
+          "Honor your father and your mother"
+        ],
+        "grc": []
+      },
+      {
+        "ref": "Ephesians 6:2",
+        "en": [
+          "Honor your father and mother"
+        ],
+        "grc": [
+          "τιμα τον πατερα ϲου και την μητερα"
+        ]
+      }
+    ],
+    "96": [
+      {
+        "ref": "Matthew 11:28-30",
+        "en": [
+          "I will give you rest",
+          "my yoke is easy"
+        ],
+        "grc": [
+          "ο γαρ ζυγοϲ μου χρηϲτοϲ"
+        ]
+      }
+    ],
+    "97": [
+      {
+        "ref": "2 Corinthians 9:7",
+        "en": [
+          "not grudgingly or under compulsion"
+        ],
+        "grc": [
+          "μη εκ λυπηϲ η εξ αναγκηϲ"
+        ]
+      }
+    ],
+    "98": [
+      {
+        "ref": "Romans 13:7",
+        "en": [
+          "if you owe taxes, pay taxes"
+        ],
+        "grc": [
+          "τω τον φορον τον φορο"
+        ]
+      }
+    ],
+    "99": [
+      {
+        "ref": "John 18:36",
+        "en": [
+          "My Kingdom is not of this world."
+        ],
+        "grc": [
+          "η εμη βαϲιλεια ουκ εϲτιν εκ του κοϲμου τουτου"
+        ]
+      }
+    ],
+    "100": [
+      {
+        "ref": "1 John 4:1",
+        "en": [
+          "test the spirits"
+        ],
+        "grc": [
+          "δοκιμαζετε τα πνατα"
+        ]
+      }
+    ]
+  }
+}

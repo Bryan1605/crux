@@ -1,0 +1,4072 @@
+{
+  "version": 1,
+  "fuente": {
+    "archivo": "wiki/06-apologetica/shincheonji/100-preguntas-de-ortodoxia.md",
+    "actualizado": "2026-12-01"
+  },
+  "fuentes": [
+    "csp-acerca-del-codex",
+    "csp-codex-sinaiticus"
+  ],
+  "reglas": [
+    "Every question is answered from the cited text, read in its context.",
+    "Saying “that is figurative” does not count unless Scripture itself gives that equivalence.",
+    "Appealing to “what you will learn in the intermediate or advanced course” does not count.",
+    "Each question includes the key: what the text actually says according to historic Christian faith."
+  ],
+  "bloques": [
+    {
+      "id": "I",
+      "titulo": "God and the Trinity",
+      "desde": 1,
+      "hasta": 10,
+      "preguntas": [
+        {
+          "n": 1,
+          "texto": "In Matthew 28:19, are disciples baptized in the “names” or in “the name” of the Father, the Son, and the Holy Spirit?",
+          "clave": "“The name,” singular, for three persons: one God in three persons.",
+          "refs": [
+            {
+              "libro": "mateo",
+              "cap": 28,
+              "desde": 19,
+              "hasta": 19,
+              "label": "Matthew 28:19",
+              "esLabel": "Mateo 28:19",
+              "web": [
+                {
+                  "n": 19,
+                  "text": "Go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit,"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 19,
+                  "grc": "πορευθεντεϲ μαθητευϲατε π‹α›τα τα εθνη βαπτιζοντεϲ αυτουϲ · ειϲ το ονομα του §0π‹ρ›ϲ και του ϋϊου και του αγιου ‹πνϲ› ˙"
+                }
+              ],
+              "pagina": "76.2r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 2,
+          "texto": "John 1:1 says “the Word was God.” According to John 1:14, who is the Word?",
+          "clave": "Jesus, the Word made flesh. It does not say he was “a god” or “a pastor.”",
+          "refs": [
+            {
+              "libro": "juan",
+              "cap": 1,
+              "desde": 1,
+              "hasta": 1,
+              "label": "John 1:1",
+              "esLabel": "Juan 1:1",
+              "web": [
+                {
+                  "n": 1,
+                  "text": "In the beginning was the Word, and the Word was with God, and the Word was God."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 1,
+                  "grc": "εν αρχη ην ο λογοϲ και ο λογοϲ ην προϲ τον ‹θν› και ‹θϲ› ην ο λογοϲ"
+                }
+              ],
+              "pagina": "80.1r"
+            },
+            {
+              "libro": "juan",
+              "cap": 1,
+              "desde": 14,
+              "hasta": 14,
+              "label": "John 1:14",
+              "esLabel": "Juan 1:14",
+              "web": [
+                {
+                  "n": 14,
+                  "text": "The Word became flesh, and lived among us. We saw his glory, such glory as of the one and only Son of the Father, full of grace and truth."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 14,
+                  "grc": "και ο λογοϲ ϲαρξ εγενετο και εϲκηνωϲεν §0εν §2ημιν · και εθεαϲαμεθα την δοξ‹α› αυτου · δοξαν · ωϲ μονογενουϲ παρα πατροϲ πληρηϲ χαριτοϲ και αληθιαϲ ˙"
+                }
+              ],
+              "pagina": "80.1r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 3,
+          "texto": "In John 20:28 Thomas calls Jesus “My Lord and my God!” Does Jesus correct him?",
+          "clave": "No; he blesses him (v. 29).",
+          "refs": [
+            {
+              "libro": "juan",
+              "cap": 20,
+              "desde": 28,
+              "hasta": 28,
+              "label": "John 20:28",
+              "esLabel": "Juan 20:28",
+              "web": [
+                {
+                  "n": 28,
+                  "text": "Thomas answered him, “My Lord and my God!”"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 28,
+                  "grc": "απεκριθη ο θωμαϲ και ειπεν αυτω ˙ ο ‹κϲ› μου και ο ‹θϲ› μου"
+                }
+              ],
+              "pagina": "81.5v"
+            }
+          ],
+          "claveRefs": [
+            {
+              "libro": "juan",
+              "cap": 20,
+              "desde": 29,
+              "hasta": 29,
+              "label": "John 20:29",
+              "esLabel": "Juan 20:29"
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "texto": "In Isaiah 44:6 God says, “I am the first, and I am the last.” Who uses that same title in Revelation 1:17 and 22:13?",
+          "clave": "Jesus. Revelation gives him God’s exclusive title.",
+          "refs": [
+            {
+              "libro": "isaias",
+              "cap": 44,
+              "desde": 6,
+              "hasta": 6,
+              "label": "Isaiah 44:6",
+              "esLabel": "Isaías 44:6",
+              "web": [
+                {
+                  "n": 6,
+                  "text": "This is what Yahweh, the King of Israel, and his Redeemer, Yahweh of Armies, says: “I am the first, and I am the last; and besides me there is no God."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 6,
+                  "grc": "˜ ουτωϲ λεγει ο §0‹θϲ› §2 του §4‹ιη›λ ο ρυϲαμενοϲ αυτον · ‹θϲ› ϲαβαωθʼ · εγω πρωτοϲ · και εγω μετα ταυτα · πλην εμου ουκ εϲτιν ‹θϲ› ·"
+                }
+              ],
+              "pagina": "45.2v"
+            },
+            {
+              "libro": "apocalipsis",
+              "cap": 1,
+              "desde": 17,
+              "hasta": 17,
+              "label": "Revelation 1:17",
+              "esLabel": "Apocalipsis 1:17",
+              "web": [
+                {
+                  "n": 17,
+                  "text": "When I saw him, I fell at his feet like a dead man. He laid his right hand on me, saying, “Don’t be afraid. I am the first and the last,"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 17,
+                  "grc": "και οτε ειδον αυτον επεϲα ειϲ τουϲ ποδαϲ αυτου §0ωϲι νεκροϲ και επεθηκ‹ε› την δεξιαν αυτου §2 επ εμε λεγων §4 εγω ειμι ο πρωτοϲ και ο εϲχατοϲ"
+                }
+              ],
+              "pagina": "90.1v"
+            },
+            {
+              "libro": "apocalipsis",
+              "cap": 22,
+              "desde": 13,
+              "hasta": 13,
+              "label": "Revelation 22:13",
+              "esLabel": "Apocalipsis 22:13",
+              "web": [
+                {
+                  "n": 13,
+                  "text": "I am the Alpha and the Omega, the First and the Last, the Beginning and the End."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 13,
+                  "grc": "εγω το αλφα και το ‹ω› ο πρωτοϲ κ(αι) ο εϲχατοϲ η αρχη κ(αι) το τελοϲ"
+                }
+              ],
+              "pagina": "91.1v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 5,
+          "texto": "In Hebrews 1:8, the Father says to the Son, “Your throne, O God.” How can this be explained without the deity of Christ?",
+          "clave": "It cannot: the Father calls the Son God.",
+          "refs": [
+            {
+              "libro": "hebreos",
+              "cap": 1,
+              "desde": 8,
+              "hasta": 8,
+              "label": "Hebrews 1:8",
+              "esLabel": "Hebreos 1:8",
+              "web": [
+                {
+                  "n": 8,
+                  "text": "But of the Son he says, “Your throne, O God, is forever and ever. The scepter of uprightness is the scepter of your Kingdom."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 8,
+                  "grc": "προϲ δε τον ‹υν› ο θρονοϲ ϲου ο ‹θϲ› ειϲ τον αιωνα του αιωνοϲ και η §0ραβδοϲ τηϲ βαϲιλειαϲ αυτου"
+                }
+              ],
+              "pagina": "85.5r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 6,
+          "texto": "Colossians 2:9 says that in Christ “all the fullness of the Deity dwells bodily.” What is lacking in him?",
+          "clave": "Nothing.",
+          "refs": [
+            {
+              "libro": "colosenses",
+              "cap": 2,
+              "desde": 9,
+              "hasta": 9,
+              "label": "Colossians 2:9",
+              "esLabel": "Colosenses 2:9",
+              "web": [
+                {
+                  "n": 9,
+                  "text": "For in him all the fullness of the Deity dwells bodily,"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 9,
+                  "grc": "οτι εν αυτω κατοικει παν το πληρωμα τηϲ θεοτητοϲ ϲωματικωϲ"
+                }
+              ],
+              "pagina": "85.1v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 7,
+          "texto": "Isaiah 43:11 says, “Besides me, there is no savior.” Whom does Titus 2:13 call “our great God and Savior”?",
+          "clave": "Jesus Christ.",
+          "refs": [
+            {
+              "libro": "isaias",
+              "cap": 43,
+              "desde": 11,
+              "hasta": 11,
+              "label": "Isaiah 43:11",
+              "esLabel": "Isaías 43:11",
+              "web": [
+                {
+                  "n": 11,
+                  "text": "I myself am Yahweh. Besides me, there is no savior."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 11,
+                  "grc": "εγω ο §0‹θϲ› · και ουκ §2εϲιν παρεξʼ εμου ϲωζων ˙"
+                }
+              ],
+              "pagina": "45.2r"
+            },
+            {
+              "libro": "tito",
+              "cap": 2,
+              "desde": 13,
+              "hasta": 13,
+              "label": "Titus 2:13",
+              "esLabel": "Tito 2:13",
+              "web": [
+                {
+                  "n": 13,
+                  "text": "looking for the blessed hope and appearing of the glory of our great God and Savior, Jesus Christ,"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 13,
+                  "grc": "προϲδεχομενοι την μακαρι‹α› ελπιδα και επιφανειαν τηϲ δοξηϲ του μεγαλου ‹θυ› και ϲωτηροϲ ημων §0‹χυ› §2‹ιυ›"
+                }
+              ],
+              "pagina": "86.5v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 8,
+          "texto": "In Acts 5:3-4, lying to the Holy Spirit is lying to whom?",
+          "clave": "To God. The Spirit is a divine person, not a force or “many spirits.”",
+          "refs": [
+            {
+              "libro": "hechos",
+              "cap": 5,
+              "desde": 3,
+              "hasta": 4,
+              "label": "Acts 5:3-4",
+              "esLabel": "Hechos 5:3-4",
+              "web": [
+                {
+                  "n": 3,
+                  "text": "But Peter said, “Ananias, why has Satan filled your heart to lie to the Holy Spirit and to keep back part of the price of the land?"
+                },
+                {
+                  "n": 4,
+                  "text": "While you kept it, didn’t it remain your own? After it was sold, wasn’t it in your power? How is it that you have conceived this thing in your heart? You haven’t lied to men, but to God.”"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 3,
+                  "grc": "ειπεν δε ο πετροϲ ανανια δια τι §0επηρωϲεν ο ϲαταναϲ την καρδιαν ϲου ψευϲαϲθαι ϲε το π‹ν›α το αγιον και νοϲφιϲαϲθαι απο τηϲ τιμηϲ του χωριου"
+                },
+                {
+                  "n": 4,
+                  "grc": "ουχι §0εμεν‹ο› ϲοι εμενεν και πραθεν εν τη ϲη εξουϲια ϋπηρχ‹ε› τι οτι εθου εν τη καρδια ϲου το πραγμα τουτο ουκ εψευϲω ανθρωποιϲ αλλα τω ‹θω›"
+                }
+              ],
+              "pagina": "87.1v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 9,
+          "texto": "Which three persons are named in the blessing of 2 Corinthians 13:14?",
+          "clave": "The Lord Jesus Christ, God (the Father), and the Holy Spirit.",
+          "refs": [
+            {
+              "libro": "2-corintios",
+              "cap": 13,
+              "desde": 14,
+              "hasta": 14,
+              "label": "2 Corinthians 13:14",
+              "esLabel": "2 Corintios 13:14",
+              "web": [
+                {
+                  "n": 14,
+                  "text": "The grace of the Lord Jesus Christ, God’s love, and the fellowship of the Holy Spirit be with you all. Amen."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 13,
+                  "grc": "η χαριϲ του ‹κυ› ‹ιυ› ‹χυ› και η αγαπη του ‹θυ› και η κοινωνια του αγιου ‹πνϲ› μετα παντων υμων §0"
+                }
+              ],
+              "pagina": "84.2v",
+              "codex": {
+                "cap": 13,
+                "desde": 13,
+                "hasta": 13
+              },
+              "nota": "In Greek this is 13:13: English and Spanish Bibles divide verse 12 in two."
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 10,
+          "texto": "In John 5:18 and 10:30-33, why did his opponents want to stone Jesus?",
+          "clave": "Because he was “making himself equal with God.” His enemies understood what SCJ denies.",
+          "refs": [
+            {
+              "libro": "juan",
+              "cap": 5,
+              "desde": 18,
+              "hasta": 18,
+              "label": "John 5:18",
+              "esLabel": "Juan 5:18",
+              "web": [
+                {
+                  "n": 18,
+                  "text": "For this cause therefore the Jews sought all the more to kill him, because he not only broke the Sabbath, but also called God his own Father, making himself equal with God."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 18,
+                  "grc": "δια τουτο μαλλον εζητο‹υ› αυτον οι ϊουδαιοι αποκτιναι · οτι ου μονον ελυε το ϲαββατον · αλλα και πατερα ϊδιον ελεγε τον §0‹θν› · ϊϲ‹ο› εαυτον ποιων τω §2‹θω›"
+                }
+              ],
+              "pagina": "80.3v"
+            },
+            {
+              "libro": "juan",
+              "cap": 10,
+              "desde": 30,
+              "hasta": 33,
+              "label": "John 10:30-33",
+              "esLabel": "Juan 10:30-33",
+              "web": [
+                {
+                  "n": 30,
+                  "text": "I and the Father are one.”"
+                },
+                {
+                  "n": 31,
+                  "text": "Therefore Jews took up stones again to stone him."
+                },
+                {
+                  "n": 32,
+                  "text": "Jesus answered them, “I have shown you many good works from my Father. For which of those works do you stone me?”"
+                },
+                {
+                  "n": 33,
+                  "text": "The Jews answered him, “We don’t stone you for a good work, but for blasphemy: because you, being a man, make yourself God.”"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 30,
+                  "grc": "εγω και ο πατηρ εν εϲμεν ·"
+                },
+                {
+                  "n": 31,
+                  "grc": "εβαϲταϲαν παλιν λιθουϲ οι ϊουδαιοι ϊνα λιθαϲωϲιν §0αυτ‹ο› ·"
+                },
+                {
+                  "n": 32,
+                  "grc": "απεκριθη αυτοιϲ ο ‹ιϲ› · πολλα εργα καλα εδιξα ϋμιν εκ του πατροϲ §0 δια ποιον αυτων εργον εμε λιθαζετε ·"
+                },
+                {
+                  "n": 33,
+                  "grc": "απεκριθηϲαν αυτω οι ϊουδαιοι · περι καλου εργου ου λιθαζομεν ϲε · αλλα περι βλαϲφημιαϲ · οτι ϲυ ανθρωποϲ ων · ποιειϲ ϲεαυτον §0‹θν›"
+                }
+              ],
+              "pagina": "80.7v"
+            }
+          ],
+          "claveRefs": []
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "titulo": "Christ: His Person and Work",
+      "desde": 11,
+      "hasta": 20,
+      "preguntas": [
+        {
+          "n": 11,
+          "texto": "Hebrews 7:24-25 says Christ holds his priesthood “unchangeable” (permanently). Does it pass to another man in the last days?",
+          "clave": "No. He “lives forever” to intercede.",
+          "refs": [
+            {
+              "libro": "hebreos",
+              "cap": 7,
+              "desde": 24,
+              "hasta": 25,
+              "label": "Hebrews 7:24-25",
+              "esLabel": "Hebreos 7:24-25",
+              "web": [
+                {
+                  "n": 24,
+                  "text": "But he, because he lives forever, has his priesthood unchangeable."
+                },
+                {
+                  "n": 25,
+                  "text": "Therefore he is also able to save to the uttermost those who draw near to God through him, seeing that he lives forever to make intercession for them."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 24,
+                  "grc": "ο δε δια το μενειν αυτον ειϲ τον αιωνα α>παραβατον εχει > την ϊερωϲυνην"
+                },
+                {
+                  "n": 25,
+                  "grc": "οθεν και ϲωζειν ειϲ το παντελεϲ δυναται τουϲ > > προϲερχομενουϲ δι αυτου τω ‹θω› παντοτε ζων > ειϲ το εντυγχα>νειν ϋπερ αυ>>των"
+                }
+              ],
+              "pagina": "85.6v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 12,
+          "texto": "1 Timothy 2:5: “there is one God, and one mediator.” How many mediators are there?",
+          "clave": "One: Christ Jesus. There is no room for a “promised pastor” intermediary.",
+          "refs": [
+            {
+              "libro": "1-timoteo",
+              "cap": 2,
+              "desde": 5,
+              "hasta": 5,
+              "label": "1 Timothy 2:5",
+              "esLabel": "1 Timoteo 2:5",
+              "web": [
+                {
+                  "n": 5,
+                  "text": "For there is one God, and one mediator between God and men, the man Christ Jesus,"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 5,
+                  "grc": "ειϲ γαρ ‹θϲ› ειϲ και μεϲειτηϲ ‹θυ› και ανθρωπων ανθρωποϲ ‹χϲ› ‹ιϲ›"
+                }
+              ],
+              "pagina": "86.2r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 13,
+          "texto": "John 14:6: “No one comes to the Father, except through me.” Why would anyone also need to go through a Korean pastor?",
+          "clave": "There is no need: Jesus is the way.",
+          "refs": [
+            {
+              "libro": "juan",
+              "cap": 14,
+              "desde": 6,
+              "hasta": 6,
+              "label": "John 14:6",
+              "esLabel": "Juan 14:6",
+              "web": [
+                {
+                  "n": 6,
+                  "text": "Jesus said to him, “I am the way, the truth, and the life. No one comes to the Father, except through me."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 6,
+                  "grc": "λεγει αυτω §0‹ιϲ› · εγω ειμι η οδοϲ · και η αληθεια · και η ζωη · ουδιϲ ερχεται προϲ τον πατερα ει μη δι εμου ·"
+                }
+              ],
+              "pagina": "81.2r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 14,
+          "texto": "Jesus said “It is finished” (John 19:30), and Hebrews 10:14 says by one offering he perfected “forever” those being sanctified. What remained to be finished in 1984?",
+          "clave": "Nothing; the work is finished.",
+          "refs": [
+            {
+              "libro": "juan",
+              "cap": 19,
+              "desde": 30,
+              "hasta": 30,
+              "label": "John 19:30",
+              "esLabel": "Juan 19:30",
+              "web": [
+                {
+                  "n": 30,
+                  "text": "When Jesus therefore had received the vinegar, he said, “It is finished.” He bowed his head, and gave up his spirit."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 30,
+                  "grc": "οτε ουν ελαβεν το οξοϲ §0 ειπεν · τετελεϲται · και κλειναϲ την κεφαλην παρεδωκεν το §2π‹ν›α ·"
+                }
+              ],
+              "pagina": "81.5r"
+            },
+            {
+              "libro": "hebreos",
+              "cap": 10,
+              "desde": 14,
+              "hasta": 14,
+              "label": "Hebrews 10:14",
+              "esLabel": "Hebreos 10:14",
+              "web": [
+                {
+                  "n": 14,
+                  "text": "For by one offering he has perfected forever those who are being sanctified."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 14,
+                  "grc": "μια γαρ προϲφορα τετελιωκεν ειϲ το διηνεκεϲ τουϲ αγιαζομενουϲ"
+                }
+              ],
+              "pagina": "85.7v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 15,
+          "texto": "Hebrews 1:1-2: God “has at the end of these days spoken to us by his Son.” Does he speak afterward through someone superior?",
+          "clave": "No; the Son is the final word.",
+          "refs": [
+            {
+              "libro": "hebreos",
+              "cap": 1,
+              "desde": 1,
+              "hasta": 2,
+              "label": "Hebrews 1:1-2",
+              "esLabel": "Hebreos 1:1-2",
+              "web": [
+                {
+                  "n": 1,
+                  "text": "God, having in the past spoken to the fathers through the prophets at many times and in various ways,"
+                },
+                {
+                  "n": 2,
+                  "text": "has at the end of these days spoken to us by his Son, whom he appointed heir of all things, through whom also he made the worlds."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 1,
+                  "grc": "πολυμερωϲ και πολυτροπωϲ παλαι ο ‹θϲ› λαληϲαϲ τοιϲ §0πατραϲιν εν τοιϲ προφηταιϲ"
+                },
+                {
+                  "n": 2,
+                  "grc": "επ εϲχατου των ημερων τουτων ελαληϲεν ημιν εν υϊω ον εθηκεν κληρονομον παντων δι ου και εποιηϲεν τουϲ αιωναϲ"
+                }
+              ],
+              "pagina": "85.4v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 16,
+          "texto": "Acts 4:12: “There is salvation in no one else… no other name.” Why does SCJ require belonging to the 12 tribes?",
+          "clave": "Salvation is in the name of Jesus, not on a membership roster.",
+          "refs": [
+            {
+              "libro": "hechos",
+              "cap": 4,
+              "desde": 12,
+              "hasta": 12,
+              "label": "Acts 4:12",
+              "esLabel": "Hechos 4:12",
+              "web": [
+                {
+                  "n": 12,
+                  "text": "There is salvation in no one else, for there is no other name under heaven that is given among men, by which we must be saved!”"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 12,
+                  "grc": "και ουκ εϲτιν εν αλλω ουδενι η ϲωτηρια ουδε γαρ ετερον ονομα εϲτιν ϋπο τον ουρανον το δεδομενον εν ανθρωποιϲ εν ω δει ϲωθηναι ημαϲ"
+                }
+              ],
+              "pagina": "87.1r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 17,
+          "texto": "Matthew 28:20: “I am with you always, even to the end of the age.” Was there ever an era when the church was left without Christ in darkness?",
+          "clave": "No; Christ promised to be with his church always.",
+          "refs": [
+            {
+              "libro": "mateo",
+              "cap": 28,
+              "desde": 20,
+              "hasta": 20,
+              "label": "Matthew 28:20",
+              "esLabel": "Mateo 28:20",
+              "web": [
+                {
+                  "n": 20,
+                  "text": "teaching them to observe all things that I commanded you. Behold, I am with you always, even to the end of the age.” Amen."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 20,
+                  "grc": "διδαϲκοντεϲ αυτουϲ τηριν παντα οϲα ενετιλαμην ϋμιν και ϊδου εγω ειμι μεθ υμων παϲαϲ ταϲ ημεραϲ εωϲ τηϲ ϲυντελειαϲ του αιωνοϲ ·:·"
+                }
+              ],
+              "pagina": "76.2r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 18,
+          "texto": "John 10:28-29: “no one will snatch them out of my hand.” Can Christ’s people “come to an end,” as the Three Israels lesson teaches?",
+          "clave": "No.",
+          "refs": [
+            {
+              "libro": "juan",
+              "cap": 10,
+              "desde": 28,
+              "hasta": 29,
+              "label": "John 10:28-29",
+              "esLabel": "Juan 10:28-29",
+              "web": [
+                {
+                  "n": 28,
+                  "text": "I give eternal life to them. They will never perish, and no one will snatch them out of my hand."
+                },
+                {
+                  "n": 29,
+                  "text": "My Father who has given them to me is greater than all. No one is able to snatch them out of my Father’s hand."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 28,
+                  "grc": "καγω διδωμι αυτοιϲ ζωην αιωνιον · και ου μη §0αποληται ειϲ τον αιωνα · και ου μη αρπαϲη τιϲ αυτα εκ τηϲ χειροϲ μου ·"
+                },
+                {
+                  "n": 29,
+                  "grc": "ο πατηρ §0 · ο δεδωκεν μοι · παντ‹ω› μειζων εϲτιν · και ουδιϲ δυναται αρπαζειν εκ τηϲ χειροϲ του πατροϲ ·"
+                }
+              ],
+              "pagina": "80.7v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 19,
+          "texto": "Colossians 1:18: who is the head of the church?",
+          "clave": "Christ, not a general assembly chairman.",
+          "refs": [
+            {
+              "libro": "colosenses",
+              "cap": 1,
+              "desde": 18,
+              "hasta": 18,
+              "label": "Colossians 1:18",
+              "esLabel": "Colosenses 1:18",
+              "web": [
+                {
+                  "n": 18,
+                  "text": "He is the head of the body, the assembly, who is the beginning, the firstborn from the dead, that in all things he might have the preeminence."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 18,
+                  "grc": "και αυτοϲ εϲτιν η κεφαλη του ϲωματοϲ τηϲ εκκληϲιαϲ · οϲ εϲτιν αρχη πρωτοτοκοϲ §0 των νεκρων ϊνα γενηται εν παϲιν αυτοϲ πρωτευων"
+                }
+              ],
+              "pagina": "85.1r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 20,
+          "texto": "Revelation 3:21 promises the throne to everyone “who overcomes.” Why does SCJ apply it to only one person?",
+          "clave": "The promise is for every overcomer; and 1 John 5:4-5 says everyone who believes Jesus is the Son of God overcomes the world.",
+          "refs": [
+            {
+              "libro": "apocalipsis",
+              "cap": 3,
+              "desde": 21,
+              "hasta": 21,
+              "label": "Revelation 3:21",
+              "esLabel": "Apocalipsis 3:21",
+              "web": [
+                {
+                  "n": 21,
+                  "text": "He who overcomes, I will give to him to sit down with me on my throne, as I also overcame, and sat down with my Father on his throne."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 21,
+                  "grc": "ο νικων δωϲω αυτω καθιϲαι μετ εμ(ου) εν τω θρονω μου ωϲ καγω ενικηϲα και εκαθιϲα μετα του ‹πρϲ› μου εν τω θρονω αυτου"
+                }
+              ],
+              "pagina": "90.2v"
+            }
+          ],
+          "claveRefs": [
+            {
+              "libro": "1-juan",
+              "cap": 5,
+              "desde": 4,
+              "hasta": 5,
+              "label": "1 John 5:4-5",
+              "esLabel": "1 Juan 5:4-5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "III",
+      "titulo": "The Holy Spirit",
+      "desde": 21,
+      "hasta": 30,
+      "preguntas": [
+        {
+          "n": 21,
+          "texto": "John 14:16: the Counselor will be with the disciples “forever.” Forever, or until a new pastor appears?",
+          "clave": "Forever.",
+          "refs": [
+            {
+              "libro": "juan",
+              "cap": 14,
+              "desde": 16,
+              "hasta": 16,
+              "label": "John 14:16",
+              "esLabel": "Juan 14:16",
+              "web": [
+                {
+                  "n": 16,
+                  "text": "I will pray to the Father, and he will give you another Counselor, that he may be with you forever:"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 16,
+                  "grc": "καγω §0τηρηϲω τον πατε ρα · και αλλον παρακλητον δωϲει ϋμιν · ϊνα μεθ υμ‹ω› ῆ ειϲ τον αιωνα ·"
+                }
+              ],
+              "pagina": "81.2r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 22,
+          "texto": "John 14:26: the Spirit “will teach you all things.” Why would an exclusive human interpreter be needed?",
+          "clave": "The church’s Teacher is the Spirit through Scripture.",
+          "refs": [
+            {
+              "libro": "juan",
+              "cap": 14,
+              "desde": 26,
+              "hasta": 26,
+              "label": "John 14:26",
+              "esLabel": "Juan 14:26",
+              "web": [
+                {
+                  "n": 26,
+                  "text": "But the Counselor, the Holy Spirit, whom the Father will send in my name, will teach you all things, and will remind you of all that I said to you."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 26,
+                  "grc": "ο δε παρακλητοϲ §0πεμψει §2το §4π‹ν›α §6το §8αγιον ο πατηρʼ εν τω ονοματι μου · εκεινοϲ ϋμαϲ διδαξει παντα · και ϋπομνηϲει ϋμαϲ παντα · ἁ ειπον ϋμιν :"
+                }
+              ],
+              "pagina": "81.2v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 23,
+          "texto": "John 16:14: the Spirit “will glorify me.” In SCJ classes, who receives the glory?",
+          "clave": "The Spirit glorifies Christ, not a pastor.",
+          "refs": [
+            {
+              "libro": "juan",
+              "cap": 16,
+              "desde": 14,
+              "hasta": 14,
+              "label": "John 16:14",
+              "esLabel": "Juan 16:14",
+              "web": [
+                {
+                  "n": 14,
+                  "text": "He will glorify me, for he will take from what is mine, and will declare it to you."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 14,
+                  "grc": "εκεινοϲ εμε δοξαϲει · οτι εκ του εμου λημψεται · κ(αι) αναγγελλει ϋμιν"
+                }
+              ],
+              "pagina": "81.3r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 24,
+          "texto": "Ephesians 4:4 says “one Spirit.” Is there “the Holy Spirit” or “many holy spirits”?",
+          "clave": "One Spirit.",
+          "refs": [
+            {
+              "libro": "efesios",
+              "cap": 4,
+              "desde": 4,
+              "hasta": 4,
+              "label": "Ephesians 4:4",
+              "esLabel": "Efesios 4:4",
+              "web": [
+                {
+                  "n": 4,
+                  "text": "There is one body and one Spirit, even as you also were called in one hope of your calling,"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 4,
+                  "grc": "εν ϲωμα και εν ‹πν›α καθωϲ και εκληθητε εν μια ελπιδι τηϲ κληϲεωϲ ϋμων"
+                }
+              ],
+              "pagina": "84.5v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 25,
+          "texto": "Ephesians 1:13: when were believers sealed with the Spirit?",
+          "clave": "“Having also believed” — not upon passing an exam or graduating in Zion.",
+          "refs": [
+            {
+              "libro": "efesios",
+              "cap": 1,
+              "desde": 13,
+              "hasta": 13,
+              "label": "Ephesians 1:13",
+              "esLabel": "Efesios 1:13",
+              "web": [
+                {
+                  "n": 13,
+                  "text": "In him you also, having heard the word of the truth, the Good News of your salvation—in whom, having also believed, you were sealed with the promised Holy Spirit,"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 13,
+                  "grc": "εν ω και §0ϋμιϲ ακουϲαντεϲ τον λογον τηϲ αληθιαϲ το ευαγγελιον τηϲ ϲωτηριαϲ υμων εν ω και πιϲτευϲαντεϲ εϲφραγιϲθητε τω ‹πνι› τηϲ επαγγελιαϲ τω αγιω"
+                }
+              ],
+              "pagina": "84.5r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 26,
+          "texto": "1 John 2:27: “you don’t need for anyone to teach you… his anointing teaches you concerning all things.” How does that fit with depending on an instructor to understand?",
+          "clave": "The Spirit gives every believer access to the truth.",
+          "refs": [
+            {
+              "libro": "1-juan",
+              "cap": 2,
+              "desde": 27,
+              "hasta": 27,
+              "label": "1 John 2:27",
+              "esLabel": "1 Juan 2:27",
+              "web": [
+                {
+                  "n": 27,
+                  "text": "As for you, the anointing which you received from him remains in you, and you don’t need for anyone to teach you. But as his anointing teaches you concerning all things, and is true, and is no lie, and even as it taught you, you will remain in him."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 27,
+                  "grc": "και ϋμιϲ το χριϲμα ο ελαβετε απ αυτου μενει εν υμιν και ου χριαν εχετε ϊνα τιϲ διδαϲκη ϋμαϲ αλλ ωϲ το αυτου §0‹πν›α διδαϲκει ϋμαϲ περι παντ‹ω› και αληθηϲ εϲτ‹ι› και ουκ εϲτιν ψευδοϲ και καθωϲ εδιδαξεν ϋμαϲ μενετε εν αυτω"
+                }
+              ],
+              "pagina": "89.7r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 27,
+          "texto": "Romans 8:9: anyone who does not have the Spirit of Christ is not his. Do Christians outside SCJ lack the Spirit?",
+          "clave": "Everyone who belongs to Christ has his Spirit.",
+          "refs": [
+            {
+              "libro": "romanos",
+              "cap": 8,
+              "desde": 9,
+              "hasta": 9,
+              "label": "Romans 8:9",
+              "esLabel": "Romanos 8:9",
+              "web": [
+                {
+                  "n": 9,
+                  "text": "But you are not in the flesh but in the Spirit, if it is so that the Spirit of God dwells in you. But if any man doesn’t have the Spirit of Christ, he is not his."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 9,
+                  "grc": "ϋμειϲ δε ουκ εϲτε εν ϲαρκι αλλα εν ‹πνι› ειπερ ‹πνα› ‹θυ› οικει εν υμιν ει δε τιϲ ‹πν›α ‹χυ› ουκ εχει ουτοϲ ουκ εϲτ‹ι› αυτου"
+                }
+              ],
+              "pagina": "82.4r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 28,
+          "texto": "Romans 8:16: the Spirit himself testifies with our spirit that we are children of God. Does that confirmation need a center’s approval?",
+          "clave": "No; the testimony belongs to the Spirit.",
+          "refs": [
+            {
+              "libro": "romanos",
+              "cap": 8,
+              "desde": 16,
+              "hasta": 16,
+              "label": "Romans 8:16",
+              "esLabel": "Romanos 8:16",
+              "web": [
+                {
+                  "n": 16,
+                  "text": "The Spirit himself testifies with our spirit that we are children of God;"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 16,
+                  "grc": "αυτο το ‹πν›α ϲυνμαρτυρει τω ‹πνι› ημ‹ω› · οτι εϲμεν τεκνα ‹θυ› ·"
+                }
+              ],
+              "pagina": "82.4r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 29,
+          "texto": "Acts 2:38-39: who is the promise of the Spirit for?",
+          "clave": "For all who repent and believe, “and to all who are far off.”",
+          "refs": [
+            {
+              "libro": "hechos",
+              "cap": 2,
+              "desde": 38,
+              "hasta": 39,
+              "label": "Acts 2:38-39",
+              "esLabel": "Hechos 2:38-39",
+              "web": [
+                {
+                  "n": 38,
+                  "text": "Peter said to them, “Repent, and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of sins, and you will receive the gift of the Holy Spirit."
+                },
+                {
+                  "n": 39,
+                  "text": "For the promise is to you, and to your children, and to all who are far off, even as many as the Lord our God will call to himself.”"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 38,
+                  "grc": "πετροϲ δε προϲ αυτουϲ ˙ μετανοηϲατε φηϲιν και βαπτιϲθητω εκαϲτοϲ ϋμ‹ω› επι τω ονοματι ‹ιυ› ‹χυ› ειϲ αφεϲιν των αμαρτιων ϋμων και λημψεϲθαι την δωρεαν του αγιου ‹πν›ϲ"
+                },
+                {
+                  "n": 39,
+                  "grc": "ϋμιν γαρ εϲτιν η επαγγελια και τοιϲ τεκνοιϲ ϋμων και παϲι τοιϲ ειϲ μακραν οϲουϲ αν προϲκαλεϲητε ‹κϲ› ο ‹θϲ› ημων"
+                }
+              ],
+              "pagina": "86.8r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 30,
+          "texto": "1 Corinthians 12:13: “in one Spirit we were all baptized into one body.” When did that body cease to exist?",
+          "clave": "Never.",
+          "refs": [
+            {
+              "libro": "1-corintios",
+              "cap": 12,
+              "desde": 13,
+              "hasta": 13,
+              "label": "1 Corinthians 12:13",
+              "esLabel": "1 Corintios 12:13",
+              "web": [
+                {
+                  "n": 13,
+                  "text": "For in one Spirit we were all baptized into one body, whether Jews or Greeks, whether bond or free; and were all given to drink into one Spirit."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 13,
+                  "grc": "και γαρ εν ενι ‹πν›ι ημειϲ παντεϲ ειϲ εν ϲωμα εβαπτιϲθημεν ειτε ϊουδαιοι ειτε ελληνεϲ ειτε δουλοι ειτε ελευθεροι και παντεϲ εν ‹πν›α εποτιϲθημεν"
+                }
+              ],
+              "pagina": "83.3v"
+            }
+          ],
+          "claveRefs": []
+        }
+      ]
+    },
+    {
+      "id": "IV",
+      "titulo": "Grace and Salvation",
+      "desde": 31,
+      "hasta": 40,
+      "preguntas": [
+        {
+          "n": 31,
+          "texto": "Ephesians 2:8-9: saved by grace, “not of works.” Why then are attendance, exams, and evangelism quotas made conditions?",
+          "clave": "Works are the fruit of salvation (v. 10), not its price.",
+          "refs": [
+            {
+              "libro": "efesios",
+              "cap": 2,
+              "desde": 8,
+              "hasta": 9,
+              "label": "Ephesians 2:8-9",
+              "esLabel": "Efesios 2:8-9",
+              "web": [
+                {
+                  "n": 8,
+                  "text": "for by grace you have been saved through faith, and that not of yourselves; it is the gift of God,"
+                },
+                {
+                  "n": 9,
+                  "text": "not of works, that no one would boast."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 8,
+                  "grc": "τη γαρ χαριτι εϲτε ϲεϲωϲμενοι δια πιϲτεωϲ και τουτο ουκ εξ υμων ‹θυ› το δωρον"
+                },
+                {
+                  "n": 9,
+                  "grc": "ουκ εξ εργων ϊνα μη τιϲ καυχηϲηται"
+                }
+              ],
+              "pagina": "84.5r"
+            }
+          ],
+          "claveRefs": [
+            {
+              "libro": "efesios",
+              "cap": 2,
+              "desde": 10,
+              "hasta": 10,
+              "label": "Ephesians 2:10",
+              "esLabel": "Efesios 2:10"
+            }
+          ]
+        },
+        {
+          "n": 32,
+          "texto": "Romans 4:5: God justifies “the ungodly” who believes. Is a person righteous only when adding knowledge + faith + works?",
+          "clave": "Righteousness is received by faith.",
+          "refs": [
+            {
+              "libro": "romanos",
+              "cap": 4,
+              "desde": 5,
+              "hasta": 5,
+              "label": "Romans 4:5",
+              "esLabel": "Romanos 4:5",
+              "web": [
+                {
+                  "n": 5,
+                  "text": "But to him who doesn’t work, but believes in him who justifies the ungodly, his faith is accounted for righteousness."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 5,
+                  "grc": "τω δε μη εργαζομενω πιϲτευοντι δε επι τον δικαιο‹υ›τα τον αϲεβην λογιζεται η πιϲτιϲ αυτου ειϲ δικαιοϲυν‹η›"
+                }
+              ],
+              "pagina": "82.2r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 33,
+          "texto": "Luke 23:42-43: the thief on the cross never took a course, exam, or seal. How did he enter Paradise “today”?",
+          "clave": "By faith in Jesus.",
+          "refs": [
+            {
+              "libro": "lucas",
+              "cap": 23,
+              "desde": 42,
+              "hasta": 43,
+              "label": "Luke 23:42-43",
+              "esLabel": "Lucas 23:42-43",
+              "web": [
+                {
+                  "n": 42,
+                  "text": "He said to Jesus, “Lord, remember me when you come into your Kingdom.”"
+                },
+                {
+                  "n": 43,
+                  "text": "Jesus said to him, “Assuredly I tell you, today you will be with me in Paradise.”"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 42,
+                  "grc": "και ελεγ‹ε› §0 ‹ιυ› μνηϲθητι μου οταν ελθηϲ εν τη βαϲιλια ϲου"
+                },
+                {
+                  "n": 43,
+                  "grc": "κ(αι) ειπεν αυτω αμην λεγω ϲοι ϲημερον μετ εμου εϲη εν τω παραδιϲω"
+                }
+              ],
+              "pagina": "79.6v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 34,
+          "texto": "Luke 18:13-14: the tax collector prayed a single sentence and “went down to his house justified.” Where was “the Word” in his heart?",
+          "clave": "God hears the humble person who cries out to him.",
+          "refs": [
+            {
+              "libro": "lucas",
+              "cap": 18,
+              "desde": 13,
+              "hasta": 14,
+              "label": "Luke 18:13-14",
+              "esLabel": "Lucas 18:13-14",
+              "web": [
+                {
+                  "n": 13,
+                  "text": "But the tax collector, standing far away, wouldn’t even lift up his eyes to heaven, but beat his breast, saying, ‘God, be merciful to me, a sinner!’"
+                },
+                {
+                  "n": 14,
+                  "text": "I tell you, this man went down to his house justified rather than the other; for everyone who exalts himself will be humbled, but he who humbles himself will be exalted.”"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 13,
+                  "grc": "ὁ δε τελωνηϲ μακροθεν εϲτωϲ ουκ ηθελεν ουδε τουϲ οφθαλμουϲ επαραι ειϲ τον ουραν‹ο› αλλʼ ετυπτε το ϲτηθοϲ αυτου λεγων §0 ιλαϲθητι μοι τω αμαρτωλω ˙"
+                },
+                {
+                  "n": 14,
+                  "grc": "λεγω ϋμιν κατεβη ουτοϲ δεδικαιωμενοϲ ειϲ τον οικον αυτου παρ εκινον οτι παϲ ο ϋψων εαυτον ταπινωθηϲεται ὁ δε ταπινων εαυτον ϋψωθηϲε̣ται ˙"
+                }
+              ],
+              "pagina": "79.2v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 35,
+          "texto": "Acts 10:4: Cornelius’s prayers “have gone up… before God” before he even heard the full gospel. Does God ignore those who “don’t have the Word”?",
+          "clave": "God heard his prayer.",
+          "refs": [
+            {
+              "libro": "hechos",
+              "cap": 10,
+              "desde": 4,
+              "hasta": 4,
+              "label": "Acts 10:4",
+              "esLabel": "Hechos 10:4",
+              "web": [
+                {
+                  "n": 4,
+                  "text": "He, fastening his eyes on him, and being frightened, said, “What is it, Lord?” He said to him, “Your prayers and your gifts to the needy have gone up for a memorial before God."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 4,
+                  "grc": "ο δε ατενιϲαϲ αυτω και εμφοβοϲ γενομενοϲ ειπ‹ε› τι εϲτιν ‹κε› ˙ ειπεν δε αυτω αι προϲευχαι ϲου και αι ελεημοϲυναι ϲου ανεβηϲαν §0 εμπροϲθεν του ‹θυ› ·"
+                }
+              ],
+              "pagina": "87.5r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 36,
+          "texto": "Acts 16:30-31: “what must I do to be saved?” What was Paul’s answer?",
+          "clave": "“Believe in the Lord Jesus Christ,” not “master the book of Revelation.”",
+          "refs": [
+            {
+              "libro": "hechos",
+              "cap": 16,
+              "desde": 30,
+              "hasta": 31,
+              "label": "Acts 16:30-31",
+              "esLabel": "Hechos 16:30-31",
+              "web": [
+                {
+                  "n": 30,
+                  "text": "brought them out, and said, “Sirs, what must I do to be saved?”"
+                },
+                {
+                  "n": 31,
+                  "text": "They said, “Believe in the Lord Jesus Christ, and you will be saved, you and your household.”"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 30,
+                  "grc": "και §0προαγων αυτουϲ εξω εφη · κυριοι τι με δει ποιειν ϊνα ϲωθω"
+                },
+                {
+                  "n": 31,
+                  "grc": "οι δε ειπ‹α› §0πιϲτευϲαν επι τ‹ο› ‹κν› ‹ιν› και ϲωθηϲη ϲυ και ο οικοϲ ϲου"
+                }
+              ],
+              "pagina": "88.1r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 37,
+          "texto": "John 6:28-29: “This is the work of God, that you believe in him whom he has sent.” Who is the one God sent?",
+          "clave": "Jesus.",
+          "refs": [
+            {
+              "libro": "juan",
+              "cap": 6,
+              "desde": 28,
+              "hasta": 29,
+              "label": "John 6:28-29",
+              "esLabel": "Juan 6:28-29",
+              "web": [
+                {
+                  "n": 28,
+                  "text": "They said therefore to him, “What must we do, that we may work the works of God?”"
+                },
+                {
+                  "n": 29,
+                  "text": "Jesus answered them, “This is the work of God, that you believe in him whom he has sent.”"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 28,
+                  "grc": "ειπον ουν προϲ αυτον · τι ποιωμεν · §0ϊν εργαζωμεθα τα εργα του ‹θυ› ·"
+                },
+                {
+                  "n": 29,
+                  "grc": "απεκριθη §0‹ιϲ› και ειπεν αυτοιϲ · τουτο εϲτιν το εργον του §2‹θυ› ϊνα πιϲτευηται ειϲ ον απεϲτιλεν εκεινοϲ ·"
+                }
+              ],
+              "pagina": "80.4v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 38,
+          "texto": "1 John 5:13: “that you may know that you have eternal life.” Can a Christian know this today without belonging to SCJ?",
+          "clave": "Yes; assurance rests on having the Son (v. 12).",
+          "refs": [
+            {
+              "libro": "1-juan",
+              "cap": 5,
+              "desde": 13,
+              "hasta": 13,
+              "label": "1 John 5:13",
+              "esLabel": "1 Juan 5:13",
+              "web": [
+                {
+                  "n": 13,
+                  "text": "These things I have written to you who believe in the name of the Son of God, that you may know that you have eternal life, and that you may continue to believe in the name of the Son of God."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 13,
+                  "grc": "ταυτα εγραψα υμιν ϊνα ειδητε οτι ζωην αιωνιον εχετε §0τοιϲ §2πιϲτευουϲιν ειϲ το ονομα του υϊου του ‹θυ›"
+                }
+              ],
+              "pagina": "89.8r"
+            }
+          ],
+          "claveRefs": [
+            {
+              "libro": "1-juan",
+              "cap": 5,
+              "desde": 12,
+              "hasta": 12,
+              "label": "1 John 5:12",
+              "esLabel": "1 Juan 5:12"
+            }
+          ]
+        },
+        {
+          "n": 39,
+          "texto": "Romans 8:1: “no condemnation.” Why would a “fruitless” member be cut off for missing evangelism quotas?",
+          "clave": "The fruit of John 15 grows from abiding in Christ, not meeting a recruitment quota.",
+          "refs": [
+            {
+              "libro": "romanos",
+              "cap": 8,
+              "desde": 1,
+              "hasta": 1,
+              "label": "Romans 8:1",
+              "esLabel": "Romanos 8:1",
+              "web": [
+                {
+                  "n": 1,
+                  "text": "There is therefore now no condemnation to those who are in Christ Jesus, who don’t walk according to the flesh, but according to the Spirit."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 1,
+                  "grc": "ουδεν αρα νυν κατακριμα τοιϲ εν ‹χω› ‹ιυ› §0"
+                }
+              ],
+              "pagina": "82.3v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 40,
+          "texto": "Galatians 3:3: “Having begun in the Spirit, are you now completed in the flesh?” How does that apply to a merit-based system?",
+          "clave": "Returning to works as a condition for salvation departs from the gospel.",
+          "refs": [
+            {
+              "libro": "galatas",
+              "cap": 3,
+              "desde": 3,
+              "hasta": 3,
+              "label": "Galatians 3:3",
+              "esLabel": "Gálatas 3:3",
+              "web": [
+                {
+                  "n": 3,
+                  "text": "Are you so foolish? Having begun in the Spirit, are you now completed in the flesh?"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 3,
+                  "grc": "ουτωϲ ανοητοι εϲτε εναρξαμενοι ‹πν›ι νυν ϲαρκι επιτελειϲθαι"
+                }
+              ],
+              "pagina": "84.3r"
+            }
+          ],
+          "claveRefs": []
+        }
+      ]
+    },
+    {
+      "id": "V",
+      "titulo": "Scripture and the Parables",
+      "desde": 41,
+      "hasta": 50,
+      "preguntas": [
+        {
+          "n": 41,
+          "texto": "Mark 4:33-34: Jesus “explained everything” privately to his disciples. Why would the meaning have stayed hidden for 2,000 years?",
+          "clave": "The parables were explained and written down in Scripture.",
+          "refs": [
+            {
+              "libro": "marcos",
+              "cap": 4,
+              "desde": 33,
+              "hasta": 34,
+              "label": "Mark 4:33-34",
+              "esLabel": "Marcos 4:33-34",
+              "web": [
+                {
+                  "n": 33,
+                  "text": "With many such parables he spoke the word to them, as they were able to hear it."
+                },
+                {
+                  "n": 34,
+                  "text": "Without a parable he didn’t speak to them; but privately to his own disciples he explained everything."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 33,
+                  "grc": "και τοιαυταιϲ παραβολαιϲ πολλαιϲ ελαλει αυτοιϲ τ‹ο› λογον καθωϲ ηδυναντο ακουε‹ι›"
+                },
+                {
+                  "n": 34,
+                  "grc": "χωριϲ δε παραβοληϲ ουκ ελαλει αυτοιϲ κατ ϊδιαν δε τοιϲ ϊδιοιϲ μαθηταιϲ επελυεν παντα"
+                }
+              ],
+              "pagina": "76.4v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 42,
+          "texto": "Matthew 13:38-39: what is the field and who are the reapers?",
+          "clave": "The field is the world; the reapers are angels, not SCJ members.",
+          "refs": [
+            {
+              "libro": "mateo",
+              "cap": 13,
+              "desde": 38,
+              "hasta": 39,
+              "label": "Matthew 13:38-39",
+              "esLabel": "Mateo 13:38-39",
+              "web": [
+                {
+                  "n": 38,
+                  "text": "the field is the world; and the good seed, these are the children of the Kingdom; and the darnel weeds are the children of the evil one."
+                },
+                {
+                  "n": 39,
+                  "text": "The enemy who sowed them is the devil. The harvest is the end of the age, and the reapers are angels."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 38,
+                  "grc": "ο δε αγροϲ εϲτιν ο κοϲμοϲ το δε καλον ϲπερμα ουτοι ειϲιν οι ϋϊοι τηϲ βαϲιλιαϲ τα δε ζιζανια ειϲιν οι ϋϊοι του πονηρου"
+                },
+                {
+                  "n": 39,
+                  "grc": "ο δε εχθροϲ ο ϲπιραϲ αυτα εϲτ‹ι› ο διαβολοϲ §0οι §3δε θεριϲται αγγελοι ειϲιν"
+                }
+              ],
+              "pagina": "74.8r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 43,
+          "texto": "Matthew 13:30 and 40-43: at the harvest, what is gathered first?",
+          "clave": "The weeds first; then the wheat.",
+          "refs": [
+            {
+              "libro": "mateo",
+              "cap": 13,
+              "desde": 30,
+              "hasta": 30,
+              "label": "Matthew 13:30",
+              "esLabel": "Mateo 13:30",
+              "web": [
+                {
+                  "n": 30,
+                  "text": "Let both grow together until the harvest, and in the harvest time I will tell the reapers, “First, gather up the darnel weeds, and bind them in bundles to burn them; but gather the wheat into my barn.” ’ ”"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 30,
+                  "grc": "αφετε ϲυναυξανεϲθε αμφοτερα §0αχρι του θεριϲμου και εν §3τω καιρω του θεριϲμου ερω τοιϲ θεριϲτεϲ ϲυλλεξατε πρωτον τα ζιζανια και δηϲατε αυτα ειϲ δεϲμαϲ προϲ το κατακαυϲε αυτα τον δε ϲιτον ϲυναγαγετε ειϲ την αποθηκην μου"
+                }
+              ],
+              "pagina": "74.8r"
+            },
+            {
+              "libro": "mateo",
+              "cap": 13,
+              "desde": 40,
+              "hasta": 43,
+              "label": "Matthew 13:40-43",
+              "esLabel": "Mateo 13:40-43",
+              "web": [
+                {
+                  "n": 40,
+                  "text": "As therefore the darnel weeds are gathered up and burned with fire; so will it be at the end of this age."
+                },
+                {
+                  "n": 41,
+                  "text": "The Son of Man will send out his angels, and they will gather out of his Kingdom all things that cause stumbling, and those who do iniquity,"
+                },
+                {
+                  "n": 42,
+                  "text": "and will cast them into the furnace of fire. There will be the weeping and the gnashing of teeth."
+                },
+                {
+                  "n": 43,
+                  "text": "Then the righteous will shine like the sun in the Kingdom of their Father. He who has ears to hear, let him hear."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 40,
+                  "grc": "ωϲπερ ουν ϲυλλεγετε τα ζιζανια και πυρι κατακαιεται ουτωϲ εϲτε εν τη ϲυντελια του αιωνοϲ"
+                },
+                {
+                  "n": 41,
+                  "grc": "αποϲτελι ο ‹υϲ› του α‹νου› τουϲ αγγελουϲ και ϲυλλεξουϲιν εκ τηϲ βαϲιλιαϲ αυτου παντα τα ϲκανδαλα και τουϲ ποιουνταϲ την ανομιαν"
+                },
+                {
+                  "n": 42,
+                  "grc": "και §0βαλλουϲιν αυτουϲ ειϲ την καμινον του πυροϲ εκι §3εϲτε ο κλαυθμοϲ και ο βρυγμοϲ των οδ‹ο›των"
+                },
+                {
+                  "n": 43,
+                  "grc": "τοτε οι §0δικεοι εκλαμψουϲιν ωϲ ο ηλιοϲ εν τη βαϲιλεια του ‹πρϲ› αυτων ο εχων ωτα §2 ακουετω"
+                }
+              ],
+              "pagina": "74.8r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 44,
+          "texto": "Mark 4:11: “To you is given the mystery of God’s Kingdom.” To whom was Jesus speaking?",
+          "clave": "To his first-century disciples, not to one man in 1980.",
+          "refs": [
+            {
+              "libro": "marcos",
+              "cap": 4,
+              "desde": 11,
+              "hasta": 11,
+              "label": "Mark 4:11",
+              "esLabel": "Marcos 4:11",
+              "web": [
+                {
+                  "n": 11,
+                  "text": "He said to them, “To you is given the mystery of God’s Kingdom, but to those who are outside, all things are done in parables,"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 11,
+                  "grc": "και ελεγεν αυτοιϲ ϋμιν το μυϲτηριον δεδοται τηϲ βαϲιλιαϲ του ‹θυ› εκεινοιϲ δε τοιϲ εξω εν παραβολαιϲ π‹α›τα γεινεται ·"
+                }
+              ],
+              "pagina": "76.4r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 45,
+          "texto": "Jude 3: the faith was “once for all delivered to the saints.” Can there be a brand-new delivery?",
+          "clave": "No.",
+          "refs": [
+            {
+              "libro": "judas",
+              "cap": 1,
+              "desde": 3,
+              "hasta": 3,
+              "label": "Jude 1:3",
+              "esLabel": "Judas 1:3",
+              "web": [
+                {
+                  "n": 3,
+                  "text": "Beloved, while I was very eager to write to you about our common salvation, I was constrained to write to you exhorting you to contend earnestly for the faith which was once for all delivered to the saints."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 3,
+                  "grc": "αγαπητοι · παϲαν ϲπουδην ποιουμενοϲ του γραφειν ϋμιν περι τηϲ κοινηϲ ημων ϲωτηριαϲ και ζωηϲ αναγκην εϲχον γραφιν υμ‹ι› παρακαλων επαγωνιζεϲθαι τη απαξ παραδοθειϲη τοιϲ αγιοιϲ πιϲτι"
+                }
+              ],
+              "pagina": "89.8v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 46,
+          "texto": "2 Timothy 3:16-17: Scripture makes the believer “complete, thoroughly equipped for every good work.” Why is SCJ’s “revealed word” required on top of it?",
+          "clave": "Scripture is sufficient.",
+          "refs": [
+            {
+              "libro": "2-timoteo",
+              "cap": 3,
+              "desde": 16,
+              "hasta": 17,
+              "label": "2 Timothy 3:16-17",
+              "esLabel": "2 Timoteo 3:16-17",
+              "web": [
+                {
+                  "n": 16,
+                  "text": "Every Scripture is God-breathed and profitable for teaching, for reproof, for correction, and for instruction in righteousness,"
+                },
+                {
+                  "n": 17,
+                  "text": "that each person who belongs to God may be complete, thoroughly equipped for every good work."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 16,
+                  "grc": "παϲα γραφη θεοπνευϲτοϲ και ωφελιμοϲ προϲ διδαϲκαλιαν · προϲ ελεγμον ˙ προϲ επανορθωϲιν · προϲ παιδιαν την εν δικαιοϲυνη"
+                },
+                {
+                  "n": 17,
+                  "grc": "ϊνα αρτιοϲ η ο του ‹θυ› ανθρωποϲ προϲ παν εργον αγαθ‹ο› εξηρτιϲμενοϲ"
+                }
+              ],
+              "pagina": "86.4v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 47,
+          "texto": "Revelation 1:20: what are the seven lampstands according to the text itself?",
+          "clave": "“Seven assemblies” (churches), not “spirits and workers.”",
+          "refs": [
+            {
+              "libro": "apocalipsis",
+              "cap": 1,
+              "desde": 20,
+              "hasta": 20,
+              "label": "Revelation 1:20",
+              "esLabel": "Apocalipsis 1:20",
+              "web": [
+                {
+                  "n": 20,
+                  "text": "The mystery of the seven stars which you saw in my right hand, and the seven golden lamp stands is this: The seven stars are the angels of the seven assemblies. The seven lamp stands are seven assemblies."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 20,
+                  "grc": "το μυϲτηριον των επτα αϲτερων ουϲ ειδεϲ επι τηϲ δεξιαϲ μου κ(αι) ταϲ επτα λυχνιαϲ ταϲ χρυϲαϲ οι επτα αϲτερεϲ αγγελοι των επτα εκκληϲιων §0και επτα λυχνιαι επτα εκκληϲιαι ειϲιν"
+                }
+              ],
+              "pagina": "90.1v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 48,
+          "texto": "Revelation 17:9-12: what are the heads and the horns of the beast according to the text?",
+          "clave": "Seven mountains and seven kings; ten kings. Not “pastors and elders.”",
+          "refs": [
+            {
+              "libro": "apocalipsis",
+              "cap": 17,
+              "desde": 9,
+              "hasta": 12,
+              "label": "Revelation 17:9-12",
+              "esLabel": "Apocalipsis 17:9-12",
+              "web": [
+                {
+                  "n": 9,
+                  "text": "Here is the mind that has wisdom. The seven heads are seven mountains on which the woman sits."
+                },
+                {
+                  "n": 10,
+                  "text": "They are seven kings. Five have fallen, the one is, the other has not yet come. When he comes, he must continue a little while."
+                },
+                {
+                  "n": 11,
+                  "text": "The beast that was, and is not, is himself also an eighth, and is of the seven; and he goes to destruction."
+                },
+                {
+                  "n": 12,
+                  "text": "The ten horns that you saw are ten kings who have received no kingdom as yet, but they receive authority as kings with the beast for one hour."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 9,
+                  "grc": "ωδε ο νουϲ ο εχων ϲοφιαν αι επτα κεφαλαι επτα ορη ειϲ‹ι› οπου η γυνη καθηται επ αυτων και επτα βαϲιλειϲ §0εϲιν"
+                },
+                {
+                  "n": 10,
+                  "grc": "οι πεντε επεϲαν ο ειϲ εϲτιν ο αλλοϲ ουπω ηλθεν και οταν ελθη ολιγ‹ο› αυτον μινε §0ζει"
+                },
+                {
+                  "n": 11,
+                  "grc": "και το θηριον ο ην και ουκ εϲτιν ουτοϲ ο ογδοοϲ εϲτιν και εκ των επτα εϲτ‹ι› και ειϲ απωλιαν ϋπαγει"
+                },
+                {
+                  "n": 12,
+                  "grc": "και τα δεκα καιρατα α ειδεϲ δεκα βαϲιλειϲ ειϲιν οιτινεϲ βαϲιλιαν §0ουτω ελαβ‹ο› αλλα §2εξουϲιν ωϲ βαϲιλειϲ §4βα μιαν ωραν λαμβανουϲ‹ι› μετα του θηριου"
+                }
+              ],
+              "pagina": "90.7v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 49,
+          "texto": "2 Peter 1:20: no prophecy of Scripture is “of private interpretation.” How does that square with an interpretation belonging to one single man?",
+          "clave": "Prophecy is read alongside all of Scripture, not through one man’s private revelation.",
+          "refs": [
+            {
+              "libro": "2-pedro",
+              "cap": 1,
+              "desde": 20,
+              "hasta": 20,
+              "label": "2 Peter 1:20",
+              "esLabel": "2 Pedro 1:20",
+              "web": [
+                {
+                  "n": 20,
+                  "text": "knowing this first, that no prophecy of Scripture is of private interpretation."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 20,
+                  "grc": "τουτο πρωτον γινωϲκοντεϲ οτι παϲα προφητια γραφηϲ ιδιαϲ επιλυϲεωϲ ου γινεται"
+                }
+              ],
+              "pagina": "89.5r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 50,
+          "texto": "Hosea 12:10: God spoke through parables and visions. What sets their meaning: biblical context or a group’s internal dictionary?",
+          "clave": "Scripture interprets Scripture in context.",
+          "refs": [
+            {
+              "libro": "oseas",
+              "cap": 12,
+              "desde": 10,
+              "hasta": 10,
+              "label": "Hosea 12:10",
+              "esLabel": "Oseas 12:10",
+              "web": [
+                {
+                  "n": 10,
+                  "text": "I have also spoken to the prophets, and I have multiplied visions; and by the ministry of the prophets I have used parables."
+                }
+              ],
+              "grc": [],
+              "pagina": ""
+            }
+          ],
+          "claveRefs": []
+        }
+      ]
+    },
+    {
+      "id": "VI",
+      "titulo": "Revelation on Its Own Terms",
+      "desde": 51,
+      "hasta": 60,
+      "preguntas": [
+        {
+          "n": 51,
+          "texto": "Revelation 1:1-4: to whom was the book written, and when was “the time at hand”?",
+          "clave": "To seven churches in first-century Asia; blessed is the one who reads and keeps it (1:3).",
+          "refs": [
+            {
+              "libro": "apocalipsis",
+              "cap": 1,
+              "desde": 1,
+              "hasta": 4,
+              "label": "Revelation 1:1-4",
+              "esLabel": "Apocalipsis 1:1-4",
+              "web": [
+                {
+                  "n": 1,
+                  "text": "This is the Revelation of Jesus Christ, which God gave him to show to his servants the things which must happen soon, which he sent and made known by his angel to his servant, John,"
+                },
+                {
+                  "n": 2,
+                  "text": "who testified to God’s word and of the testimony of Jesus Christ, about everything that he saw."
+                },
+                {
+                  "n": 3,
+                  "text": "Blessed is he who reads and those who hear the words of the prophecy, and keep the things that are written in it, for the time is at hand."
+                },
+                {
+                  "n": 4,
+                  "text": "John, to the seven assemblies that are in Asia: Grace to you and peace from God, who is and who was and who is to come; and from the seven Spirits who are before his throne;"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 1,
+                  "grc": "§0αποκαλυψιϲ ‹ιυ› ‹χυ› §2ην §4εδωκεν αυτω ο ‹θϲ› δειξαι τοιϲ §6αγιοιϲ αυτου §8α δει γε>νεϲθαι εν §10ταχει και εϲημανεν αποϲτειλαϲ δια του αγγελου αυτου τω δουλω αυτου §12ϊωανει"
+                },
+                {
+                  "n": 2,
+                  "grc": "οϲ §0εμαρτυρη>ϲεν τον λογον του ‹θυ› και την μαρτυριαν ‹ιυ› ‹χυ› οϲα ϊδ‹ε›"
+                },
+                {
+                  "n": 3,
+                  "grc": "§0μακαριοϲ ο αναγινωϲκων και οι α>κουοντεϲ τον λογον τηϲ προφητιαϲ και τηρουντεϲ τα εν αυτη §2γεγραμμενα ο γαρ καιροϲ εγγυϲ"
+                },
+                {
+                  "n": 4,
+                  "grc": "§0ϊωανηϲ ταιϲ επτα εκκληϲιαιϲ ταιϲ εν τη αϲια §2χαριϲ υμιν και ειρηνη απο ο §4ων και ο §6ην και ο §8ερχομενοϲ και απο των επτα π‹ν›ατων των §10ε>νωπιον του θρονου αυτου"
+                }
+              ],
+              "pagina": "90.1v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 52,
+          "texto": "Revelation 22:10: “Don’t seal up the words.” How could the book have been “sealed” for 2,000 years?",
+          "clave": "The book was delivered unsealed from the start.",
+          "refs": [
+            {
+              "libro": "apocalipsis",
+              "cap": 22,
+              "desde": 10,
+              "hasta": 10,
+              "label": "Revelation 22:10",
+              "esLabel": "Apocalipsis 22:10",
+              "web": [
+                {
+                  "n": 10,
+                  "text": "He said to me, “Don’t seal up the words of the prophecy of this book, for the time is at hand."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 10,
+                  "grc": "και λεγει μοι μη ϲφραγιϲηϲ τουϲ λογουϲ §0τουτουϲ τηϲ προφητειαϲ του βιβλιου τουτου ο καιροϲ γαρ ενγυϲ εϲτιν"
+                }
+              ],
+              "pagina": "91.1v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 53,
+          "texto": "Revelation 5:5-9: who is worthy to open the seals?",
+          "clave": "The Lamb, Jesus.",
+          "refs": [
+            {
+              "libro": "apocalipsis",
+              "cap": 5,
+              "desde": 5,
+              "hasta": 9,
+              "label": "Revelation 5:5-9",
+              "esLabel": "Apocalipsis 5:5-9",
+              "web": [
+                {
+                  "n": 5,
+                  "text": "One of the elders said to me, “Don’t weep. Behold, the Lion who is of the tribe of Judah, the Root of David, has overcome: he who opens the book and its seven seals.”"
+                },
+                {
+                  "n": 6,
+                  "text": "I saw in the middle of the throne and of the four living creatures, and in the middle of the elders, a Lamb standing, as though it had been slain, having seven horns and seven eyes, which are the seven Spirits of God, sent out into all the earth."
+                },
+                {
+                  "n": 7,
+                  "text": "Then he came, and he took it out of the right hand of him who sat on the throne."
+                },
+                {
+                  "n": 8,
+                  "text": "Now when he had taken the book, the four living creatures and the twenty-four elders fell down before the Lamb, each one having a harp, and golden bowls full of incense, which are the prayers of the saints."
+                },
+                {
+                  "n": 9,
+                  "text": "They sang a new song, saying, “You are worthy to take the book and to open its seals: for you were killed, and bought us for God with your blood out of every tribe, language, people, and nation,"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 5,
+                  "grc": "και ειϲ εκ των πρεϲβυτερων λεγει μοι μη κλαιε ϊδου ενικηϲ‹ε› ο λεων εκ τηϲ φυληϲ ϊουδα η ριζα ‹δα›δ ανοιξαι το βιβλιον και λυϲαι ταϲ επτα ϲφραγιδαϲ αυτου"
+                },
+                {
+                  "n": 6,
+                  "grc": "και ειδον εν μεϲω του θρονου και των τεϲϲαρων ζωων και εν μεϲω των πρεϲβυτερων αρνιον εϲτηκωϲ ωϲ εϲφαγμενον εχων κερατα επτα και οφθαλμουϲ επτα οι ειϲιν τα επτα ‹πνα›τα του ‹θυ› απεϲταλμενα ειϲ παϲαν την γην"
+                },
+                {
+                  "n": 7,
+                  "grc": "και ηλθεν και ειληφεν εκ τηϲ δεξιαϲ §0τηϲ καθημενου επι του θρονου"
+                },
+                {
+                  "n": 8,
+                  "grc": "και οτε ελαβεν το βιβλιον τα τεϲϲερα ζωα και οι εικοϲι τεϲϲαρεϲ πρεϲβυτεροι επεϲ‹α› ενωπιον του αρνιου εκαϲτοϲ εχοντεϲ κιθαραν και φιαλαϲ χρυϲεαϲ γεμουϲαϲ θυμιαματων α ειϲιν §0 προϲευχαι των αγιων"
+                },
+                {
+                  "n": 9,
+                  "grc": "και αδουϲιν ωδην καινην λεγοντεϲ αξιοϲ ει λαβιν το βιβλιον και ανοιξαι ταϲ ϲφραγιδαϲ αυτου οτι εϲφαγηϲ και ηγοραϲαϲ τω ‹θω› ημαϲ εν τω αιματι ϲου εκ παϲηϲ φυληϲ και γλωϲϲηϲ και λαου και εθνουϲ"
+                }
+              ],
+              "pagina": "90.3r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 54,
+          "texto": "Revelation 10:9-11: who is told, “You must prophesy again”?",
+          "clave": "John.",
+          "refs": [
+            {
+              "libro": "apocalipsis",
+              "cap": 10,
+              "desde": 9,
+              "hasta": 11,
+              "label": "Revelation 10:9-11",
+              "esLabel": "Apocalipsis 10:9-11",
+              "web": [
+                {
+                  "n": 9,
+                  "text": "I went to the angel, telling him to give me the little book. He said to me, “Take it, and eat it. It will make your stomach bitter, but in your mouth it will be as sweet as honey.”"
+                },
+                {
+                  "n": 10,
+                  "text": "I took the little book out of the angel’s hand, and ate it. It was as sweet as honey in my mouth. When I had eaten it, my stomach was made bitter."
+                },
+                {
+                  "n": 11,
+                  "text": "They told me, “You must prophesy again over many peoples, nations, languages, and kings.”"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 9,
+                  "grc": "και απηλθον προϲ τ‹ο› αγγελον λεγων αυτω δουναι μοι το βιβλιον και λεγει μοι λαβε αυτο και καταφαγε §0 και πικρανι ϲου την κοιλιαν αλλα εν τω ϲτοματι ϲου εϲται γλυκυ ωϲ μελι"
+                },
+                {
+                  "n": 10,
+                  "grc": "και ελαβον το βιβλιον εκ τηϲ χειροϲ του αγγελου και κατεφαγον αυτο και ην εν τω ϲτοματι μου ωϲ μελει γλυκυ και οτε εφαγον αυτο εγεμιϲθη η κοιλια μου §0"
+                },
+                {
+                  "n": 11,
+                  "grc": "και λεγουϲιν μοι δι ϲε παλιν προφητευϲαι επι λαοιϲ και εθνεϲιν και γλωϲϲαιϲ και βαϲιλευϲιν πολλοιϲ"
+                }
+              ],
+              "pagina": "90.5r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 55,
+          "texto": "Revelation 22:18-19: does it forbid “failing to understand everything” or altering the text? Who adds names, places, and dates in Korea?",
+          "clave": "It forbids adding to or taking away from the words of the book.",
+          "refs": [
+            {
+              "libro": "apocalipsis",
+              "cap": 22,
+              "desde": 18,
+              "hasta": 19,
+              "label": "Revelation 22:18-19",
+              "esLabel": "Apocalipsis 22:18-19",
+              "web": [
+                {
+                  "n": 18,
+                  "text": "I testify to everyone who hears the words of the prophecy of this book, if anyone adds to them, may God add to him the plagues which are written in this book."
+                },
+                {
+                  "n": 19,
+                  "text": "If anyone takes away from the words of the book of this prophecy, may God take away his part from the tree of life, and out of the holy city, which are written in this book."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 18,
+                  "grc": "η μαρτυρω εγω παντι τω ακουοντι τουϲ λογουϲ τηϲ προφητειαϲ του βιβλιου τουτου εαν τιϲ επιθηϲει §0 επ αυτον ο ‹θϲ› ταϲ πληγαϲ ταϲ γεγραμμεναϲ ‹ε› τω βιβλιω τουτω ·"
+                },
+                {
+                  "n": 19,
+                  "grc": "και αν τιϲ αφελη απο των λογων τουτων του βιβλιου τηϲ προφητιαϲ ταυτηϲ αφελι ο ‹θϲ› το μεροϲ αυτου απο του ξυλου τηϲ ζωηϲ και εκ τηϲ πολεωϲ τηϲ αγιαϲ των γεγραμμενων εν τω βιβλιω τουτω"
+                }
+              ],
+              "pagina": "91.1v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 56,
+          "texto": "Revelation 11:3-12: how many witnesses are there, and what happens to them after three and a half days?",
+          "clave": "Two witnesses, who rise and ascend into heaven in a cloud while their enemies watch. Not a court case in Seoul.",
+          "refs": [
+            {
+              "libro": "apocalipsis",
+              "cap": 11,
+              "desde": 3,
+              "hasta": 12,
+              "label": "Revelation 11:3-12",
+              "esLabel": "Apocalipsis 11:3-12",
+              "web": [
+                {
+                  "n": 3,
+                  "text": "I will give power to my two witnesses, and they will prophesy one thousand two hundred sixty days, clothed in sackcloth.”"
+                },
+                {
+                  "n": 4,
+                  "text": "These are the two olive trees and the two lamp stands, standing before the Lord of the earth."
+                },
+                {
+                  "n": 5,
+                  "text": "If anyone desires to harm them, fire proceeds out of their mouth and devours their enemies. If anyone desires to harm them, he must be killed in this way."
+                },
+                {
+                  "n": 6,
+                  "text": "These have the power to shut up the sky, that it may not rain during the days of their prophecy. They have power over the waters, to turn them into blood, and to strike the earth with every plague, as often as they desire."
+                },
+                {
+                  "n": 7,
+                  "text": "When they have finished their testimony, the beast that comes up out of the abyss will make war with them, and overcome them, and kill them."
+                },
+                {
+                  "n": 8,
+                  "text": "Their dead bodies will be in the street of the great city, which spiritually is called Sodom and Egypt, where also their Lord was crucified."
+                },
+                {
+                  "n": 9,
+                  "text": "From among the peoples, tribes, languages, and nations, people will look at their dead bodies for three and a half days, and will not allow their dead bodies to be laid in a tomb."
+                },
+                {
+                  "n": 10,
+                  "text": "Those who dwell on the earth rejoice over them, and they will be glad. They will give gifts to one another, because these two prophets tormented those who dwell on the earth."
+                },
+                {
+                  "n": 11,
+                  "text": "After the three and a half days, the breath of life from God entered into them, and they stood on their feet. Great fear fell on those who saw them."
+                },
+                {
+                  "n": 12,
+                  "text": "I heard a loud voice from heaven saying to them, “Come up here!” They went up into heaven in the cloud, and their enemies saw them."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 3,
+                  "grc": "και δωϲω τοιϲ δυϲιν μαρτυϲιν μου και προφητευϲουϲ‹ι› ημεραϲ χιλιαϲ διακοϲιαϲ εξηκοντα §0 §2περιβεβλημενουϲ ϲακκουϲ"
+                },
+                {
+                  "n": 4,
+                  "grc": "ουτοι ειϲιν §0οι δυο ελαιαι και §2 δυο λυχνιαι ενωπιον του ‹κυ› τηϲ γηϲ §4εϲτωτεϲ"
+                },
+                {
+                  "n": 5,
+                  "grc": "και ει τιϲ θελει αυτουϲ αδικηϲαι πυρ εκπορευεται εκ του ϲτοματοϲ αυτων και κατεϲθιει τουϲ εχθρουϲ αυτων και §0η τιϲ θεληϲη αδικηϲαι αυτουϲ ουτωϲ δι αυτον αποκτανθηναι"
+                },
+                {
+                  "n": 6,
+                  "grc": "ουτοι εχουϲιν εξουϲιαν κλειϲαι τον ουρανον ϊνα μη ϋετοϲ βρεχη ταϲ ημεραϲ τηϲ προφητιαϲ αυτων και εξουϲιαν εχουϲιν επι των ϋδατων ϲτρεφειν αυτα ειϲ αιμα §0 παταξαι την γην εν παϲη πληγη οϲακιϲ εαν θεληϲωϲι"
+                },
+                {
+                  "n": 7,
+                  "grc": "και οταν τελεϲωϲιν την μαρτυριαν αυτων το θηριον §0τοτε αναβαινον εκ τηϲ αβυϲϲου ποιηϲει μετ αυτων πολεμον και νικηϲει αυτουϲ και αποκτενει αυτουϲ"
+                },
+                {
+                  "n": 8,
+                  "grc": "και τα πτωματα αυτων §0 επι τηϲ πλατιαϲ τηϲ πολεωϲ τηϲ μεγαληϲ ητιϲ καλειται ‹πνι›κωϲ ϲοδομα §2 και αιγυπτοϲ ˙ οπου §4και ο ‹κϲ› §6 εϲ(‹τρ›)‹ω›θη"
+                },
+                {
+                  "n": 9,
+                  "grc": "και βλεπουϲιν εκ των φυλων κ(αι) λαων §0 γλωϲϲων και εθνων το πτωμα αυτων ημεραϲ τρειϲ και ημιϲυ και τα πτωματα αυτ‹ω› ουκ §2αφιουϲιν τεθηναι ειϲ §5μνημα"
+                },
+                {
+                  "n": 10,
+                  "grc": "και οι κατοικουντεϲ επι τηϲ γηϲ χαιρουϲιν επ αυτοιϲ κ(αι) ευφραινονται κ(αι) δωρα §0πεμπουϲιν αλληλοιϲ οτι ουτοι οι προφηται οι δυο εβαϲανιϲαν τουϲ κατοικουνταϲ επι τηϲ γηϲ"
+                },
+                {
+                  "n": 11,
+                  "grc": "και μετα τριϲ ημεραϲ και §0ημιϲου ‹πν›α ζωηϲ εκ του ‹θυ› ειϲηλθ‹ε› ειϲ αυτουϲ και εϲτηϲαν επι τουϲ ποδαϲ αυτων και φοβοϲ μεγαϲ επεϲ‹ε› επι τουϲ §2θεορο‹υ›ταϲ αυτουϲ"
+                },
+                {
+                  "n": 12,
+                  "grc": "και §0ηκουϲαν φωνηϲ μεγαληϲ εκ του ο‹υνου› λεγουϲηϲ αυτοιϲ αναβατε ωδε και ανεβηϲαν ειϲ τον ο‹υνον› εν τη νεφελη και εθεωρηϲαν αυτουϲ οι εχθροι αυτων"
+                }
+              ],
+              "pagina": "90.5r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 57,
+          "texto": "Revelation 12:11: “They overcame him.” Why does SCJ say “the overcomer” is only one person?",
+          "clave": "The overcomers are all believers, by the blood of the Lamb.",
+          "refs": [
+            {
+              "libro": "apocalipsis",
+              "cap": 12,
+              "desde": 11,
+              "hasta": 11,
+              "label": "Revelation 12:11",
+              "esLabel": "Apocalipsis 12:11",
+              "web": [
+                {
+                  "n": 11,
+                  "text": "They overcame him because of the Lamb’s blood, and because of the word of their testimony. They didn’t love their life, even to death."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 11,
+                  "grc": "και ουτοι ενικηϲαν αυτον δια το αιμα του αρνιου κ(αι) δια τον λογον τηϲ μαρτυριαϲ αυτ‹ω› και ουκ ηγαπηϲ‹α› την ψυχην §0αυτ‹ω› αχρι θανατου"
+                }
+              ],
+              "pagina": "90.5v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 58,
+          "texto": "Revelation 6:12-17: the sky is rolled up like a scroll and all kings of the earth hide. Does that describe one congregation in Gwacheon?",
+          "clave": "It describes a cosmic, universal judgment.",
+          "refs": [
+            {
+              "libro": "apocalipsis",
+              "cap": 6,
+              "desde": 12,
+              "hasta": 17,
+              "label": "Revelation 6:12-17",
+              "esLabel": "Apocalipsis 6:12-17",
+              "web": [
+                {
+                  "n": 12,
+                  "text": "I saw when he opened the sixth seal, and there was a great earthquake. The sun became black as sackcloth made of hair, and the whole moon became as blood."
+                },
+                {
+                  "n": 13,
+                  "text": "The stars of the sky fell to the earth, like a fig tree dropping its unripe figs when it is shaken by a great wind."
+                },
+                {
+                  "n": 14,
+                  "text": "The sky was removed like a scroll when it is rolled up. Every mountain and island were moved out of their places."
+                },
+                {
+                  "n": 15,
+                  "text": "The kings of the earth, the princes, the commanding officers, the rich, the strong, and every slave and free person, hid themselves in the caves and in the rocks of the mountains."
+                },
+                {
+                  "n": 16,
+                  "text": "They told the mountains and the rocks, “Fall on us, and hide us from the face of him who sits on the throne, and from the wrath of the Lamb,"
+                },
+                {
+                  "n": 17,
+                  "text": "for the great day of his wrath has come; and who is able to stand?”"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 12,
+                  "grc": "και ειδον οτε §0ενυξεν την ϲφραγιδα τ‹η› εκτην και ϲιϲμοϲ μεγαϲ εγενετο και ο ηλιοϲ μελαϲ εγενετο ωϲ ϲακκοϲ τριχινοϲ και η ϲεληνη ολη εγενετο ωϲ αιμα"
+                },
+                {
+                  "n": 13,
+                  "grc": "και οι αϲτερεϲ του ‹ουνου› επεϲαν επι την γην ωϲ ϲυκη βαλλουϲα τουϲ ολ‹υ›θουϲ αυτηϲ απο ανεμου §0με §2μειγαλου ϲιομενη"
+                },
+                {
+                  "n": 14,
+                  "grc": "και ο ο‹υνοϲ› απεχωριϲθη ωϲ βιβλιον ελιϲϲομενοϲ και παν οροϲ και βουνοϲ εκ των τοπων §0εκινηϲαν"
+                },
+                {
+                  "n": 15,
+                  "grc": "και οι βαϲιλειϲ τηϲ γηϲ και οι μεγιϲτανεϲ και οι χιλιαρχοι και οι πλουϲιοι και ϊϲχυροι και παϲ δουλοϲ §0 εκρυψαν εαυτουϲ ειϲ τα ϲπηλεα και ειϲ ταϲ πετραϲ τ‹ω› ορεων"
+                },
+                {
+                  "n": 16,
+                  "grc": "και λεγουϲ‹ι› τοιϲ ορεϲιν και ταιϲ πετραιϲ πεϲεται εφ ημαϲ και κρυψεται ημαϲ απο προϲωπου του καθημενου επι τω θρονω και §0επι τηϲ οργηϲ του αρνιου"
+                },
+                {
+                  "n": 17,
+                  "grc": "οτι ηλθεν η ημερα η μεγαλη τηϲ οργηϲ αυτ‹ω› και τιϲ δυναται ϲταθηναι"
+                }
+              ],
+              "pagina": "90.3v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 59,
+          "texto": "Revelation 7:9: after the 144,000, a multitude “which no man could count” from every nation appears. Where is that uncountable multitude in SCJ?",
+          "clave": "God’s redeemed people are uncountable and come from every nation.",
+          "refs": [
+            {
+              "libro": "apocalipsis",
+              "cap": 7,
+              "desde": 9,
+              "hasta": 9,
+              "label": "Revelation 7:9",
+              "esLabel": "Apocalipsis 7:9",
+              "web": [
+                {
+                  "n": 9,
+                  "text": "After these things I looked, and behold, a great multitude, which no man could count, out of every nation and of all tribes, peoples, and languages, standing before the throne and before the Lamb, dressed in white robes, with palm branches in their hands."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 9,
+                  "grc": "μετα ταυτα ιδον και ϊδου οχλοϲ πολυϲ §0οϲ αριθμηϲαι αυτ‹ο› ουδιϲ εδυνατο εκ παντοϲ εθνουϲ και φυλων και λαων και γλωϲϲων εϲτωτεϲ ενωπι‹ο› του θρονου και ενωπιον του αρνιου §2περιβεβλημενουϲ ϲτολαϲ λευκαϲ και §4φοινικαϲ εν ταιϲ χερϲιν αυτ‹ω›"
+                }
+              ],
+              "pagina": "90.3v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 60,
+          "texto": "Revelation 21:4 and 21:22: in the new creation there is no more death, mourning, or temple. How can SCJ be “new heaven and new earth” and at the same time the “Temple of the Tabernacle”?",
+          "clave": "It cannot: its members still die, and the text says there is no temple there.",
+          "refs": [
+            {
+              "libro": "apocalipsis",
+              "cap": 21,
+              "desde": 4,
+              "hasta": 4,
+              "label": "Revelation 21:4",
+              "esLabel": "Apocalipsis 21:4",
+              "web": [
+                {
+                  "n": 4,
+                  "text": "He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more. The first things have passed away.”"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 4,
+                  "grc": "και εξαλιψει παν §0δρακυ εκ των οφθαλμων αυτων και ο θανατοϲ ουκ εϲται ετι ουτε κραυγη ουτε πενθοϲ ουκ εϲται §2οτι τα §4προβατα απηλθεν"
+                }
+              ],
+              "pagina": "91.1r"
+            },
+            {
+              "libro": "apocalipsis",
+              "cap": 21,
+              "desde": 22,
+              "hasta": 22,
+              "label": "Revelation 21:22",
+              "esLabel": "Apocalipsis 21:22",
+              "web": [
+                {
+                  "n": 22,
+                  "text": "I saw no temple in it, for the Lord God, the Almighty, and the Lamb, are its temple."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 22,
+                  "grc": "και να‹ο› ουκ ειδον εν αυτη §0οτι ο ‹κϲ› §2ο ‹θϲ› ο παντοκρατωρ ναοϲ αυτηϲ εϲτ‹ι› και το αρνιον"
+                }
+              ],
+              "pagina": "91.1v"
+            }
+          ],
+          "claveRefs": []
+        }
+      ]
+    },
+    {
+      "id": "VII",
+      "titulo": "The Second Coming and the Resurrection",
+      "desde": 61,
+      "hasta": 70,
+      "preguntas": [
+        {
+          "n": 61,
+          "texto": "Acts 1:11: Jesus “will come back in the same way” he left. Did he leave as a spirit inside someone, or visibly and bodily?",
+          "clave": "Visibly and bodily; that is how he will return.",
+          "refs": [
+            {
+              "libro": "hechos",
+              "cap": 1,
+              "desde": 11,
+              "hasta": 11,
+              "label": "Acts 1:11",
+              "esLabel": "Hechos 1:11",
+              "web": [
+                {
+                  "n": 11,
+                  "text": "who also said, “You men of Galilee, why do you stand looking into the sky? This Jesus, who was received up from you into the sky, will come back in the same way as you saw him going into the sky.”"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 11,
+                  "grc": "οι και ειπαν ανδρεϲ γαλιλαιοι τι εϲτηκατε §0βλεποντεϲ ειϲ τ‹ο› ουρανον ουτοϲ ο ‹ιϲ› ο αναλημφθειϲ αφ υμων ειϲ τον ουρανον ουτωϲ ελευϲεται ον τροπον εθεαϲαϲθαι αυτον πορευομενον ειϲ τον ουρανον"
+                }
+              ],
+              "pagina": "86.7r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 62,
+          "texto": "Revelation 1:7: “every eye will see him.” Who saw him come in the 1980s?",
+          "clave": "No one; his coming will be universal and visible.",
+          "refs": [
+            {
+              "libro": "apocalipsis",
+              "cap": 1,
+              "desde": 7,
+              "hasta": 7,
+              "label": "Revelation 1:7",
+              "esLabel": "Apocalipsis 1:7",
+              "web": [
+                {
+                  "n": 7,
+                  "text": "Behold, he is coming with the clouds, and every eye will see him, including those who pierced him. All the tribes of the earth will mourn over him. Even so, Amen."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 7,
+                  "grc": "§0ϊδου §2ερχεται μετα των νεφελ‹ω› και §4οψονται αυτον §6παρ οφθαλμοϲ και οιτινεϲ §8 εξεκεντηϲαν και κοψονται §10 αυτον παϲαι αι φυλαι τηϲ γηϲ §12ναι §14αμ‹η›"
+                }
+              ],
+              "pagina": "90.1v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 63,
+          "texto": "Matthew 24:23-27: if anyone says, “Here is the Christ,” “don’t believe it.” Why not apply that warning to someone claiming Jesus came to a pastor?",
+          "clave": "Jesus warned against that exact claim; his coming will be like lightning across the sky.",
+          "refs": [
+            {
+              "libro": "mateo",
+              "cap": 24,
+              "desde": 23,
+              "hasta": 27,
+              "label": "Matthew 24:23-27",
+              "esLabel": "Mateo 24:23-27",
+              "web": [
+                {
+                  "n": 23,
+                  "text": "“Then if any man tells you, ‘Behold, here is the Christ,’ or, ‘There,’ don’t believe it."
+                },
+                {
+                  "n": 24,
+                  "text": "For there will arise false christs, and false prophets, and they will show great signs and wonders, so as to lead astray, if possible, even the chosen ones."
+                },
+                {
+                  "n": 25,
+                  "text": "“Behold, I have told you beforehand."
+                },
+                {
+                  "n": 26,
+                  "text": "If therefore they tell you, ‘Behold, he is in the wilderness,’ don’t go out; or ‘Behold, he is in the inner rooms,’ don’t believe it."
+                },
+                {
+                  "n": 27,
+                  "text": "For as the lightning flashes from the east, and is seen even to the west, so will the coming of the Son of Man be."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 23,
+                  "grc": "τοτε εαν τιϲ ϋμιν ειπη ϊδου ωδε ο §0‹χϲ› η ωδε μη πιϲτευϲητε"
+                },
+                {
+                  "n": 24,
+                  "grc": "εγερθηϲονται γαρ §0ι ψευδοχριϲτοι και ψευδοπροφητε και δωϲουϲιν ϲημια και τερατα ωϲτε πλανηθηναι ει δυνατον και τουϲ εκλεκτουϲ :"
+                },
+                {
+                  "n": 25,
+                  "grc": "ϊδου προειρηκα ϋμ‹ι›"
+                },
+                {
+                  "n": 26,
+                  "grc": "εαν §0 ειπωϲιν υμ‹ι› ϊδου εν τη ερημω εϲτιν μη εξελθητε ϊδου εν τοιϲ ταμιοιϲ μη πιϲτευϲητε :"
+                },
+                {
+                  "n": 27,
+                  "grc": "ωϲπερ γαρ η αϲτραπη εξερχετε απο ανατολων και φαινετε εωϲ δυϲμ‹ω› ουτωϲ εϲτε η παρουϲια του ‹υυ› του ‹ανο›υ"
+                }
+              ],
+              "pagina": "75.6v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 64,
+          "texto": "Matthew 24:30: what will “all the tribes of the earth” see?",
+          "clave": "The Son of Man coming on the clouds of the sky.",
+          "refs": [
+            {
+              "libro": "mateo",
+              "cap": 24,
+              "desde": 30,
+              "hasta": 30,
+              "label": "Matthew 24:30",
+              "esLabel": "Mateo 24:30",
+              "web": [
+                {
+                  "n": 30,
+                  "text": "and then the sign of the Son of Man will appear in the sky. Then all the tribes of the earth will mourn, and they will see the Son of Man coming on the clouds of the sky with power and great glory."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 30,
+                  "grc": "και τοτε φανηϲετε το ϲημι‹ο› του ‹υυ› του ‹ανου› εν ουρανω και §0 κοψ‹ο›τε §2παϲε §4ε φυλαι τηϲ γηϲ : και οψοντε τ‹ο› ‹υν› του §6ανου ερχομενον επι των νεφελων του ‹ουνου› μετα δυναμεωϲ κ(αι) δοξηϲ πολληϲ"
+                }
+              ],
+              "pagina": "75.6v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 65,
+          "texto": "1 Thessalonians 4:16-17: who comes down from heaven and what happens to the dead?",
+          "clave": "“The Lord himself,” and the dead in Christ rise bodily.",
+          "refs": [
+            {
+              "libro": "1-tesalonicenses",
+              "cap": 4,
+              "desde": 16,
+              "hasta": 17,
+              "label": "1 Thessalonians 4:16-17",
+              "esLabel": "1 Tesalonicenses 4:16-17",
+              "web": [
+                {
+                  "n": 16,
+                  "text": "For the Lord himself will descend from heaven with a shout, with the voice of the archangel and with God’s trumpet. The dead in Christ will rise first,"
+                },
+                {
+                  "n": 17,
+                  "text": "then we who are alive, who are left, will be caught up together with them in the clouds, to meet the Lord in the air. So we will be with the Lord forever."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 16,
+                  "grc": "οτι αυτοϲ ο ‹κϲ› εν κελευϲματι ‹ε› φωνη αρχαγγελου και εν ϲαλπιγγι ‹θυ› καταβηϲεται απ ουρανου > και οι νεκροι εν ‹χω› αναϲτηϲονται πρωτον"
+                },
+                {
+                  "n": 17,
+                  "grc": "επειτα ημειϲ οι ζωντεϲ οι περιλιπο>μενοι αμα ϲυν αυτοιϲ αρπαγηϲομεθα εν νεφελαιϲ ειϲ απαντηϲιν > του ‹κυ› ειϲ αερα και ουτωϲ παντοτε ϲυν ‹κω› εϲομεθα"
+                }
+              ],
+              "pagina": "85.3v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 66,
+          "texto": "John 5:28-29: “all who are in the tombs will hear his voice.” Is this purely symbolic?",
+          "clave": "It is the future bodily resurrection.",
+          "refs": [
+            {
+              "libro": "juan",
+              "cap": 5,
+              "desde": 28,
+              "hasta": 29,
+              "label": "John 5:28-29",
+              "esLabel": "Juan 5:28-29",
+              "web": [
+                {
+                  "n": 28,
+                  "text": "Don’t marvel at this, for the hour comes in which all who are in the tombs will hear his voice,"
+                },
+                {
+                  "n": 29,
+                  "text": "and will come out; those who have done good, to the resurrection of life; and those who have done evil, to the resurrection of judgment."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 28,
+                  "grc": "μη θαυμαζεται τουτο οτι ερχεται ωρα · εν η παντεϲ οι εν τοιϲ μνημιοιϲ ακουϲωϲιν τηϲ φωνηϲ αυτου ·"
+                },
+                {
+                  "n": 29,
+                  "grc": "κ(αι) εκπορευϲονται οι τα αγαθα ποιηϲαντεϲ ειϲ αναϲταϲιν ζωηϲ · οι δε τα φαυλα πραξ‹α›τεϲ · ειϲ αναϲταϲιν κριϲεωϲ ·"
+                }
+              ],
+              "pagina": "80.3v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 67,
+          "texto": "1 Corinthians 15:14-20: if there is no bodily resurrection, what becomes of our faith?",
+          "clave": "It is in vain; Christ rose bodily as the firstfruits.",
+          "refs": [
+            {
+              "libro": "1-corintios",
+              "cap": 15,
+              "desde": 14,
+              "hasta": 20,
+              "label": "1 Corinthians 15:14-20",
+              "esLabel": "1 Corintios 15:14-20",
+              "web": [
+                {
+                  "n": 14,
+                  "text": "If Christ has not been raised, then our preaching is in vain, and your faith also is in vain."
+                },
+                {
+                  "n": 15,
+                  "text": "Yes, we are also found false witnesses of God, because we testified about God that he raised up Christ, whom he didn’t raise up, if it is so that the dead are not raised."
+                },
+                {
+                  "n": 16,
+                  "text": "For if the dead aren’t raised, neither has Christ been raised."
+                },
+                {
+                  "n": 17,
+                  "text": "If Christ has not been raised, your faith is vain; you are still in your sins."
+                },
+                {
+                  "n": 18,
+                  "text": "Then they also who are fallen asleep in Christ have perished."
+                },
+                {
+                  "n": 19,
+                  "text": "If we have only hoped in Christ in this life, we are of all men most pitiable."
+                },
+                {
+                  "n": 20,
+                  "text": "But now Christ has been raised from the dead. He became the first fruits of those who are asleep."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 14,
+                  "grc": "ει δε ‹χϲ› ουκ εγηγερται κενον αρα §0και το κηρυγμα ημ‹ω› καινη και η πιϲτιϲ ϋμων"
+                },
+                {
+                  "n": 15,
+                  "grc": "ευριϲκομεθα δε και ψευδομαρτυρεϲ του ‹θυ› οτι εμαρτυρηϲαμ‹ε› κατα του ‹θυ› οτι ηγειρεν τον ‹χν› §0αυτου ον ουκ ηγειρεν ειπερ αρα νεκροι ουκ εγειρονται ·"
+                },
+                {
+                  "n": 16,
+                  "grc": "ει γαρ νεκροι ουκ εγιρονται ουδε ‹χϲ› εγηγερται"
+                },
+                {
+                  "n": 17,
+                  "grc": "ει δε ‹χϲ› ουκ εγηγερται ματαια η πιϲτιϲ ϋμ‹ω› §0και ετι εϲτε εν ταιϲ αμαρτιαιϲ ϋμων ·"
+                },
+                {
+                  "n": 18,
+                  "grc": "αρα και οι κοιμηθ‹ε›τεϲ εν ‹χω› απωλ‹ο›το"
+                },
+                {
+                  "n": 19,
+                  "grc": "ει εν τη ζωη ταυτη εν ‹χω› ηλπικοτεϲ εϲμεν μον‹ο› ελεεινοτεροι παντων ανθρωπων εϲμεν"
+                },
+                {
+                  "n": 20,
+                  "grc": "νυνϊ δε ‹χϲ› εγηγερται εκ νεκρων απαρχη των κεκοιμημενων"
+                }
+              ],
+              "pagina": "83.5r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 68,
+          "texto": "1 Corinthians 15:51-52: the transformation happens “in a moment, in the twinkling of an eye.” Can that be a decades-long process of “spirits uniting with living bodies”?",
+          "clave": "It is an instantaneous act at Christ’s return.",
+          "refs": [
+            {
+              "libro": "1-corintios",
+              "cap": 15,
+              "desde": 51,
+              "hasta": 52,
+              "label": "1 Corinthians 15:51-52",
+              "esLabel": "1 Corintios 15:51-52",
+              "web": [
+                {
+                  "n": 51,
+                  "text": "Behold, I tell you a mystery. We will not all sleep, but we will all be changed,"
+                },
+                {
+                  "n": 52,
+                  "text": "in a moment, in the twinkling of an eye, at the last trumpet. For the trumpet will sound and the dead will be raised incorruptible, and we will be changed."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 51,
+                  "grc": "ϊδου μυϲτηριον ϋμιν λεγω παντεϲ μεν κοιμηθηϲομεθα ου π‹α›τεϲ δε αλλαγηϲομεθα"
+                },
+                {
+                  "n": 52,
+                  "grc": "εν ατομω εν ριπη οφθαλμου εν τη εϲχατη ϲαλπιγγι ϲαλπιϲει γαρ και οι νεκροι εγερθηϲ‹ο›ται αφθαρτοι κ(αι) ημειϲ αλλαγηϲομεθα"
+                }
+              ],
+              "pagina": "83.5v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 69,
+          "texto": "Matthew 24:36: no one knows that day or hour. How can “fulfillment” dates like 1980 or 1984 be set?",
+          "clave": "God revealed no dates.",
+          "refs": [
+            {
+              "libro": "mateo",
+              "cap": 24,
+              "desde": 36,
+              "hasta": 36,
+              "label": "Matthew 24:36",
+              "esLabel": "Mateo 24:36",
+              "web": [
+                {
+                  "n": 36,
+                  "text": "But no one knows of that day and hour, not even the angels of heaven, but my Father only."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 36,
+                  "grc": "περι δε τηϲ ημε>ραϲ εκεινηϲ και > ωραϲ ουδειϲ §0οιδ‹ε› ουδε οι αγγελοι τ‹ω› ουρανων §2ουδε §5> §8ο §11υιοϲ ει μη ο πατηρ μονοϲ"
+                }
+              ],
+              "pagina": "75.7r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 70,
+          "texto": "Hebrews 9:28: Christ “will appear a second time.” Has he already appeared?",
+          "clave": "No: believers are still eagerly waiting for him.",
+          "refs": [
+            {
+              "libro": "hebreos",
+              "cap": 9,
+              "desde": 28,
+              "hasta": 28,
+              "label": "Hebrews 9:28",
+              "esLabel": "Hebreos 9:28",
+              "web": [
+                {
+                  "n": 28,
+                  "text": "so Christ also, having been offered once to bear the sins of many, will appear a second time, without sin, to those who are eagerly waiting for him for salvation."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 28,
+                  "grc": "ουτωϲ και ο ‹χϲ› απαξ προϲενεχθειϲ ειϲ το πολλων ανενεγκειν αμαρτιαϲ εκ δευτερου χωριϲ αμαρτιαϲ οφθηϲεται τοιϲ αυτον απεκδεχομενοιϲ ειϲ ϲωτηριαν"
+                }
+              ],
+              "pagina": "85.7v"
+            }
+          ],
+          "claveRefs": []
+        }
+      ]
+    },
+    {
+      "id": "VIII",
+      "titulo": "The Church, Israel, and the 144,000",
+      "desde": 71,
+      "hasta": 80,
+      "preguntas": [
+        {
+          "n": 71,
+          "texto": "Matthew 16:18: “the gates of Hades will not prevail against it.” Did they prevail against Christ’s church at some point?",
+          "clave": "No.",
+          "refs": [
+            {
+              "libro": "mateo",
+              "cap": 16,
+              "desde": 18,
+              "hasta": 18,
+              "label": "Matthew 16:18",
+              "esLabel": "Mateo 16:18",
+              "web": [
+                {
+                  "n": 18,
+                  "text": "I also tell you that you are Peter, and on this rock I will build my assembly, and the gates of Hades will not prevail against it."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 18,
+                  "grc": "καγω δε ϲοι λεγω οτι ϲυ ει πετροϲ και επι ταυτη τη πετρα οικοδο>μηϲω μου την εκκληϲιαν και πυλαι αδου ου κατιϲχυϲουϲιν αυτηϲ"
+                }
+              ],
+              "pagina": "75.2r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 72,
+          "texto": "Hebrews 12:28: believers receive “a Kingdom that can’t be shaken.” Can it be overthrown and replaced?",
+          "clave": "No.",
+          "refs": [
+            {
+              "libro": "hebreos",
+              "cap": 12,
+              "desde": 28,
+              "hasta": 28,
+              "label": "Hebrews 12:28",
+              "esLabel": "Hebreos 12:28",
+              "web": [
+                {
+                  "n": 28,
+                  "text": "Therefore, receiving a Kingdom that can’t be shaken, let’s have grace, through which we serve God acceptably, with reverence and awe,"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 28,
+                  "grc": "διο βαϲιλειαν αϲαλευτον παραλαμβανοντεϲ εχομ‹ε› χαριν δι ηϲ λατρευομεν ευαρεϲτωϲ τω ‹θω› μετα ευλαβιαϲ και §0δεουϲ"
+                }
+              ],
+              "pagina": "86.1v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 73,
+          "texto": "Galatians 3:28-29: those who belong to Christ are Abraham’s offspring. Is there a “third Israel”?",
+          "clave": "No; there is one people in Christ (see also Gal 6:16).",
+          "refs": [
+            {
+              "libro": "galatas",
+              "cap": 3,
+              "desde": 28,
+              "hasta": 29,
+              "label": "Galatians 3:28-29",
+              "esLabel": "Gálatas 3:28-29",
+              "web": [
+                {
+                  "n": 28,
+                  "text": "There is neither Jew nor Greek, there is neither slave nor free man, there is neither male nor female; for you are all one in Christ Jesus."
+                },
+                {
+                  "n": 29,
+                  "text": "If you are Christ’s, then you are Abraham’s offspring and heirs according to promise."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 28,
+                  "grc": "ουκ ενι ϊουδαιοϲ ουδε ελλην ουκ ενι δουλοϲ ουδε ελευθεροϲ ουκ ενι αρρεν και θηλυ απαντεϲ γαρ ϋμειϲ §0εϲτε §3εν §6‹χυ› ‹ιυ›"
+                },
+                {
+                  "n": 29,
+                  "grc": "ει δε ϋμειϲ ‹χυ› αρα του αβρααμ ϲπερμα εϲτε κατα επαγγελιαν κληρονομοι"
+                }
+              ],
+              "pagina": "84.3v"
+            }
+          ],
+          "claveRefs": [
+            {
+              "libro": "galatas",
+              "cap": 6,
+              "desde": 16,
+              "hasta": 16,
+              "label": "Galatians 6:16",
+              "esLabel": "Gálatas 6:16"
+            }
+          ]
+        },
+        {
+          "n": 74,
+          "texto": "Ephesians 2:14-16: Christ made the two peoples into “one new man… one body.” How many peoples of God are there?",
+          "clave": "One.",
+          "refs": [
+            {
+              "libro": "efesios",
+              "cap": 2,
+              "desde": 14,
+              "hasta": 16,
+              "label": "Ephesians 2:14-16",
+              "esLabel": "Efesios 2:14-16",
+              "web": [
+                {
+                  "n": 14,
+                  "text": "For he is our peace, who made both one, and broke down the middle wall of separation,"
+                },
+                {
+                  "n": 15,
+                  "text": "having abolished in his flesh the hostility, the law of commandments contained in ordinances, that he might create in himself one new man of the two, making peace,"
+                },
+                {
+                  "n": 16,
+                  "text": "and might reconcile them both in one body to God through the cross, having killed the hostility through it."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 14,
+                  "grc": "αυτοϲ γαρ εϲτιν η ειρηνη ημων ο ποιηϲαϲ τα αμφοτερα εν κ(αι) το μεϲοτοιχον του φραγμου λυϲαϲ την εχθραν εν τη ϲαρκι αυτου"
+                },
+                {
+                  "n": 15,
+                  "grc": "τον νομ‹ο› των εντολων εν δογμαϲιν καταργηϲαϲ ϊνα τουϲ δυο κτιϲη εν §0αυτω ειϲ ενα καινον ανθρωπον ποιων ιρηνην"
+                },
+                {
+                  "n": 16,
+                  "grc": "και αποκαταλλαξη τουϲ αμφοτερουϲ εν ενι ϲωματι τω ‹θω› δια του ϲταυρου αποκτιναϲ την εχθρ‹α› εν αυτω"
+                }
+              ],
+              "pagina": "84.5r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 75,
+          "texto": "Hebrews 12:22: “you have come to Mount Zion, and to the city of the living God, the heavenly Jerusalem.” Is Zion a building in Korea?",
+          "clave": "Believers have already come to the heavenly Zion.",
+          "refs": [
+            {
+              "libro": "hebreos",
+              "cap": 12,
+              "desde": 22,
+              "hasta": 22,
+              "label": "Hebrews 12:22",
+              "esLabel": "Hebreos 12:22",
+              "web": [
+                {
+                  "n": 22,
+                  "text": "But you have come to Mount Zion, and to the city of the living God, the heavenly Jerusalem, and to innumerable multitudes of angels,"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 22,
+                  "grc": "αλλα προϲεληλυθατε ϲιων ορει και πολει ‹θυ› ζωντοϲ ϊ‹ηλ›μ επουρανιω και μυριαϲιν αγγελων πανηγυρει"
+                }
+              ],
+              "pagina": "86.1r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 76,
+          "texto": "Revelation 14:5 says that in the mouth of the 144,000 “was found no lie.” How does that square with hiding the church’s name while recruiting?",
+          "clave": "If the number describes SCJ, its own practice contradicts the text.",
+          "refs": [
+            {
+              "libro": "apocalipsis",
+              "cap": 14,
+              "desde": 5,
+              "hasta": 5,
+              "label": "Revelation 14:5",
+              "esLabel": "Apocalipsis 14:5",
+              "web": [
+                {
+                  "n": 5,
+                  "text": "In their mouth was found no lie, for they are blameless."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 5,
+                  "grc": "και εν τω ϲτοματι αυτων ουχ ευρεθη ψευδοϲ αμωμοι γαρ ειϲιν"
+                }
+              ],
+              "pagina": "90.6r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 77,
+          "texto": "Revelation 7:5-8 lists the tribes: Judah, Reuben, Gad, Asher… Why are SCJ’s 12 tribes named after apostles (John, Peter, Andrew, Thomas…)?",
+          "clave": "SCJ treats the number as literal while swapping out the tribes the text actually names.",
+          "refs": [
+            {
+              "libro": "apocalipsis",
+              "cap": 7,
+              "desde": 5,
+              "hasta": 8,
+              "label": "Revelation 7:5-8",
+              "esLabel": "Apocalipsis 7:5-8",
+              "web": [
+                {
+                  "n": 5,
+                  "text": "of the tribe of Judah twelve thousand were sealed, of the tribe of Reuben twelve thousand, of the tribe of Gad twelve thousand,"
+                },
+                {
+                  "n": 6,
+                  "text": "of the tribe of Asher twelve thousand, of the tribe of Naphtali twelve thousand, of the tribe of Manasseh twelve thousand,"
+                },
+                {
+                  "n": 7,
+                  "text": "of the tribe of Simeon twelve thousand, of the tribe of Levi twelve thousand, of the tribe of Issachar twelve thousand,"
+                },
+                {
+                  "n": 8,
+                  "text": "of the tribe of Zebulun twelve thousand, of the tribe of Joseph twelve thousand, and of the tribe of Benjamin twelve thousand were sealed."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 5,
+                  "grc": "εκ φυληϲ ϊουδα δωδεκα §0χιλιαδεϲ εϲφραγιϲμενοι εκ §2φυληϲ ρουβην §4δωδεκα §6χιλιαδεϲ"
+                },
+                {
+                  "n": 6,
+                  "grc": "εκ §0φυληϲ αϲηρ δωδεκα χιλιαδεϲ · εκ φυληϲ νεφθαλι δωδεκα χιλιαδεϲ εκ φυληϲ μαναϲϲη δωδεκα χιλιαδεϲ"
+                },
+                {
+                  "n": 7,
+                  "grc": "εκ φυληϲ λευει δωδεκα χειλιαδεϲ εκ φυληϲ ϊϲϲαχαρ δωδεκα χιλιαδεϲ"
+                },
+                {
+                  "n": 8,
+                  "grc": "εκ φυληϲ ζαβουλ‹ω› δωδεκα χιλιαδεϲ εκ φυληϲ βενιαμ‹ι› δωδεκα χειλιαδεϲ εκ φυληϲ ϊωϲηφ δωδεκα χειλιαδεϲ εϲφραγιϲμενοι"
+                }
+              ],
+              "pagina": "90.3v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 78,
+          "texto": "John 4:21-24: where is the Father worshiped?",
+          "clave": "In spirit and truth, not at one geographic site.",
+          "refs": [
+            {
+              "libro": "juan",
+              "cap": 4,
+              "desde": 21,
+              "hasta": 24,
+              "label": "John 4:21-24",
+              "esLabel": "Juan 4:21-24",
+              "web": [
+                {
+                  "n": 21,
+                  "text": "Jesus said to her, “Woman, believe me, the hour comes, when neither in this mountain, nor in Jerusalem, will you worship the Father."
+                },
+                {
+                  "n": 22,
+                  "text": "You worship that which you don’t know. We worship that which we know; for salvation is from the Jews."
+                },
+                {
+                  "n": 23,
+                  "text": "But the hour comes, and now is, when the true worshipers will worship the Father in spirit and truth, for the Father seeks such to be his worshipers."
+                },
+                {
+                  "n": 24,
+                  "text": "God is spirit, and those who worship him must worship in spirit and truth.”"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 21,
+                  "grc": "λεγει αυτη ο ‹ιϲ› · πιϲτευε μοι γυναι · οτι ερχεται ωρα · οτε ουτε εν τω ορει τουτω ουτε εν ϊεροϲολυμοιϲ προϲκυνηϲεται τω πατρι ·"
+                },
+                {
+                  "n": 22,
+                  "grc": "ϋμιϲ προϲκυνειτε ο ουκ οιδατε · ημιϲ προϲκυνουμεν ο οιδαμεν · οτι η ϲωτηρια εκ των ϊουδαιων εϲτιν ·"
+                },
+                {
+                  "n": 23,
+                  "grc": "αλλα ερχεται ωρα και §0ν‹υ› εϲτιν · οτε οι αληθινοι προϲκυνηται προϲκυνηϲουϲιν τω πατρι · εν ‹πνι› και αληθεια · και γαρ ο πατηρ τοιουτουϲ ζητι τουϲ προϲκυνο‹υ›ταϲ §2αυτω ·"
+                },
+                {
+                  "n": 24,
+                  "grc": "§0π‹ν›α ο ‹θϲ› · και τουϲ προϲκυνουνταϲ §2 εν ‹πν›ι §4αληθειαϲ §6προϲκυν‹ι› §8δει ·"
+                }
+              ],
+              "pagina": "80.2v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 79,
+          "texto": "1 Peter 2:9: who are already “a chosen race, a royal priesthood, a holy nation”?",
+          "clave": "All believers.",
+          "refs": [
+            {
+              "libro": "1-pedro",
+              "cap": 2,
+              "desde": 9,
+              "hasta": 9,
+              "label": "1 Peter 2:9",
+              "esLabel": "1 Pedro 2:9",
+              "web": [
+                {
+                  "n": 9,
+                  "text": "But you are a chosen race, a royal priesthood, a holy nation, a people for God’s own possession, that you may proclaim the excellence of him who called you out of darkness into his marvelous light."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 9,
+                  "grc": "υμειϲ δε γενοϲ εκλεκτον βαϲιλιον ϊερατευμα εθνοϲ αγιον λαοϲ ειϲ περιποιηϲιν οπωϲ ταϲ αρεταϲ εξαγγιληται του εκ ϲκοτουϲ ϋμαϲ καλεϲαντοϲ ειϲ το θαυμαϲτον αυτου φωϲ"
+                }
+              ],
+              "pagina": "89.3v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 80,
+          "texto": "Acts 2:41-47: the church began with 3,000 and “The Lord added to the assembly day by day.” Was there a blackout until 1984?",
+          "clave": "No.",
+          "refs": [
+            {
+              "libro": "hechos",
+              "cap": 2,
+              "desde": 41,
+              "hasta": 47,
+              "label": "Acts 2:41-47",
+              "esLabel": "Hechos 2:41-47",
+              "web": [
+                {
+                  "n": 41,
+                  "text": "Then those who gladly received his word were baptized. There were added that day about three thousand souls."
+                },
+                {
+                  "n": 42,
+                  "text": "They continued steadfastly in the apostles’ teaching and fellowship, in the breaking of bread, and prayer."
+                },
+                {
+                  "n": 43,
+                  "text": "Fear came on every soul, and many wonders and signs were done through the apostles."
+                },
+                {
+                  "n": 44,
+                  "text": "All who believed were together, and had all things in common."
+                },
+                {
+                  "n": 45,
+                  "text": "They sold their possessions and goods, and distributed them to all, according as anyone had need."
+                },
+                {
+                  "n": 46,
+                  "text": "Day by day, continuing steadfastly with one accord in the temple, and breaking bread at home, they took their food with gladness and singleness of heart,"
+                },
+                {
+                  "n": 47,
+                  "text": "praising God, and having favor with all the people. The Lord added to the assembly day by day those who were being saved."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 41,
+                  "grc": "οι μεν ουν αποδεξαμενοι τον λογον αυτου εβαπτιϲθηϲ‹α› και προϲετεθηϲ‹α› εν τη ημερα εκινη ψυχαι §0ωϲ τριϲχιλιαι"
+                },
+                {
+                  "n": 42,
+                  "grc": "ηϲαν δε προϲκαρτερουντεϲ τη διδαχη των αποϲτολων · και τη κοινωνια §0 τη κλαϲι του αρτου και ταιϲ προϲευχαιϲ"
+                },
+                {
+                  "n": 43,
+                  "grc": "εγινετο δε παϲη ψυχη φοβοϲ · πολλα δε τερατα και ϲημια δια των αποϲτολων εγινετο εν ϊ‹ηλ›μ φοβοϲ τε ην μεγαϲ επι πανταϲ"
+                },
+                {
+                  "n": 44,
+                  "grc": "και παντεϲ δε οι πιϲτευϲαντεϲ ηϲαν επι το αυτο και ειχ‹ο› απαντα κοινα"
+                },
+                {
+                  "n": 45,
+                  "grc": "κ(αι) τα κτηματα και ταϲ υπαρξειϲ επιπραϲκον και διεμεριζον αυτα παϲιν καθοτι ‹α› τιϲ χριαν ειχεν"
+                },
+                {
+                  "n": 46,
+                  "grc": "καθ ημεραν τε προϲκαρτερουντεϲ ομοθυμαδ‹ο› εν τω ιερω κλ‹ω›τεϲ τε κατ οικον αρτον μετελαμβανον τροφηϲ εν αγαλλιαϲει και αφελοτητι καρδιαϲ"
+                },
+                {
+                  "n": 47,
+                  "grc": "αινουντεϲ τον ‹θν› και εχοντεϲ χαριν προϲ ολον τον λαον ο δε ‹κϲ› προϲετιθει τουϲ ϲωζομενουϲ καθ ημεραν επι το αυτο"
+                }
+              ],
+              "pagina": "86.8r"
+            }
+          ],
+          "claveRefs": []
+        }
+      ]
+    },
+    {
+      "id": "IX",
+      "titulo": "The “Promised Pastor” and Testing a Prophet",
+      "desde": 81,
+      "hasta": 90,
+      "preguntas": [
+        {
+          "n": 81,
+          "texto": "Deuteronomy 18:21-22: if a spoken prophecy does not happen, it is not from God. Why have the identity of the “beast from the earth” or whether Revelation 18 is already fulfilled changed over time?",
+          "clave": "A prophecy that has to be revised fails the biblical test.",
+          "refs": [
+            {
+              "libro": "deuteronomio",
+              "cap": 18,
+              "desde": 21,
+              "hasta": 22,
+              "label": "Deuteronomy 18:21-22",
+              "esLabel": "Deuteronomio 18:21-22",
+              "web": [
+                {
+                  "n": 21,
+                  "text": "You may say in your heart, “How shall we know the word which Yahweh has not spoken?”"
+                },
+                {
+                  "n": 22,
+                  "text": "When a prophet speaks in Yahweh’s name, if the thing doesn’t follow, nor happen, that is the thing which Yahweh has not spoken. The prophet has spoken it presumptuously. You shall not be afraid of him."
+                }
+              ],
+              "grc": [],
+              "pagina": ""
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 82,
+          "texto": "Deuteronomy 13:1-3: even if signs come to pass, should we follow someone who leads people away from the God already revealed?",
+          "clave": "No.",
+          "refs": [
+            {
+              "libro": "deuteronomio",
+              "cap": 13,
+              "desde": 1,
+              "hasta": 3,
+              "label": "Deuteronomy 13:1-3",
+              "esLabel": "Deuteronomio 13:1-3",
+              "web": [
+                {
+                  "n": 1,
+                  "text": "If a prophet or a dreamer of dreams arises among you, and he gives you a sign or a wonder,"
+                },
+                {
+                  "n": 2,
+                  "text": "and the sign or the wonder comes to pass, of which he spoke to you, saying, “Let’s go after other gods” (which you have not known) “and let’s serve them,”"
+                },
+                {
+                  "n": 3,
+                  "text": "you shall not listen to the words of that prophet, or to that dreamer of dreams; for Yahweh your God is testing you, to know whether you love Yahweh your God with all your heart and with all your soul."
+                }
+              ],
+              "grc": [],
+              "pagina": ""
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 83,
+          "texto": "Galatians 1:8: “even though we, or an angel from heaven” preach another gospel, what does Paul say?",
+          "clave": "Let him be cursed. An angelic revelation stands under the gospel, never above it.",
+          "refs": [
+            {
+              "libro": "galatas",
+              "cap": 1,
+              "desde": 8,
+              "hasta": 8,
+              "label": "Galatians 1:8",
+              "esLabel": "Gálatas 1:8",
+              "web": [
+                {
+                  "n": 8,
+                  "text": "But even though we, or an angel from heaven, should preach to you any “good news” other than that which we preached to you, let him be cursed."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 8,
+                  "grc": "αλλα και εαν ημειϲ η αγγελοϲ εξ ουρανου ευαγγελιϲηται §0 παρ ο ευηγγελιϲαμεθα υμιν αναθεμα εϲτω"
+                }
+              ],
+              "pagina": "84.2v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 84,
+          "texto": "John 5:31-32: self-testimony requires another witness. Who testifies about Lee besides Lee and his own organization?",
+          "clave": "No one outside his own system.",
+          "refs": [
+            {
+              "libro": "juan",
+              "cap": 5,
+              "desde": 31,
+              "hasta": 32,
+              "label": "John 5:31-32",
+              "esLabel": "Juan 5:31-32",
+              "web": [
+                {
+                  "n": 31,
+                  "text": "“If I testify about myself, my witness is not valid."
+                },
+                {
+                  "n": 32,
+                  "text": "It is another who testifies about me. I know that the testimony which he testifies about me is true."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 31,
+                  "grc": "εαν εγω μαρτυρω περι εμαυτου · η μαρτυρια μου ουκ εϲτιν αληθηϲ ·"
+                },
+                {
+                  "n": 32,
+                  "grc": "αλλοϲ εϲτιν ο μαρτυρων περι εμου και §0οιδαται · οτι αληθηϲ εϲτιν η μαρτυρια ην μαρτυρι περι εμου ·"
+                }
+              ],
+              "pagina": "80.3v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 85,
+          "texto": "Matthew 7:15-20: “By their fruits you will know them.” What kind of fruit is a final criminal conviction for embezzling church funds (2021, upheld in 2022)?",
+          "clave": "Fruit that Jesus himself commands believers to examine.",
+          "refs": [
+            {
+              "libro": "mateo",
+              "cap": 7,
+              "desde": 15,
+              "hasta": 20,
+              "label": "Matthew 7:15-20",
+              "esLabel": "Mateo 7:15-20",
+              "web": [
+                {
+                  "n": 15,
+                  "text": "“Beware of false prophets, who come to you in sheep’s clothing, but inwardly are ravening wolves."
+                },
+                {
+                  "n": 16,
+                  "text": "By their fruits you will know them. Do you gather grapes from thorns, or figs from thistles?"
+                },
+                {
+                  "n": 17,
+                  "text": "Even so, every good tree produces good fruit; but the corrupt tree produces evil fruit."
+                },
+                {
+                  "n": 18,
+                  "text": "A good tree can’t produce evil fruit, neither can a corrupt tree produce good fruit."
+                },
+                {
+                  "n": 19,
+                  "text": "Every tree that doesn’t grow good fruit is cut down, and thrown into the fire."
+                },
+                {
+                  "n": 20,
+                  "text": "Therefore by their fruits you will know them."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 15,
+                  "grc": "προϲεχεται απο των ψευδοπροφητων οιτινεϲ ερχονται προϲ ϋμαϲ εν ενδυμαϲι προβατων εϲωθεν δε ειϲιν λυκοι αρπαγεϲ"
+                },
+                {
+                  "n": 16,
+                  "grc": "απο των καρπων αυτων επιγνωϲεϲθε αυτουϲ : μητι ϲυλλεγουϲιν απο ακανθων ϲταφυλαϲ η απο τριβολων ϲυκα"
+                },
+                {
+                  "n": 17,
+                  "grc": "ουτω παν δενδρ‹ο› αγαθον καρπουϲ καλουϲ ποιει το δε ϲαπρον δενδρον καρπουϲ πονηρουϲ ποιει :"
+                },
+                {
+                  "n": 18,
+                  "grc": "ου δυναται δενδρον · αγαθον καρπουϲ πονηρουϲ §0ποιειν ουδε δενδρον ϲαπρον καρπουϲ καλουϲ §2ενεγκειν"
+                },
+                {
+                  "n": 19,
+                  "grc": "παν δενδρον μη ποιουν καρπον καλον εκκοπτεται και ειϲ πυρ βαλλεται"
+                },
+                {
+                  "n": 20,
+                  "grc": "αρα γε απο των καρπων αυτων επιγνωϲεϲθαι αυτουϲ :"
+                }
+              ],
+              "pagina": "74.4r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 86,
+          "texto": "1 Timothy 3:2-7: what qualifications does Scripture require of an overseer or elder?",
+          "clave": "Above reproach, faithful, not greedy for money, and a good reputation among outsiders.",
+          "refs": [
+            {
+              "libro": "1-timoteo",
+              "cap": 3,
+              "desde": 2,
+              "hasta": 7,
+              "label": "1 Timothy 3:2-7",
+              "esLabel": "1 Timoteo 3:2-7",
+              "web": [
+                {
+                  "n": 2,
+                  "text": "The overseer therefore must be without reproach, the husband of one wife, temperate, sensible, modest, hospitable, good at teaching;"
+                },
+                {
+                  "n": 3,
+                  "text": "not a drinker, not violent, not greedy for money, but gentle, not quarrelsome, not covetous;"
+                },
+                {
+                  "n": 4,
+                  "text": "one who rules his own house well, having children in subjection with all reverence;"
+                },
+                {
+                  "n": 5,
+                  "text": "(but how could someone who doesn’t know how to rule one’s own house take care of God’s assembly?)"
+                },
+                {
+                  "n": 6,
+                  "text": "not a new convert, lest being puffed up he fall into the same condemnation as the devil."
+                },
+                {
+                  "n": 7,
+                  "text": "Moreover he must have good testimony from those who are outside, to avoid falling into reproach and the snare of the devil."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 2,
+                  "grc": "δι ουν τον επιϲκοπον ανεπιλημπτον ειναι μιαϲ γυναικοϲ ανδρα §0νηφαλ̣ι‹ο› ϲωφρονα · κοϲμιον · φιλοξενον διδακτικον ·"
+                },
+                {
+                  "n": 3,
+                  "grc": "μη παροινον · μη πληκτην · αλλα επιεικη αμαχ‹ο› αφιλαργυρον"
+                },
+                {
+                  "n": 4,
+                  "grc": "του ϊδιου οικου καλωϲ προϊϲτανομενον · τεκνα εχοντα εν υποταγη μετα παϲηϲ ϲεμνοτητοϲ"
+                },
+                {
+                  "n": 5,
+                  "grc": "ει δε τιϲ του ϊδιου οικου προϲτηναι ουκ οιδεν πωϲ εκκληϲιαϲ ‹θυ› επιμεληϲεται"
+                },
+                {
+                  "n": 6,
+                  "grc": "μη νεοφυτον ϊνα μη τυφωθειϲ ειϲ κριμα εμπεϲη του διαβολου"
+                },
+                {
+                  "n": 7,
+                  "grc": "δει δε και μαρτυριαν καλην εχιν απο των εξωθεν ινα μη ειϲ ονιδιϲμον εμπεϲη και παγιδα του διαβολου ·"
+                }
+              ],
+              "pagina": "86.2v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 87,
+          "texto": "Matthew 23:8-10: “one is your master, the Christ.” Who holds the title of teacher in SCJ?",
+          "clave": "Christ alone, not “the promised pastor.”",
+          "refs": [
+            {
+              "libro": "mateo",
+              "cap": 23,
+              "desde": 8,
+              "hasta": 10,
+              "label": "Matthew 23:8-10",
+              "esLabel": "Mateo 23:8-10",
+              "web": [
+                {
+                  "n": 8,
+                  "text": "But don’t you be called ‘Rabbi,’ for one is your teacher, the Christ, and all of you are brothers."
+                },
+                {
+                  "n": 9,
+                  "text": "Call no man on the earth your father, for one is your Father, he who is in heaven."
+                },
+                {
+                  "n": 10,
+                  "text": "Neither be called masters, for one is your master, the Christ."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 8,
+                  "grc": "§0 ειϲ γαρ εϲτιν ϋμ‹ω› ο §2καθηγητηϲ παντεϲ δε ϋμιϲ αδελφοι εϲτε"
+                },
+                {
+                  "n": 9,
+                  "grc": "και ‹πρ›α μη καλεϲη τε ϋμων επι τηϲ γηϲ ειϲ γαρ εϲτιν ϋμ‹ω› ο ‹πη›ρ ο ουρανιοϲ"
+                },
+                {
+                  "n": 10,
+                  "grc": "μηδε κληθητε καθηγηται ειϲ γαρ εϲτιν ϋμων ο καθηγητηϲ ο §0‹χϲ›"
+                }
+              ],
+              "pagina": "75.5v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 88,
+          "texto": "Hebrews 9:27: everyone is appointed to die once. If the sealed “do not die,” why do sealed members keep dying?",
+          "clave": "The promise of physical immortality has not been fulfilled.",
+          "refs": [
+            {
+              "libro": "hebreos",
+              "cap": 9,
+              "desde": 27,
+              "hasta": 27,
+              "label": "Hebrews 9:27",
+              "esLabel": "Hebreos 9:27",
+              "web": [
+                {
+                  "n": 27,
+                  "text": "Inasmuch as it is appointed for men to die once, and after this, judgment,"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 27,
+                  "grc": "και καθ οϲον αποκειται τοιϲ ανθρωποιϲ απαξ αποθανειν μετα δε τουτο κριϲιϲ"
+                }
+              ],
+              "pagina": "85.7v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 89,
+          "texto": "Matthew 24:45 and Luke 12:41-48: is the “faithful and wise servant” one single man, or a warning to every servant?",
+          "clave": "It is a parable about faithfulness for every servant; Luke 12:48 applies it to “whomever much is given.”",
+          "refs": [
+            {
+              "libro": "mateo",
+              "cap": 24,
+              "desde": 45,
+              "hasta": 45,
+              "label": "Matthew 24:45",
+              "esLabel": "Mateo 24:45",
+              "web": [
+                {
+                  "n": 45,
+                  "text": "“Who then is the faithful and wise servant, whom his lord has set over his household, to give them their food in due season?"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 45,
+                  "grc": "τιϲ αρα εϲτιν ο πιϲτοϲ δουλοϲ και φρονιμοϲ ον καταϲτη>ϲει ο ‹κϲ› επι τηϲ οι>κιαϲ αυτου του δουναι αυτοιϲ την τροφην εν καιρω"
+                }
+              ],
+              "pagina": "75.7r"
+            },
+            {
+              "libro": "lucas",
+              "cap": 12,
+              "desde": 41,
+              "hasta": 48,
+              "label": "Luke 12:41-48",
+              "esLabel": "Lucas 12:41-48",
+              "web": [
+                {
+                  "n": 41,
+                  "text": "Peter said to him, “Lord, are you telling this parable to us, or to everybody?”"
+                },
+                {
+                  "n": 42,
+                  "text": "The Lord said, “Who then is the faithful and wise steward, whom his lord will set over his household, to give them their portion of food at the right times?"
+                },
+                {
+                  "n": 43,
+                  "text": "Blessed is that servant whom his lord will find doing so when he comes."
+                },
+                {
+                  "n": 44,
+                  "text": "Truly I tell you, that he will set him over all that he has."
+                },
+                {
+                  "n": 45,
+                  "text": "But if that servant says in his heart, ‘My lord delays his coming,’ and begins to beat the menservants and the maidservants, and to eat and drink, and to be drunken,"
+                },
+                {
+                  "n": 46,
+                  "text": "then the lord of that servant will come in a day when he isn’t expecting him, and in an hour that he doesn’t know, and will cut him in two, and place his portion with the unfaithful."
+                },
+                {
+                  "n": 47,
+                  "text": "That servant, who knew his lord’s will, and didn’t prepare, nor do what he wanted, will be beaten with many stripes,"
+                },
+                {
+                  "n": 48,
+                  "text": "but he who didn’t know, and did things worthy of stripes, will be beaten with few stripes. To whomever much is given, of him will much be required; and to whom much was entrusted, of him more will be asked."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 41,
+                  "grc": "ειπεν δε αυτω ο πετροϲ §0‹κε› προϲ ημαϲ την παραβολην ταυτην λεγειϲ η και προϲ πανταϲ"
+                },
+                {
+                  "n": 42,
+                  "grc": "και ειπ‹ε› ο §0‹κϲ› τιϲ αρα εϲτιν ο πιϲτοϲ §2δουλοϲ και φρονιμοϲ ον §4κατεϲτηϲεν ο ‹κϲ› επι τηϲ θεραπειαϲ αυτου του §6διαδουναι εν καιρω το §8ϲιτομετρι‹ο›"
+                },
+                {
+                  "n": 43,
+                  "grc": "μακαριοϲ ο δουλοϲ εκεινοϲ ον §0ελθ‹ω› ο ‹κϲ› αυτου ευρηϲει ουτωϲ ποιουντα"
+                },
+                {
+                  "n": 44,
+                  "grc": "αληθωϲ λεγω ϋμιν οτι επι παϲιν τοιϲ υπαρχουϲιν αυτου καταϲτηϲει αυτον"
+                },
+                {
+                  "n": 45,
+                  "grc": "εαν δε ειπη ο δουλοϲ εκεινοϲ εν τη καρδια αυτου χρονιζει §0μου §3ο §6‹κϲ› ερχεϲθαι και αρξηται τυπτειν τουϲ παιδαϲ και ταϲ πεδιϲκαϲ εϲθιειν τε και πινειν και μεθυϲκεϲθαι"
+                },
+                {
+                  "n": 46,
+                  "grc": "ηξει ο ‹κϲ› του δουλου εκεινου εν ημερα η ου προϲδοκα και εν ωρα η ου γινωϲκει και διχοτομηϲει αυτ‹ο› και το μεροϲ αυτου μετα των απιϲτων θηϲει ·"
+                },
+                {
+                  "n": 47,
+                  "grc": "εκεινοϲ δε ο δουλοϲ ο γνουϲ το θελημα του ‹κυ› αυτου και μη ετοιμαϲαϲ η ποιηϲαϲ προϲ το θελημα αυτου δαρηϲεται πολλαϲ"
+                },
+                {
+                  "n": 48,
+                  "grc": "ο δε μη γνουϲ ποιηϲαϲ δε αξια πληγων δαρηϲεται ολιγαϲ παντι §0 ω εδοθη πολυ §3 ζητηθηϲεται παρ αυτου και ω παρεθεντο πολυ περιϲϲοτερον αιτηϲουϲιν αυτον"
+                }
+              ],
+              "pagina": "78.7v"
+            }
+          ],
+          "claveRefs": [
+            {
+              "libro": "lucas",
+              "cap": 12,
+              "desde": 48,
+              "hasta": 48,
+              "label": "Luke 12:48",
+              "esLabel": "Lucas 12:48"
+            }
+          ]
+        },
+        {
+          "n": 90,
+          "texto": "2 Corinthians 11:13-15: Satan masquerades as an angel of light. How do we tell truth from deception?",
+          "clave": "By Scripture and the gospel of Christ, not by the speaker’s claimed authority.",
+          "refs": [
+            {
+              "libro": "2-corintios",
+              "cap": 11,
+              "desde": 13,
+              "hasta": 15,
+              "label": "2 Corinthians 11:13-15",
+              "esLabel": "2 Corintios 11:13-15",
+              "web": [
+                {
+                  "n": 13,
+                  "text": "For such men are false apostles, deceitful workers, masquerading as Christ’s apostles."
+                },
+                {
+                  "n": 14,
+                  "text": "And no wonder, for even Satan masquerades as an angel of light."
+                },
+                {
+                  "n": 15,
+                  "text": "It is no great thing therefore if his servants also masquerade as servants of righteousness, whose end will be according to their works."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 13,
+                  "grc": "οι γαρ τοιουτοι ψευδαποϲτολοι εργαται δολιοι μεταϲχηματιζομενοι ειϲ §0αποϲτολουϲ §2‹χυ›"
+                },
+                {
+                  "n": 14,
+                  "grc": "και ου θαυμα αυτοϲ γαρ ο ϲαταναϲ μεταϲχηματιζεται ειϲ αγγελον φωτοϲ"
+                },
+                {
+                  "n": 15,
+                  "grc": "ου μεγα ουν ει και οι διακονοι αυτου μεταϲχηματιζονται ωϲ διακονοι δικαιοϲυνηϲ ων το τελοϲ εϲται κατα τα εργα αυτων"
+                }
+              ],
+              "pagina": "84.1v"
+            }
+          ],
+          "claveRefs": []
+        }
+      ]
+    },
+    {
+      "id": "X",
+      "titulo": "Practice and Ethics",
+      "desde": 91,
+      "hasta": 100,
+      "preguntas": [
+        {
+          "n": 91,
+          "texto": "2 Corinthians 4:2: “we have renounced the hidden things of shame, not walking in craftiness.” Why not disclose from day one that the Bible study is Shincheonji?",
+          "clave": "The gospel is proclaimed openly.",
+          "refs": [
+            {
+              "libro": "2-corintios",
+              "cap": 4,
+              "desde": 2,
+              "hasta": 2,
+              "label": "2 Corinthians 4:2",
+              "esLabel": "2 Corintios 4:2",
+              "web": [
+                {
+                  "n": 2,
+                  "text": "But we have renounced the hidden things of shame, not walking in craftiness, nor handling the word of God deceitfully, but by the manifestation of the truth commending ourselves to every man’s conscience in the sight of God."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 2,
+                  "grc": "αλλα απειπαμεθα τα κρυπτα τηϲ αιϲχυνηϲ μη περιπατουντεϲ ‹ε› πανουργια μηδε δολουντεϲ τον λογον του ‹θυ› αλλα τη φανερωϲει τηϲ αληθιαϲ ϲυνϊϲταντεϲ εαυτουϲ προϲ παϲαν ϲυνϊδηϲιν ‹α›θρωπων ενωπιον του ‹θυ›"
+                }
+              ],
+              "pagina": "83.7r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 92,
+          "texto": "Ephesians 4:25: “putting away falsehood, speak truth.” Is it truthful to say “we are interdenominational volunteers”?",
+          "clave": "Planned concealment is deception.",
+          "refs": [
+            {
+              "libro": "efesios",
+              "cap": 4,
+              "desde": 25,
+              "hasta": 25,
+              "label": "Ephesians 4:25",
+              "esLabel": "Efesios 4:25",
+              "web": [
+                {
+                  "n": 25,
+                  "text": "Therefore putting away falsehood, speak truth each one with his neighbor. For we are members of one another."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 25,
+                  "grc": "διο αποθεμενοι το ψευδοϲ §0λαλειτε §2εκαϲτοϲ §4αληθειαν §6προϲ §8τον πληϲιον αυτου οτι εϲμεν αλληλων μελη"
+                }
+              ],
+              "pagina": "84.6r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 93,
+          "texto": "Proverbs 12:22: “Lying lips are an abomination to Yahweh.” Are there “good lies” to save souls?",
+          "clave": "No; the end does not justify evil means (Rom 3:8).",
+          "refs": [
+            {
+              "libro": "proverbios",
+              "cap": 12,
+              "desde": 22,
+              "hasta": 22,
+              "label": "Proverbs 12:22",
+              "esLabel": "Proverbios 12:22",
+              "web": [
+                {
+                  "n": 22,
+                  "text": "Lying lips are an abomination to Yahweh, but those who do the truth are his delight."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 22,
+                  "grc": "βδελυγμα ‹κω› · χιλη ψευδη ο δε ποιων πιϲτιϲ δεκτοϲ παρ αυτω"
+                }
+              ],
+              "pagina": "64.6v"
+            }
+          ],
+          "claveRefs": [
+            {
+              "libro": "romanos",
+              "cap": 3,
+              "desde": 8,
+              "hasta": 8,
+              "label": "Romans 3:8",
+              "esLabel": "Romanos 3:8"
+            }
+          ]
+        },
+        {
+          "n": 94,
+          "texto": "1 Timothy 5:8: anyone who does not care for his family “has denied the faith.” Why portray concerned parents or family members as instruments of Satan?",
+          "clave": "Scripture commands believers to care for and honor their families.",
+          "refs": [
+            {
+              "libro": "1-timoteo",
+              "cap": 5,
+              "desde": 8,
+              "hasta": 8,
+              "label": "1 Timothy 5:8",
+              "esLabel": "1 Timoteo 5:8",
+              "web": [
+                {
+                  "n": 8,
+                  "text": "But if anyone doesn’t provide for his own, and especially his own household, he has denied the faith, and is worse than an unbeliever."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 8,
+                  "grc": "ει δε τιϲ των ϊδι‹ω› και μαλιϲτα οικιων ου §0προνοειται την πιϲτιν ηρνηται και εϲτιν απιϲτου χειρων"
+                }
+              ],
+              "pagina": "86.3r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 95,
+          "texto": "Exodus 20:12 and Ephesians 6:2: honor your father and mother. Is hiding which Bible study you attend honoring them?",
+          "clave": "No.",
+          "refs": [
+            {
+              "libro": "exodo",
+              "cap": 20,
+              "desde": 12,
+              "hasta": 12,
+              "label": "Exodus 20:12",
+              "esLabel": "Éxodo 20:12",
+              "web": [
+                {
+                  "n": 12,
+                  "text": "“Honor your father and your mother, that your days may be long in the land which Yahweh your God gives you."
+                }
+              ],
+              "grc": [],
+              "pagina": ""
+            },
+            {
+              "libro": "efesios",
+              "cap": 6,
+              "desde": 2,
+              "hasta": 2,
+              "label": "Ephesians 6:2",
+              "esLabel": "Efesios 6:2",
+              "web": [
+                {
+                  "n": 2,
+                  "text": "“Honor your father and mother,” which is the first commandment with a promise:"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 2,
+                  "grc": "τιμα τον πατερα ϲου και την μητερα ητιϲ εϲτιν εντολη πρωτη εν επαγγελια"
+                }
+              ],
+              "pagina": "84.6v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 96,
+          "texto": "Matthew 11:28-30: “my yoke is easy, and my burden is light.” How does that compare with three classes a week, penalties for absences, and evangelism quotas?",
+          "clave": "Christ’s yoke is not a burnout machine.",
+          "refs": [
+            {
+              "libro": "mateo",
+              "cap": 11,
+              "desde": 28,
+              "hasta": 30,
+              "label": "Matthew 11:28-30",
+              "esLabel": "Mateo 11:28-30",
+              "web": [
+                {
+                  "n": 28,
+                  "text": "“Come to me, all you who labor and are heavily burdened, and I will give you rest."
+                },
+                {
+                  "n": 29,
+                  "text": "Take my yoke upon you, and learn from me, for I am gentle and humble in heart; and you will find rest for your souls."
+                },
+                {
+                  "n": 30,
+                  "text": "For my yoke is easy, and my burden is light.”"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 28,
+                  "grc": "δευτε προϲ με π‹α›τεϲ οι κοπιωντεϲ και πεφορτιϲμενοι καγω αναπαυϲω υμαϲ"
+                },
+                {
+                  "n": 29,
+                  "grc": "αρατε τον ζυγον μ(ου) εφ υμαϲ και §0μαθετε οτι πραϋϲ ειμι και ταπινοϲ τη καρδια και ευρηϲετε αναπαυϲιν ταιϲ ψυχεϲ ϋμων"
+                },
+                {
+                  "n": 30,
+                  "grc": "ο γαρ ζυγοϲ μου χρηϲτοϲ και το φορτιον μου ελαφρον εϲτιν :"
+                }
+              ],
+              "pagina": "74.6v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 97,
+          "texto": "2 Corinthians 9:7: each one gives “not grudgingly or under compulsion.” Is collecting donations in leaders’ personal accounts biblical?",
+          "clave": "Paul insists on financial transparency (2 Cor 8:20-21).",
+          "refs": [
+            {
+              "libro": "2-corintios",
+              "cap": 9,
+              "desde": 7,
+              "hasta": 7,
+              "label": "2 Corinthians 9:7",
+              "esLabel": "2 Corintios 9:7",
+              "web": [
+                {
+                  "n": 7,
+                  "text": "Let each man give according as he has determined in his heart, not grudgingly or under compulsion, for God loves a cheerful giver."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 7,
+                  "grc": "εκαϲτοϲ καθωϲ προηρηται τη καρδια μη εκ λυπηϲ η εξ αναγκηϲ ϊλαρ‹ο› γαρ δοτην αγαπα ο ‹θϲ›"
+                }
+              ],
+              "pagina": "84.1r"
+            }
+          ],
+          "claveRefs": [
+            {
+              "libro": "2-corintios",
+              "cap": 8,
+              "desde": 20,
+              "hasta": 21,
+              "label": "2 Corinthians 8:20-21",
+              "esLabel": "2 Corintios 8:20-21"
+            }
+          ]
+        },
+        {
+          "n": 98,
+          "texto": "Romans 13:7: “if you owe taxes, pay taxes.” If a pending tax-evasion charge were proven, what would this text say?",
+          "clave": "That Christian leaders should be the first to obey the law.",
+          "refs": [
+            {
+              "libro": "romanos",
+              "cap": 13,
+              "desde": 7,
+              "hasta": 7,
+              "label": "Romans 13:7",
+              "esLabel": "Romanos 13:7",
+              "web": [
+                {
+                  "n": 7,
+                  "text": "Therefore give everyone what you owe: if you owe taxes, pay taxes; if customs, then customs; if respect, then respect; if honor, then honor."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 7,
+                  "grc": "αποδοτε §0 §2παϲι ταϲ οφιλαϲ · τω τον φορον τον φορ‹ο› · τω το τελοϲ το τελοϲ · τω τον φοβον τον φοβον · τω την τιμην την τιμην ·"
+                }
+              ],
+              "pagina": "82.6r"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 99,
+          "texto": "John 18:36: “My Kingdom is not of this world.” How does that fit with allegations of mass-registering members into a political party?",
+          "clave": "Christ’s kingdom does not advance through political party machinery. SCJ denies the charges and the trial remains ongoing.",
+          "refs": [
+            {
+              "libro": "juan",
+              "cap": 18,
+              "desde": 36,
+              "hasta": 36,
+              "label": "John 18:36",
+              "esLabel": "Juan 18:36",
+              "web": [
+                {
+                  "n": 36,
+                  "text": "Jesus answered, “My Kingdom is not of this world. If my Kingdom were of this world, then my servants would fight, that I wouldn’t be delivered to the Jews. But now my Kingdom is not from here.”"
+                }
+              ],
+              "grc": [
+                {
+                  "n": 36,
+                  "grc": "απεκριθη ‹ιϲ› η εμη βαϲιλεια ουκ εϲτιν εκ του κοϲμου τουτου · ει εκ του κοϲμου τουτου ην η εμη βαϲιλια · και οι υπηρεται οι εμοι ηγωνιζοντο αν · ινα μη παραδοθω τοιϲ ϊουδαιοιϲ ν‹υ› δε η εμη βαϲιλεια ουκ εϲτιν εντευθεν ·"
+                }
+              ],
+              "pagina": "81.4v"
+            }
+          ],
+          "claveRefs": []
+        },
+        {
+          "n": 100,
+          "texto": "1 John 4:1: “test the spirits.” Does SCJ allow members to freely examine its teachings, read critics, and ask questions without punishment?",
+          "clave": "A truth that cannot stand open examination is not God’s truth (Acts 17:11).",
+          "refs": [
+            {
+              "libro": "1-juan",
+              "cap": 4,
+              "desde": 1,
+              "hasta": 1,
+              "label": "1 John 4:1",
+              "esLabel": "1 Juan 4:1",
+              "web": [
+                {
+                  "n": 1,
+                  "text": "Beloved, don’t believe every spirit, but test the spirits, whether they are of God, because many false prophets have gone out into the world."
+                }
+              ],
+              "grc": [
+                {
+                  "n": 1,
+                  "grc": "αγαπητοι μη παντι ‹πν›ι πιϲτευετε αλλα δοκιμαζετε τα ‹πν›ατα ει εκ του ‹θυ› εϲτ‹ι› οτι πολλοι §0γευδοπροφηται εξεληλυθαϲιν ειϲ τον κοϲμον"
+                }
+              ],
+              "pagina": "89.7v"
+            }
+          ],
+          "claveRefs": [
+            {
+              "libro": "hechos",
+              "cap": 17,
+              "desde": 11,
+              "hasta": 11,
+              "label": "Acts 17:11",
+              "esLabel": "Hechos 17:11"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

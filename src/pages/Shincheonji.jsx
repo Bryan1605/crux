@@ -39,6 +39,7 @@ export default function Shincheonji() {
       clavesData={clavesData}
       doctrina={doctrina}
       copy={COPY}
+      altLang={{ label: 'Read in English', to: '/en/apologetics/shincheonji' }}
     />
   );
 }

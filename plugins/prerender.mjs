@@ -31,12 +31,17 @@ function headFor(route, { origin }) {
   // GitHub Pages sirve sin redirección intermedia.
   const url = `${origin}${route.path === '/' ? '/' : `${route.path}/`}`;
   const image = `${origin}${route.ogImage || OG_IMAGE}`;
+  const lang = route.lang || 'es';
   const tags = [
     `<link rel="canonical" href="${escapeHtml(url)}" />`,
+    ...(route.alternates || []).map(a => {
+      const href = `${origin}${a.path === '/' ? '/' : `${a.path}/`}`;
+      return `<link rel="alternate" hreflang="${escapeHtml(a.hreflang)}" href="${escapeHtml(href)}" />`;
+    }),
     `<meta name="robots" content="${route.indexable ? 'index, follow' : 'noindex, follow'}" />`,
     `<meta property="og:type" content="${escapeHtml(route.type || 'website')}" />`,
     `<meta property="og:site_name" content="${escapeHtml(siteConfig().marca?.nombre || 'Crux')}" />`,
-    `<meta property="og:locale" content="es_ES" />`,
+    `<meta property="og:locale" content="${lang === 'en' ? 'en_US' : 'es_ES'}" />`,
     `<meta property="og:url" content="${escapeHtml(url)}" />`,
     `<meta property="og:title" content="${escapeHtml(route.title)}" />`,
     `<meta property="og:description" content="${escapeHtml(route.description)}" />`,
@@ -57,7 +62,7 @@ function headFor(route, { origin }) {
           '@type': 'WebSite',
           name: siteConfig().marca?.nombre || 'Crux',
           url: `${origin}/`,
-          inLanguage: 'es',
+          inLanguage: lang,
           potentialAction: {
             '@type': 'SearchAction',
             target: `${origin}/buscar?q={search_term_string}`,
@@ -70,7 +75,7 @@ function headFor(route, { origin }) {
           name: route.title,
           description: route.description,
           url,
-          inLanguage: 'es',
+          inLanguage: lang,
           isPartOf: { '@type': 'WebSite', name: siteConfig().marca?.nombre || 'Crux', url: `${origin}/` }
         };
 
@@ -78,9 +83,10 @@ function headFor(route, { origin }) {
   return tags.join('\n    ');
 }
 
-/** Sustituye el título y la descripción del armazón por los de la ruta. */
+/** Sustituye el idioma, título y descripción del armazón por los de la ruta. */
 function htmlFor(shell, route, options) {
-  const withTitle = shell.replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(route.title)}</title>`);
+  const withLang = shell.replace(/<html\s+lang="[^"]*"/, `<html lang="${escapeHtml(route.lang || 'es')}"`);
+  const withTitle = withLang.replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(route.title)}</title>`);
   const withDescription = withTitle.replace(
     /<meta\s+name="description"[\s\S]*?\/>/,
     `<meta name="description" content="${escapeHtml(route.description)}" />`

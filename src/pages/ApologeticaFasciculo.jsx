@@ -17,16 +17,158 @@ import './Shincheonji.css';
  * antes. Opcionalmente incluye una segunda pestaña doctrinal con citas literales.
  */
 
-const DEFAULT_CHIPS = [
-  'Sin libros de nadie: solo el texto',
-  'Versículos completos, sin recortes',
-  'Puedes ver el manuscrito'
-];
+const DEFAULT_CHIPS = {
+  es: ['Sin libros de nadie: solo el texto', 'Versículos completos, sin recortes', 'Puedes ver el manuscrito'],
+  en: ['No extra-biblical books: only the text', 'Full verses, uncut', 'Verify the original manuscript']
+};
 
-/** «76.2r» → «cuaderno 76 · f. 2r» (la referencia que usa el propio proyecto). */
-const pageLabel = page => {
+const UI = {
+  es: {
+    quire: (q, f) => `cuaderno ${q} · f. ${f}`,
+    grcOt: 'Griego · Septuaginta (Codex Sinaiticus)',
+    grcNt: 'Griego · Codex Sinaiticus',
+    codexMissing: 'El Codex Sinaiticus no conserva este pasaje.',
+    otNote:
+      'El Antiguo Testamento se escribió en hebreo; esto es su traducción griega antigua. El texto hebreo se añadirá cuando esté en Crux.',
+    transCol: 'Español · NTV',
+    readChapter: 'Leer el capítulo',
+    viewExegesis: 'Ver en Exégesis',
+    manuscript: 'Manuscrito',
+    questionPrefix: 'Pregunta',
+    think: '¿Qué responderías tú, con el texto delante?',
+    keySummary: 'Lo que dice el texto',
+    readAlso: 'Lee también:',
+    copied: 'Enlace copiado',
+    shareBtn: 'Compartir esta pregunta',
+    navTopicsAria: 'Temas de las preguntas',
+    questionsRange: (a, b) => `Preguntas ${a}–${b}`,
+    chipsAria: 'Cómo está hecha esta página',
+    howTitle: 'Qué vas a hacer aquí',
+    step1Label: 'Lee la pregunta',
+    step2Label: 'Lee el versículo',
+    step2Body:
+      'A un lado, el texto griego tal como se copió a mano hace más de 1.600 años; al otro, la traducción al español.',
+    step3Label: 'Responde tú, y luego compara',
+    step3Body: 'Piensa tu respuesta con el texto delante. Después abre «Lo que dice el texto» y compara.',
+    bereaPre: 'Es lo que hacían los de Berea: «día tras día examinaban las Escrituras para ver si Pablo y Silas enseñaban la verdad» (',
+    bereaRef: 'Hechos 17:11',
+    bereaHref: 'Hechos 17:11',
+    rulesTitle: 'Las reglas del examen',
+    codexTitle: '¿Qué es el Codex Sinaiticus?',
+    codexLeadBefore: 'Es uno de los manuscritos de la Biblia más antiguos que se conservan, y el más antiguo con el ',
+    codexLeadStrong: 'Nuevo Testamento completo',
+    codexLeadAfter: '. Lo copiaron a mano, en griego y sobre pergamino, a mediados del siglo IV.',
+    fact1Dt: 's. IV',
+    fact1Dd: 'copiado a mano',
+    fact2Dt: 'Griego',
+    fact2Dd: 'el idioma del Nuevo Testamento',
+    fact3Dt: 'En línea',
+    fact3Dd: 'cada página fotografiada',
+    codexLinkBefore: 'Lo usamos para que veas que la traducción no cambia lo que dice el original: con el enlace «Manuscrito» abres la página del códice en ',
+    codexLinkAfter: ' y la comparas tú.',
+    legendTitle: 'Cómo leer el griego',
+    legend1: 'Está escrito como en el manuscrito: sin tildes ni mayúsculas.',
+    legendGod: 'Dios',
+    legendJesus: 'Jesús',
+    legendSpirit: 'Espíritu',
+    legendSacraPrefix: 'Los nombres sagrados van abreviados con una raya encima:',
+    legendSigmaBefore: 'La letra ',
+    legendSigmaAfter: ' es la s griega (sigma).',
+    legendOverlineBefore: 'Una raya sobre una sola letra es una abreviatura del copista: suele faltar una n (',
+    legendOverlineAfter: ' = πάντα, «todos»).',
+    legendDiaeresisBefore: 'Los dos puntos sobre la ',
+    legendDiaeresisMid: ' o la ',
+    legendDiaeresisAfter: ' son marcas de lectura del copista; no cambian la palabra.',
+    tabsAria: 'Secciones de la página',
+    sourcesTitle: 'Fuentes',
+    codexSourceLead: 'Codex Sinaiticus:',
+    codexSourceText: ' transcripción del ',
+    codexSourceAfter:
+      ', propiedad de la British Library, la Universidad de Leipzig, el Monasterio de Santa Catalina (Sinaí) y la Biblioteca Nacional de Rusia. Uso personal, educativo y no comercial, con atribución.',
+    codexBoxSourceLead: 'Datos del recuadro «¿Qué es el Codex Sinaiticus?»:',
+    codexBoxLinkText: '«About Codex Sinaiticus»',
+    codexBoxConsulted: ' (consultado el 13 de noviembre de 2026).',
+    bibleCreditLabel: 'NTV:',
+    bibleCreditBody: ' Nueva Traducción Viviente. Las preguntas y las respuestas son de Crux',
+    bibleCreditUpdated: d => ` (revisadas el ${d})`,
+    backTop: 'Volver arriba'
+  },
+  en: {
+    quire: (q, f) => `quire ${q} · f. ${f}`,
+    grcOt: 'Greek · Septuagint (Codex Sinaiticus)',
+    grcNt: 'Greek · Codex Sinaiticus',
+    codexMissing: 'Codex Sinaiticus does not preserve this passage.',
+    otNote:
+      'The Old Testament was originally written in Hebrew; this is its ancient Greek translation (the Septuagint).',
+    transCol: 'English · WEB',
+    readChapter: 'Read chapter',
+    viewExegesis: 'View in Exegesis',
+    manuscript: 'Manuscript',
+    questionPrefix: 'Question',
+    think: 'What would you answer, with the text in front of you?',
+    keySummary: 'What the text says',
+    readAlso: 'Read also:',
+    copied: 'Link copied',
+    shareBtn: 'Share this question',
+    navTopicsAria: 'Question topics',
+    questionsRange: (a, b) => `Questions ${a}–${b}`,
+    chipsAria: 'How this page is built',
+    howTitle: 'How to use this page',
+    step1Label: 'Read the question',
+    step2Label: 'Read the verse',
+    step2Body:
+      'On one side, the Greek text just as it was copied by hand over 1,600 years ago; on the other, the English translation.',
+    step3Label: 'Answer first, then compare',
+    step3Body: 'Think through your own answer with the text in front of you. Then open “What the text says” and compare.',
+    bereaPre: 'Just like the Bereans, who “received the word with all readiness of mind, examining the Scriptures daily to see whether these things were so” (',
+    bereaRef: 'Acts 17:11',
+    bereaHref: 'Hechos 17:11',
+    rulesTitle: 'Rules of the test',
+    codexTitle: 'What is Codex Sinaiticus?',
+    codexLeadBefore: 'It is one of the oldest surviving Bible manuscripts, and the oldest manuscript containing the ',
+    codexLeadStrong: 'entire New Testament',
+    codexLeadAfter: '. It was copied by hand, in Greek on parchment, in the mid-fourth century.',
+    fact1Dt: '4th c.',
+    fact1Dd: 'copied by hand',
+    fact2Dt: 'Greek',
+    fact2Dd: 'original NT language',
+    fact3Dt: 'Online',
+    fact3Dd: 'every page photographed',
+    codexLinkBefore: 'We include it so you can see that translation does not change what the original says: with the “Manuscript” link you can open the codex page at ',
+    codexLinkAfter: ' and verify it yourself.',
+    legendTitle: 'How to read the Greek text',
+    legend1: 'Written just as in the manuscript: no accents and no lowercase/uppercase distinctions.',
+    legendGod: 'God',
+    legendJesus: 'Jesus',
+    legendSpirit: 'Spirit',
+    legendSacraPrefix: 'Sacred names (nomina sacra) are abbreviated with an overline:',
+    legendSigmaBefore: 'The letter ',
+    legendSigmaAfter: ' is the lunate Greek s (sigma).',
+    legendOverlineBefore: 'An overline over a single letter marks a scribal abbreviation, usually an omitted n (',
+    legendOverlineAfter: ' = πάντα, “all”).',
+    legendDiaeresisBefore: 'Two dots above ',
+    legendDiaeresisMid: ' or ',
+    legendDiaeresisAfter: ' are scribal reading marks (diaeresis); they do not change the word.',
+    tabsAria: 'Page sections',
+    sourcesTitle: 'Sources',
+    codexSourceLead: 'Codex Sinaiticus:',
+    codexSourceText: ' transcription from the ',
+    codexSourceAfter:
+      ', held by the British Library, Leipzig University Library, St Catherine’s Monastery (Sinai), and the National Library of Russia. Personal, educational, non-commercial use with attribution.',
+    codexBoxSourceLead: 'Data in the “What is Codex Sinaiticus?” box:',
+    codexBoxLinkText: '“About Codex Sinaiticus”',
+    codexBoxConsulted: ' (accessed November 13, 2026).',
+    bibleCreditLabel: 'WEB:',
+    bibleCreditBody: ' World English Bible (public domain). Questions and answers by Crux',
+    bibleCreditUpdated: d => ` (updated ${d})`,
+    backTop: 'Back to top'
+  }
+};
+
+/** «76.2r» → «cuaderno 76 · f. 2r» / «quire 76 · f. 2r». */
+const pageLabel = (page, ui) => {
   const m = /^(\d+)\.(\d+[rv])$/.exec(page || '');
-  return m ? `cuaderno ${m[1]} · f. ${m[2]}` : '';
+  return m ? ui.quire(m[1], m[2]) : '';
 };
 
 /** Texto del Codex tal como se copió: nomina sacra con raya encima, sin las anclas del aparato. */
@@ -80,13 +222,14 @@ function Spanish({ text, specs }) {
   return spanishMarks(text, specs).parts.map((p, i) => (p.mark ? <mark key={i}>{p.text}</mark> : <span key={i}>{p.text}</span>));
 }
 
-/** Un pasaje: griego del Codex (o aviso) al lado de la NTV. El texto viene en el JSON. */
-function Passage({ r, clave }) {
+/** Un pasaje: griego del Codex (o aviso) al lado de la NTV o WEB. */
+function Passage({ r, clave, ui, lang }) {
   const book = BOOK_BY_ID.get(r.libro);
   const ot = book?.testament === 'AT';
   const g = r.codex ? { ...r, ...r.codex } : r;
   const grc = r.grc || [];
-  const ntv = r.ntv || [];
+  const trans = r.web || r.ntv || [];
+  const exgRef = r.esLabel || r.label;
   const facsimil =
     book?.codexNo && grc.length
       ? `https://www.codexsinaiticus.org/en/manuscript.aspx?book=${book.codexNo}&chapter=${g.cap}&verse=${g.desde}`
@@ -96,8 +239,8 @@ function Passage({ r, clave }) {
     <div className="scj-pair">
       <div className="scj-col scj-col--grc" lang="grc">
         <p className="scj-lab">
-          <span>{ot ? 'Griego · Septuaginta (Codex Sinaiticus)' : 'Griego · Codex Sinaiticus'}</span>
-          <span>{r.pagina ? pageLabel(r.pagina) : r.label}</span>
+          <span>{ot ? ui.grcOt : ui.grcNt}</span>
+          <span>{r.pagina ? pageLabel(r.pagina, ui) : r.label}</span>
         </p>
         {grc.length > 0 ? (
           <p className="scj-grc">
@@ -109,35 +252,30 @@ function Passage({ r, clave }) {
             ))}
           </p>
         ) : (
-          <p className="scj-note">El Codex Sinaiticus no conserva este pasaje.</p>
+          <p className="scj-note">{ui.codexMissing}</p>
         )}
         {r.nota && <p className="scj-note">{r.nota}</p>}
-        {ot && (
-          <p className="scj-note">
-            El Antiguo Testamento se escribió en hebreo; esto es su traducción griega antigua. El texto hebreo se
-            añadirá cuando esté en Crux.
-          </p>
-        )}
+        {ot && <p className="scj-note">{ui.otNote}</p>}
       </div>
-      <div className="scj-col scj-col--es" lang="es">
+      <div className="scj-col scj-col--es" lang={lang}>
         <p className="scj-lab">
-          <span>Español · NTV</span>
+          <span>{ui.transCol}</span>
           <span>{r.label}</span>
         </p>
         <p className="scj-es">
-          {ntv.map(v => (
+          {trans.map(v => (
             <span key={v.n}>
-              {ntv.length > 1 && <sup>{v.n}</sup>}
-              <Spanish text={v.text} specs={clave?.es} />{' '}
+              {trans.length > 1 && <sup>{v.n}</sup>}
+              <Spanish text={v.text} specs={clave?.en || clave?.es} />{' '}
             </span>
           ))}
         </p>
         <p className="scj-mini-links">
-          <Link to={ntvPath(r.label)}>Leer el capítulo</Link>
-          <Link to={exegesisPath(r.label)}>Ver en Exégesis</Link>
+          <Link to={ntvPath(exgRef)}>{ui.readChapter}</Link>
+          <Link to={exegesisPath(exgRef)}>{ui.viewExegesis}</Link>
           {facsimil && (
             <a href={facsimil} target="_blank" rel="noopener noreferrer">
-              Manuscrito <span aria-hidden="true">↗</span>
+              {ui.manuscript} <span aria-hidden="true">↗</span>
             </a>
           )}
         </p>
@@ -146,13 +284,13 @@ function Passage({ r, clave }) {
   );
 }
 
-function Question({ p, claveLista }) {
+function Question({ p, claveLista, ui, lang }) {
   const [copied, setCopied] = useState(false);
 
   const share = async () => {
     const url = `${window.location.origin}${window.location.pathname}#p-${p.n}`;
     try {
-      if (navigator.share) await navigator.share({ title: `Pregunta ${p.n}`, text: p.texto, url });
+      if (navigator.share) await navigator.share({ title: `${ui.questionPrefix} ${p.n}`, text: p.texto, url });
       else {
         await navigator.clipboard.writeText(url);
         setCopied(true);
@@ -170,26 +308,26 @@ function Question({ p, claveLista }) {
           {String(p.n).padStart(2, '0')}
         </span>
         <h3 className="scj-q__text" id={`p-${p.n}-t`}>
-          <span className="sr-only">Pregunta {p.n}. </span>
+          <span className="sr-only">{ui.questionPrefix} {p.n}. </span>
           {p.texto}
         </h3>
       </div>
 
       {p.refs.map(r => (
-        <Passage key={r.label} r={r} clave={claveLista?.find(c => c.ref === r.label)} />
+        <Passage key={r.label} r={r} clave={claveLista?.find(c => c.ref === r.label)} ui={ui} lang={lang} />
       ))}
 
-      <p className="scj-think">¿Qué responderías tú, con el texto delante?</p>
+      <p className="scj-think">{ui.think}</p>
       <details className="scj-key">
-        <summary>Lo que dice el texto</summary>
+        <summary>{ui.keySummary}</summary>
         <p>{p.clave}</p>
         {p.claveRefs.length > 0 && (
           <p className="scj-key__refs">
-            Lee también:{' '}
+            {ui.readAlso}{' '}
             {p.claveRefs.map((r, i) => (
               <span key={r.label}>
                 {i > 0 && ' · '}
-                <Link to={exegesisPath(r.label)}>{r.label}</Link>
+                <Link to={exegesisPath(r.esLabel || r.label)}>{r.label}</Link>
               </span>
             ))}
           </p>
@@ -198,21 +336,38 @@ function Question({ p, claveLista }) {
 
       <div className="scj-q__foot">
         <button type="button" className="scj-chip" onClick={share}>
-          {copied ? 'Enlace copiado' : 'Compartir esta pregunta'}
+          {copied ? ui.copied : ui.shareBtn}
         </button>
       </div>
     </article>
   );
 }
 
-export default function ApologeticaFasciculo({ slug, data, clavesData, doctrina = null, copy }) {
+export default function ApologeticaFasciculo({
+  slug,
+  data,
+  clavesData,
+  doctrina = null,
+  copy,
+  lang = 'es',
+  altLang = null
+}) {
   const site = useSite();
-  useSeo(apologeticaSeo(slug, site.marca.nombre));
+  useSeo({ type: 'article', ...apologeticaSeo(slug, site.marca.nombre) });
   const [params, setParams] = useSearchParams();
+  const ui = UI[lang] || UI.es;
   const hasDoctrina = Boolean(doctrina);
   const vista = hasDoctrina && params.get('vista') === 'doctrina' ? 'doctrina' : 'preguntas';
   const claves = clavesData.claves || {};
-  const chips = copy.chips || DEFAULT_CHIPS;
+  const chips = copy.chips || DEFAULT_CHIPS[lang] || DEFAULT_CHIPS.es;
+
+  useEffect(() => {
+    const prev = document.documentElement.lang;
+    document.documentElement.lang = lang;
+    return () => {
+      document.documentElement.lang = prev || 'es';
+    };
+  }, [lang]);
 
   const setVista = next => {
     const q = new URLSearchParams(params);
@@ -252,7 +407,7 @@ export default function ApologeticaFasciculo({ slug, data, clavesData, doctrina 
 
   const preguntasContenido = (
     <div className="scj-layout">
-      <nav className="scj-side" aria-label="Temas de las preguntas">
+      <nav className="scj-side" aria-label={ui.navTopicsAria}>
         <ul>
           {data.bloques.map(b => (
             <li key={b.id}>
@@ -275,11 +430,9 @@ export default function ApologeticaFasciculo({ slug, data, clavesData, doctrina 
             <h2 id={`bloque-${b.id}-t`}>
               {b.id}. {b.titulo}
             </h2>
-            <p className="scj-block__count">
-              Preguntas {b.desde}–{b.hasta}
-            </p>
+            <p className="scj-block__count">{ui.questionsRange(b.desde, b.hasta)}</p>
             {b.preguntas.map(p => (
-              <Question key={p.n} p={p} claveLista={claves[String(p.n)]} />
+              <Question key={p.n} p={p} claveLista={claves[String(p.n)]} ui={ui} lang={lang} />
             ))}
           </section>
         ))}
@@ -287,18 +440,31 @@ export default function ApologeticaFasciculo({ slug, data, clavesData, doctrina 
     </div>
   );
 
+  const altHref = altLang
+    ? vista === 'doctrina'
+      ? `${altLang.to}?vista=doctrina`
+      : altLang.to
+    : null;
+
   return (
-    <main id="main" className="scj-page">
+    <main id="main" className="scj-page" lang={lang}>
       <header className="scj-head">
         <div className="container">
-          <p className="eyebrow">{copy.eyebrow}</p>
+          <div className="scj-head__top">
+            <p className="eyebrow">{copy.eyebrow}</p>
+            {altLang && (
+              <Link className="scj-lang-switch" to={altHref} hrefLang={lang === 'en' ? 'es' : 'en'}>
+                {altLang.label}
+              </Link>
+            )}
+          </div>
           <h1>
             {copy.h1Line1}
             <br />
             {copy.h1Line2}
           </h1>
           <p className="lead">{copy.lead}</p>
-          <ul className="scj-chips" aria-label="Cómo está hecha esta página">
+          <ul className="scj-chips" aria-label={ui.chipsAria}>
             {chips.map(c => (
               <li key={c}>{c}</li>
             ))}
@@ -309,39 +475,38 @@ export default function ApologeticaFasciculo({ slug, data, clavesData, doctrina 
       <div className="container">
         <div className="scj-intro">
           <section className="scj-card" aria-labelledby="scj-como">
-            <h2 id="scj-como">Qué vas a hacer aquí</h2>
+            <h2 id="scj-como">{ui.howTitle}</h2>
             <ol className="scj-steps">
               <li>
                 <span aria-hidden="true">1</span>
                 <div>
-                  <strong>Lee la pregunta</strong>
+                  <strong>{ui.step1Label}</strong>
                   {copy.step1}
                 </div>
               </li>
               <li>
                 <span aria-hidden="true">2</span>
                 <div>
-                  <strong>Lee el versículo</strong>
-                  A un lado, el texto griego tal como se copió a mano hace más de 1.600 años; al otro, la traducción
-                  al español.
+                  <strong>{ui.step2Label}</strong>
+                  {ui.step2Body}
                 </div>
               </li>
               <li>
                 <span aria-hidden="true">3</span>
                 <div>
-                  <strong>Responde tú, y luego compara</strong>
-                  Piensa tu respuesta con el texto delante. Después abre «Lo que dice el texto» y compara.
+                  <strong>{ui.step3Label}</strong>
+                  {ui.step3Body}
                 </div>
               </li>
             </ol>
             <p className="scj-berea">
-              Es lo que hacían los de Berea: «día tras día examinaban las Escrituras para ver si Pablo y Silas
-              enseñaban la verdad» (<Link to={ntvPath('Hechos 17:11')}>Hechos 17:11</Link>).
+              {ui.bereaPre}
+              <Link to={ntvPath(ui.bereaHref)}>{ui.bereaRef}</Link>).
             </p>
             {copy.bereaExtra}
             {data.reglas.length > 0 && (
               <div className="scj-rules">
-                <h3>Las reglas del examen</h3>
+                <h3>{ui.rulesTitle}</h3>
                 <ol>
                   {data.reglas.map(r => (
                     <li key={r}>{r}</li>
@@ -352,73 +517,72 @@ export default function ApologeticaFasciculo({ slug, data, clavesData, doctrina 
           </section>
 
           <section className="scj-card scj-card--codex" aria-labelledby="scj-codex">
-            <h2 id="scj-codex">¿Qué es el Codex Sinaiticus?</h2>
+            <h2 id="scj-codex">{ui.codexTitle}</h2>
             <p>
-              Es uno de los manuscritos de la Biblia más antiguos que se conservan, y el más antiguo con el{' '}
-              <strong>Nuevo Testamento completo</strong>. Lo copiaron a mano, en griego y sobre pergamino, a mediados
-              del siglo IV.
+              {ui.codexLeadBefore}
+              <strong>{ui.codexLeadStrong}</strong>
+              {ui.codexLeadAfter}
             </p>
             <dl className="scj-facts">
               <div>
-                <dt>s. IV</dt>
-                <dd>copiado a mano</dd>
+                <dt>{ui.fact1Dt}</dt>
+                <dd>{ui.fact1Dd}</dd>
               </div>
               <div>
-                <dt>Griego</dt>
-                <dd>el idioma del Nuevo Testamento</dd>
+                <dt>{ui.fact2Dt}</dt>
+                <dd>{ui.fact2Dd}</dd>
               </div>
               <div>
-                <dt>En línea</dt>
-                <dd>cada página fotografiada</dd>
+                <dt>{ui.fact3Dt}</dt>
+                <dd>{ui.fact3Dd}</dd>
               </div>
             </dl>
             <p>
-              Lo usamos para que veas que la traducción no cambia lo que dice el original: con el enlace «Manuscrito»
-              abres la página del códice en{' '}
+              {ui.codexLinkBefore}
               <a href="https://www.codexsinaiticus.org/" target="_blank" rel="noopener noreferrer">
                 codexsinaiticus.org
-              </a>{' '}
-              y la comparas tú.
+              </a>
+              {ui.codexLinkAfter}
             </p>
             <div className="scj-legend">
-              <h3>Cómo leer el griego</h3>
+              <h3>{ui.legendTitle}</h3>
               <ul>
-                <li>Está escrito como en el manuscrito: sin tildes ni mayúsculas.</li>
+                <li>{ui.legend1}</li>
                 <li>
-                  Los nombres sagrados van abreviados con una raya encima:{' '}
+                  {ui.legendSacraPrefix}{' '}
                   <span lang="grc" className="scj-grc-inline">
                     <span className="scj-ns">θϲ</span>
                   </span>{' '}
-                  = Dios,{' '}
+                  = {ui.legendGod},{' '}
                   <span lang="grc" className="scj-grc-inline">
                     <span className="scj-ns">ιϲ</span>
                   </span>{' '}
-                  = Jesús,{' '}
+                  = {ui.legendJesus},{' '}
                   <span lang="grc" className="scj-grc-inline">
                     <span className="scj-ns">πνα</span>
                   </span>{' '}
-                  = Espíritu.
+                  = {ui.legendSpirit}.
                 </li>
                 <li>
-                  La letra{' '}
+                  {ui.legendSigmaBefore}
                   <span lang="grc" className="scj-grc-inline">
                     ϲ
-                  </span>{' '}
-                  es la <em>s</em> griega (sigma).
+                  </span>
+                  {ui.legendSigmaAfter}
                 </li>
                 <li>
-                  Una raya sobre una sola letra es una abreviatura del copista: suele faltar una <em>n</em> (
+                  {ui.legendOverlineBefore}
                   <span lang="grc" className="scj-grc-inline">
                     π<span className="scj-ns">α</span>τα
-                  </span>{' '}
-                  = πάντα, «todos»).
+                  </span>
+                  {ui.legendOverlineAfter}
                 </li>
                 <li>
-                  Los dos puntos sobre la{' '}
+                  {ui.legendDiaeresisBefore}
                   <span lang="grc" className="scj-grc-inline">
                     ι
-                  </span>{' '}
-                  o la{' '}
+                  </span>
+                  {ui.legendDiaeresisMid}
                   <span lang="grc" className="scj-grc-inline">
                     υ
                   </span>{' '}
@@ -426,7 +590,7 @@ export default function ApologeticaFasciculo({ slug, data, clavesData, doctrina 
                   <span lang="grc" className="scj-grc-inline">
                     ϊ, ϋ
                   </span>
-                  ) son marcas de lectura del copista; no cambian la palabra.
+                  ){ui.legendDiaeresisAfter}
                 </li>
               </ul>
             </div>
@@ -435,7 +599,7 @@ export default function ApologeticaFasciculo({ slug, data, clavesData, doctrina 
 
         {hasDoctrina ? (
           <>
-            <div className="scj-tabs" id="scj-tabs" role="tablist" aria-label="Secciones de la página">
+            <div className="scj-tabs" id="scj-tabs" role="tablist" aria-label={ui.tabsAria}>
               {[
                 ['preguntas', copy.tabPreguntas || '100 preguntas'],
                 ['doctrina', copy.tabDoctrina || '¿Qué cree este movimiento?']
@@ -457,7 +621,7 @@ export default function ApologeticaFasciculo({ slug, data, clavesData, doctrina 
             </div>
 
             <div role="tabpanel" id="scj-panel-doctrina" aria-labelledby="scj-tab-doctrina" hidden={vista !== 'doctrina'}>
-              <ApologeticaDoctrina doctrina={doctrina} />
+              <ApologeticaDoctrina doctrina={doctrina} lang={lang} />
             </div>
 
             <div role="tabpanel" id="scj-panel-preguntas" aria-labelledby="scj-tab-preguntas" hidden={vista !== 'preguntas'}>
@@ -469,36 +633,37 @@ export default function ApologeticaFasciculo({ slug, data, clavesData, doctrina 
         )}
 
         <footer className="scj-credits" id="fuentes">
-          <h2>Fuentes</h2>
+          <h2>{ui.sourcesTitle}</h2>
           <p>
-            <strong>Codex Sinaiticus:</strong> transcripción del{' '}
+            <strong>{ui.codexSourceLead}</strong>
+            {ui.codexSourceText}
             <a href="https://www.codexsinaiticus.org/" target="_blank" rel="noopener noreferrer">
               Codex Sinaiticus Project
             </a>
-            , propiedad de la British Library, la Universidad de Leipzig, el Monasterio de Santa Catalina (Sinaí) y
-            la Biblioteca Nacional de Rusia. Uso personal, educativo y no comercial, con atribución.
+            {ui.codexSourceAfter}
           </p>
           <p className="scj-license">{WITNESS_ATTRIBUTION}</p>
           <p>
-            <strong>Datos del recuadro «¿Qué es el Codex Sinaiticus?»:</strong> Codex Sinaiticus Project,{' '}
+            <strong>{ui.codexBoxSourceLead}</strong> Codex Sinaiticus Project,{' '}
             <a
               href="https://www.codexsinaiticus.org/en/codex/default.aspx"
               target="_blank"
               rel="noopener noreferrer"
             >
-              «About Codex Sinaiticus»
-            </a>{' '}
-            (consultado el 13 de noviembre de 2026).
+              {ui.codexBoxLinkText}
+            </a>
+            {ui.codexBoxConsulted}
           </p>
           {copy.libroCredito}
           {copy.credosCredito}
           {copy.fuenteExtra}
           <p>
-            <strong>NTV:</strong> Nueva Traducción Viviente. Las preguntas y las respuestas son de Crux
-            {data.fuente?.actualizado ? ` (revisadas el ${data.fuente.actualizado})` : ''}.
+            <strong>{ui.bibleCreditLabel}</strong>
+            {ui.bibleCreditBody}
+            {data.fuente?.actualizado ? ui.bibleCreditUpdated(data.fuente.actualizado) : ''}.
           </p>
           <p>
-            <a href="#main">Volver arriba</a>
+            <a href="#main">{ui.backTop}</a>
           </p>
         </footer>
       </div>
