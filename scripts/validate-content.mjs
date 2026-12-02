@@ -677,9 +677,45 @@ export function validateObrasPatristica(obj) {
   return true;
 }
 
+export function validateAutor(obj, _slug, ctx = {}) {
+  const label = 'autor';
+  const nombre = required(obj, 'nombre', 'string', label).trim();
+  if (!nombre) throw new Error(`${label}: "nombre" vacío`);
+  required(obj, 'rol', 'string', label);
+  const foto = optional(obj, 'foto', 'string', label, '');
+  if (foto) {
+    if (!foto.startsWith('/img/') || !foto.endsWith('.webp')) {
+      throw new Error(`${label}: "foto" debe empezar por /img/ y terminar en .webp`);
+    }
+    if (ctx.imageExists && !ctx.imageExists(foto)) {
+      throw new Error(`${label}: no existe public${foto}`);
+    }
+  }
+  optional(obj, 'fotoAlt', 'string', label, '');
+  const biografia = required(obj, 'biografia', 'array', label);
+  if (!biografia.length) throw new Error(`${label}: "biografia" necesita al menos un párrafo`);
+  for (const [i, p] of biografia.entries()) {
+    if (!isString(p) || !p.trim()) throw new Error(`${label}.biografia[${i}]: texto vacío`);
+  }
+  required(obj, 'formacion', 'string', label);
+  required(obj, 'motivo', 'string', label);
+  const email = optional(obj, 'email', 'string', label, '');
+  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    throw new Error(`${label}: "email" no parece válido`);
+  }
+  const sameAs = optional(obj, 'sameAs', 'array', label, []);
+  for (const [i, url] of sameAs.entries()) {
+    if (!isString(url) || !/^https?:\/\//.test(url)) {
+      throw new Error(`${label}.sameAs[${i}]: debe ser URL http(s)`);
+    }
+  }
+  return true;
+}
+
 // --- mapa para content-api ---
 export const VALIDATORS = {
   site: validateSite,
+  autor: validateAutor,
   categorias: validateCategorias,
   temas: validateTemas,
   estudio: validateEstudio,

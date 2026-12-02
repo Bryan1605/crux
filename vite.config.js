@@ -86,6 +86,17 @@ function contentGuard() {
         if (fs.existsSync(file)) check(name, () => readJson(name));
       }
 
+      const autorFile = path.join(CONTENT, 'autor.json');
+      if (fs.existsSync(autorFile)) {
+        try {
+          validate('autor', readJson('autor'), undefined, {
+            imageExists: rel => fs.existsSync(path.join(PUBLIC, rel))
+          });
+        } catch (e) {
+          errors.push(`content/autor.json → ${e.message}`);
+        }
+      }
+
       // Portadas de obras (Biblia Patrística): cada .webp debe existir en public/img/obras/.
       const obrasFile = path.join(CONTENT, 'obras-patristica.json');
       if (fs.existsSync(obrasFile)) {

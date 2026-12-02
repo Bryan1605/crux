@@ -31,6 +31,7 @@ import Videos from './pages/Videos';
 import Concilios from './pages/Concilios';
 import Buscar from './pages/Buscar';
 import Temas from './pages/Temas';
+import Autor from './pages/Autor';
 import NotFound from './pages/NotFound';
 
 function ScrollToTop() {
@@ -156,6 +157,7 @@ export default function App() {
           <Route path="/concilios" element={<Concilios />} />
           <Route path="/buscar" element={<Buscar />} />
           <Route path="/temas" element={<Temas />} />
+          <Route path="/autor" element={<Autor />} />
           <Route
             path="/apologetica/shincheonji"
             element={

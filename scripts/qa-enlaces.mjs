@@ -52,6 +52,7 @@ const PAGINAS = [
   '/videos',
   '/concilios',
   '/temas',
+  '/autor/',
   '/apologetica/shincheonji',
   '/apologetica/adventismo',
   '/apologetica/dispensacionalismo',
@@ -161,7 +162,7 @@ try {
   const desconocidos = [];
   for (const [ruta, desde] of internos) {
     const url = new URL(`${BASE}${ruta}`);
-    const pathname = rutaDe(url.pathname);
+    const pathname = rutaDe(url.pathname).replace(/\/+$/, '') || '/';
     const params = url.searchParams;
     const categoria = params.get('cat');
     const libro = params.get('libro');

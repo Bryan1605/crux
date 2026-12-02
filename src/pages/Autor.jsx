@@ -1,0 +1,109 @@
+import { Fragment } from 'react';
+import { Link } from 'react-router-dom';
+
+import autor from '../../content/autor.json';
+import { assetUrl } from '../lib/assets';
+import { autorSeo } from '../lib/autorSeo';
+import { useSeo, useSite } from '../lib/site';
+
+import './Estudio.css';
+import './Autor.css';
+
+function socialLabel(url) {
+  try {
+    const u = new URL(url);
+    const host = u.hostname.replace(/^www\./, '');
+    const handle = u.pathname.replace(/^\/+|\/+$/g, '');
+    if (host === 'instagram.com' && handle) return `Instagram (@${handle})`;
+    if (host === 'youtube.com' && handle) return `YouTube (${handle})`;
+    if (host === 'x.com' && handle) return `X (@${handle})`;
+    return host;
+  } catch {
+    return url;
+  }
+}
+
+export default function Autor() {
+  const site = useSite();
+  const seo = autorSeo(autor, site.marca.nombre);
+
+  useSeo({ ...seo, type: 'website' });
+
+  const crumbs = [
+    { label: 'Inicio', to: '/' },
+    { label: 'Autor', to: '/autor/' }
+  ];
+
+  return (
+    <main id="main" className="autor-page">
+      <header className="page-head">
+        <div className="container">
+          <nav className="breadcrumb" aria-label="Migas de pan">
+            {crumbs.map((c, i) => (
+              <Fragment key={c.to}>
+                {i > 0 && <span aria-hidden="true">/</span>}
+                {i === crumbs.length - 1 ? (
+                  <span aria-current="page">{c.label}</span>
+                ) : (
+                  <Link to={c.to}>{c.label}</Link>
+                )}
+              </Fragment>
+            ))}
+          </nav>
+
+          <div className="autor-head">
+            {autor.foto && (
+              <figure className="autor-head__photo">
+                <img src={assetUrl(autor.foto)} alt={autor.fotoAlt || `Retrato de ${autor.nombre}`} />
+              </figure>
+            )}
+            <div className="autor-head__info">
+              <p className="eyebrow">{autor.rol}</p>
+              <h1>{autor.nombre}</h1>
+              <p className="lead">{seo.description}</p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div className="container autor-body">
+        <section className="autor-section" aria-labelledby="autor-bio">
+          <h2 id="autor-bio">Biografía</h2>
+          {autor.biografia.map((par, i) => (
+            <p key={i}>{par}</p>
+          ))}
+        </section>
+
+        <section className="autor-section" aria-labelledby="autor-formacion">
+          <h2 id="autor-formacion">Formación</h2>
+          <p>{autor.formacion}</p>
+        </section>
+
+        <section className="autor-section" aria-labelledby="autor-motivo">
+          <h2 id="autor-motivo">Por qué existe Crux</h2>
+          <p>{autor.motivo}</p>
+        </section>
+
+        <section className="autor-section autor-section--contact" aria-labelledby="autor-contacto">
+          <h2 id="autor-contacto">Contacto y perfiles</h2>
+          <ul className="autor-links">
+            {autor.email && (
+              <li>
+                <a className="btn btn--ghost" href={`mailto:${autor.email}`}>
+                  {autor.email}
+                </a>
+              </li>
+            )}
+            {(autor.sameAs || []).map(url => (
+              <li key={url}>
+                <a className="btn btn--ghost" href={url} target="_blank" rel="noopener noreferrer">
+                  {socialLabel(url)}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      </div>
+    </main>
+  );
+}

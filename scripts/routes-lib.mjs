@@ -19,6 +19,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { APOLOGETICA_FASCICULOS, SHINCHEONJI_EN_PATH, shincheonjiEnSeo } from '../src/lib/apologeticaSeo.js';
+import { autorSeo } from '../src/lib/autorSeo.js';
 import { guiaLecturaSeo } from '../src/lib/guiaSeo.js';
 import { hebreoSeo } from '../src/lib/hebreoSeo.js';
 import { libroSeo, librosIndexSeo } from '../src/lib/librosSeo.js';
@@ -39,6 +40,11 @@ function readJson(file, fallback) {
 /** Configuración del sitio (marca, copy y SEO por defecto). */
 export function siteConfig() {
   return readJson('site.json', { marca: { nombre: 'Crux' }, seo: {} });
+}
+
+/** Datos del autor (`content/autor.json`). */
+export function autorData() {
+  return readJson('autor.json', { nombre: 'Crux', sameAs: [] });
 }
 
 /** Índice de estudios: `{ studies, categories }`. */
@@ -188,6 +194,13 @@ export function siteRoutes() {
       title: `${brand} — Temas`,
       description: 'Todas las categorías y las etiquetas del estudio bíblico, para entrar por donde prefieras.',
       type: 'website',
+      indexable: true
+    },
+    {
+      path: '/autor',
+      ...autorSeo(autorData(), brand),
+      type: 'website',
+      ogImage: OG_IMAGE,
       indexable: true
     },
     {
