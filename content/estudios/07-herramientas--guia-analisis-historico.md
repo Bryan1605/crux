@@ -4,6 +4,8 @@ category: "07-herramientas"
 description: "Esta guía proporciona un marco metodológico detallado para diseccionar un texto y evaluar tanto su rigor histórico como su solidez doctrinal. Está estructurada para facilitar su integración…"
 tags: ["analisis/literario", "historia", "doctrina", "metodologia", "documentacion"]
 aliases: []
+published: "2026-09-28"
+updated: "2026-09-28"
 ---
 
 # Guía de Análisis: Veracidad Histórica y Doctrinal

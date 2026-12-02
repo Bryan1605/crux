@@ -6,6 +6,7 @@ description: "Los ángeles son seres espirituales creados por Dios que sirven co
 passage: "Hebreos 1:14"
 tags: ["fundamento", "angelologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

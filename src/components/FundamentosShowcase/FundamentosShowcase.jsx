@@ -5,6 +5,7 @@ import { MotionConfig, motion, useScroll, useSpring } from 'motion/react';
 import { ntvPath, parsePassage } from '../../data/exegesis';
 import { FUNDAMENTOS_BLOQUES, FUNDAMENTOS_PUNTOS } from '../../data/fundamentosDoctrina';
 import { assetUrl } from '../../lib/assets';
+import AuthorByline from '../AuthorByline';
 
 import './FundamentosShowcase.css';
 
@@ -482,6 +483,7 @@ export default function FundamentosShowcase({ study }) {
                 Actualizado <strong>{study.updated || '—'}</strong>
               </span>
             </div>
+            <AuthorByline published={study.published} updated={study.updated} />
 
             <nav className="fund-hero__pills" aria-label="Ir a un bloque doctrinal">
               {FUNDAMENTOS_BLOQUES.map(bloque => (

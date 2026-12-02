@@ -6,6 +6,7 @@ description: "El Espíritu Santo obró en el Antiguo Testamento y obra de manera
 passage: "Joel 2:28-29 / Hechos 2:16-18"
 tags: ["fundamento", "doctrina/neumatologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

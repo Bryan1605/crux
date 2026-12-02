@@ -6,6 +6,7 @@ description: "La guerra espiritual es la realidad de que existen fuerzas demoní
 passage: "Efesios 6:10-18"
 tags: ["fundamento", "vida-cristiana"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

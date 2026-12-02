@@ -5,6 +5,7 @@ description: "Juan escribio a siete comunidades reales en la provincia romana de
 passage: "Apocalipsis 2:1-3:22"
 tags: ["apocalipsis", "iglesias", "efeso", "esmirna", "pergamo", "tiatira"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

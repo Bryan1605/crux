@@ -6,6 +6,7 @@ description: "No. La salvación es eterna, irrevocable y segura. Un hijo de Dios
 passage: "Juan 10:27-29"
 tags: ["fundamento", "doctrina/soteriologia"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

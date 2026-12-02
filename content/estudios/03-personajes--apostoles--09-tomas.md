@@ -6,6 +6,7 @@ description: "Tomás aparece en las cuatro listas de los Doce (Mateo 10:3; Marco
 passage: "Juan 20:24-29"
 tags: ["personaje/apostol", "estudio"]
 aliases: ["Tomás", "Tomás el Gemelo", "Dídimo"]
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

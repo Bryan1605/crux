@@ -6,6 +6,7 @@ description: "Jesús pronuncia esta parábola en el templo, después de su entra
 passage: "Mateo 21:28-32"
 tags: ["parabola", "vida-cristiana"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

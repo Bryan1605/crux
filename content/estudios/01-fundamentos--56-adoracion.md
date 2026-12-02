@@ -6,6 +6,7 @@ description: "La adoración es la respuesta total del ser humano a la naturaleza
 passage: "Juan 4:23-24"
 tags: ["fundamento", "eclesiologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

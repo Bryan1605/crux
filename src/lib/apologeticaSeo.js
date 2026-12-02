@@ -20,7 +20,9 @@ export const shincheonjiEnSeo = brand => ({
   description:
     'For Shincheonji members and Bible students: 100 questions answered simply by reading the verse in Codex Sinaiticus Greek and English (WEB), plus 63 verbatim quotes from Lee Man-hee examined against Scripture.',
   ogImage: '/img/og/shincheonji-en.jpg',
-  type: 'article'
+  type: 'article',
+  published: '2026-12-01',
+  updated: '2026-12-01'
 });
 
 export const APOLOGETICA_FASCICULOS = [
@@ -33,6 +35,8 @@ export const APOLOGETICA_FASCICULOS = [
     bilingualDoctrina: true,
     expectedCount: 100,
     expectedBlocks: 10,
+    published: '2026-11-10',
+    updated: '2026-11-10',
     seo: shincheonjiSeo,
     search: {
       title: 'Shincheonji — 100 preguntas, solo con la Biblia',
@@ -50,6 +54,8 @@ export const APOLOGETICA_FASCICULOS = [
     bilingualDoctrina: false,
     expectedCount: 100,
     expectedBlocks: 10,
+    published: '2026-11-22',
+    updated: '2026-11-22',
     seo: brand => ({
       title: `Adventismo: 100 preguntas, solo con la Biblia — ${brand}`,
       description:
@@ -94,6 +100,8 @@ export const APOLOGETICA_FASCICULOS = [
     bilingualDoctrina: false,
     expectedCount: 60,
     expectedBlocks: 7,
+    published: '2026-11-20',
+    updated: '2026-11-20',
     seo: brand => ({
       title: `Dispensacionalismo: 60 preguntas, solo con la Biblia — ${brand}`,
       description:

@@ -6,6 +6,7 @@ description: "Madurez espiritual es el crecimiento en el conocimiento y la obedi
 passage: "Hebreos 5:12-14"
 tags: ["fundamento", "doctrina/santificacion"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

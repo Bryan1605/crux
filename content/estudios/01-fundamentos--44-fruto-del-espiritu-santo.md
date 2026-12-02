@@ -6,6 +6,7 @@ description: "El fruto del Espíritu Santo es la evidencia externa de una vida t
 passage: "Gálatas 5:22-23"
 tags: ["fundamento", "doctrina/neumatologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

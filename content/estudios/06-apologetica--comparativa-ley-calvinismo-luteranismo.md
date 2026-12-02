@@ -5,6 +5,7 @@ description: "Archivo complementario de Refutación a Judaizantes. Compara la po
 passage: "Gálatas 1:6-9"
 tags: ["apologetica", "judaizantes", "calvinismo", "luteranismo", "ley", "sabado"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

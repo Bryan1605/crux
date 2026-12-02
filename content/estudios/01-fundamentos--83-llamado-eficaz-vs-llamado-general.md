@@ -6,6 +6,7 @@ description: "El llamado general es la invitación de Dios a todos los hombres a
 passage: "Mateo 22:14"
 tags: ["fundamento", "otros"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

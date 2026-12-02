@@ -6,6 +6,7 @@ description: "El pentecostalismo nació del avivamiento de la calle Azusa (Azusa
 passage: "Mateo 28:19"
 tags: ["apologetica/secta", "origen/usa", "unicitarios"]
 aliases: ["Modalismo", "Pentecostalismo unicitario", "UPCI", "Sabelianismo"]
+published: "2026-09-13"
 updated: "2026-09-13"
 ---
 

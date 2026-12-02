@@ -5,6 +5,7 @@ description: "Apocalipsis 12:1 — 13:18 (lectura completa recomendada)"
 passage: "Apocalipsis 12-13"
 tags: ["apocalipsis", "bestias", "dragon", "falso-profeta", "daniel", "persecucion"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

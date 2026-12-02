@@ -6,6 +6,7 @@ description: "Santiago aparece en las cuatro listas de los Doce con el mismo cal
 passage: "Marcos 15:40"
 tags: ["personaje/apostol", "estudio"]
 aliases: ["Santiago el Menor", "Santiago hijo de Alfeo"]
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

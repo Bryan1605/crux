@@ -6,6 +6,7 @@ description: "Jesús narra esta parábola inmediatamente después de la de la ov
 passage: "Lucas 15:8-10"
 tags: ["parabola", "gracia"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

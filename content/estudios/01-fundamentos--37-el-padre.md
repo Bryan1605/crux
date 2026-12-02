@@ -6,6 +6,7 @@ description: "El Padre es la primera Persona de la Trinidad: la fuente y origen 
 passage: "Efesios 1:3-6"
 tags: ["fundamento", "doctrina/trinidad"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

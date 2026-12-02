@@ -5,6 +5,7 @@ description: "Una de las greatest amenazas para la iglesia contemporánea no es 
 passage: "Colosenses 2:16-17"
 tags: ["estudio", "legalismo", "gracia", "libertad-cristiana", "adiaphora"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

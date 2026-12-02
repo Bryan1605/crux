@@ -6,6 +6,7 @@ description: "Jesús pronuncia esta parábola en respuesta a una pregunta sobre 
 passage: "Lucas 13:6-9"
 tags: ["parabola", "juicio"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

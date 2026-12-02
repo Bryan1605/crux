@@ -6,6 +6,7 @@ description: "Un discípulo es un seguidor de Jesús que aprende de Él para viv
 passage: "Mateo 28:19-20"
 tags: ["fundamento"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

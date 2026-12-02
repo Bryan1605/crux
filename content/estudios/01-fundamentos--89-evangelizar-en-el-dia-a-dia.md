@@ -6,6 +6,7 @@ description: "Evangelizar es compartir el evangelio de Jesucristo con la vida y 
 passage: "Colosenses 4:5-6"
 tags: ["fundamento", "evangelismo", "vida-cristiana"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

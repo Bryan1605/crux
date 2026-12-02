@@ -6,6 +6,7 @@ description: "Jesús está en la casa de Simón, un fariseo, cuando una mujer «
 passage: "Lucas 7:41-43"
 tags: ["parabola", "gracia"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

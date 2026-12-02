@@ -6,6 +6,7 @@ description: "En el mundo greco-romano, los administradores (οἰκονόμος
 passage: "Lucas 16:1-13"
 tags: ["parabola", "mayordomia"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

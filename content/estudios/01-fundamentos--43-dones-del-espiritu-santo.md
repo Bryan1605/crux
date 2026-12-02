@@ -6,6 +6,7 @@ description: "Los dones del Espíritu Santo son habilidades sobrenaturales que e
 passage: "1 Corintios 12:7-11"
 tags: ["fundamento", "doctrina/neumatologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

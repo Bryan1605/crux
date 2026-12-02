@@ -6,6 +6,7 @@ description: "Un soldado en la milicia de Dios es un creyente que soporta dificu
 passage: "2 Timoteo 2:3-4"
 tags: ["fundamento", "discipulado"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

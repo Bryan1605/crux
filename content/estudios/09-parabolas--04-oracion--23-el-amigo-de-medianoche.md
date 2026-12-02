@@ -6,6 +6,7 @@ description: "En la cultura del antiguo Medio Oriente, la hospitalidad era un de
 passage: "Lucas 11:5-8"
 tags: ["parabola", "oracion", "perseverancia", "luke"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

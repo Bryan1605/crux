@@ -6,6 +6,7 @@ description: "El libre albedrío es la capacidad del ser humano para hacer elecc
 passage: "Deuteronomio 30:19"
 tags: ["fundamento", "doctrina/antropologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

@@ -6,6 +6,7 @@ description: "En el sistema judicial del primer siglo, los jueces (gr. κριτ�
 passage: "Lucas 18:1-8"
 tags: ["parabola", "oracion", "perseverancia", "justicia", "luke"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

@@ -6,6 +6,7 @@ description: "La virginidad de Jesús significa que Jesús fue concebido en el v
 passage: "Mateo 1:18-25"
 tags: ["fundamento", "doctrina/cristologia"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

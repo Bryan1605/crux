@@ -6,6 +6,7 @@ description: "La caída de Satanás fue el momento en que el ángel más hermoso
 passage: "Isaías 14:12-15"
 tags: ["fundamento", "angelologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

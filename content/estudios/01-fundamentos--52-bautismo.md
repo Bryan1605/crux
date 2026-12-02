@@ -6,6 +6,7 @@ description: "El bautismo es el acto de obediencia público mediante el cual un 
 passage: "Mateo 28:19"
 tags: ["fundamento", "eclesiologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

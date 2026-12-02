@@ -6,6 +6,7 @@ description: "Las señales de los tiempos son eventos y condiciones que Jesús y
 passage: "Mateo 24:6-8"
 tags: ["fundamento", "escatologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

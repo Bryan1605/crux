@@ -6,6 +6,7 @@ description: "La salvación es eterna, irrevocable y segura para todo el que ha 
 passage: "Juan 10:27-29"
 tags: ["fundamento"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

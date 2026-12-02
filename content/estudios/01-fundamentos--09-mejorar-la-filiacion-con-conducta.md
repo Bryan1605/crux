@@ -6,6 +6,7 @@ description: "No. La filiación (ser hijo de Dios) no se adquiere por conducta n
 passage: "1 Juan 3:1"
 tags: ["fundamento", "doctrina/soteriologia"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

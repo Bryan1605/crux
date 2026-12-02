@@ -6,6 +6,7 @@ description: "La creación es el acto soberano de Dios mediante el cual hizo tod
 passage: "Génesis 1:1"
 tags: ["fundamento", "otros"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

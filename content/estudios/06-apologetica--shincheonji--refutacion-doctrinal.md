@@ -6,6 +6,7 @@ description: "Contraste punto por punto entre la doctrina de Shincheonji (extra�
 passage: "Efesios 2:8-9"
 tags: ["shincheonji/refutacion", "apologetica/contraste", "doctrina/biblica"]
 aliases: ["Refutación doctrinal Shincheonji", "Contraste bíblico Shincheonji"]
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

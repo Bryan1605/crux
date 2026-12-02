@@ -6,6 +6,7 @@ description: "Un obrero en la mies es todo creyente que participa activamente en
 passage: "Mateo 9:37-38"
 tags: ["fundamento", "discipulado"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

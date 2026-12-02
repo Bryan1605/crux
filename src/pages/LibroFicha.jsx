@@ -1,5 +1,6 @@
 import { Link, useParams } from 'react-router-dom';
 
+import AuthorByline from '../components/AuthorByline';
 import { BOOK_BY_ID } from '../data/exegesis';
 import { BOOKS_WITH_TRAD, CANON_LABEL, FUENTES, bloquesDe, libroById } from '../data/libros';
 import { libroSeo } from '../lib/librosSeo';
@@ -75,6 +76,7 @@ export default function LibroFicha() {
             {ficha.status === 'borrador' ? 'Borrador, pendiente de revisión' : 'Revisada'} · actualizada el{' '}
             {ficha.updated}
           </p>
+          <AuthorByline published={ficha.published} updated={ficha.updated} />
           <div className="ficha__lectores">
             {hasNtv && (
               <Link className="btn btn--primary" to={`/biblia/ntv?libro=${ficha.id}&cap=1`}>

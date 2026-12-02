@@ -6,6 +6,7 @@ description: "Jesús pronuncia esta alegoría durante la fiesta de la Dedicació
 passage: "Juan 10:11"
 tags: ["alegoria", "juan", "pastor"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

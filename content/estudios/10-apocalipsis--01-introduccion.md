@@ -5,6 +5,7 @@ description: "Autor: El apóstol Juan, identificado como \"Juan, hermano de uste
 passage: "Apocalipsis 1:1-8"
 tags: ["apocalipsis", "introduccion", "juan", "patmos"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

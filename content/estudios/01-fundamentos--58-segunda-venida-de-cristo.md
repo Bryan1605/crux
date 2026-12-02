@@ -6,6 +6,7 @@ description: "La segunda venida de Cristo es el regreso personal, visible y bodi
 passage: "Hechos 1:11"
 tags: ["fundamento", "escatologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

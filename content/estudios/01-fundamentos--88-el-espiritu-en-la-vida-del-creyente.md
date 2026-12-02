@@ -6,6 +6,7 @@ description: "El Espíritu Santo habita permanentemente en todo creyente desde e
 passage: "Gálatas 5:16"
 tags: ["fundamento", "neumatologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

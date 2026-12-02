@@ -4,6 +4,7 @@ category: "06-apologetica"
 description: "Shincheonji (Iglesia de Jesús el Templo del Tabernáculo del Testimonio) es un movimiento religioso surcoreano fundado por Lee Man-hee en 1984. Se caracteriza por una hermenéutica alegórica…"
 tags: ["apologetica/secta", "doctrina/herejia", "shincheonji/indice"]
 aliases: ["Shincheonji", "Iglesia de Jesús el Templo del Tabernáculo del Testimonio", "Lee Man-hee", "Nuevo Cielo y Nueva Tierra"]
+published: "2026-07-26"
 updated: "2026-07-26"
 ---
 

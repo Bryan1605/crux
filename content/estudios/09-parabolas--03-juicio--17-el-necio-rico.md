@@ -6,6 +6,7 @@ description: "Jesús pronuncia esta parábola en el contexto de un hombre que le
 passage: "Lucas 12:16-21"
 tags: ["parabola", "juicio"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

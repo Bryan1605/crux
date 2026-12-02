@@ -6,6 +6,7 @@ description: "Mateo aparece en las cuatro listas de los Doce (Mateo 10:3; Marcos
 passage: "Mateo 9:9-13"
 tags: ["personaje/apostol", "estudio"]
 aliases: ["Mateo", "Mateo el cobrador de impuestos", "Leví"]
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

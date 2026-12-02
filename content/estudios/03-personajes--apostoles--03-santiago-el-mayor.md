@@ -6,6 +6,7 @@ description: "Santiago es uno de los doce, hijo de Zebedeo y hermano de Juan (Ma
 passage: "Hechos 12:1-2"
 tags: ["personaje/apostol", "estudio"]
 aliases: ["Santiago el Mayor", "Santiago hijo de Zebedeo"]
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

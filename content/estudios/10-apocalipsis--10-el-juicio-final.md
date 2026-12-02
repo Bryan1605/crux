@@ -5,6 +5,7 @@ description: "Apocalipsis 20:11-15; 2 Corintios 5:10; Romanos 14:10-12; Mateo 25
 passage: "Apocalipsis 20:11-15"
 tags: ["apocalipsis", "juicio-final", "escatologia", "tribunal-de-dios", "juicio-de-obras"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

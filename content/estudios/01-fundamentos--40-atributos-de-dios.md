@@ -6,6 +6,7 @@ description: "Los atributos de Dios son las cualidades esenciales que describen 
 passage: "Salmo 139:1-6"
 tags: ["fundamento", "doctrina/trinidad"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

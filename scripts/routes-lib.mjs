@@ -20,7 +20,7 @@ import { fileURLToPath } from 'node:url';
 
 import { APOLOGETICA_FASCICULOS, SHINCHEONJI_EN_PATH, shincheonjiEnSeo } from '../src/lib/apologeticaSeo.js';
 import { autorSeo } from '../src/lib/autorSeo.js';
-import { guiaLecturaSeo } from '../src/lib/guiaSeo.js';
+import { GUIA_DATES, guiaLecturaSeo } from '../src/lib/guiaSeo.js';
 import { hebreoSeo } from '../src/lib/hebreoSeo.js';
 import { libroSeo, librosIndexSeo } from '../src/lib/librosSeo.js';
 import { teologiaSeo } from '../src/lib/teologiaSeo.js';
@@ -180,6 +180,8 @@ export function siteRoutes() {
       ...guiaLecturaSeo(brand),
       type: 'article',
       ogImage: OG_IMAGE,
+      published: GUIA_DATES.published,
+      lastmod: GUIA_DATES.updated,
       indexable: true
     },
     {
@@ -226,6 +228,7 @@ export function siteRoutes() {
       description: s.description || seo.description || '',
       type: 'article',
       ogImage: OG_IMAGE,
+      published: s.published || s.updated,
       lastmod: s.updated,
       indexable: true
     });
@@ -245,6 +248,8 @@ export function siteRoutes() {
         lang: 'es',
         type: 'article',
         ogImage: OG_IMAGE,
+        published: f.published,
+        lastmod: f.updated,
         ...(f.slug === 'shincheonji' ? { alternates: scjAlternates } : {}),
         indexable: true
       });
@@ -257,6 +262,7 @@ export function siteRoutes() {
       lang: 'en',
       type: 'article',
       ogImage: '/img/og/shincheonji-en.jpg',
+      lastmod: shincheonjiEnSeo(brand).updated,
       alternates: scjAlternates,
       indexable: true
     });
@@ -270,6 +276,7 @@ export function siteRoutes() {
       ...libroSeo(l, brand),
       type: 'article',
       ogImage: OG_IMAGE,
+      published: l.published || l.updated,
       lastmod: l.updated,
       indexable: true
     });
@@ -282,6 +289,8 @@ export function siteRoutes() {
       description: p.resumen || seo.description || '',
       type: 'article',
       ogImage: OG_IMAGE,
+      published: p.published || p.updated,
+      lastmod: p.updated,
       indexable: true
     });
   }

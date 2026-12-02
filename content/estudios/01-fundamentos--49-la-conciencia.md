@@ -6,6 +6,7 @@ description: "La conciencia es la capacidad interna de distinguir el bien del ma
 passage: "Romanos 2:14-15"
 tags: ["fundamento", "doctrina/antropologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

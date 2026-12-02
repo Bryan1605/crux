@@ -6,6 +6,7 @@ description: "Jesús la contó el mismo día que la parábola del sembrador, jun
 passage: "Marcos 4:26-29"
 tags: ["parabola", "reino"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

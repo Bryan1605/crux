@@ -181,7 +181,12 @@ function contentGuard() {
 
       // Regenerar el índice de estudios y el de búsqueda para que nunca queden desincronizados.
       try {
-        writeIndexes(CONTENT);
+        const idx = writeIndexes(CONTENT);
+        for (const s of idx.studies || []) {
+          if (!/^\d{4}-\d{2}-\d{2}$/.test(s.published || '') || !/^\d{4}-\d{2}-\d{2}$/.test(s.updated || '')) {
+            errors.push(`content/estudios/${s.slug}.md → faltan fechas published/updated válidas (AAAA-MM-DD)`);
+          }
+        }
       } catch (e) {
         errors.push(`No se pudieron regenerar los índices (estudios/búsqueda) → ${e.message}`);
       }

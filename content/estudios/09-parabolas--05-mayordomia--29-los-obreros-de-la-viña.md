@@ -6,6 +6,7 @@ description: "En Palestina, el trabajo agrícola se organizaba por turnos. Los j
 passage: "Mateo 20:1-16"
 tags: ["parabola", "mayordomia"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

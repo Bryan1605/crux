@@ -6,6 +6,7 @@ description: "Un embajador de Jesucristo es un representante oficial del reino d
 passage: "2 Corintios 5:18-20"
 tags: ["fundamento", "discipulado", "doctrina/cristologia"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

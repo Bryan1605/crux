@@ -6,6 +6,7 @@ description: "La suficiencia de las Escrituras significa que la Biblia contiene 
 passage: "2 Timoteo 3:16-17"
 tags: ["fundamento", "doctrina/bibliologia"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

@@ -6,6 +6,7 @@ description: "William Miller aplicó un método de interpretación literal-racio
 passage: "Colosenses 2:16-17"
 tags: ["apologetica/secta", "origen/usa", "adventismo"]
 aliases: ["Adventistas", "Adventistas del Séptimo Día", "ASD", "William Miller"]
+published: "2026-09-13"
 updated: "2026-09-13"
 ---
 

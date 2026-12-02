@@ -6,6 +6,7 @@ description: "Clase del nivel introductorio de Shincheonji sobre la Parábola de
 passage: "Mateo 13:3-23"
 tags: ["shincheonji/clase", "hermeneutica/alegorica", "doctrina/herejia"]
 aliases: ["Cuatro Campos del Corazón", "Parábola del Sembrador"]
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

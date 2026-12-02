@@ -6,6 +6,7 @@ description: "El restauracionismo estadounidense del siglo XIX buscaba \"restaur
 passage: "Colosenses 2:16-17"
 tags: ["apologetica/movimiento", "origen/usa", "raices-hebreas"]
 aliases: ["Raíces Hebreas", "Hebrew Roots", "Movimiento del Nombre Sagrado", "Mesianismo"]
+published: "2026-09-13"
 updated: "2026-09-13"
 ---
 

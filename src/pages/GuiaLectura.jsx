@@ -2,9 +2,10 @@ import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 
 import BibleCta from '../components/BibleCta';
+import AuthorByline from '../components/AuthorByline';
 import { BOOK_BY_ID } from '../data/exegesis';
 import { GREEK_GUIDE, HEBREW_GUIDE } from '../data/guiaLectura';
-import { guiaLecturaSeo } from '../lib/guiaSeo';
+import { GUIA_DATES, guiaLecturaSeo } from '../lib/guiaSeo';
 import { useSeo, useSite } from '../lib/site';
 
 import './Estudio.css';
@@ -587,6 +588,7 @@ export default function GuiaLectura() {
           <p className="eyebrow">{guide.eyebrow}</p>
           <h1>{guide.title}</h1>
           <p className="lead">{guide.lead}</p>
+          <AuthorByline published={GUIA_DATES.published} updated={GUIA_DATES.updated} />
 
           <div className="guia__tabs" role="tablist" aria-label="Idioma de la guía">
             {TABS.map((t, idx) => {

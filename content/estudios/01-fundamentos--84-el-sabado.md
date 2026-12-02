@@ -6,6 +6,7 @@ description: "El sábado fue el séptimo día de la semana (sábado), instituido
 passage: "Colosenses 2:16-17"
 tags: ["fundamento", "otros"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

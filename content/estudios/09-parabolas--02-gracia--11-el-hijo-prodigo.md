@@ -6,6 +6,7 @@ description: "Jesús narra esta parábola — la más conocida del NT — a los 
 passage: "Lucas 15:11-32"
 tags: ["parabola", "gracia"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

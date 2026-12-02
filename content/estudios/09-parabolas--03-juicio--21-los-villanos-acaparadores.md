@@ -6,6 +6,7 @@ description: "Esta parábola se pronuncia en la última semana de Jesús, en el 
 passage: "Mateo 21:33-41"
 tags: ["parabola", "juicio"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

@@ -5,6 +5,7 @@ description: "Juan el Bautista es el profeta que prepar√≥ el camino para el Mes√
 passage: "Mateo 11:2-11"
 tags: ["personaje/profeta", "personaje/nuevo-testamento", "apologetica/sectas", "patristica/ireneo"]
 aliases: ["Juan el Bautista", "Juan el Bautizador", "Juan", "Precursor"]
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

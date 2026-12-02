@@ -4,6 +4,7 @@ category: "01-fundamentos"
 description: "Basado exclusivamente en la NTV (Nueva Traducción Viviente)."
 tags: ["fundamento", "doctrina/general"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 portada: "/img/estudios/fundamentos/portada.webp"
 ---

@@ -6,6 +6,7 @@ description: "La disciplina eclesiástica es el proceso de restauración mediant
 passage: "Mateo 18:15-17"
 tags: ["fundamento", "eclesiologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

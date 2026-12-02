@@ -6,6 +6,7 @@ description: "Esta es la única parábola de Jesús en la que el personaje recib
 passage: "Lucas 16:19-31"
 tags: ["parabola", "juicio"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

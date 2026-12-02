@@ -6,6 +6,7 @@ description: "El estado intermedio es la condición del creyente entre la muerte
 passage: "2 Corintios 5:6-8"
 tags: ["fundamento", "escatologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

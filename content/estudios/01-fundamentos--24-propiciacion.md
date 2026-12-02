@@ -6,6 +6,7 @@ description: "Propiciación significa apartar la ira de Dios mediante un sacrifi
 passage: "Romanos 3:25"
 tags: ["fundamento"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

@@ -6,6 +6,7 @@ description: "La imagen de Dios (Imago Dei) es lo que distingue al ser humano de
 passage: "Génesis 1:26-27"
 tags: ["fundamento", "doctrina/antropologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

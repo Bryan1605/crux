@@ -6,6 +6,7 @@ description: "El Hijo es la segunda Persona de la Trinidad: el Verbo eterno de D
 passage: "Filipenses 2:5-11"
 tags: ["fundamento", "doctrina/trinidad"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

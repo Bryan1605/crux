@@ -171,8 +171,11 @@ export function validateEstudio(raw, slug) {
   }
   if (fm.tags && !isArray(fm.tags)) throw new Error(`estudio/${slug}: tags debe ser array`);
   if (fm.aliases && !isArray(fm.aliases)) throw new Error(`estudio/${slug}: aliases debe ser array`);
-  if (fm.updated && !/^\d{4}-\d{2}-\d{2}$/.test(fm.updated)) {
-    throw new Error(`estudio/${slug}: updated debe ser AAAA-MM-DD`);
+  for (const key of ['published', 'updated']) {
+    const val = required(fm, key, 'string', `estudio/${slug}`);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(val)) {
+      throw new Error(`estudio/${slug}: ${key} debe ser AAAA-MM-DD`);
+    }
   }
   return true;
 }
@@ -390,6 +393,12 @@ export function validatePersonaje(obj, slug) {
   if ('estudio' in obj && obj.estudio !== null && !isString(obj.estudio)) {
     throw new Error(`personajes/${slug}.estudio: debe ser texto o null`);
   }
+  for (const key of ['published', 'updated']) {
+    const val = required(obj, key, 'string', `personajes/${slug}`);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(val)) {
+      throw new Error(`personajes/${slug}: "${key}" debe ser AAAA-MM-DD`);
+    }
+  }
   return true;
 }
 
@@ -432,7 +441,7 @@ export function validateLibro(obj, slug, ctx = {}) {
   if (id !== slug) throw new Error(`${label}: "id" (${id}) debe coincidir con el nombre del archivo`);
   const book = ctx.book;
   if (ctx.book !== undefined && !book) throw new Error(`${label}: el libro no está en la tabla canónica (src/data/exegesis.js)`);
-  for (const k of ['title', 'abbr', 'testament', 'summary', 'language', 'status', 'updated']) required(obj, k, 'string', label);
+  for (const k of ['title', 'abbr', 'testament', 'summary', 'language', 'status', 'published', 'updated']) required(obj, k, 'string', label);
   required(obj, 'order', 'number', label);
   if (book) {
     for (const [k, b] of [['title', 'name'], ['abbr', 'abbr'], ['order', 'order'], ['testament', 'testament']]) {
@@ -485,6 +494,7 @@ export function validateLibro(obj, slug, ctx = {}) {
     if (faltan.length) throw new Error(`${label}: fuentes que no están en content/libros/fuentes.json → ${faltan.join(', ')}`);
   }
   if (!['borrador', 'revisado'].includes(obj.status)) throw new Error(`${label}: "status" debe ser borrador o revisado`);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(obj.published)) throw new Error(`${label}: "published" debe ser AAAA-MM-DD`);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(obj.updated)) throw new Error(`${label}: "updated" debe ser AAAA-MM-DD`);
   return true;
 }

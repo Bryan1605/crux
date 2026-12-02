@@ -6,6 +6,7 @@ description: "Matías no aparece ni una sola vez en los evangelios. Tampoco en l
 passage: "Hechos 1:23-26"
 tags: ["personaje/apostol", "estudio"]
 aliases: ["Matías", "El apóstol elegido por sorteo"]
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

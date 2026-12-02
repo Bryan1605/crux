@@ -6,6 +6,7 @@ description: "La encarnación significa que Dios el Hijo se hizo hombre. Jesús 
 passage: "Juan 1:14"
 tags: ["fundamento"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

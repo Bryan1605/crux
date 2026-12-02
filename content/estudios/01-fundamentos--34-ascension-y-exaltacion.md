@@ -6,6 +6,7 @@ description: "La ascensión es el evento en el que Jesús fue elevado corporalme
 passage: "Hechos 1:9-11"
 tags: ["fundamento", "doctrina/cristologia"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

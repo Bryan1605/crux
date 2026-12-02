@@ -6,6 +6,7 @@ description: "Esta es la última parábola del Discurso Escatológico (Mt 24-25)
 passage: "Mateo 25:31-46"
 tags: ["parabola", "juicio"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

@@ -6,6 +6,7 @@ description: "El Espíritu Santo no es una fuerza, una energía, una influencia 
 passage: "Hechos 13:2"
 tags: ["fundamento", "doctrina/neumatologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

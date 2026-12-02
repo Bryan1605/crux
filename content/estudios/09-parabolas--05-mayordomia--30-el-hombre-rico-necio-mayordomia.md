@@ -6,6 +6,7 @@ description: "En el judaísmo del Segundo Templo, la riqueza era vista frecuente
 passage: "Lucas 12:16-21"
 tags: ["parabola", "mayordomia"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

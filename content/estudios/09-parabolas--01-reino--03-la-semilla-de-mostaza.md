@@ -6,6 +6,7 @@ description: "Jesús la contó después de la parábola de la cizaña (Mt 13:24-
 passage: "Mateo 13:31-32"
 tags: ["parabola", "reino"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

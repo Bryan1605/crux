@@ -6,6 +6,7 @@ description: "La llenura del Espíritu Santo es la sumisión continua de la vida
 passage: "Efesios 5:18"
 tags: ["fundamento", "doctrina/neumatologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

@@ -6,6 +6,7 @@ description: "Esta parábola es exclusiva de Lucas. El contexto inmediato (Lc 17
 passage: "Lucas 17:7-10"
 tags: ["parabola", "vida-cristiana"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

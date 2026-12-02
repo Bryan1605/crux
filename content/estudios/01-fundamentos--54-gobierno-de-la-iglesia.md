@@ -6,6 +6,7 @@ description: "El gobierno de la Iglesia no es democrático, ni papal, ni episcop
 passage: "1 Timoteo 3:1-7"
 tags: ["fundamento", "eclesiologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

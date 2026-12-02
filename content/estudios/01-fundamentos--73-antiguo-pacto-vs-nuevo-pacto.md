@@ -6,6 +6,7 @@ description: "El Antiguo Pacto (la Ley de Moisés) fue un sistema temporal de sa
 passage: "Hebreos 8:8-13"
 tags: ["fundamento", "vida-cristiana"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

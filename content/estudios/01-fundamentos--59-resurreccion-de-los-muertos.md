@@ -6,6 +6,7 @@ description: "La resurrección de los muertos es el acto soberano de Dios median
 passage: "1 Corintios 15:42-44"
 tags: ["fundamento", "escatologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

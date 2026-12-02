@@ -5,6 +5,7 @@ description: "Apocalipsis 6:1 — 16:21 (lectura panorámica recomendada)"
 passage: "Apocalipsis 6-16"
 tags: ["apocalipsis", "sellos", "trompetas", "copas", "juicio", "ciclos"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

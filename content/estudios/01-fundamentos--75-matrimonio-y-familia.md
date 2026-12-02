@@ -6,6 +6,7 @@ description: "El matrimonio no es una invención cultural ni un contrato humano.
 passage: "Efesios 5:22-33"
 tags: ["fundamento", "vida-cristiana"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

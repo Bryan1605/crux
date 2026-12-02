@@ -6,6 +6,7 @@ description: "Un testigo de Jesús es alguien que habla de Cristo por experienci
 passage: "Hechos 1:8"
 tags: ["fundamento", "discipulado"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

@@ -6,6 +6,7 @@ description: "Consagración es el acto de dedicar toda la vida a Dios como respu
 passage: "Romanos 12:1"
 tags: ["fundamento"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

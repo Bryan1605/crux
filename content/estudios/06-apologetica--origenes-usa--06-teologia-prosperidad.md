@@ -6,6 +6,7 @@ description: "La teología de la prosperidad es una fusión estadounidense entre
 passage: "Filipenses 4:11-12"
 tags: ["apologetica/movimiento", "origen/usa", "prosperidad"]
 aliases: ["Teología de la Prosperidad", "Palabra de Fe", "Word of Faith", "Prosperidad"]
+published: "2026-09-13"
 updated: "2026-09-13"
 ---
 

@@ -6,6 +6,7 @@ description: "Jesús pronuncia esta alegoría durante la Última Cena, después 
 passage: "Juan 15:5"
 tags: ["alegoria", "juan", "vid", "fruto"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

@@ -6,6 +6,7 @@ description: "La Ley es el conjunto de mandamientos dados por Dios en el AT que 
 passage: "Romanos 6:14"
 tags: ["fundamento", "vida-cristiana"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

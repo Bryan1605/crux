@@ -6,6 +6,7 @@ description: "La comunión de los santos es la unidad real y profunda que existe
 passage: "Hebreos 10:24-25"
 tags: ["fundamento", "vida-cristiana"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

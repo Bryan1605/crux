@@ -6,6 +6,7 @@ description: "La apologética es la defensa razonada de la fe cristiana ante las
 passage: "1 Pedro 3:15"
 tags: ["fundamento", "otros"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

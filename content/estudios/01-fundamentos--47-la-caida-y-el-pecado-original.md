@@ -6,6 +6,7 @@ description: "La caída es el evento en que Adán y Eva desobedecieron a Dios en
 passage: "Romanos 5:12"
 tags: ["fundamento", "doctrina/antropologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

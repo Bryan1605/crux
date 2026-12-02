@@ -92,6 +92,7 @@ export function buildIndex(contentDir) {
         passage: data.passage || '',
         tags: Array.isArray(data.tags) ? data.tags : [],
         aliases: Array.isArray(data.aliases) ? data.aliases : [],
+        published: data.published || data.updated || '',
         updated: data.updated || '',
         ...studyStats(slug, body)
       });

@@ -6,6 +6,7 @@ description: "Simón aparece en las cuatro listas de los Doce, y en las cuatro l
 passage: "Lucas 6:15"
 tags: ["personaje/apostol", "estudio"]
 aliases: ["Simón el Zelote", "Simón el Cananeo"]
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

@@ -6,6 +6,7 @@ description: "Felipe es uno de los doce, de Betsaida, \"el pueblo natal de AndrÃ
 passage: "Juan 1:43-46"
 tags: ["personaje/apostol", "estudio"]
 aliases: ["Felipe", "Felipe de Betsaida"]
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

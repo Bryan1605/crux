@@ -5,7 +5,11 @@
   "order": 17.1,
   "testament": "AT",
   "summary": "Relato de una familia israelita deportada a Nínive: Tobit, ciego por un accidente, y Sara, en Ecbatana, piden morir el mismo día, y Dios envía al ángel Rafael a curar a los dos. Es deuterocanónico en el canon católico y la Iglesia griega lo lee desde antiguo; no está en el canon judío ni en el protestante.",
-  "genre": ["relato (narración en prosa)", "oración e himno", "instrucción sapiencial"],
+  "genre": [
+    "relato (narración en prosa)",
+    "oración e himno",
+    "instrucción sapiencial"
+  ],
   "language": "Griego en sus dos formas principales; original semítico (arameo o hebreo) según los fragmentos de Qumrán",
   "date": {
     "narrative": "Época asiria: deportación de Neftalí bajo Salmanasar, Senaquerib y Asaradón, hasta la caída de Nínive",
@@ -85,7 +89,13 @@
       ]
     }
   ],
-  "sources": ["toy-1906-tobit", "drum-1912-tobias", "dilella-nets-tobit", "csp-codex-sinaiticus"],
+  "sources": [
+    "toy-1906-tobit",
+    "drum-1912-tobias",
+    "dilella-nets-tobit",
+    "csp-codex-sinaiticus"
+  ],
   "status": "borrador",
-  "updated": "2026-11-04"
+  "updated": "2026-11-04",
+  "published": "2026-11-04"
 }

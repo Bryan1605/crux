@@ -5,6 +5,7 @@ description: "Apocalipsis 13:16-18; 14:9-12; 7:3-4"
 passage: "Apocalipsis 13:16-18"
 tags: ["apocalipsis", "marca-del-666", "lealtad", "identificacion"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

@@ -6,6 +6,7 @@ description: "Expiación significa cubrir o eliminar el pecado mediante un sacri
 passage: "Romanos 3:25"
 tags: ["fundamento"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

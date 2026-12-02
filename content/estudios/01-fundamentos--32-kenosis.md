@@ -6,6 +6,7 @@ description: "Kenosis viene del griego κένωσις (kenōsis), que significa 
 passage: "Filipenses 2:5-8"
 tags: ["fundamento", "doctrina/cristologia"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

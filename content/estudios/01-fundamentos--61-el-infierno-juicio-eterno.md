@@ -6,6 +6,7 @@ description: "El infierno no es una invención medieval para asustar gente. Es l
 passage: "Apocalipsis 20:10"
 tags: ["fundamento", "escatologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

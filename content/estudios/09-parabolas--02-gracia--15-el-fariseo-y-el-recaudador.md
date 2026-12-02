@@ -6,6 +6,7 @@ description: "Jesús narra esta parábola dirigida específicamente a quienes «
 passage: "Lucas 18:9-14"
 tags: ["parabola", "gracia"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

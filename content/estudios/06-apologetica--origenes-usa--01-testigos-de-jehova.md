@@ -6,6 +6,7 @@ description: "El mercado libre religioso de EE. UU., garantizado por la Primera 
 passage: "Juan 1:1-3"
 tags: ["apologetica/secta", "origen/usa", "testigos-de-jehova"]
 aliases: ["Testigos de Jehová", "Watchtower", "Atalaya", "Charles Taze Russell"]
+published: "2026-09-13"
 updated: "2026-09-13"
 ---
 

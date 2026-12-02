@@ -6,6 +6,7 @@ description: "El orden escatológico es la secuencia de eventos que la Biblia de
 passage: "1 Tesalonicenses 4:13-18"
 tags: ["fundamento", "escatologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

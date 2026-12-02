@@ -6,6 +6,7 @@ description: "El ser humano está compuesto por cuerpo, alma y espíritu. Esta v
 passage: "1 Tesalonicenses 5:23"
 tags: ["fundamento", "doctrina/antropologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

@@ -6,6 +6,7 @@ description: "Jesús la contó en el mismo discurso de parábolas, probablemente
 passage: "Mateo 13:44"
 tags: ["parabola", "reino"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

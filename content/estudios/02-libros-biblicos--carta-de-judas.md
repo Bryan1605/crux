@@ -4,6 +4,7 @@ category: "02-libros-biblicos"
 description: "La carta de Judas es un escrito breve de 25 versículos, ubicado en el NT entre las cartas de Juan y el Apocalipsis. No es la más corta del NT (2 Juan tiene 13 versículos y 3 Juan, 15), pero…"
 tags: ["estudio", "carta", "judas"]
 aliases: ["Carta de Judas", "Epístola de Judas", "Judas 1"]
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

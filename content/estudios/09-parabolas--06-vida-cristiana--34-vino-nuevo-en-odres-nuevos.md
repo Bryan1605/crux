@@ -6,6 +6,7 @@ description: "Los tres sinópticos sitúan esta parábola en el contexto de la l
 passage: "Mateo 9:16-17"
 tags: ["parabola", "vida-cristiana"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

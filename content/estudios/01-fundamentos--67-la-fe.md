@@ -6,6 +6,7 @@ description: "La fe no es \"creer sin pruebas\" ni \"desear algo intensamente\".
 passage: "Hebreos 11:1"
 tags: ["fundamento", "vida-cristiana"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

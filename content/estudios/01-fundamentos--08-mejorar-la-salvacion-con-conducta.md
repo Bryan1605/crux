@@ -6,6 +6,7 @@ description: "No. La salvación no es un premio ni un salario — es un regalo. 
 passage: "Efesios 2:8-9"
 tags: ["fundamento", "doctrina/soteriologia"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

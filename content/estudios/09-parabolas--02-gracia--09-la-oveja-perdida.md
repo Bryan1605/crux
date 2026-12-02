@@ -6,6 +6,7 @@ description: "Jesús relata esta parábola en dos ocasiones distintas. En Mateo,
 passage: "Mateo 18:10-14"
 tags: ["parabola", "gracia"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

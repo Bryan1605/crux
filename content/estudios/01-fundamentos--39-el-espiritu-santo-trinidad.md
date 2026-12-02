@@ -6,6 +6,7 @@ description: "El Espíritu Santo es la tercera Persona de la Trinidad: Dios pres
 passage: "Juan 14:16-17"
 tags: ["fundamento", "doctrina/trinidad"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

@@ -5,6 +5,7 @@ description: "Apocalipsis 1:3; 22:18-19; 2 Timoteo 2:15; 2 Pedro 1:20-21"
 passage: "Apocalipsis 1:3"
 tags: ["apocalipsis", "errores-interpretativos", "apologetica", "dispensacionalismo", "escatologia", "refutacion"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

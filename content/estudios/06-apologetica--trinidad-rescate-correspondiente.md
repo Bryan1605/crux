@@ -5,6 +5,7 @@ description: "Un argumento frecuente de los Testigos de Jehová (y de otros anti
 passage: "1 Timoteo 2:5-6"
 tags: ["apologetica", "trinidad", "deidad-de-cristo", "testigos-de-jehova", "patristica", "codices"]
 aliases: []
+published: "2026-09-20"
 updated: "2026-09-20"
 ---
 

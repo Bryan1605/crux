@@ -6,6 +6,7 @@ description: "El evangelismo es la proclamación verbal del evangelio de Jesucri
 passage: "Mateo 28:18-20"
 tags: ["fundamento", "otros"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

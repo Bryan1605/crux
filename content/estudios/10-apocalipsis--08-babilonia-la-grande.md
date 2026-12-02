@@ -5,6 +5,7 @@ description: "Apocalipsis 17:1-18; 18:1-24"
 passage: "Apocalipsis 17-18"
 tags: ["apocalipsis", "babilonia", "sistema-mundial", "idolatria"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

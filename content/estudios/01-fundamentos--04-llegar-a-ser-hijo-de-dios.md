@@ -6,6 +6,7 @@ description: "Se llega a ser hijo de Dios por fe en Jesucristo y nuevo nacimient
 passage: "Juan 1:12-13"
 tags: ["fundamento", "doctrina/soteriologia"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

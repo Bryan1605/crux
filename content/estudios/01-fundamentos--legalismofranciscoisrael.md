@@ -5,6 +5,7 @@ subcategory: "Salvación"
 description: "A continuación se presenta el resumen, los puntos principales fundamentados en los versículos compartidos y la postura del autor Francisco Israel en su video titulado 54 Evidencias Bíblicas…"
 tags: ["estudio", "doctrina/soteriologia"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

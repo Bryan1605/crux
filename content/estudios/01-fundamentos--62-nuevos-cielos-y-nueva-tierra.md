@@ -6,6 +6,7 @@ description: "Los nuevos cielos y la nueva tierra no son una creación completam
 passage: "Apocalipsis 21:1"
 tags: ["fundamento", "escatologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

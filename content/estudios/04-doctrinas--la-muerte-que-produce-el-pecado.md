@@ -5,6 +5,7 @@ description: "Esta pregunta une dos cosas que la Biblia mantiene juntas: la real
 passage: "Santiago 1:14-16"
 tags: ["doctrina/hamartiologia", "doctrina/soteriologia", "estudio"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

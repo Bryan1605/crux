@@ -543,6 +543,31 @@
   font-weight: 600;
 }
 
+.author-byline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.5rem;
+  margin: var(--sp-2) 0 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.author-byline a {
+  display: inline-flex;
+  align-items: center;
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  padding: 0.5rem 0.25rem;
+  margin: -0.5rem -0.25rem;
+  border-radius: var(--r-sm);
+}
+
+.author-byline a:hover {
+  color: #e6d1a3;
+}
+
 .study-detail__meta {
   margin-top: var(--sp-6);
   background: var(--panel);

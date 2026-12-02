@@ -6,6 +6,7 @@ description: "Bartolomé aparece en las cuatro listas de los Doce: Mateo 10:3, M
 passage: "Juan 1:45-51"
 tags: ["personaje/apostol", "estudio"]
 aliases: ["Bartolomé", "Natanael", "Bartolomé (Natanael)"]
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

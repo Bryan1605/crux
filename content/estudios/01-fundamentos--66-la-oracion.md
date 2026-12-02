@@ -6,6 +6,7 @@ description: "La oración es la comunicación personal con Dios en la que expres
 passage: "Filipenses 4:6-7"
 tags: ["fundamento", "vida-cristiana"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

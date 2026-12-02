@@ -6,6 +6,7 @@ description: "Reconciliación es la restauración de la relación rota entre Dio
 passage: "2 Corintios 5:18-19"
 tags: ["fundamento"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

@@ -6,6 +6,7 @@ description: "Pedro tenía dos nombres: Simón, su nombre de nacimiento, y Pedro
 passage: "Mateo 16:16-19"
 tags: ["personaje/apostol", "estudio"]
 aliases: ["Simón Pedro", "Apóstol Pedro"]
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

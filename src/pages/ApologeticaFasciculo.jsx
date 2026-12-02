@@ -2,7 +2,8 @@ import { useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 
 import { BOOK_BY_ID, WITNESS_ATTRIBUTION, exegesisPath, ntvPath } from '../data/exegesis';
-import { apologeticaSeo } from '../lib/apologeticaSeo';
+import { APOLOGETICA_FASCICULOS, apologeticaSeo } from '../lib/apologeticaSeo';
+import AuthorByline from '../components/AuthorByline';
 import { greekMarks, spanishMarks } from '../lib/claves';
 import { splitOverline } from '../lib/greek';
 import { useSeo, useSite } from '../lib/site';
@@ -464,6 +465,19 @@ export default function ApologeticaFasciculo({
             {copy.h1Line2}
           </h1>
           <p className="lead">{copy.lead}</p>
+          <AuthorByline
+            published={
+              lang === 'en' && slug === 'shincheonji'
+                ? '2026-12-01'
+                : APOLOGETICA_FASCICULOS.find(f => f.slug === slug)?.published || data.fuente?.actualizado || ''
+            }
+            updated={
+              data.fuente?.actualizado ||
+              APOLOGETICA_FASCICULOS.find(f => f.slug === slug)?.updated ||
+              ''
+            }
+            lang={lang}
+          />
           <ul className="scj-chips" aria-label={ui.chipsAria}>
             {chips.map(c => (
               <li key={c}>{c}</li>

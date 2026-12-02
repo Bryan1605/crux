@@ -6,6 +6,7 @@ description: "Esta parábola se encuentra en el Discurso Escatológico (Mt 24-25
 passage: "Mateo 25:1-13"
 tags: ["parabola", "juicio"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

@@ -6,6 +6,7 @@ description: "Es el único apóstol al que el NT identifica por su traición má
 passage: "Mateo 26:14-16"
 tags: ["personaje/apostol", "estudio"]
 aliases: ["Judas Iscariote", "El traidor"]
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

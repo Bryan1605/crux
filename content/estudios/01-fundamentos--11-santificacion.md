@@ -6,6 +6,7 @@ description: "Santificación es el proceso por el cual Dios nos hace más pareci
 passage: "1 Tesalonicenses 4:3"
 tags: ["fundamento"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

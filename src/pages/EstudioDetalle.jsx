@@ -3,6 +3,7 @@ import { Link, Navigate, useParams } from 'react-router-dom';
 
 import { parseFrontmatter } from '../lib/frontmatter';
 import { renderProse } from '../lib/markdown';
+import AuthorByline from '../components/AuthorByline';
 import ScrapbookGallery from '../components/ScrapbookGallery/ScrapbookGallery';
 import BibleCta from '../components/BibleCta';
 import { studyBySlug, STUDIES, STUDY_CATEGORIES } from '../data/estudios';
@@ -137,6 +138,7 @@ export default function EstudioDetalle() {
                   Actualizado <strong>{study.updated || '—'}</strong>
                 </span>
               </div>
+              <AuthorByline published={study.published} updated={study.updated} />
             </header>
 
             {(study.aliases.length > 0 || study.tags.length > 0) && (

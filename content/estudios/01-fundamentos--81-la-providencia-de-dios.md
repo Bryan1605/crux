@@ -6,6 +6,7 @@ description: "La providencia de Dios es el gobierno soberano de Dios sobre todas
 passage: "Romanos 8:28"
 tags: ["fundamento", "otros"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

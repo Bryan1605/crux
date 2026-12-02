@@ -5,6 +5,7 @@ description: "Apocalipsis 21-22; Isaías 65:17; 2 Pedro 3:10-13; Romanos 8:19-22
 passage: "Apocalipsis 21-22"
 tags: ["apocalipsis", "nuevos-cielos", "nueva-tierra", "escatologia", "nueva-jerusalen", "consumacion"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

@@ -6,6 +6,7 @@ description: "La humanidad de Cristo significa que Jesús fue completamente huma
 passage: "Hebreos 4:15"
 tags: ["fundamento", "doctrina/cristologia"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

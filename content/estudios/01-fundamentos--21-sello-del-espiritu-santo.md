@@ -6,6 +6,7 @@ description: "El sello del Espíritu Santo es la marca de propiedad y seguridad 
 passage: "Efesios 1:13-14"
 tags: ["fundamento", "doctrina/soteriologia"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

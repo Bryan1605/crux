@@ -6,6 +6,7 @@ description: "El cielo no es una nube vaporosa donde flotan ángeles con arpas. 
 passage: "Juan 14:2-3"
 tags: ["fundamento", "escatologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

@@ -6,6 +6,7 @@ description: "Los fariseos (gr. Φαρισαῖος, Pharisaios) eran un grupo r
 passage: "Lucas 18:9-14"
 tags: ["parabola", "oracion", "humildad", "fariseos", "publicanos", "luke"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

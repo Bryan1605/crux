@@ -5,6 +5,7 @@ description: "Apocalipsis 20:1-6; 1 Corintios 15:25; 2 Timothy 2:12"
 passage: "Apocalipsis 20:1-6"
 tags: ["apocalipsis", "milenio", "escatologia", "reinado-de-cristo"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

@@ -6,6 +6,7 @@ description: "Jesús pronuncia esta parábola en el Discurso Escatológico (Mt 2
 passage: "Mateo 24:32-35"
 tags: ["parabola", "juicio"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

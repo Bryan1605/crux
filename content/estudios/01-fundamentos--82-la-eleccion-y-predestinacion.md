@@ -6,6 +6,7 @@ description: "La elección o predestinación es la doctrina de que Dios, antes d
 passage: "Romanos 8:29-30"
 tags: ["fundamento", "otros"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

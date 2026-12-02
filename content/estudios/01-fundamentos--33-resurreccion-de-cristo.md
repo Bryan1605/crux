@@ -6,6 +6,7 @@ description: "La resurrección de Cristo significa que Jesús realmente volvió 
 passage: "1 Corintios 15:17"
 tags: ["fundamento", "doctrina/cristologia"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

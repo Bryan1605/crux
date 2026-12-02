@@ -6,6 +6,7 @@ description: "Andrés es uno de los doce, hermano de Simón Pedro (Juan 1:40). [
 passage: "Juan 1:40-42"
 tags: ["personaje/apostol", "estudio"]
 aliases: ["Andrés", "Andrés hermano de Pedro"]
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

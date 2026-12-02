@@ -6,6 +6,7 @@ description: "La doctrina de la Trinidad enseña que Dios es un solo ser eterno 
 passage: "2 Corintios 13:14"
 tags: ["fundamento", "doctrina/trinidad"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

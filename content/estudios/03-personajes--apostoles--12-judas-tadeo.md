@@ -6,6 +6,7 @@ description: "Pocos apóstoles plantean un problema de identidad tan enredado. E
 passage: "Juan 14:22-24"
 tags: ["personaje/apostol", "estudio"]
 aliases: ["Judas Tadeo", "Tadeo", "Judas hijo de Santiago", "Lebeo"]
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

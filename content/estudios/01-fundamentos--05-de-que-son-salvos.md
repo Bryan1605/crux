@@ -6,6 +6,7 @@ description: "Los hijos de Dios son salvos de la muerte espiritual, el poder del
 passage: "Efesios 2:1-5"
 tags: ["fundamento", "doctrina/soteriologia"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

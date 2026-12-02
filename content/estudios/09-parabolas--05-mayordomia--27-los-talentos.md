@@ -6,6 +6,7 @@ description: "Un \"talento\" (τάλαντον / talanton) era la unidad monetar
 passage: "Mateo 25:14-30"
 tags: ["parabola", "mayordomia"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

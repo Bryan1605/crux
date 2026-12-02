@@ -4,6 +4,7 @@ category: "04-doctrinas"
 description: "Análisis soteriológico basado en la NTV, traducción por equivalencia funcional."
 tags: ["doctrina/soteriologia", "estudio"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

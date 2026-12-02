@@ -6,6 +6,7 @@ description: "Mateo sitúa esta parábola en el Monte de los Olivos, durante el 
 passage: "Mateo 24:42-51"
 tags: ["parabola", "vida-cristiana"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

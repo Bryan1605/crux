@@ -6,6 +6,7 @@ description: "Jesús la contó inmediatamente después de la parábola del tesor
 passage: "Mateo 13:45-46"
 tags: ["parabola", "reino"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

@@ -6,6 +6,7 @@ description: "La Primera Enmienda (1791) eliminó la religión establecida, crea
 passage: "Hebreos 13:9"
 tags: ["apologetica/sintesis", "origen/usa"]
 aliases: ["Síntesis de orígenes estadounidenses", "7 patrones de sectas"]
+published: "2026-09-13"
 updated: "2026-09-13"
 ---
 

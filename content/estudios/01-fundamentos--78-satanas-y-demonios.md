@@ -6,6 +6,7 @@ description: "Satanás es un ángel caído, la cabeza de una rebelión contra Di
 passage: "1 Pedro 5:8"
 tags: ["fundamento", "angelologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

@@ -6,6 +6,7 @@ description: "La blasfemia contra el Espíritu Santo es el rechazo deliberado y 
 passage: "Mateo 12:31-32"
 tags: ["fundamento", "neumatologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

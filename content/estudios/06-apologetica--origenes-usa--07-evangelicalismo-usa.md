@@ -6,6 +6,7 @@ description: "Los Grandes Avivamientos crearon el molde religioso del país: pre
 passage: "Juan 18:36"
 tags: ["apologetica/movimiento", "origen/usa", "evangelicalismo"]
 aliases: ["Evangelicalismo", "Neoevangelicalismo", "Fundamentalismo", "Nacionalismo cristiano"]
+published: "2026-09-13"
 updated: "2026-09-13"
 ---
 

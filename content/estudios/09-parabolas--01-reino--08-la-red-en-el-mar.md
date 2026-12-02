@@ -6,6 +6,7 @@ description: "Jesús la contó en el discurso de parábolas, probablemente dentr
 passage: "Mateo 13:47-50"
 tags: ["parabola", "reino"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

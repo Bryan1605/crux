@@ -6,6 +6,7 @@ description: "La Cena del Señor (también llamada Comunión, Fracción del Pan 
 passage: "1 Corintios 11:23-26"
 tags: ["fundamento", "eclesiologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

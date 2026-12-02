@@ -6,6 +6,7 @@ description: "Jesús habla en casa de un fariseo (Lc 14:1) durante un banquete. 
 passage: "Lucas 14:28-33"
 tags: ["parabola", "vida-cristiana"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

@@ -5,6 +5,7 @@ description: "Los judaizantes (del latín iudaizare, \"vivir como judío\") son 
 passage: "Gálatas 1:6-9"
 tags: ["apologetica", "judaizantes", "ley-mosaica", "sabado", "alimentacion", "circuncision"]
 aliases: []
+published: "2026-08-30"
 updated: "2026-08-30"
 ---
 

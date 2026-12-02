@@ -5,6 +5,7 @@ description: "Apocalipsis 4:1 — 5:14 (lectura completa recomendada)"
 passage: "Apocalipsis 4-5"
 tags: ["apocalipsis", "cielo", "trono", "adoracion", "rollos"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

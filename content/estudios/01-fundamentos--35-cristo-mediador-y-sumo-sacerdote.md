@@ -6,6 +6,7 @@ description: "Cristo es nuestro Mediador porque es el único puente entre Dios y
 passage: "1 Timoteo 2:5-6"
 tags: ["fundamento", "doctrina/cristologia"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

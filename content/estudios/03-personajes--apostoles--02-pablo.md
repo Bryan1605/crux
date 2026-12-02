@@ -6,6 +6,7 @@ description: "Pablo es el único apóstol cuyo nombre aparece en las listas de l
 passage: "Filipenses 2:6-11"
 tags: ["personaje/apostol", "estudio"]
 aliases: ["Saulo", "Apóstol Pablo"]
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

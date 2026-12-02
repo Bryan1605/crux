@@ -6,6 +6,7 @@ description: "Clase del nivel introductorio (Lección 21) que explica Lucas 12:4
 passage: "Lucas 12:49"
 tags: ["shincheonji/clase", "hermeneutica/alegorica", "doctrina/herejia"]
 aliases: ["Parábola del Fuego", "Fuego como palabra de juicio"]
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

@@ -6,6 +6,7 @@ description: "Pedro pregunta a Jesús: «¿Hasta cuántas veces perdonaré a mi 
 passage: "Mateo 18:23-35"
 tags: ["parabola", "gracia"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

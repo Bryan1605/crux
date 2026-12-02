@@ -4,6 +4,7 @@ category: "07-herramientas"
 description: "- Arte y ciencia de interpretar la Biblia - No es solo leer, sino entender lo que Dios comunica - Requiere disciplina y método"
 tags: ["slides/enseñanza", "estudio/hermeneutica"]
 aliases: []
+published: "2026-08-22"
 updated: "2026-08-22"
 ---
 

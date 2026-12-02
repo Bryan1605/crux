@@ -6,6 +6,7 @@ description: "Esta parábola cierra el Sermón del Monte (Mateo) y el Sermón de
 passage: "Mateo 7:24-27"
 tags: ["parabola", "vida-cristiana"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

@@ -5,6 +5,7 @@ description: "El problema hermeneutico del Apocalipsis es antiguo. Desde los pri
 passage: "Apocalipsis 4:1-2"
 tags: ["apocalipsis", "interpretacion", "hermeneutica"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

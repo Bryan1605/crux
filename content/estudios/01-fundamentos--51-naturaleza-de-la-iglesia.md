@@ -6,6 +6,7 @@ description: "La Iglesia no es un edificio, una organización humana o una denom
 passage: "Efesios 1:22-23"
 tags: ["fundamento", "eclesiologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

@@ -6,6 +6,7 @@ description: "La mayordomía cristiana es el principio de que todo lo que tenemo
 passage: "1 Pedro 4:10"
 tags: ["fundamento", "vida-cristiana"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

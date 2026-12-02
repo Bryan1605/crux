@@ -6,6 +6,7 @@ description: "Mateo sitúa la parábola en el Sermón del Monte, como continuaci
 passage: "Mateo 5:14-15"
 tags: ["parabola", "vida-cristiana"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

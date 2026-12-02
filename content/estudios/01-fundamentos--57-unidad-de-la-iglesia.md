@@ -6,6 +6,7 @@ description: "La unidad de la Iglesia no es una organización humana que se crea
 passage: "Juan 17:20-23"
 tags: ["fundamento", "eclesiologia"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

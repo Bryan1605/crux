@@ -4,6 +4,7 @@ category: "05-estudios"
 description: "Pablo habla de dos tipos de materiales para edificar sobre el fundamento (Cristo):"
 tags: ["estudio", "escatologia"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

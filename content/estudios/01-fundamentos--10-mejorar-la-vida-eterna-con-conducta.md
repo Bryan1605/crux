@@ -6,6 +6,7 @@ description: "No. La vida eterna es eterna por definición. No es \"vida larga\"
 passage: "Juan 10:28"
 tags: ["fundamento", "doctrina/soteriologia"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

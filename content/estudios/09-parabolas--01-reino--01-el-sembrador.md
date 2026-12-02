@@ -6,6 +6,7 @@ description: "Jesús contó esta parábola junto al Mar de Galilea, sentado en u
 passage: "Mateo 13:3-9"
 tags: ["parabola", "reino"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

@@ -6,6 +6,7 @@ description: "Juan es uno de los doce, hijo de Zebedeo y hermano de Santiago (Ma
 passage: "Juan 21:20-24"
 tags: ["personaje/apostol", "estudio"]
 aliases: ["Juan", "Juan el apóstol", "Juan hijo de Zebedeo", "El discípulo a quien Jesús amaba"]
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

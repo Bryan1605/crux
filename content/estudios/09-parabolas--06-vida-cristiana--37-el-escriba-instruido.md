@@ -6,6 +6,7 @@ description: "Mateo sitúa esta parábola al final del discurso en parábolas (c
 passage: "Mateo 13:51-52"
 tags: ["parabola", "vida-cristiana"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

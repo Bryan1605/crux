@@ -5,6 +5,7 @@ import SkewedCarousel from '../components/SkewedCarousel/SkewedCarousel';
 import ScrapbookGallery from '../components/ScrapbookGallery/ScrapbookGallery';
 import Lightbox from '../components/Lightbox/Lightbox';
 import CycleTimeline from '../components/CycleTimeline/CycleTimeline';
+import AuthorByline from '../components/AuthorByline';
 import { parseFrontmatter } from '../lib/frontmatter';
 import { renderProse } from '../lib/markdown';
 import { PERSONAJES, personajeBySlug } from '../data/personajes';
@@ -113,6 +114,7 @@ export default function Personaje() {
               Escenas <strong>{escenas.length}</strong>
             </span>
           </div>
+          <AuthorByline published={personaje.published} updated={personaje.updated} />
         </header>
 
         <div className="study-detail__meta">

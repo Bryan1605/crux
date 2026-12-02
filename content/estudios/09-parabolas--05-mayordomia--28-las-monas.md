@@ -6,6 +6,7 @@ description: "Una \"mina\" (μνᾶ / mna) equivalía a 100 denarios, aproximada
 passage: "Lucas 19:12-27"
 tags: ["parabola", "mayordomia"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

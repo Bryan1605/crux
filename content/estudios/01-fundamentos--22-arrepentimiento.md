@@ -6,6 +6,7 @@ description: "Arrepentimiento no es simplemente sentirse mal por haber pecado. E
 passage: "Hechos 3:19"
 tags: ["fundamento", "doctrina/soteriologia"]
 aliases: []
+published: "2026-09-05"
 updated: "2026-09-05"
 ---
 

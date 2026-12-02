@@ -6,6 +6,7 @@ description: "Perdón es Dios quitando la culpa y la deuda del pecado completame
 passage: "1 Juan 1:9"
 tags: ["fundamento"]
 aliases: []
+published: "2026-09-26"
 updated: "2026-09-26"
 ---
 

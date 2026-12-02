@@ -6,6 +6,7 @@ description: "El ayuno es la abstinencia voluntaria de comida (u otras cosas) co
 passage: "Mateo 6:16-18"
 tags: ["fundamento", "vida-cristiana"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

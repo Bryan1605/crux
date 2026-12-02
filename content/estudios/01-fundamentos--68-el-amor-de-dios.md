@@ -6,6 +6,7 @@ description: "El amor de Dios no es un sentimiento tierno ni una emoción pasaje
 passage: "1 Juan 4:8-10"
 tags: ["fundamento", "vida-cristiana"]
 aliases: []
+published: "2026-08-23"
 updated: "2026-08-23"
 ---
 

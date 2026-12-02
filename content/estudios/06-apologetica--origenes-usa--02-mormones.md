@@ -6,6 +6,7 @@ description: "El extremo oeste de Nueva York, donde creció Smith, era el coraz�
 passage: "Deuteronomio 13:1-4"
 tags: ["apologetica/secta", "origen/usa", "mormones"]
 aliases: ["Mormonismo", "Santos de los Últimos Días", "SUD", "Joseph Smith"]
+published: "2026-09-13"
 updated: "2026-09-13"
 ---
 
