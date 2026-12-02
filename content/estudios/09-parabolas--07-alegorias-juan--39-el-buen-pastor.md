@@ -2,7 +2,7 @@
 title: "El Buen Pastor"
 category: "09-parabolas"
 subcategory: "Alegorias Juan"
-description: "Jesús pronuncia esta alegoría durante la fiesta de la Dedicación del templo en Jerusalén (invierno, Juan 10:22-23). Acaba de sanar al ciego de nacimiento (Juan 9) y los fariseos lo han…"
+description: "Jesús pronuncia esta alegoría durante la fiesta de la Dedicación del templo en Jerusalén (invierno, Juan 10:22-23) (Juan 10:11)."
 passage: "Juan 10:11"
 tags: ["alegoria", "juan", "pastor"]
 aliases: []

@@ -2,7 +2,7 @@
 title: "La Semilla que Crece"
 category: "09-parabolas"
 subcategory: "Reino"
-description: "Jesús la contó el mismo día que la parábola del sembrador, junto al Mar de Galilea (Mc 4:1-2). Después de explicar a sus discípulos por qué hablaba en parábolas (Mc 4:10-12), continuó…"
+description: "Jesús la contó el mismo día que la parábola del sembrador, junto al Mar de Galilea (Mc 4:1-2) (Marcos 4:26-29)."
 passage: "Marcos 4:26-29"
 tags: ["parabola", "reino"]
 aliases: []

@@ -1,8 +1,9 @@
 ---
 title: "Mormonismo — Joseph Smith y el Libro de Mormón"
+seoTitle: "Mormonismo: Joseph Smith ante la Biblia | Crux"
+description: "Examen de Joseph Smith y el Libro de Mormón a la luz de Gálatas 1:8-9 y Deuteronomio 13:1-4: contraste entre el cristianismo bíblico y la nueva revelación."
 category: "06-apologetica"
 subcategory: "Origenes Usa"
-description: "El extremo oeste de Nueva York, donde creció Smith, era el corazón del Burned-Over District, región \"quemada\" repetidamente por el fervor religioso del Segundo Gran Avivamiento. Las…"
 passage: "Deuteronomio 13:1-4"
 tags: ["apologetica/secta", "origen/usa", "mormones"]
 aliases: ["Mormonismo", "Santos de los Últimos Días", "SUD", "Joseph Smith"]

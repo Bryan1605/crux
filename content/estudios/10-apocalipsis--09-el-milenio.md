@@ -1,7 +1,8 @@
 ---
 title: "El Milenio"
+seoTitle: "El milenio de Apocalipsis 20: estudio | Crux"
+description: "Exégesis de Apocalipsis 20:1-6 en su lenguaje simbólico: los mil años, la atadura de Satanás, la primera resurrección y comparación de las posturas históricas."
 category: "10-apocalipsis"
-description: "Apocalipsis 20:1-6; 1 Corintios 15:25; 2 Timothy 2:12"
 passage: "Apocalipsis 20:1-6"
 tags: ["apocalipsis", "milenio", "escatologia", "reinado-de-cristo"]
 aliases: []

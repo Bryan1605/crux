@@ -2,7 +2,7 @@
 title: "La Oveja Perdida"
 category: "09-parabolas"
 subcategory: "Gracia"
-description: "Jesús relata esta parábola en dos ocasiones distintas. En Mateo, responde a la pregunta de los discípulos sobre quién es el mayor en el Reino. En Lucas, responde a la crítica de los…"
+description: "Jesús relata esta parábola en dos ocasiones distintas. En Mateo, responde a la pregunta de los discípulos sobre quién es el mayor en el Reino."
 passage: "Mateo 18:10-14"
 tags: ["parabola", "gracia"]
 aliases: []

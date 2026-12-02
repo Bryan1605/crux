@@ -1,8 +1,9 @@
 ---
 title: "Adventismo — Miller, 1844 y Ellen G. White"
+seoTitle: "Adventismo: 1844, sábado y Ellen G. White | Crux"
+description: "Origen del adventismo tras William Miller y 1844 examinado con Colosenses 2:16-17 y Hebreos 9: el juicio investigador y la autoridad de Ellen G. White."
 category: "06-apologetica"
 subcategory: "Origenes Usa"
-description: "William Miller aplicó un método de interpretación literal-racional a Daniel en el que calculó el regreso de Cristo para el 22 de octubre de 1844 (según Daniel 8:14, los \"2300 días-años\").…"
 passage: "Colosenses 2:16-17"
 tags: ["apologetica/secta", "origen/usa", "adventismo"]
 aliases: ["Adventistas", "Adventistas del Séptimo Día", "ASD", "William Miller"]

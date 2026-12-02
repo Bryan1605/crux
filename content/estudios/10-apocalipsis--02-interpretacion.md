@@ -1,7 +1,7 @@
 ---
 title: "Los 4 Metodos de Interpretacion del Apocalipsis"
 category: "10-apocalipsis"
-description: "El problema hermeneutico del Apocalipsis es antiguo. Desde los primeros siglos, la iglesia ha debatido como leer el libro mas simbolico del Nuevo Testamento. Los cuatro metodos principales…"
+description: "El problema hermeneutico del Apocalipsis es antiguo. Desde los primeros siglos, la iglesia ha debatido como leer el libro mas simbolico del Nuevo Testamento."
 passage: "Apocalipsis 4:1-2"
 tags: ["apocalipsis", "interpretacion", "hermeneutica"]
 aliases: []

@@ -182,6 +182,7 @@ function contentGuard() {
       // Regenerar el índice de estudios y el de búsqueda para que nunca queden desincronizados.
       try {
         const idx = writeIndexes(CONTENT);
+        const seenDesc = new Set();
         for (const s of idx.studies || []) {
           const effH1 = (s.h1Busqueda || s.title || '').trim().toLowerCase();
           if (!effH1 || effH1 === s.slug.toLowerCase()) {
@@ -190,6 +191,14 @@ function contentGuard() {
           if (!/^\d{4}-\d{2}-\d{2}$/.test(s.published || '') || !/^\d{4}-\d{2}-\d{2}$/.test(s.updated || '')) {
             errors.push(`content/estudios/${s.slug}.md → faltan fechas published/updated válidas (AAAA-MM-DD)`);
           }
+          const desc = (s.description || '').trim();
+          if (desc.includes('…') || desc.includes('...')) {
+            errors.push(`content/estudios/${s.slug}.md → description truncada con puntos suspensivos`);
+          }
+          if (desc && seenDesc.has(desc)) {
+            errors.push(`content/estudios/${s.slug}.md → description duplicada`);
+          }
+          if (desc) seenDesc.add(desc);
         }
       } catch (e) {
         errors.push(`No se pudieron regenerar los índices (estudios/búsqueda) → ${e.message}`);

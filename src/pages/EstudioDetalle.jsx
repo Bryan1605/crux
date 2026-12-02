@@ -31,7 +31,7 @@ export default function EstudioDetalle() {
   const study = studyBySlug(slug);
   const [doc, setDoc] = useState({ status: 'idle', html: '' });
 
-  const studyTitle = study ? `${study.title} — ${site.marca.nombre}` : `${site.marca.nombre} — Estudio`;
+  const studyTitle = study ? study.seoTitle || `${study.title} — ${site.marca.nombre}` : `${site.marca.nombre} — Estudio`;
   const studyDesc = study ? study.description : site.seo.description;
   const studyImage = study ? ogImageForRoute(`/estudio/${study.slug}`) : site.seo.ogImage;
 

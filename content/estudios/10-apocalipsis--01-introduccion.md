@@ -1,7 +1,7 @@
 ---
 title: "Introducción al Apocalipsis"
 category: "10-apocalipsis"
-description: "Autor: El apóstol Juan, identificado como \"Juan, hermano de ustedes y compañero en el sufrimiento\" (Ap 1:9 NTV). Tradición unánime de la iglesia primitiva: Ireneo (~180 d.C.), Clemente de…"
+description: "La palabra griega ἀποκάλυψις no significa \"el fin del mundo\" sino \"desvelamiento\", \"revelación\", \"disclosure\" (Apocalipsis 1:1-8)."
 passage: "Apocalipsis 1:1-8"
 tags: ["apocalipsis", "introduccion", "juan", "patmos"]
 aliases: []

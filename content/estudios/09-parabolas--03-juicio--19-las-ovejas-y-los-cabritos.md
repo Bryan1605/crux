@@ -2,7 +2,7 @@
 title: "Las Ovejas y los Cabritos"
 category: "09-parabolas"
 subcategory: "Juicio"
-description: "Esta es la última parábola del Discurso Escatológico (Mt 24-25), el sermón más extenso sobre el fin de los tiempos. El \"Hijo del Hombre sentado en su trono de gloria\" (ho Huios tou…"
+description: "Esta es la última parábola del Discurso Escatológico (Mt 24-25), el sermón más extenso sobre el fin de los tiempos (Mateo 25:31-46)."
 passage: "Mateo 25:31-46"
 tags: ["parabola", "juicio"]
 aliases: []

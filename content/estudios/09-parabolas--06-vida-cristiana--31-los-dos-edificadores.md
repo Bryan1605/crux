@@ -2,7 +2,7 @@
 title: "Los dos edificadores"
 category: "09-parabolas"
 subcategory: "Vida Cristiana"
-description: "Esta parábola cierra el Sermón del Monte (Mateo) y el Sermón de la Llanura (Lucas). En Palestina, las casas de campesinos se construían con barro y piedra; las de rico, con bloques de…"
+description: "Esta parábola cierra el Sermón del Monte (Mateo) y el Sermón de la Llanura (Lucas) (Mateo 7:24-27)."
 passage: "Mateo 7:24-27"
 tags: ["parabola", "vida-cristiana"]
 aliases: []

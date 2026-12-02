@@ -1,8 +1,9 @@
 ---
 title: "Suficiencia de las Escrituras"
+seoTitle: "Suficiencia de las Escrituras: 2 Timoteo 3 | Crux"
+description: "Qué implica la suficiencia bíblica según 2 Timoteo 3:16-17: por qué la Escritura equipa por completo al creyente sin añadir revelaciones o tradiciones humanas."
 category: "01-fundamentos"
 subcategory: "La Escritura"
-description: "La suficiencia de las Escrituras significa que la Biblia contiene todo lo que el ser humano necesita para ser salvo y vivir una vida que agrada a Dios. No necesita ser aumentada con…"
 passage: "2 Timoteo 3:16-17"
 tags: ["fundamento", "doctrina/bibliologia"]
 aliases: []

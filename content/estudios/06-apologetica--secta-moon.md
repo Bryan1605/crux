@@ -1,7 +1,7 @@
 ---
 title: "Secta Moon (Iglesia de la Unificación)"
 category: "06-apologetica"
-description: "La Iglesia de la Unificación, conocida como la Secta Moon, fue fundada en 1954 por Sun Myung Moon (1920-2012), quien se autoproclamó el \"Tercer Adán\" o el \"Mesías Verdadero\". Su doctrina…"
+description: "La Iglesia de la Unificación, conocida como la Secta Moon, fue fundada en 1954 por Sun Myung Moon (1920-2012)."
 tags: ["apologetica/secta", "doctrina/herejia"]
 aliases: ["Secta Moon", "Iglesia de la Unificación", "Sun Myung Moon", "Federación de Familias por la Paz"]
 published: "2026-07-25"

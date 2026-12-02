@@ -1,8 +1,9 @@
 ---
 title: "Arrepentimiento"
+seoTitle: "Arrepentimiento bíblico: metanoia y fruto | Crux"
+description: "Significado de metanoia en Lucas 13:3 y Hechos 26:20: por qué el arrepentimiento bíblico es un cambio de mente hacia Dios con fruto visible, no penitencia."
 category: "01-fundamentos"
 subcategory: "Salvación"
-description: "Arrepentimiento no es simplemente sentirse mal por haber pecado. Es un cambio radical de mente que resulta en un cambio de dirección. Es volverse de la rebelión contra Dios a la fe en…"
 passage: "Hechos 3:19"
 tags: ["fundamento", "doctrina/soteriologia"]
 aliases: []

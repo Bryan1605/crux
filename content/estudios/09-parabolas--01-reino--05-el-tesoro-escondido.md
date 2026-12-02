@@ -2,7 +2,7 @@
 title: "El Tesoro Escondido"
 category: "09-parabolas"
 subcategory: "Reino"
-description: "Jesús la contó en el mismo discurso de parábolas, probablemente dentro de la casa (cf. Mt 13:1, 36) con sus discípulos. En la Palestina del siglo I, no existían bancos seguros. Era práctica…"
+description: "Jesús la contó en el mismo discurso de parábolas, probablemente dentro de la casa (cf. Mt 13:1, 36) con sus discípulos (Mateo 13:44)."
 passage: "Mateo 13:44"
 tags: ["parabola", "reino"]
 aliases: []

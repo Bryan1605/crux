@@ -1,8 +1,9 @@
 ---
 title: "Estudio: El dolor de la soltería y cómo ir a Cristo en medio de él"
 h1Busqueda: "Soltería y soledad cristiana: cómo buscar a Cristo"
+seoTitle: "Soltería y soledad cristiana en la Biblia | Crux"
+description: "Cómo vivir la soltería y enfrentar el dolor de la soledad desde 1 Corintios 7, Mateo 6:33 y los Salmos: consuelo en Cristo y vocación práctica en la iglesia."
 category: "05-estudios"
-description: "Basado exclusivamente en la NTV (Nueva Traducción Viviente)."
 tags: ["estudio", "vida-cristiana"]
 aliases: []
 published: "2026-09-26"

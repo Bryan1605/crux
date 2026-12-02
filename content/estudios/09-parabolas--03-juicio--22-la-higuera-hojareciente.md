@@ -2,7 +2,7 @@
 title: "La Higuera Hojareciente"
 category: "09-parabolas"
 subcategory: "Juicio"
-description: "Jesús pronuncia esta parábola en el Discurso Escatológico (Mt 24; Mc 13; Lc 21), justo después de describir las señales previas a la destrucción del Templo y a la venida del Hijo del…"
+description: "Jesús pronuncia esta parábola en el Discurso Escatológico (Mt 24; Mc 13; Lc 21), justo después de describir las señales previas a la destrucción del."
 passage: "Mateo 24:32-35"
 tags: ["parabola", "juicio"]
 aliases: []

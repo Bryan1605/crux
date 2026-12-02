@@ -1,8 +1,9 @@
 ---
 title: "Reconciliación"
+seoTitle: "Reconciliación con Dios: 2 Corintios 5 | Crux"
+description: "Estudio de 2 Corintios 5:18-21 y Romanos 5:10 sobre la reconciliación: cómo Cristo puso fin a la enemistad por la cruz y nos dio el ministerio de paz con Dios."
 category: "01-fundamentos"
 subcategory: "Salvación"
-description: "Reconciliación es la restauración de la relación rota entre Dios y el ser humano. Dios, que estaba ofendido por el pecado, tomó la iniciativa de hacer la paz por medio de la muerte de…"
 passage: "2 Corintios 5:18-19"
 tags: ["fundamento"]
 aliases: []

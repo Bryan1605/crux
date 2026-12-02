@@ -212,6 +212,7 @@ export default function EstudioEditor({ onDirtyChange }) {
       setForm({
         title: data.title || '',
         h1Busqueda: data.h1Busqueda || '',
+        seoTitle: data.seoTitle || '',
         category: data.category || '',
         subcategory: data.subcategory || '',
         passage: data.passage || '',
@@ -308,6 +309,7 @@ export default function EstudioEditor({ onDirtyChange }) {
       {
         title: form.title.trim(),
         h1Busqueda: form.h1Busqueda.trim(),
+        seoTitle: (form.seoTitle || '').trim(),
         category: form.category,
         subcategory: form.subcategory.trim(),
         description: form.description.trim(),

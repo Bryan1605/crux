@@ -2,7 +2,7 @@
 title: "El Juez Inicuo"
 category: "09-parabolas"
 subcategory: "Oracion"
-description: "En el sistema judicial del primer siglo, los jueces (gr. κριτής, krites) eran autoridades civiles, no sacerdotales. La viuda (gr. χήρα, chera) carecía de poder legal sin varón que la…"
+description: "En el sistema judicial del primer siglo, los jueces (gr. κριτής, krites) eran autoridades civiles, no sacerdotales. La viuda (gr (Lucas 18:1-8)."
 passage: "Lucas 18:1-8"
 tags: ["parabola", "oracion", "perseverancia", "justicia", "luke"]
 aliases: []

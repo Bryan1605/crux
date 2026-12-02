@@ -2,7 +2,7 @@
 title: "Contar el costo"
 category: "09-parabolas"
 subcategory: "Vida Cristiana"
-description: "Jesús habla en casa de un fariseo (Lc 14:1) durante un banquete. La imagen del constructor que cuenta el costo antes de iniciar una torre era familiar: en el antiguo Israel, la torre…"
+description: "Jesús habla en casa de un fariseo (Lc 14:1) durante un banquete (Lucas 14:28-33)."
 passage: "Lucas 14:28-33"
 tags: ["parabola", "vida-cristiana"]
 aliases: []

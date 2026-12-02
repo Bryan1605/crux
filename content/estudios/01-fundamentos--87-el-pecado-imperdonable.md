@@ -1,8 +1,9 @@
 ---
 title: "El Pecado Imperdonable / Blasfemia contra el Espíritu Santo"
+seoTitle: "Pecado imperdonable: Mateo 12:31-32 | Crux"
+description: "Qué es la blasfemia contra el Espíritu Santo en Mateo 12:31-32 y por qué un creyente arrepentido no la ha cometido: contexto histórico ante los fariseos."
 category: "01-fundamentos"
 subcategory: "Espíritu Santo"
-description: "La blasfemia contra el Espíritu Santo es el rechazo deliberado y final de la obra del Espíritu Santo, atribuyendo el poder de Dios al diablo. Es el único pecado que la Biblia declara…"
 passage: "Mateo 12:31-32"
 tags: ["fundamento", "neumatologia"]
 aliases: []

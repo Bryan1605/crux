@@ -2,7 +2,7 @@
 title: "Las Diez Vírgenes"
 category: "09-parabolas"
 subcategory: "Juicio"
-description: "Esta parábola se encuentra en el Discurso Escatológico (Mt 24-25). La ceremonia de la boda judía tenía tres fases: (1) el contrato matrimonial (ketubah), (2) la procesión del novio hacia la…"
+description: "1. El aceite NO es el Espíritu directamente: Representa la preparación espiritual personal, fe genuina, arrepentimiento, vida de oración (Mateo 25:1-13)."
 passage: "Mateo 25:1-13"
 tags: ["parabola", "juicio"]
 aliases: []

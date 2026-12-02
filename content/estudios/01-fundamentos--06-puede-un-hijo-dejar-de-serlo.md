@@ -1,9 +1,10 @@
 ---
 title: "¿Puede un hijo de Dios dejar de serlo?"
 h1Busqueda: "¿Un hijo de Dios puede perder su adopción?"
+seoTitle: "Adopción en Cristo: ¿se puede perder? | Crux"
+description: "Análisis bíblico de Juan 10:27-29 y 1 Juan 3:1 sobre si un hijo de Dios puede dejar de serlo: el nacimiento de Dios no se revierte, aunque admite disciplina."
 category: "01-fundamentos"
 subcategory: "Salvación"
-description: "No. La salvación es eterna, irrevocable y segura. Un hijo de Dios no puede dejar de serlo porque la salvación no depende de su desempeño sino de la fidelidad de Dios. El creyente es…"
 passage: "Juan 10:27-29"
 tags: ["fundamento", "doctrina/soteriologia"]
 aliases: []

@@ -2,7 +2,7 @@
 title: "El Necio Rico"
 category: "09-parabolas"
 subcategory: "Juicio"
-description: "Jesús pronuncia esta parábola en el contexto de un hombre que le pide que intervenga en una disputa familiar sobre la herencia (Lc 12:13-14). Jesús rechaza ser juez o árbitro y aprovecha…"
+description: "Jesús pronuncia esta parábola en el contexto de un hombre que le pide que intervenga en una disputa familiar sobre la herencia (Lc 12:13-14)."
 passage: "Lucas 12:16-21"
 tags: ["parabola", "juicio"]
 aliases: []

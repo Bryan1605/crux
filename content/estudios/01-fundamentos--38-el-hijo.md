@@ -2,7 +2,7 @@
 title: "El Hijo"
 category: "01-fundamentos"
 subcategory: "Dios y la Trinidad"
-description: "El Hijo es la segunda Persona de la Trinidad: el Verbo eterno de Dios que se encarnó en Jesús de Nazaret. Es igualmente Dios que el Padre, eterno y todopoderoso, pero en la obra de la…"
+description: "El Hijo es la segunda Persona de la Trinidad: el Verbo eterno de Dios que se encarnó en Jesús de Nazaret (Filipenses 2:5-11)."
 passage: "Filipenses 2:5-11"
 tags: ["fundamento", "doctrina/trinidad"]
 aliases: []

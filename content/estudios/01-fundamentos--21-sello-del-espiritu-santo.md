@@ -1,8 +1,9 @@
 ---
 title: "El sello del Espíritu Santo"
+seoTitle: "Sello del Espíritu Santo: Efesios 1:13 | Crux"
+description: "Qué es el sello y las arras del Espíritu Santo en Efesios 1:13-14 y 4:30: garantía de propiedad divina y seguridad hasta el día de la redención completa."
 category: "01-fundamentos"
 subcategory: "Salvación"
-description: "El sello del Espíritu Santo es la marca de propiedad y seguridad que Dios pone en cada creyente en el momento de la salvación. El Espíritu Santo es la garantía de que Dios cumplirá Su…"
 passage: "Efesios 1:13-14"
 tags: ["fundamento", "doctrina/soteriologia"]
 aliases: []

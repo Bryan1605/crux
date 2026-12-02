@@ -2,7 +2,7 @@
 title: "Los Talentos"
 category: "09-parabolas"
 subcategory: "Mayordomia"
-description: "Un \"talento\" (τάλαντον / talanton) era la unidad monetaria más grande del mundo antiguo: equivalía a unos 6.000 denarios, aproximadamente 20 años de salario de un jornalero. Esta parábola…"
+description: "El que recibió cinco talentos fue inmediatamente a trabajar con ellos y ganó otros cinco. De la misma manera, el que recibió dos ganó otros dos."
 passage: "Mateo 25:14-30"
 tags: ["parabola", "mayordomia"]
 aliases: []

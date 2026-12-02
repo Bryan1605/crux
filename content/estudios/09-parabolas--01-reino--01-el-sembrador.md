@@ -2,7 +2,7 @@
 title: "El Sembrador"
 category: "09-parabolas"
 subcategory: "Reino"
-description: "Jesús contó esta parábola junto al Mar de Galilea, sentado en una barca mientras la multitud estaba en la ribera (Mt 13:1-2). Era el inicio de su ministerio público en Galilea, después de…"
+description: "Jesús contó esta parábola junto al Mar de Galilea, sentado en una barca mientras la multitud estaba en la ribera (Mt 13:1-2) (Mateo 13:3-9)."
 passage: "Mateo 13:3-9"
 tags: ["parabola", "reino"]
 aliases: []

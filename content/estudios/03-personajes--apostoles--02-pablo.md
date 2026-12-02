@@ -2,7 +2,7 @@
 title: "Pablo — El apóstol de las naciones"
 category: "03-personajes"
 subcategory: "Apostoles"
-description: "Pablo es el único apóstol cuyo nombre aparece en las listas de los Doce y que no fue uno de los doce originales. [NTV] Su nombre de nacimiento es Saulo (Hechos 7:58; 22:3), y desde Hechos…"
+description: "Pablo es el único apóstol cuyo nombre aparece en las listas de los Doce y que no fue uno de los doce originales (Filipenses 2:6-11)."
 passage: "Filipenses 2:6-11"
 tags: ["personaje/apostol", "estudio"]
 aliases: ["Saulo", "Apóstol Pablo"]

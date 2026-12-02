@@ -2,7 +2,7 @@
 title: "Teología de la Prosperidad — La \"Palabra de Fe\""
 category: "06-apologetica"
 subcategory: "Origenes Usa"
-description: "La teología de la prosperidad es una fusión estadounidense entre mentalismo y cristianismo. Su raíz no cristiana es la \"New Thought\", fundada por Phineas Parkhurst Quimby (1802-1866),…"
+description: "La teología de la prosperidad es una fusión estadounidense entre mentalismo y cristianismo (Filipenses 4:11-12)."
 passage: "Filipenses 4:11-12"
 tags: ["apologetica/movimiento", "origen/usa", "prosperidad"]
 aliases: ["Teología de la Prosperidad", "Palabra de Fe", "Word of Faith", "Prosperidad"]

@@ -2,7 +2,7 @@
 title: "El siervo implacable"
 category: "09-parabolas"
 subcategory: "Gracia"
-description: "Pedro pregunta a Jesús: «¿Hasta cuántas veces perdonaré a mi hermano que peque contra mí? ¿Hasta siete veces?» (Mt 18:21). Jesús responde con la parábola del siervo implacable. La cifra…"
+description: "Pero al salir, aquel siervo encontró a uno de sus compañeros que le debía cien denarios (Mateo 18:23-35)."
 passage: "Mateo 18:23-35"
 tags: ["parabola", "gracia"]
 aliases: []

@@ -2,7 +2,7 @@
 title: "La Vid y los Sarmientos"
 category: "09-parabolas"
 subcategory: "Alegorias Juan"
-description: "Jesús pronuncia esta alegoría durante la Última Cena, después de la institución de la cena y antes de ir al huerto de Getsemaní (Juan 14-16 es el «Discurso de despedida»). El contexto…"
+description: "Jesús pronuncia esta alegoría durante la Última Cena, después de la institución de la cena y antes de ir al huerto de Getsemaní (Juan 14-16 es el."
 passage: "Juan 15:5"
 tags: ["alegoria", "juan", "vid", "fruto"]
 aliases: []

@@ -2,7 +2,7 @@
 title: "Raíces Hebreas — El regreso a la Ley de Moisés"
 category: "06-apologetica"
 subcategory: "Origenes Usa"
-description: "El restauracionismo estadounidense del siglo XIX buscaba \"restaurar\" una iglesia que supuestamente lo había perdido todo: la forma, el gobierno, la doctrina y hasta el calendario. De ahí…"
+description: "El restauracionismo estadounidense del siglo XIX buscaba \"restaurar\" una iglesia que supuestamente lo había perdido todo: la forma, el gobierno."
 passage: "Colosenses 2:16-17"
 tags: ["apologetica/movimiento", "origen/usa", "raices-hebreas"]
 aliases: ["Raíces Hebreas", "Hebrew Roots", "Movimiento del Nombre Sagrado", "Mesianismo"]

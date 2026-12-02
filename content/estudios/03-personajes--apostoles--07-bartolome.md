@@ -2,7 +2,7 @@
 title: "Bartolomé (Natanael) — El israelita sin engaño"
 category: "03-personajes"
 subcategory: "Apostoles"
-description: "Bartolomé aparece en las cuatro listas de los Doce: Mateo 10:3, Marcos 3:18, Lucas 6:14-15 y Hechos 1:13. [NTV] En las tres listas sinópticas aparece inmediatamente después de Felipe:…"
+description: "El nombre \"Bartolomé\" es un patronímico arameo: bar-Talmai = \"hijo de Talmai\". El NT no menciona a Talmai. [Estudio] (Juan 1:45-51)."
 passage: "Juan 1:45-51"
 tags: ["personaje/apostol", "estudio"]
 aliases: ["Bartolomé", "Natanael", "Bartolomé (Natanael)"]

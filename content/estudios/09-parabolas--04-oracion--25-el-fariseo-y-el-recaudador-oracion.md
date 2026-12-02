@@ -2,7 +2,7 @@
 title: "El Fariseo y el Recaudador de Impuestos"
 category: "09-parabolas"
 subcategory: "Oracion"
-description: "Los fariseos (gr. Φαρισαῖος, Pharisaios) eran un grupo religioso judío dedicado a la observancia estricta de la Ley, incluyendo la oración tres veces al día. Los recaudadores de impuestos…"
+description: "Los fariseos (gr. Φαρισαῖος, Pharisaios) eran un grupo religioso judío dedicado a la observancia estricta de la Ley, incluyendo la oración tres veces al día."
 passage: "Lucas 18:9-14"
 tags: ["parabola", "oracion", "humildad", "fariseos", "publicanos", "luke"]
 aliases: []

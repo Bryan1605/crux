@@ -2,7 +2,7 @@
 title: "Santiago el Mayor — El primer apóstol mártir"
 category: "03-personajes"
 subcategory: "Apostoles"
-description: "Santiago es uno de los doce, hijo de Zebedeo y hermano de Juan (Mateo 4:21). [NTV] La NTV no da su nombre de nacimiento ni su edad; lo identifica siempre como \"Santiago, hijo de Zebedeo\" o…"
+description: "Santiago es uno de los doce, hijo de Zebedeo y hermano de Juan (Mateo 4:21) (Hechos 12:1-2)."
 passage: "Hechos 12:1-2"
 tags: ["personaje/apostol", "estudio"]
 aliases: ["Santiago el Mayor", "Santiago hijo de Zebedeo"]

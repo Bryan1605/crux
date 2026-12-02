@@ -1,8 +1,9 @@
 ---
 title: "Ley vs Gracia"
+seoTitle: "Ley frente a gracia: Gálatas 3 y Romanos | Crux"
+description: "Diferencia entre vivir bajo la Ley de Moisés o bajo la gracia en Romanos 6:14 y Gálatas 3:24-25: el fin de la Ley como ayo y la obediencia en el Espíritu."
 category: "01-fundamentos"
 subcategory: "Vida cristiana"
-description: "La Ley es el conjunto de mandamientos dados por Dios en el AT que revelan Su justicia y demuestran que el hombre no puede cumplirla por sí mismo. La Gracia es el favor inmerecido de Dios…"
 passage: "Romanos 6:14"
 tags: ["fundamento", "vida-cristiana"]
 aliases: []

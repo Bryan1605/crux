@@ -2,7 +2,7 @@
 title: "El Buen Samaritano"
 category: "09-parabolas"
 subcategory: "Gracia"
-description: "Un «experto en la ley» (νομοδιδάσκαλος, nomodidaskalos) pregunta a Jesús cómo heredar la vida eterna. Jesús le responde con la Ley (Lev 19:18, Deut 6:5). El experto, «queriendo…"
+description: "Pero un samaritano que iba de camino llegó junto al hombre, y al verlo, le tuvo compasión (Lucas 10:25-37)."
 passage: "Lucas 10:25-37"
 tags: ["parabola", "gracia"]
 aliases: []

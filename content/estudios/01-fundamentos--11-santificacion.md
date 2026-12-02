@@ -1,8 +1,9 @@
 ---
 title: "Santificación"
+seoTitle: "Santificación bíblica: tres tiempos claros | Crux"
+description: "Qué enseña la Biblia sobre la santificación posicional, progresiva y definitiva desde 1 Corintios 1:2, 1 Tesalonicenses 4:3 y el crecimiento diario en Cristo."
 category: "01-fundamentos"
 subcategory: "Santificación"
-description: "Santificación es el proceso por el cual Dios nos hace más parecidos a Cristo. No es opcional — es la voluntad de Dios para cada creyente. No es para ser más salvos, sino para reflejar mejor…"
 passage: "1 Tesalonicenses 4:3"
 tags: ["fundamento"]
 aliases: []

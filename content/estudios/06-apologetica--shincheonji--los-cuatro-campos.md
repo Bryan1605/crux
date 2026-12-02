@@ -2,7 +2,7 @@
 title: "Los Cuatro Campos del Corazón — Clase Shincheonji"
 category: "06-apologetica"
 subcategory: "Shincheonji"
-description: "Clase del nivel introductorio de Shincheonji sobre la Parábola del Sembrador (Mateo 13, Marcos 4, Lucas 8). La instructora guía a los estudiantes a examinar su propio corazón preguntándose…"
+description: "Clase del nivel introductorio de Shincheonji sobre la Parábola del Sembrador (Mateo 13, Marcos 4, Lucas 8) (Mateo 13:3-23)."
 passage: "Mateo 13:3-23"
 tags: ["shincheonji/clase", "hermeneutica/alegorica", "doctrina/herejia"]
 aliases: ["Cuatro Campos del Corazón", "Parábola del Sembrador"]

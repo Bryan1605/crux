@@ -1,7 +1,8 @@
 ---
 title: "Fundamentos de doctrina — NTV"
+seoTitle: "Teología básica NTV: 20 verdades clave | Crux"
+description: "Recorrido doctrinal por 20 verdades esenciales en la NTV sobre perdón, justificación, seguridad eterna, santificación y servicio cristiano en cuatro etapas."
 category: "01-fundamentos"
-description: "Basado exclusivamente en la NTV (Nueva Traducción Viviente)."
 tags: ["fundamento", "doctrina/general"]
 aliases: []
 published: "2026-09-26"

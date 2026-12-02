@@ -1,8 +1,9 @@
 ---
 title: "Análisis Soteriológico — NTV (Nueva Traducción Viviente)"
 h1Busqueda: "Soteriología bíblica: qué es la salvación según la Escritura"
+seoTitle: "Soteriología bíblica: doctrina de salvación | Crux"
+description: "Síntesis soteriológica en la NTV desde Romanos y Efesios: justificación, redención, reconciliación, regeneración, sello del Espíritu y seguridad del creyente."
 category: "04-doctrinas"
-description: "Análisis soteriológico basado en la NTV, traducción por equivalencia funcional."
 tags: ["doctrina/soteriologia", "estudio"]
 aliases: []
 published: "2026-09-26"

@@ -249,7 +249,7 @@ export function siteRoutes() {
   for (const s of studies) {
     routes.push({
       path: `/estudio/${s.slug}`,
-      title: `${s.title} — ${brand}`,
+      title: s.seoTitle || `${s.title} — ${brand}`,
       description: s.description || seo.description || '',
       type: 'article',
       ogImage: OG_IMAGE,
