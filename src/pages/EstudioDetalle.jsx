@@ -8,6 +8,7 @@ import AuthorByline from '../components/AuthorByline';
 import Breadcrumb from '../components/Breadcrumb';
 import JsonLd from '../components/JsonLd';
 import ScrapbookGallery from '../components/ScrapbookGallery/ScrapbookGallery';
+import ShareButton from '../components/ShareButton';
 import BibleCta from '../components/BibleCta';
 import { studyBySlug, STUDIES, STUDY_CATEGORIES } from '../data/estudios';
 import { seriesForStudy } from '../data/series';
@@ -184,6 +185,11 @@ export default function EstudioDetalle() {
                 </span>
               </div>
               <AuthorByline published={study.published} updated={study.updated} />
+              <ShareButton
+                path={`/estudio/${study.slug}/`}
+                title={study.h1Busqueda || study.title}
+                label="Compartir estudio"
+              />
             </header>
 
             {(study.aliases.length > 0 || study.tags.length > 0) && (
