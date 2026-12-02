@@ -9,7 +9,7 @@ import ApologeticaFasciculo from './ApologeticaFasciculo';
  */
 const COPY = {
   eyebrow: 'Para miembros y estudiantes de Shincheonji',
-  h1Line1: '100 preguntas,',
+  h1Line1: '100 preguntas a Shincheonji,',
   h1Line2: 'solo con la Biblia',
   lead:
     'Shincheonji invita a un examen público de 100 preguntas sobre el Apocalipsis. Aquí tienes otras 100, y se responden de una sola manera: leyendo el versículo. Lo tienes delante, en el griego en que se escribió y en español, para que lo compruebes tú.',

@@ -9,8 +9,8 @@
 export const SHINCHEONJI_PATH = '/apologetica/shincheonji';
 export const SHINCHEONJI_EN_PATH = '/en/apologetics/shincheonji';
 
-export const shincheonjiSeo = brand => ({
-  title: `100 preguntas, solo con la Biblia — ${brand}`,
+export const shincheonjiSeo = () => ({
+  title: 'Shincheonji: 100 preguntas respondidas solo con la Biblia',
   description:
     'Para miembros y estudiantes de Shincheonji: 100 preguntas que se responden leyendo el versículo, en el griego del Codex Sinaiticus y en español, sin recortes.'
 });
