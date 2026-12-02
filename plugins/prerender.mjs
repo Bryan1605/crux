@@ -33,13 +33,15 @@ function headFor(route, { origin }) {
   const url = `${origin}${route.path === '/' ? '/' : `${route.path}/`}`;
   const image = `${origin}${route.ogImage || OG_IMAGE}`;
   const lang = route.lang || 'es';
+  const isMirror = Boolean(process.env.BASE_PATH && process.env.BASE_PATH !== '/');
+  const robots = !isMirror && route.indexable ? 'index, follow' : 'noindex, follow';
   const tags = [
     `<link rel="canonical" href="${escapeHtml(url)}" />`,
     ...(route.alternates || []).map(a => {
       const href = `${origin}${a.path === '/' ? '/' : `${a.path}/`}`;
       return `<link rel="alternate" hreflang="${escapeHtml(a.hreflang)}" href="${escapeHtml(href)}" />`;
     }),
-    `<meta name="robots" content="${route.indexable ? 'index, follow' : 'noindex, follow'}" />`,
+    `<meta name="robots" content="${robots}" />`,
     `<meta property="og:type" content="${escapeHtml(route.type || 'website')}" />`,
     `<meta property="og:site_name" content="${escapeHtml(siteConfig().marca?.nombre || 'Crux')}" />`,
     `<meta property="og:locale" content="${lang === 'en' ? 'en_US' : 'es_ES'}" />`,
