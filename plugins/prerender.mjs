@@ -113,12 +113,27 @@ function headFor(route, { origin }) {
   const faqNode = route.faqItems?.length
     ? faqPageSchema(route.faqItems, url, { inLanguage: lang, origin })
     : null;
+  const baseOrigin = origin.replace(/\/$/, '');
+  const itemListNode = route.seriesItems?.length
+    ? {
+        '@type': 'ItemList',
+        '@id': `${url}#itemlist`,
+        name: route.breadcrumbs?.[route.breadcrumbs.length - 1]?.label || route.title,
+        numberOfItems: route.seriesItems.length,
+        itemListElement: route.seriesItems.map((item, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          url: `${baseOrigin}/estudio/${item.slug}/`,
+          name: item.h1Busqueda || item.title
+        }))
+      }
+    : null;
 
   const jsonld = pageGraphSchema({
     site,
     autor,
     lang,
-    extra: [pageNode, crumbNode, faqNode],
+    extra: [pageNode, crumbNode, faqNode, itemListNode],
     origin
   });
 

@@ -30,6 +30,7 @@ import { GUIA_DATES, guiaLecturaSeo } from '../src/lib/guiaSeo.js';
 import { hebreoSeo } from '../src/lib/hebreoSeo.js';
 import { libroSeo, librosIndexSeo } from '../src/lib/librosSeo.js';
 import { ogImageForRoute } from '../src/lib/og.js';
+import { seriesSeo } from '../src/lib/seriesSeo.js';
 import { TEOLOGIA_DEFAULT_DATES, teologiaCapituloSeo, teologiaSeo } from '../src/lib/teologiaSeo.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -410,6 +411,26 @@ export function siteRoutes() {
         indexable: true
       });
     }
+  }
+
+  const studyMap = new Map(studies.map(s => [s.slug, s]));
+  for (const sr of readJson('series.json', [])) {
+    if (!sr?.slug) continue;
+    const items = (sr.estudios || []).map(slug => studyMap.get(slug)).filter(Boolean);
+    routes.push({
+      path: `/series/${sr.slug}`,
+      ...seriesSeo(sr, brand),
+      type: 'article',
+      published: sr.published,
+      lastmod: sr.updated || sr.published,
+      breadcrumbs: [
+        { label: 'Inicio', to: '/' },
+        { label: 'Temas', to: '/temas/' },
+        { label: sr.title, to: `/series/${sr.slug}/` }
+      ],
+      seriesItems: items,
+      indexable: true
+    });
   }
 
   return routes.map(r => ({

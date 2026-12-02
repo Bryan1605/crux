@@ -52,6 +52,7 @@ const PAGINAS = [
   '/videos',
   '/concilios',
   '/temas',
+  '/series/trinidad',
   '/autor/',
   '/teologia/',
   '/apologetica/shincheonji',

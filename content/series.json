@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "trinidad",
+    "title": "La Trinidad en la Biblia",
+    "seoTitle": "La Trinidad en la Biblia: Padre, Hijo y Espíritu | Crux",
+    "description": "Serie de 6 estudios bíblicos sobre la Trinidad: encarnación, kenosis (Flp 2:5-11), deidad del Hijo, persona del Espíritu Santo y refutación patrística.",
+    "intro": "Seis fichas ordenadas para estudiar cómo enseña la Escritura la unidad de Dios en tres personas —Padre, Hijo y Espíritu Santo—, desde la encarnación y Filipenses 2 hasta la respuesta bíblica y patrística frente al arrianismo moderno.",
+    "published": "2026-11-28",
+    "updated": "2026-11-28",
+    "estudios": [
+      "01-fundamentos--36-la-trinidad",
+      "01-fundamentos--29-encarnacion",
+      "01-fundamentos--32-kenosis",
+      "01-fundamentos--39-el-espiritu-santo-trinidad",
+      "01-fundamentos--41-la-persona-del-espiritu-santo",
+      "06-apologetica--trinidad-rescate-correspondiente"
+    ]
+  },
+  {
+    "slug": "seguridad-de-la-salvacion",
+    "title": "Seguridad de la salvación",
+    "seoTitle": "Seguridad de la salvación: ¿se puede perder? | Crux",
+    "description": "Serie de 7 estudios sobre la seguridad eterna: perdón, justificación, regeneración, sello del Espíritu (Ef 1:13-14) y por qué la salvación no se pierde.",
+    "intro": "Siete pasos por los fundamentos soteriológicos del Nuevo Testamento para responder con el texto bíblico si la salvación es definitiva o depende de obras posteriores: perdón, justificación, reconciliación, nuevo nacimiento y el sello del Espíritu.",
+    "published": "2026-11-28",
+    "updated": "2026-11-28",
+    "estudios": [
+      "01-fundamentos--01-perdon",
+      "01-fundamentos--02-justificacion",
+      "01-fundamentos--03-reconciliacion",
+      "01-fundamentos--26-regeneracion",
+      "01-fundamentos--21-sello-del-espiritu-santo",
+      "01-fundamentos--18-la-salvacion-no-se-pierde",
+      "01-fundamentos--06-puede-un-hijo-dejar-de-serlo"
+    ]
+  },
+  {
+    "slug": "parabolas-del-reino",
+    "title": "Parábolas del Reino",
+    "seoTitle": "Parábolas del Reino en Mateo 13 y Marcos 4 | Crux",
+    "description": "Recorrido por las 8 parábolas del Reino de Dios (Mt 13 y Mc 4): el sembrador, la mostaza, la levadura, el tesoro escondido, la cizaña y la red en el mar.",
+    "intro": "Las ocho parábolas del Reino predicadas por Jesús en Mateo 13 y Marcos 4 leídas en su secuencia canónica: cómo se recibe la Palabra, cómo crece el Reino entre oposición hasta el juicio final y qué exige el hallazgo del tesoro.",
+    "published": "2026-11-28",
+    "updated": "2026-11-28",
+    "estudios": [
+      "09-parabolas--01-reino--01-el-sembrador",
+      "09-parabolas--01-reino--02-la-semilla-que-crece",
+      "09-parabolas--01-reino--03-la-semilla-de-mostaza",
+      "09-parabolas--01-reino--04-la-levadura",
+      "09-parabolas--01-reino--05-el-tesoro-escondido",
+      "09-parabolas--01-reino--06-la-perla-de-gran-precio",
+      "09-parabolas--01-reino--07-la-cizana",
+      "09-parabolas--01-reino--08-la-red-en-el-mar"
+    ]
+  }
+]

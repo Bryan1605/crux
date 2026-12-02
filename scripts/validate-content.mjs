@@ -750,10 +750,53 @@ export function validateAutor(obj, _slug, ctx = {}) {
   return true;
 }
 
+export function validateSeries(arr, _slug, ctx = {}) {
+  const label = 'series';
+  if (!Array.isArray(arr) || !arr.length) {
+    throw new Error(`${label}: debe ser un array no vacío`);
+  }
+  const seen = new Set();
+  for (const [i, item] of arr.entries()) {
+    const at = `${label}[${i}]`;
+    if (!isObject(item)) throw new Error(`${at}: debe ser objeto`);
+    const slug = required(item, 'slug', 'string', at).trim();
+    if (!/^[a-z0-9-]+$/.test(slug)) {
+      throw new Error(`${at}: "slug" (${slug}) debe usar solo minúsculas, números y guiones`);
+    }
+    if (seen.has(slug)) throw new Error(`${at}: slug repetido "${slug}"`);
+    seen.add(slug);
+    if (!required(item, 'title', 'string', at).trim()) throw new Error(`${at}: "title" vacío`);
+    if (!required(item, 'seoTitle', 'string', at).trim()) throw new Error(`${at}: "seoTitle" vacío`);
+    const desc = required(item, 'description', 'string', at).trim();
+    if (!desc) throw new Error(`${at}: "description" vacío`);
+    if (desc.includes('…') || desc.includes('...')) {
+      throw new Error(`${at}: "description" truncada con puntos suspensivos`);
+    }
+    if (!required(item, 'intro', 'string', at).trim()) throw new Error(`${at}: "intro" vacío`);
+    for (const k of ['published', 'updated']) {
+      const v = required(item, k, 'string', at);
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(v)) throw new Error(`${at}: "${k}" debe tener formato AAAA-MM-DD`);
+    }
+    const estudios = required(item, 'estudios', 'array', at);
+    if (!estudios.length) throw new Error(`${at}: "estudios" vacío`);
+    const seenStudies = new Set();
+    for (const st of estudios) {
+      if (!isString(st) || !st.trim()) throw new Error(`${at}: elemento de "estudios" vacío`);
+      if (seenStudies.has(st)) throw new Error(`${at}: estudio repetido "${st}"`);
+      seenStudies.add(st);
+      if (ctx.studySlugs && !ctx.studySlugs.has(st)) {
+        throw new Error(`${at}: estudio inexistente "${st}"`);
+      }
+    }
+  }
+  return true;
+}
+
 // --- mapa para content-api ---
 export const VALIDATORS = {
   site: validateSite,
   autor: validateAutor,
+  series: validateSeries,
   categorias: validateCategorias,
   temas: validateTemas,
   estudio: validateEstudio,

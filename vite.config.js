@@ -200,6 +200,12 @@ function contentGuard() {
           }
           if (desc) seenDesc.add(desc);
         }
+        const seriesFile = path.join(CONTENT, 'series.json');
+        if (fs.existsSync(seriesFile)) {
+          validate('series', JSON.parse(fs.readFileSync(seriesFile, 'utf8')), undefined, {
+            studySlugs: new Set((idx.studies || []).map(s => s.slug))
+          });
+        }
       } catch (e) {
         errors.push(`No se pudieron regenerar los índices (estudios/búsqueda) → ${e.message}`);
       }

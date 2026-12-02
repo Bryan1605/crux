@@ -31,6 +31,7 @@ import Videos from './pages/Videos';
 import Concilios from './pages/Concilios';
 import Buscar from './pages/Buscar';
 import Temas from './pages/Temas';
+import SerieDetalle from './pages/SerieDetalle';
 import Autor from './pages/Autor';
 import NotFound from './pages/NotFound';
 
@@ -171,6 +172,7 @@ export default function App() {
           <Route path="/concilios" element={<Concilios />} />
           <Route path="/buscar" element={<Buscar />} />
           <Route path="/temas" element={<Temas />} />
+          <Route path="/series/:slug" element={<SerieDetalle />} />
           <Route path="/autor" element={<Autor />} />
           <Route
             path="/apologetica/shincheonji"
