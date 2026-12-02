@@ -18,6 +18,9 @@ const DEFAULTS = {
     logo: '/img/cruxlogoBlanco.png',
     tagline: 'Estudios, videos y notas para aprender la Escritura con fundamento.'
   },
+  contacto: {
+    email: 'bryandacolsan@gmail.com'
+  },
   nav: [
     {
       label: 'Estudio',

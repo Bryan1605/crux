@@ -59,7 +59,7 @@ function ScrollToTop() {
 }
 
 function SiteFooter({ site }) {
-  const { footer, marca } = site;
+  const { footer, marca, contacto } = site;
   return (
     <footer className="site-footer">
       <div className="container">
@@ -72,6 +72,7 @@ function SiteFooter({ site }) {
             {footer.links.map((link, i) => (
               <Link key={i} to={link.href}>{link.label}</Link>
             ))}
+            {contacto?.email && <a href={`mailto:${contacto.email}`}>Contacto</a>}
           </nav>
         </div>
         <div className="site-footer__note">

@@ -101,6 +101,14 @@ export function validateSite(obj) {
 
   required(obj, 'personajesCategoryId', 'string', 'site');
 
+  const contacto = optional(obj, 'contacto', 'object', 'site', undefined);
+  if (contacto) {
+    const email = optional(contacto, 'email', 'string', 'contacto', '');
+    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      throw new Error('contacto: "email" no parece válido');
+    }
+  }
+
   const apariencia = optional(obj, 'apariencia', 'object', 'site', undefined);
   if (apariencia) {
     const accent = optional(apariencia, 'accent', 'string', 'apariencia', '');
