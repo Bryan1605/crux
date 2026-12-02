@@ -24,7 +24,8 @@ import {
   articleSchema,
   breadcrumbSchema,
   faqPageSchema,
-  pageGraphSchema
+  pageGraphSchema,
+  videoObjectSchema
 } from '../src/lib/schema.js';
 import { SITE_URL } from '../src/lib/siteUrl.js';
 
@@ -129,11 +130,15 @@ function headFor(route, { origin }) {
       }
     : null;
 
+  const videoNodes = Array.isArray(route.videos)
+    ? route.videos.map(v => videoObjectSchema(v, url, { inLanguage: lang, origin })).filter(Boolean)
+    : [];
+
   const jsonld = pageGraphSchema({
     site,
     autor,
     lang,
-    extra: [pageNode, crumbNode, faqNode, itemListNode],
+    extra: [pageNode, crumbNode, faqNode, itemListNode, ...videoNodes],
     origin
   });
 

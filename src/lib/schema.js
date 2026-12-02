@@ -161,6 +161,27 @@ export function faqPageSchema(preguntas = [], pageUrl, { inLanguage = 'es', orig
   };
 }
 
+/** Nodo VideoObject para vídeos alojados e incrustados en /videos/. */
+export function videoObjectSchema(video, pageUrl, { inLanguage = 'es', origin = SITE_URL } = {}) {
+  if (!video?.id) return null;
+  const base = origin.replace(/\/$/, '');
+  const resolvedPage = canonicalPageUrl(pageUrl || '/videos/', base);
+  return {
+    '@type': 'VideoObject',
+    '@id': `${resolvedPage}#video-${video.id}`,
+    name: String(video.title || ''),
+    description: String(video.description || ''),
+    thumbnailUrl: [absoluteUrl(video.thumbnail || `/img/videos/${video.id}.webp`, base)],
+    uploadDate: String(video.date || ''),
+    embedUrl: `https://www.youtube-nocookie.com/embed/${video.id}`,
+    contentUrl: `https://www.youtube.com/watch?v=${video.id}`,
+    ...(video.duration ? { duration: video.duration } : {}),
+    ...(video.transcript ? { transcript: video.transcript } : {}),
+    publisher: { '@id': `${base}/#organization` },
+    inLanguage
+  };
+}
+
 /** Empaqueta varios nodos en un único grafo JSON-LD Schema.org. */
 export function graphSchema(nodes = []) {
   return {

@@ -81,9 +81,20 @@ function contentGuard() {
       };
       const readJson = name => JSON.parse(fs.readFileSync(path.join(CONTENT, `${name}.json`), 'utf8'));
 
-      for (const name of ['videos', 'slides', 'versiculos', 'anuncios', 'site', 'categorias', 'concilios', 'narraciones', 'obras-patristica']) {
+      for (const name of ['slides', 'versiculos', 'anuncios', 'site', 'categorias', 'concilios', 'narraciones', 'obras-patristica']) {
         const file = path.join(CONTENT, `${name}.json`);
         if (fs.existsSync(file)) check(name, () => readJson(name));
+      }
+
+      const videosFile = path.join(CONTENT, 'videos.json');
+      if (fs.existsSync(videosFile)) {
+        try {
+          validate('videos', readJson('videos'), undefined, {
+            imageExists: rel => fs.existsSync(path.join(PUBLIC, rel))
+          });
+        } catch (e) {
+          errors.push(`content/videos.json → ${e.message}`);
+        }
       }
 
       const autorFile = path.join(CONTENT, 'autor.json');

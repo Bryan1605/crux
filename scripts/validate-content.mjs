@@ -208,7 +208,7 @@ export function validateEstudio(raw, slug) {
   return true;
 }
 
-export function validateVideos(obj) {
+export function validateVideos(obj, _slug, ctx = {}) {
   if (!isArray(obj)) throw new Error('videos: debe ser array');
   for (const [i, v] of obj.entries()) {
     required(v, 'id', 'string', `videos[${i}]`);
@@ -219,6 +219,15 @@ export function validateVideos(obj) {
     if (v.id && !/^[A-Za-z0-9_-]{11}$/.test(v.id)) {
       throw new Error(`videos[${i}]: id no parece ID de YouTube (11 chars)`);
     }
+    const thumb = required(v, 'thumbnail', 'string', `videos[${i}]`);
+    if (!thumb.startsWith('/img/videos/') || !thumb.endsWith('.webp')) {
+      throw new Error(`videos[${i}]: thumbnail debe empezar por /img/videos/ y terminar en .webp`);
+    }
+    if (ctx.imageExists && !ctx.imageExists(thumb)) {
+      throw new Error(`videos[${i}]: no existe public${thumb}`);
+    }
+    optional(v, 'transcript', 'string', `videos[${i}]`, '');
+    optional(v, 'duration', 'string', `videos[${i}]`, '');
   }
   return true;
 }

@@ -242,6 +242,7 @@ export function siteRoutes() {
       title: `${brand} — Videos`,
       description: seo.description || '',
       type: 'website',
+      videos,
       indexable: videos.length > 0
     },
     {
