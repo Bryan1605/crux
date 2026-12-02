@@ -1,10 +1,13 @@
-import { Suspense, lazy, useEffect, useRef, useState } from 'react';
+import { Suspense, lazy, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 
+import autor from '../../content/autor.json';
+import JsonLd from '../components/JsonLd';
 import LiquidSwap from '../components/LiquidSwap/LiquidSwap';
 import ScrollReveal from '../components/ScrollReveal/ScrollReveal';
 import StudyCard from '../components/StudyCard/StudyCard';
 import { assetUrl } from '../lib/assets';
+import { pageGraphSchema } from '../lib/schema';
 import { useSite, useSeo } from '../lib/site';
 
 const CrossLanyard = lazy(() => import('../components/CrossLanyard/CrossLanyard'));
@@ -162,6 +165,7 @@ export default function Home() {
   const actual = SLIDES[slide] || SLIDES[0];
 
   useSeo({ title: site.seo.title, description: site.seo.description });
+  const jsonLd = useMemo(() => pageGraphSchema({ site, autor }), [site]);
 
   useEffect(() => {
     const isDesktop = window.matchMedia('(min-width: 768px)').matches;
@@ -185,6 +189,7 @@ export default function Home() {
 
   return (
     <main id="main" className="home">
+      <JsonLd data={jsonLd} />
       {/* Hero: texto y buscador a la izquierda, la cruz ortodoxa colgando a la derecha */}
       <section className="hero" aria-labelledby="hero-title" ref={heroRef}>
         <div

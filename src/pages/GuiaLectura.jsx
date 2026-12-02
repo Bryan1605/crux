@@ -1,12 +1,15 @@
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 
+import autor from '../../content/autor.json';
 import BibleCta from '../components/BibleCta';
 import AuthorByline from '../components/AuthorByline';
+import JsonLd from '../components/JsonLd';
 import { BOOK_BY_ID } from '../data/exegesis';
 import { GREEK_GUIDE, HEBREW_GUIDE } from '../data/guiaLectura';
 import { GUIA_DATES, guiaLecturaSeo } from '../lib/guiaSeo';
-import { useSeo, useSite } from '../lib/site';
+import { AUTHOR_ID, articleSchema, pageGraphSchema } from '../lib/schema';
+import { SITE_URL, useSeo, useSite } from '../lib/site';
 
 import './Estudio.css';
 import './GuiaLectura.css';
@@ -481,7 +484,27 @@ export default function GuiaLectura() {
   const baseId = useId();
   const tabRefs = useRef({});
 
-  useSeo({ type: 'article', ...guiaLecturaSeo(site.marca.nombre) });
+  const guiaSeo = guiaLecturaSeo(site.marca.nombre);
+  useSeo({ type: 'article', ...guiaSeo });
+  const jsonLd = useMemo(
+    () =>
+      pageGraphSchema({
+        site,
+        autor,
+        extra: [
+          articleSchema({
+            titulo: guiaSeo.title,
+            descripcion: guiaSeo.description,
+            url: `${SITE_URL}/exegesis/guia/`,
+            imagen: site.seo.ogImage,
+            publicado: GUIA_DATES.published,
+            actualizado: GUIA_DATES.updated,
+            autorId: AUTHOR_ID
+          })
+        ]
+      }),
+    [site, guiaSeo.title, guiaSeo.description]
+  );
 
   const langParam = params.get('lengua');
   const lang = langParam === 'hebreo' ? 'hebreo' : 'griego';
@@ -556,6 +579,7 @@ export default function GuiaLectura() {
 
   return (
     <main id="main" className="guia">
+      <JsonLd data={jsonLd} />
       <header className="page-head guia__head">
         <div className="container">
           <nav className="breadcrumb" aria-label="Migas de pan">

@@ -1,12 +1,15 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 
+import autor from '../../content/autor.json';
 import { BOOK_BY_ID, WITNESS_ATTRIBUTION, exegesisPath, ntvPath } from '../data/exegesis';
 import { APOLOGETICA_FASCICULOS, apologeticaSeo } from '../lib/apologeticaSeo';
 import AuthorByline from '../components/AuthorByline';
+import JsonLd from '../components/JsonLd';
 import { greekMarks, spanishMarks } from '../lib/claves';
 import { splitOverline } from '../lib/greek';
-import { useSeo, useSite } from '../lib/site';
+import { AUTHOR_ID, articleSchema, pageGraphSchema } from '../lib/schema';
+import { SITE_URL, useSeo, useSite } from '../lib/site';
 import ApologeticaDoctrina from './ApologeticaDoctrina';
 
 import './Shincheonji.css';
@@ -354,7 +357,35 @@ export default function ApologeticaFasciculo({
   altLang = null
 }) {
   const site = useSite();
-  useSeo({ type: 'article', ...apologeticaSeo(slug, site.marca.nombre) });
+  const seoMeta = apologeticaSeo(slug, site.marca.nombre);
+  useSeo({ type: 'article', ...seoMeta });
+  const fasc = APOLOGETICA_FASCICULOS.find(f => f.slug === slug);
+  const pubDate =
+    slug === 'shincheonji-en'
+      ? '2026-12-01'
+      : fasc?.published || data.fuente?.actualizado || '';
+  const updDate = data.fuente?.actualizado || fasc?.updated || pubDate;
+  const pagePath = seoMeta.path || (slug === 'shincheonji-en' ? '/en/apologetics/shincheonji' : `/apologetica/${slug}`);
+  const jsonLd = useMemo(() => {
+    const url = `${SITE_URL}${pagePath}/`;
+    return pageGraphSchema({
+      site,
+      autor,
+      lang,
+      extra: [
+        articleSchema({
+          titulo: seoMeta.title,
+          descripcion: seoMeta.description,
+          url,
+          imagen: seoMeta.ogImage || site.seo.ogImage,
+          publicado: pubDate,
+          actualizado: updDate,
+          autorId: AUTHOR_ID,
+          inLanguage: lang
+        })
+      ]
+    });
+  }, [site, lang, pagePath, seoMeta, pubDate, updDate]);
   const [params, setParams] = useSearchParams();
   const ui = UI[lang] || UI.es;
   const hasDoctrina = Boolean(doctrina);
@@ -449,6 +480,7 @@ export default function ApologeticaFasciculo({
 
   return (
     <main id="main" className="scj-page" lang={lang}>
+      <JsonLd data={jsonLd} />
       <header className="scj-head">
         <div className="container">
           <div className="scj-head__top">
@@ -465,19 +497,7 @@ export default function ApologeticaFasciculo({
             {copy.h1Line2}
           </h1>
           <p className="lead">{copy.lead}</p>
-          <AuthorByline
-            published={
-              lang === 'en' && slug === 'shincheonji'
-                ? '2026-12-01'
-                : APOLOGETICA_FASCICULOS.find(f => f.slug === slug)?.published || data.fuente?.actualizado || ''
-            }
-            updated={
-              data.fuente?.actualizado ||
-              APOLOGETICA_FASCICULOS.find(f => f.slug === slug)?.updated ||
-              ''
-            }
-            lang={lang}
-          />
+          <AuthorByline published={pubDate} updated={updDate} lang={lang} />
           <ul className="scj-chips" aria-label={ui.chipsAria}>
             {chips.map(c => (
               <li key={c}>{c}</li>

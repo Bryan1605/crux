@@ -1,10 +1,14 @@
+import { useMemo } from 'react';
 import { Link, useParams } from 'react-router-dom';
 
+import autor from '../../content/autor.json';
 import AuthorByline from '../components/AuthorByline';
+import JsonLd from '../components/JsonLd';
 import { BOOK_BY_ID } from '../data/exegesis';
 import { BOOKS_WITH_TRAD, CANON_LABEL, FUENTES, bloquesDe, libroById } from '../data/libros';
 import { libroSeo } from '../lib/librosSeo';
-import { useSite, useSeo } from '../lib/site';
+import { AUTHOR_ID, articleSchema, pageGraphSchema } from '../lib/schema';
+import { SITE_URL, useSite, useSeo } from '../lib/site';
 import NotFound from './NotFound';
 
 import './Estudio.css';
@@ -38,8 +42,30 @@ export default function LibroFicha() {
   const { id } = useParams();
   const site = useSite();
   const ficha = libroById(id);
+  const seo = ficha ? libroSeo(ficha, site.marca.nombre) : null;
   // Sin ficha no hay página: NotFound pone su propio título (un título vacío aquí no lo pisa).
-  useSeo(ficha ? { ...libroSeo(ficha, site.marca.nombre), type: 'article' } : {});
+  useSeo(seo ? { ...seo, type: 'article' } : {});
+
+  const jsonLd = useMemo(() => {
+    if (!ficha || !seo) return null;
+    const url = `${SITE_URL}/biblia/libros/${ficha.id}/`;
+    return pageGraphSchema({
+      site,
+      autor,
+      extra: [
+        articleSchema({
+          titulo: seo.title,
+          descripcion: seo.description,
+          url,
+          imagen: site.seo.ogImage,
+          publicado: ficha.published || ficha.updated,
+          actualizado: ficha.updated || ficha.published,
+          autorId: AUTHOR_ID
+        })
+      ]
+    });
+  }, [site, ficha, seo]);
+
   if (!ficha) return <NotFound />;
 
   const book = BOOK_BY_ID.get(ficha.id);
@@ -58,6 +84,7 @@ export default function LibroFicha() {
 
   return (
     <main id="main" className="libros ficha">
+      <JsonLd data={jsonLd} />
       <header className="page-head">
         <div className="container">
           <nav className="breadcrumb" aria-label="Migas de pan">

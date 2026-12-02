@@ -144,3 +144,14 @@ export function graphSchema(nodes = []) {
     '@graph': nodes.filter(Boolean)
   };
 }
+
+/** Construye el grafo completo de página compartiendo Organization, WebSite y Person. */
+export function pageGraphSchema({ site = {}, autor = {}, lang = 'es', extra = [], origin = SITE_URL }) {
+  return graphSchema([
+    organizationSchema(site, { origin }),
+    websiteSchema(site, lang, { origin }),
+    personSchema(autor, { origin }),
+    ...extra
+  ]);
+}
+

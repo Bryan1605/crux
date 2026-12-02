@@ -1,15 +1,18 @@
-import { Suspense, lazy, useEffect, useState } from 'react';
+import { Suspense, lazy, useEffect, useMemo, useState } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
 
+import autor from '../../content/autor.json';
 import { parseFrontmatter } from '../lib/frontmatter';
 import { renderProse } from '../lib/markdown';
 import AuthorByline from '../components/AuthorByline';
+import JsonLd from '../components/JsonLd';
 import ScrapbookGallery from '../components/ScrapbookGallery/ScrapbookGallery';
 import BibleCta from '../components/BibleCta';
 import { studyBySlug, STUDIES, STUDY_CATEGORIES } from '../data/estudios';
 import { FUNDAMENTOS_SLUG } from '../data/fundamentosDoctrina';
 import { PERSONAJES } from '../data/personajes';
-import { useSite, useSeo } from '../lib/site';
+import { AUTHOR_ID, articleSchema, pageGraphSchema } from '../lib/schema';
+import { SITE_URL, useSite, useSeo } from '../lib/site';
 
 import './Estudio.css';
 
@@ -26,12 +29,36 @@ export default function EstudioDetalle() {
   const study = studyBySlug(slug);
   const [doc, setDoc] = useState({ status: 'idle', html: '' });
 
+  const studyTitle = study ? `${study.title} — ${site.marca.nombre}` : `${site.marca.nombre} — Estudio`;
+  const studyDesc = study ? study.description : site.seo.description;
+  const studyImage = (study && study.portada) || site.seo.ogImage;
+
   useSeo({
-    title: study ? `${study.title} — ${site.marca.nombre}` : `${site.marca.nombre} — Estudio`,
-    description: study ? study.description : site.seo.description,
-    ogImage: (study && study.portada) || site.seo.ogImage,
+    title: studyTitle,
+    description: studyDesc,
+    ogImage: studyImage,
     type: 'article'
   });
+
+  const jsonLd = useMemo(() => {
+    if (!study) return null;
+    const url = `${SITE_URL}/estudio/${study.slug}/`;
+    return pageGraphSchema({
+      site,
+      autor,
+      extra: [
+        articleSchema({
+          titulo: studyTitle,
+          descripcion: studyDesc,
+          url,
+          imagen: studyImage,
+          publicado: study.published || study.updated,
+          actualizado: study.updated || study.published,
+          autorId: AUTHOR_ID
+        })
+      ]
+    });
+  }, [site, study, studyTitle, studyDesc, studyImage]);
 
   useEffect(() => {
     if (!study || slug === FUNDAMENTOS_SLUG) {
@@ -88,6 +115,7 @@ export default function EstudioDetalle() {
 
   return (
     <main id="main" className="study-detail">
+      <JsonLd data={jsonLd} />
       <article className="container">
         <nav className="breadcrumb" aria-label="Migas de pan">
           <Link to="/">Inicio</Link>

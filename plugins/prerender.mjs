@@ -19,10 +19,8 @@ import path from 'node:path';
 
 import { OG_IMAGE, autorData, escapeHtml, siteConfig, siteRoutes } from '../scripts/routes-lib.mjs';
 import {
-  graphSchema,
-  organizationSchema,
-  personSchema,
-  websiteSchema
+  articleSchema,
+  pageGraphSchema
 } from '../src/lib/schema.js';
 import { SITE_URL } from '../src/lib/siteUrl.js';
 
@@ -66,9 +64,8 @@ function headFor(route, { origin }) {
 
   const site = siteConfig();
   const autor = autorData();
-  const orgNode = organizationSchema(site, { origin });
-  const webNode = websiteSchema(site, lang, { origin });
-  const personNode = personSchema(autor, { origin });
+  const authorId = `${origin.replace(/\/$/, '')}/autor/#person`;
+  const websiteId = `${origin.replace(/\/$/, '')}/#website`;
 
   const pageNode =
     route.path === '/'
@@ -81,20 +78,38 @@ function headFor(route, { origin }) {
             description: route.description,
             url,
             inLanguage: lang,
-            mainEntity: { '@id': personNode['@id'] },
-            isPartOf: { '@id': webNode['@id'] }
+            mainEntity: { '@id': authorId },
+            isPartOf: { '@id': websiteId }
           }
-        : {
-            '@type': route.type === 'article' ? 'Article' : 'WebPage',
-            '@id': `${url}#${route.type === 'article' ? 'article' : 'webpage'}`,
-            name: route.title,
-            description: route.description,
-            url,
-            inLanguage: lang,
-            isPartOf: { '@id': webNode['@id'] }
-          };
+        : route.type === 'article'
+          ? articleSchema({
+              titulo: route.title,
+              descripcion: route.description,
+              url,
+              imagen: image,
+              publicado: route.published || route.lastmod,
+              actualizado: route.lastmod || route.published,
+              autorId: authorId,
+              inLanguage: lang,
+              origin
+            })
+          : {
+              '@type': 'WebPage',
+              '@id': `${url}#webpage`,
+              name: route.title,
+              description: route.description,
+              url,
+              inLanguage: lang,
+              isPartOf: { '@id': websiteId }
+            };
 
-  const jsonld = graphSchema([orgNode, webNode, personNode, pageNode]);
+  const jsonld = pageGraphSchema({
+    site,
+    autor,
+    lang,
+    extra: pageNode ? [pageNode] : [],
+    origin
+  });
 
   tags.push(`<script type="application/ld+json">${escapeJson(jsonld)}</script>`);
   return tags.join('\n    ');

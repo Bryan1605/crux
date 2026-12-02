@@ -1,10 +1,12 @@
-import { Fragment } from 'react';
+import { Fragment, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 
 import autor from '../../content/autor.json';
+import JsonLd from '../components/JsonLd';
 import { assetUrl } from '../lib/assets';
 import { autorSeo } from '../lib/autorSeo';
-import { useSeo, useSite } from '../lib/site';
+import { AUTHOR_ID, WEBSITE_ID, pageGraphSchema } from '../lib/schema';
+import { SITE_URL, useSeo, useSite } from '../lib/site';
 
 import './Estudio.css';
 import './Autor.css';
@@ -29,6 +31,28 @@ export default function Autor() {
 
   useSeo({ ...seo, type: 'website' });
 
+  const pageUrl = `${SITE_URL}/autor/`;
+  const jsonLd = useMemo(
+    () =>
+      pageGraphSchema({
+        site,
+        autor,
+        extra: [
+          {
+            '@type': 'ProfilePage',
+            '@id': `${pageUrl}#profilepage`,
+            name: seo.title,
+            description: seo.description,
+            url: pageUrl,
+            inLanguage: 'es',
+            mainEntity: { '@id': AUTHOR_ID },
+            isPartOf: { '@id': WEBSITE_ID }
+          }
+        ]
+      }),
+    [site, pageUrl, seo.title, seo.description]
+  );
+
   const crumbs = [
     { label: 'Inicio', to: '/' },
     { label: 'Autor', to: '/autor/' }
@@ -36,6 +60,7 @@ export default function Autor() {
 
   return (
     <main id="main" className="autor-page">
+      <JsonLd data={jsonLd} />
       <header className="page-head">
         <div className="container">
           <nav className="breadcrumb" aria-label="Migas de pan">

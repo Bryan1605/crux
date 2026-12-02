@@ -1,15 +1,18 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 
+import autor from '../../content/autor.json';
 import SkewedCarousel from '../components/SkewedCarousel/SkewedCarousel';
 import ScrapbookGallery from '../components/ScrapbookGallery/ScrapbookGallery';
 import Lightbox from '../components/Lightbox/Lightbox';
 import CycleTimeline from '../components/CycleTimeline/CycleTimeline';
 import AuthorByline from '../components/AuthorByline';
+import JsonLd from '../components/JsonLd';
 import { parseFrontmatter } from '../lib/frontmatter';
 import { renderProse } from '../lib/markdown';
 import { PERSONAJES, personajeBySlug } from '../data/personajes';
-import { useSite, useSeo } from '../lib/site';
+import { AUTHOR_ID, articleSchema, pageGraphSchema } from '../lib/schema';
+import { SITE_URL, useSite, useSeo } from '../lib/site';
 
 import './Estudio.css';
 import './Personaje.css';
@@ -25,11 +28,34 @@ export default function Personaje() {
   const personajesCat = site.personajesCategoryId;
   const personaje = personajeBySlug(slug);
 
+  const pTitle = personaje ? `${personaje.nombre} — ${site.marca.nombre}` : `${site.marca.nombre} — Personaje`;
+  const pDesc = personaje ? personaje.resumen : site.seo.description;
+
   useSeo({
-    title: personaje ? `${personaje.nombre} — ${site.marca.nombre}` : `${site.marca.nombre} — Personaje`,
-    description: personaje ? personaje.resumen : site.seo.description,
+    title: pTitle,
+    description: pDesc,
     type: 'article'
   });
+
+  const jsonLd = useMemo(() => {
+    if (!personaje) return null;
+    const url = `${SITE_URL}/estudio/personajes/${personaje.slug}/`;
+    return pageGraphSchema({
+      site,
+      autor,
+      extra: [
+        articleSchema({
+          titulo: pTitle,
+          descripcion: pDesc,
+          url,
+          imagen: personaje.portada || site.seo.ogImage,
+          publicado: personaje.published || personaje.updated,
+          actualizado: personaje.updated || personaje.published,
+          autorId: AUTHOR_ID
+        })
+      ]
+    });
+  }, [site, personaje, pTitle, pDesc]);
 
   const [doc, setDoc] = useState({ status: 'idle', html: '' });
   const [lightboxIndex, setLightboxIndex] = useState(null);
@@ -87,6 +113,7 @@ export default function Personaje() {
 
   return (
     <main id="main" className="study-detail personaje">
+      <JsonLd data={jsonLd} />
       <article className="container">
         <nav className="breadcrumb" aria-label="Migas de pan">
           <Link to="/">Inicio</Link>
