@@ -161,7 +161,10 @@ export default function EstudioDetalle() {
               <p className="eyebrow">
                 {study.subcategory ? `${study.categoryLabel} · ${study.subcategory}` : study.categoryLabel}
               </p>
-              <h1>{study.title}</h1>
+              <h1>{study.h1Busqueda || study.title}</h1>
+              {study.h1Busqueda && (
+                <p className="study-detail__subtitle">{study.title}</p>
+              )}
               <p className="lead">{study.description}</p>
 
               <div className="study-detail__facts">

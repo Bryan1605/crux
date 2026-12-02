@@ -1,5 +1,6 @@
 ---
 title: "Información por la razón vs. Información por revelación"
+h1Busqueda: "Información frente a revelación: ¿cómo habla Dios hoy?"
 category: "01-fundamentos"
 subcategory: "La Escritura"
 description: "La información por la razón es el conocimiento que el ser humano puede obtener por su capacidad intelectual natural. La información por revelación es el conocimiento que el Espíritu Santo…"

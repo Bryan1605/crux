@@ -1,5 +1,6 @@
 ---
 title: "¿Puede un hijo de Dios dejar de serlo?"
+h1Busqueda: "¿Un hijo de Dios puede perder su adopción?"
 category: "01-fundamentos"
 subcategory: "Salvación"
 description: "No. La salvación es eterna, irrevocable y segura. Un hijo de Dios no puede dejar de serlo porque la salvación no depende de su desempeño sino de la fidelidad de Dios. El creyente es…"

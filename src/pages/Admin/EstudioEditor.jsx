@@ -116,16 +116,21 @@ const TEMPLATES = [
   }
 ];
 
-const emptyForm = category => ({
-  title: '',
-  category,
-  subcategory: '',
-  passage: '',
-  description: '',
-  tags: '',
-  aliases: '',
-  updated: new Date().toISOString().slice(0, 10)
-});
+const emptyForm = category => {
+  const today = new Date().toISOString().slice(0, 10);
+  return {
+    title: '',
+    h1Busqueda: '',
+    category,
+    subcategory: '',
+    passage: '',
+    description: '',
+    tags: '',
+    aliases: '',
+    published: today,
+    updated: today
+  };
+};
 
 export default function EstudioEditor({ onDirtyChange }) {
   const [index, setIndex] = useState(null);
@@ -206,12 +211,14 @@ export default function EstudioEditor({ onDirtyChange }) {
       const { data, body: md } = parseFrontmatter(raw);
       setForm({
         title: data.title || '',
+        h1Busqueda: data.h1Busqueda || '',
         category: data.category || '',
         subcategory: data.subcategory || '',
         passage: data.passage || '',
         description: data.description || '',
         tags: (data.tags || []).join(', '),
         aliases: (data.aliases || []).join(', '),
+        published: data.published || data.updated || new Date().toISOString().slice(0, 10),
         updated: data.updated || ''
       });
       setBody(md);
@@ -300,12 +307,14 @@ export default function EstudioEditor({ onDirtyChange }) {
     const raw = serializeFrontmatter(
       {
         title: form.title.trim(),
+        h1Busqueda: form.h1Busqueda.trim(),
         category: form.category,
         subcategory: form.subcategory.trim(),
         description: form.description.trim(),
         passage: form.passage.trim(),
         tags: form.tags.split(',').map(s => s.trim()).filter(Boolean),
         aliases: form.aliases.split(',').map(s => s.trim()).filter(Boolean),
+        published: form.published || form.updated,
         updated: form.updated
       },
       body
@@ -429,6 +438,14 @@ export default function EstudioEditor({ onDirtyChange }) {
                 />
               </Field>
             </div>
+
+            <Field label="H1 de búsqueda (opcional; sustituye al título como H1 visible)">
+              <input
+                value={form.h1Busqueda || ''}
+                onChange={e => set('h1Busqueda', e.target.value)}
+                placeholder="Ej. ¿Se puede perder la salvación por la conducta?"
+              />
+            </Field>
 
             <div className="admin__row">
               <Field label="Categoría">

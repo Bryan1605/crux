@@ -1,5 +1,6 @@
 ---
 title: "La Trinidad y el «rescate correspondiente» — refutación con la patrística"
+h1Busqueda: "La Trinidad y el rescate correspondiente frente a la patrística"
 category: "06-apologetica"
 description: "Un argumento frecuente de los Testigos de Jehová (y de otros antitrinitarios) sostiene que Jesús no puede ser Dios porque:"
 passage: "1 Timoteo 2:5-6"

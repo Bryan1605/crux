@@ -180,6 +180,13 @@ export function validateEstudio(raw, slug) {
   // raw ya viene parseado (frontmatter + body) por content-api
   const fm = raw.data || {};
   required(fm, 'title', 'string', `estudio/${slug}`);
+  if ('h1Busqueda' in fm && fm.h1Busqueda !== '') {
+    const h1 = required(fm, 'h1Busqueda', 'string', `estudio/${slug}`).trim();
+    if (!h1) throw new Error(`estudio/${slug}: h1Busqueda vacío`);
+    if (h1.toLowerCase() === slug.toLowerCase()) {
+      throw new Error(`estudio/${slug}: h1Busqueda no puede ser igual al nombre de archivo`);
+    }
+  }
   if (fm.portada && !isString(fm.portada)) throw new Error(`estudio/${slug}: portada debe ser texto`);
   if (fm.portada && !fm.portada.startsWith('/')) {
     throw new Error(`estudio/${slug}: portada debe empezar por /`);

@@ -520,6 +520,12 @@
   max-width: 60rem;
 }
 
+.study-detail__subtitle {
+  margin: calc(var(--sp-2) * -1) 0 0;
+  font-size: 0.95rem;
+  color: var(--faint);
+}
+
 .study-detail__facts {
   display: flex;
   flex-wrap: wrap;

@@ -183,6 +183,10 @@ function contentGuard() {
       try {
         const idx = writeIndexes(CONTENT);
         for (const s of idx.studies || []) {
+          const effH1 = (s.h1Busqueda || s.title || '').trim().toLowerCase();
+          if (!effH1 || effH1 === s.slug.toLowerCase()) {
+            errors.push(`content/estudios/${s.slug}.md → el H1 efectivo no puede ser igual al nombre de archivo`);
+          }
           if (!/^\d{4}-\d{2}-\d{2}$/.test(s.published || '') || !/^\d{4}-\d{2}-\d{2}$/.test(s.updated || '')) {
             errors.push(`content/estudios/${s.slug}.md → faltan fechas published/updated válidas (AAAA-MM-DD)`);
           }

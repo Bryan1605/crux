@@ -1,5 +1,6 @@
 ---
 title: "Plan práctico: Vencer la lujuria"
+h1Busqueda: "Cómo vencer la lujuria según la Biblia"
 category: "05-estudios"
 description: "Basado exclusivamente en la NTV (Nueva Traducción Viviente)."
 tags: ["estudio", "santificacion"]

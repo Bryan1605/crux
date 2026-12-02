@@ -1,5 +1,6 @@
 ---
 title: "¿Puede un hijo de Dios mejorar por su conducta el regalo de la Salvación?"
+h1Busqueda: "¿Se puede perder la salvación por la conducta?"
 category: "01-fundamentos"
 subcategory: "Salvación"
 description: "No. La salvación no es un premio ni un salario — es un regalo. Un regalo no se mejora con lo que el receptor hace. Si pudieras mejorarlo con tu conducta, ya no sería un regalo sino una…"

@@ -1,5 +1,6 @@
 ---
 title: "Análisis Soteriológico — NTV (Nueva Traducción Viviente)"
+h1Busqueda: "Soteriología bíblica: qué es la salvación según la Escritura"
 category: "04-doctrinas"
 description: "Análisis soteriológico basado en la NTV, traducción por equivalencia funcional."
 tags: ["doctrina/soteriologia", "estudio"]

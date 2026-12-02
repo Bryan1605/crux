@@ -1,5 +1,6 @@
 ---
 title: "Estudio: El dolor de la soltería y cómo ir a Cristo en medio de él"
+h1Busqueda: "Soltería y soledad cristiana: cómo buscar a Cristo"
 category: "05-estudios"
 description: "Basado exclusivamente en la NTV (Nueva Traducción Viviente)."
 tags: ["estudio", "vida-cristiana"]
