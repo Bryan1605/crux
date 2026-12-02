@@ -59,7 +59,7 @@ function ScrollToTop() {
 }
 
 function SiteFooter({ site }) {
-  const { footer, marca, contacto } = site;
+  const { footer, marca, contacto, redes = [] } = site;
   return (
     <footer className="site-footer">
       <div className="container">
@@ -73,6 +73,11 @@ function SiteFooter({ site }) {
               <Link key={i} to={link.href}>{link.label}</Link>
             ))}
             {contacto?.email && <a href={`mailto:${contacto.email}`}>Contacto</a>}
+            {redes.map((red, i) => (
+              <a key={red.url || i} href={red.url} target="_blank" rel="noopener noreferrer">
+                {red.nombre}
+              </a>
+            ))}
           </nav>
         </div>
         <div className="site-footer__note">

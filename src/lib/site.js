@@ -21,6 +21,9 @@ const DEFAULTS = {
   contacto: {
     email: 'bryandacolsan@gmail.com'
   },
+  redes: [
+    { nombre: 'Instagram', url: 'https://www.instagram.com/cruxbiblico/' }
+  ],
   nav: [
     {
       label: 'Estudio',
@@ -75,7 +78,7 @@ const DEFAULTS = {
       { label: 'Videos', href: '/videos' }
     ],
     copyright: '© {year} Crux',
-    note: 'Contenido del segundo cerebro bíblico'
+    note: 'Estudios bíblicos, exégesis y recursos abiertos para leer la Escritura con contexto.'
   },
   home: {
     hero: {

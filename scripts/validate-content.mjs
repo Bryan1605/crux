@@ -109,6 +109,16 @@ export function validateSite(obj) {
     }
   }
 
+  const redes = optional(obj, 'redes', 'array', 'site', []);
+  for (const [i, red] of redes.entries()) {
+    const at = `redes[${i}]`;
+    if (!isObject(red)) throw new Error(`${at}: debe ser objeto`);
+    const nombre = required(red, 'nombre', 'string', at).trim();
+    if (!nombre) throw new Error(`${at}: "nombre" vacío`);
+    const url = required(red, 'url', 'string', at).trim();
+    if (!/^https:\/\//.test(url)) throw new Error(`${at}: "url" debe empezar por https://`);
+  }
+
   const apariencia = optional(obj, 'apariencia', 'object', 'site', undefined);
   if (apariencia) {
     const accent = optional(apariencia, 'accent', 'string', 'apariencia', '');
