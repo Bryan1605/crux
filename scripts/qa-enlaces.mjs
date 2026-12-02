@@ -22,6 +22,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
 import puppeteer from 'puppeteer-core';
+import { SITE_URL } from '../src/lib/siteUrl.js';
 
 import { estudiosIndex, siteRoutes } from './routes-lib.mjs';
 import { ALL_BOOKS } from '../src/data/exegesis.js';
@@ -206,7 +207,7 @@ try {
     try {
       const res = await fetch(url, {
         redirect: 'follow',
-        headers: { 'user-agent': 'Mozilla/5.0 (compatible; crux-qa/1.0; +https://cruxestudios.com/)' },
+        headers: { 'user-agent': `Mozilla/5.0 (compatible; crux-qa/1.0; +${SITE_URL}/)` },
         signal: AbortSignal.timeout(20000)
       });
       if (res.status >= 400 && ![403, 429].includes(res.status)) return { rota: `${url} → ${res.status}` };

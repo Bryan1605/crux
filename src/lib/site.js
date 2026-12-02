@@ -6,6 +6,9 @@ import { useEffect, useState } from 'react';
 
 import siteData from '../../content/site.json';
 import { assetUrl } from './assets';
+import { SITE_URL } from './siteUrl';
+
+export { SITE_URL };
 
 // --- valores por defecto (los textos originales hardcodeados) ---
 const DEFAULTS = {
@@ -225,7 +228,7 @@ export function useSite() {
 }
 
 /**
- * SEO por página: título, descripción, OG y Twitter.
+ * SEO por página: título, descripción, canonical, OG y Twitter sobre SITE_URL.
  */
 export function useSeo({ title, description, ogImage, type = 'website' }) {
   const site = useSite();
@@ -236,14 +239,16 @@ export function useSeo({ title, description, ogImage, type = 'website' }) {
 
     if (t) document.title = t;
 
-    let metaDesc = document.querySelector('meta[name="description"]');
-    if (!metaDesc) {
-      metaDesc = document.createElement('meta');
-      metaDesc.name = 'description';
-      document.head.appendChild(metaDesc);
-    }
-    if (d) metaDesc.content = d;
-
+    const setMetaName = (name, content) => {
+      if (!content) return;
+      let el = document.querySelector(`meta[name="${name}"]`);
+      if (!el) {
+        el = document.createElement('meta');
+        el.setAttribute('name', name);
+        document.head.appendChild(el);
+      }
+      el.content = content;
+    };
     const setOG = (prop, content) => {
       if (!content) return;
       let el = document.querySelector(`meta[property="${prop}"]`);
@@ -254,25 +259,45 @@ export function useSeo({ title, description, ogImage, type = 'website' }) {
       }
       el.content = content;
     };
-    // Los rastreadores necesitan URL absolutas: una ruta «/img/...» no les sirve.
-    const absolute = value => {
-      try {
-        return new URL(value, window.location.href).href;
-      } catch {
-        return value;
+
+    const stripBase = pathname => {
+      const base = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');
+      if (base && pathname.startsWith(base)) {
+        const rest = pathname.slice(base.length);
+        return rest.startsWith('/') ? rest : `/${rest}`;
       }
+      return pathname;
+    };
+    const rawPath = stripBase(typeof window !== 'undefined' ? window.location.pathname : '/');
+    const canonicalPath = rawPath === '/' ? '/' : rawPath.endsWith('/') ? rawPath : `${rawPath}/`;
+    const canonicalUrl = `${SITE_URL}${canonicalPath}`;
+
+    const absolute = value => {
+      const s = String(value || '');
+      if (/^https?:\/\//i.test(s)) return s;
+      const clean = stripBase(s.startsWith('/') ? s : `/${s}`);
+      return `${SITE_URL}${clean}`;
     };
     const image = absolute(img || site.seo.ogImage);
 
+    let linkCanonical = document.querySelector('link[rel="canonical"]');
+    if (!linkCanonical) {
+      linkCanonical = document.createElement('link');
+      linkCanonical.setAttribute('rel', 'canonical');
+      document.head.appendChild(linkCanonical);
+    }
+    linkCanonical.href = canonicalUrl;
+
+    setMetaName('description', d);
     setOG('og:title', t);
     setOG('og:description', d);
-    setOG('og:url', window.location.href);
+    setOG('og:url', canonicalUrl);
     setOG('og:image', image);
     setOG('og:type', type);
-    setOG('twitter:card', 'summary_large_image');
-    setOG('twitter:title', t);
-    setOG('twitter:description', d);
-    setOG('twitter:image', image);
+    setMetaName('twitter:card', 'summary_large_image');
+    setMetaName('twitter:title', t);
+    setMetaName('twitter:description', d);
+    setMetaName('twitter:image', image);
   }, [site, title, description, ogImage, type]);
 }
 

@@ -12,6 +12,7 @@ import { validate } from './scripts/validate-content.mjs';
 import { APOLOGETICA_FASCICULOS } from './src/lib/apologeticaSeo.js';
 import { checkClaves } from './src/lib/claves.js';
 import { checkTimelineLabels } from './src/lib/timeline.js';
+import { SITE_URL } from './src/lib/siteUrl.js';
 import { BOOK_BY_ID } from './src/data/exegesis.js';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
@@ -311,7 +312,7 @@ function seoFiles(env) {
 
 /** URL pública del sitio, sin barra final. */
 function siteUrlFrom(env) {
-  return (env.SITE_URL || 'https://cruxestudios.com').replace(/\/$/, '');
+  return (env.SITE_URL || SITE_URL).replace(/\/$/, '');
 }
 
 export default defineConfig(({ mode }) => {

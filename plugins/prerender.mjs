@@ -18,6 +18,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 import { OG_IMAGE, escapeHtml, siteConfig, siteRoutes } from '../scripts/routes-lib.mjs';
+import { SITE_URL } from '../src/lib/siteUrl.js';
 
 /** Escapa lo que entra dentro de un `<script type="application/ld+json">`. */
 const escapeJson = value => JSON.stringify(value).replace(/</g, '\\u003c');
@@ -60,6 +61,7 @@ function headFor(route, { origin }) {
       ? {
           '@context': 'https://schema.org',
           '@type': 'WebSite',
+          '@id': `${origin}/#website`,
           name: siteConfig().marca?.nombre || 'Crux',
           url: `${origin}/`,
           inLanguage: lang,
@@ -72,11 +74,12 @@ function headFor(route, { origin }) {
       : {
           '@context': 'https://schema.org',
           '@type': route.type === 'article' ? 'Article' : 'WebPage',
+          '@id': `${url}#${route.type === 'article' ? 'article' : 'webpage'}`,
           name: route.title,
           description: route.description,
           url,
           inLanguage: lang,
-          isPartOf: { '@type': 'WebSite', name: siteConfig().marca?.nombre || 'Crux', url: `${origin}/` }
+          isPartOf: { '@type': 'WebSite', '@id': `${origin}/#website`, name: siteConfig().marca?.nombre || 'Crux', url: `${origin}/` }
         };
 
   tags.push(`<script type="application/ld+json">${escapeJson(jsonld)}</script>`);
@@ -94,7 +97,7 @@ function htmlFor(shell, route, options) {
   return withDescription.replace('</head>', `  ${headFor(route, options)}\n  </head>`);
 }
 
-export default function prerender({ origin }) {
+export default function prerender({ origin = SITE_URL } = {}) {
   return {
     name: 'crux-prerender',
     apply: 'build',

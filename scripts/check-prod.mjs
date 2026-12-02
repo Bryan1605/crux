@@ -11,8 +11,9 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
 import { OG_IMAGE, escapeHtml, siteRoutes } from './routes-lib.mjs';
+import { SITE_URL } from '../src/lib/siteUrl.js';
 
-const BASE = (process.env.CRUX_BASE || 'https://cruxestudios.com').replace(/\/$/, '');
+const BASE = (process.env.CRUX_BASE || SITE_URL).replace(/\/$/, '');
 const CHROME = 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
 const OUT = join(process.env.TEMP || tmpdir(), 'opencode', 'crux', 'prod');
 
@@ -133,8 +134,10 @@ async function revisarHtml(route) {
     const faltas = [];
     if (res.status !== 200) faltas.push(`status ${res.status}`);
     if (!html.includes(`<title>${escapeHtml(route.title)}</title>`)) faltas.push('title');
-    if (!html.includes(`<link rel="canonical" href="${url}"`)) faltas.push('canonical');
-    if (!html.includes(`<meta property="og:image" content="${BASE}${OG_IMAGE}"`)) faltas.push('og:image');
+    const expectedCanonical = `${SITE_URL}${ruta}`;
+    const expectedOgImage = `${SITE_URL}${route.ogImage || OG_IMAGE}`;
+    if (!html.includes(`<link rel="canonical" href="${expectedCanonical}"`)) faltas.push('canonical');
+    if (!html.includes(`<meta property="og:image" content="${expectedOgImage}"`)) faltas.push('og:image');
     if (!html.includes(`<meta property="og:title" content="${escapeHtml(route.title)}"`)) faltas.push('og:title');
     if (route.indexable ? html.includes('noindex') : !html.includes('noindex')) {
       faltas.push(route.indexable ? 'noindex inesperado' : 'falta noindex');
