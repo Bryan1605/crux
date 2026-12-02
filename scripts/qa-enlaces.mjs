@@ -53,6 +53,7 @@ const PAGINAS = [
   '/concilios',
   '/temas',
   '/autor/',
+  '/teologia/',
   '/apologetica/shincheonji',
   '/apologetica/adventismo',
   '/apologetica/dispensacionalismo',

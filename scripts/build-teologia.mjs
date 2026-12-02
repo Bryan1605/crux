@@ -177,6 +177,17 @@ const SLUG_TITLES = {
   '09-Glosario-Terminos-Bibl-Teologicos': 'Glosario · Términos Bíblicos y Teológicos'
 };
 
+const SLUG_OVERRIDES = {
+  '09-Glosario-Terminos-Bibl-Teologicos': 'glosario-terminos-biblicos-y-teologicos'
+};
+
+export function chapterUrlSlug(slug) {
+  if (SLUG_OVERRIDES[slug]) return SLUG_OVERRIDES[slug];
+  const stripped = String(slug || '').replace(/^(?:Cap-)?\d+[A-Z]?-/i, '');
+  const clean = slugifyHeading(stripped).slice(0, 60).replace(/-+$/g, '');
+  return clean || slugifyHeading(slug).slice(0, 60);
+}
+
 function readableTitle(slug, rawTitle) {
   if (rawTitle) return String(rawTitle);
   if (SLUG_TITLES[slug]) return SLUG_TITLES[slug];
@@ -245,6 +256,7 @@ for (const vol of VOLUMES) {
     chapters.push({
       id: `${vol.id}/${slug}`,
       slug,
+      urlSlug: chapterUrlSlug(slug),
       code: shortCode(vol.id, fileName, idx),
       title: fullTitle.replace(/^Tomo [IVX]+ · (?:Capítulo \d+:\s*|Bloque [IVX]+(?:-B)?:\s*|Anexo Técnico:\s*)?/i, ''),
       fullTitle,
@@ -252,6 +264,8 @@ for (const vol of VOLUMES) {
       thesis,
       words,
       minutes,
+      published: '2026-11-15',
+      updated: '2026-11-15',
       file: `/textos/teologia/${vol.id}/${fileName}`,
       sections
     });

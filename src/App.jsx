@@ -136,6 +136,14 @@ export default function App() {
               </Suspense>
             }
           />
+          <Route
+            path="/teologia/:tomo/:capitulo"
+            element={
+              <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
+                <TeologiaSistematica />
+              </Suspense>
+            }
+          />
           <Route path="/estudio/personajes/:slug" element={<Personaje />} />
           <Route path="/estudio/:slug" element={<EstudioDetalle />} />
           <Route path="/biblia" element={<Biblia />} />

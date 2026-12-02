@@ -24,10 +24,11 @@ import { GUIA_DATES, guiaLecturaSeo } from '../src/lib/guiaSeo.js';
 import { hebreoSeo } from '../src/lib/hebreoSeo.js';
 import { libroSeo, librosIndexSeo } from '../src/lib/librosSeo.js';
 import { ogImageForRoute } from '../src/lib/og.js';
-import { teologiaSeo } from '../src/lib/teologiaSeo.js';
+import { TEOLOGIA_DEFAULT_DATES, teologiaCapituloSeo, teologiaSeo } from '../src/lib/teologiaSeo.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CONTENT = path.join(ROOT, 'content');
+const PUBLIC = path.join(ROOT, 'public');
 
 /** JSON de `content/`, o `fallback` si no existe o está mal formado. */
 function readJson(file, fallback) {
@@ -87,6 +88,15 @@ export function videosLista() {
   return readJson('videos.json', []);
 }
 
+/** Catálogo de Teología Sistemática (`public/textos/teologia/index.json`). */
+export function teologiaIndex() {
+  try {
+    return JSON.parse(fs.readFileSync(path.join(PUBLIC, 'textos', 'teologia', 'index.json'), 'utf8'));
+  } catch {
+    return { tomos: [] };
+  }
+}
+
 /**
  * Imagen de previsualización al compartir (1200×630, JPEG).
  * Se genera con `npm run og` y se publica desde `public/`.
@@ -144,6 +154,10 @@ export function siteRoutes() {
       ...teologiaSeo(brand),
       type: 'website',
       ogImage: OG_IMAGE,
+      breadcrumbs: [
+        { label: 'Inicio', to: '/' },
+        { label: 'Teología Sistemática', to: '/teologia/' }
+      ],
       indexable: true
     },
     {
@@ -321,6 +335,28 @@ export function siteRoutes() {
       ],
       indexable: true
     });
+  }
+
+  for (const tomo of teologiaIndex().tomos || []) {
+    for (const cap of tomo.chapters || []) {
+      const capPath = `/teologia/${tomo.id}/${cap.urlSlug}`;
+      routes.push({
+        path: capPath,
+        ...teologiaCapituloSeo(tomo, cap, brand),
+        type: 'article',
+        published: cap.published || TEOLOGIA_DEFAULT_DATES.published,
+        lastmod: cap.updated || TEOLOGIA_DEFAULT_DATES.updated,
+        breadcrumbs: [
+          { label: 'Inicio', to: '/' },
+          { label: 'Teología Sistemática', to: '/teologia/' },
+          { label: tomo.shortLabel || `Tomo ${tomo.num}`, to: `/teologia/?tomo=${tomo.id}` },
+          { label: cap.title, to: `${capPath}/` }
+        ],
+        prerenderFile: cap.file,
+        prerenderTitle: cap.title,
+        indexable: true
+      });
+    }
   }
 
   return routes.map(r => ({
