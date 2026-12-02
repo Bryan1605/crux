@@ -102,7 +102,7 @@ const ScrollReveal = ({
 
   return (
     <h2 ref={containerRef} className={`scroll-reveal ${containerClassName}`}>
-      <p className={`scroll-reveal-text ${textClassName}`}>{splitText}</p>
+      <span className={`scroll-reveal-text ${textClassName}`}>{splitText}</span>
     </h2>
   );
 };
