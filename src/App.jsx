@@ -87,14 +87,7 @@ export default function App() {
   const { marca, nav, home } = site;
 
   return (
-    <ClickSpark
-      sparkColor="#f4f4f5"
-      sparkSize={9}
-      sparkRadius={16}
-      sparkCount={8}
-      duration={380}
-    >
-      <BrowserRouter basename={import.meta.env.BASE_URL}>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
         <a className="skip-link" href="#main">
           Saltar al contenido
         </a>
@@ -113,7 +106,20 @@ export default function App() {
         <ScrollToTop />
         <MarqueeBar />
         <Routes>
-          <Route path="/" element={<Home />} />
+          <Route
+            path="/"
+            element={
+              <ClickSpark
+                sparkColor="#f4f4f5"
+                sparkSize={9}
+                sparkRadius={16}
+                sparkCount={8}
+                duration={380}
+              >
+                <Home />
+              </ClickSpark>
+            }
+          />
           <Route path="/estudio" element={<Estudio />} />
           <Route
             path="/teologia"
@@ -195,7 +201,6 @@ export default function App() {
           <Route path="*" element={<NotFound />} />
         </Routes>
         <SiteFooter site={site} />
-      </BrowserRouter>
-    </ClickSpark>
+    </BrowserRouter>
   );
 }

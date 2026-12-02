@@ -580,7 +580,7 @@ try {
   await pm.waitForSelector('.hero__copy h1', { timeout: 30000 });
   await wait(800);
   const { canvasCount, h2pCount, titular } = await pm.evaluate(() => ({
-    canvasCount: document.querySelectorAll('.hero__cross canvas, canvas').length,
+    canvasCount: document.querySelectorAll('.hero__cross canvas').length,
     h2pCount: document.querySelectorAll('h2 p').length,
     titular: Math.round(document.querySelector('.hero__copy h1').getBoundingClientRect().top)
   }));
