@@ -155,12 +155,26 @@ export default function Home() {
   const navigate = useNavigate();
   const hayVideos = VIDEOS.length > 0;
   const [slide, setSlide] = useState(0);
+  const [showCross, setShowCross] = useState(false);
   const heroRef = useRef(null);
   const stageRef = useRef(null);
   const cross = useCrossAnchor(heroRef, stageRef);
   const actual = SLIDES[slide] || SLIDES[0];
 
   useSeo({ title: site.seo.title, description: site.seo.description });
+
+  useEffect(() => {
+    const isDesktop = window.matchMedia('(min-width: 768px)').matches;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!isDesktop || reduced) return undefined;
+
+    if (typeof window.requestIdleCallback === 'function') {
+      const id = window.requestIdleCallback(() => setShowCross(true));
+      return () => window.cancelIdleCallback(id);
+    }
+    const timer = window.setTimeout(() => setShowCross(true), 150);
+    return () => window.clearTimeout(timer);
+  }, []);
 
   /** El buscador del héroe lleva a la búsqueda global con la consulta. */
   const onBuscar = event => {
@@ -181,9 +195,11 @@ export default function Home() {
         {/* La cruz ocupa todo el héroe, entre la imagen y el velo: pasa por detrás
             del texto y allí se oscurece como la imagen. */}
         <div className="hero__cross" aria-hidden="true">
-          <Suspense fallback={null}>
-            <CrossLanyard anchorX={cross.x} restY={cross.restY} position={[0, 0, cross.z]} />
-          </Suspense>
+          {showCross && (
+            <Suspense fallback={null}>
+              <CrossLanyard anchorX={cross.x} restY={cross.restY} position={[0, 0, cross.z]} />
+            </Suspense>
+          )}
         </div>
         <div className="hero__scrim" aria-hidden="true" />
         <div className="container hero__grid">
