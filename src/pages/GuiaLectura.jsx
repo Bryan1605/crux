@@ -9,6 +9,7 @@ import JsonLd from '../components/JsonLd';
 import { BOOK_BY_ID } from '../data/exegesis';
 import { GREEK_GUIDE, HEBREW_GUIDE } from '../data/guiaLectura';
 import { GUIA_DATES, guiaLecturaSeo } from '../lib/guiaSeo';
+import { ogImageForRoute } from '../lib/og';
 import { AUTHOR_ID, articleSchema, breadcrumbSchema, pageGraphSchema } from '../lib/schema';
 import { SITE_URL, useSeo, useSite } from '../lib/site';
 
@@ -486,7 +487,8 @@ export default function GuiaLectura() {
   const tabRefs = useRef({});
 
   const guiaSeo = guiaLecturaSeo(site.marca.nombre);
-  useSeo({ type: 'article', ...guiaSeo });
+  const gOgImage = ogImageForRoute('/exegesis/guia');
+  useSeo({ type: 'article', ...guiaSeo, ogImage: gOgImage });
   const fromHebreoTop = params.get('origen') === 'hebreo';
   const rawBackTop = params.get('volver') || '';
   const backBookTop = BOOK_BY_ID.get(rawBackTop);
@@ -517,7 +519,7 @@ export default function GuiaLectura() {
             titulo: guiaSeo.title,
             descripcion: guiaSeo.description,
             url: `${SITE_URL}/exegesis/guia/`,
-            imagen: site.seo.ogImage,
+            imagen: gOgImage,
             publicado: GUIA_DATES.published,
             actualizado: GUIA_DATES.updated,
             autorId: AUTHOR_ID
@@ -525,7 +527,7 @@ export default function GuiaLectura() {
           breadcrumbSchema(crumbs, `${SITE_URL}/exegesis/guia/`)
         ]
       }),
-    [site, guiaSeo.title, guiaSeo.description, crumbs]
+    [site, guiaSeo.title, guiaSeo.description, gOgImage, crumbs]
   );
 
   const langParam = params.get('lengua');

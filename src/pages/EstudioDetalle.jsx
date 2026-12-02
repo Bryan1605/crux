@@ -12,6 +12,7 @@ import BibleCta from '../components/BibleCta';
 import { studyBySlug, STUDIES, STUDY_CATEGORIES } from '../data/estudios';
 import { FUNDAMENTOS_SLUG } from '../data/fundamentosDoctrina';
 import { PERSONAJES } from '../data/personajes';
+import { ogImageForRoute } from '../lib/og';
 import { AUTHOR_ID, articleSchema, breadcrumbSchema, pageGraphSchema } from '../lib/schema';
 import { SITE_URL, useSite, useSeo } from '../lib/site';
 
@@ -32,7 +33,7 @@ export default function EstudioDetalle() {
 
   const studyTitle = study ? `${study.title} — ${site.marca.nombre}` : `${site.marca.nombre} — Estudio`;
   const studyDesc = study ? study.description : site.seo.description;
-  const studyImage = (study && study.portada) || site.seo.ogImage;
+  const studyImage = study ? ogImageForRoute(`/estudio/${study.slug}`) : site.seo.ogImage;
 
   useSeo({
     title: studyTitle,

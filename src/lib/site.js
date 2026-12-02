@@ -6,6 +6,7 @@ import { useEffect, useState } from 'react';
 
 import siteData from '../../content/site.json';
 import { assetUrl } from './assets';
+import { ogImageForRoute } from './og';
 import { SITE_URL } from './siteUrl';
 
 export { SITE_URL };
@@ -278,7 +279,7 @@ export function useSeo({ title, description, ogImage, type = 'website' }) {
       const clean = stripBase(s.startsWith('/') ? s : `/${s}`);
       return `${SITE_URL}${clean}`;
     };
-    const image = absolute(img || site.seo.ogImage);
+    const image = absolute(img || ogImageForRoute(rawPath));
 
     let linkCanonical = document.querySelector('link[rel="canonical"]');
     if (!linkCanonical) {

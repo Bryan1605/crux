@@ -8,6 +8,7 @@ import JsonLd from '../components/JsonLd';
 import { BOOK_BY_ID } from '../data/exegesis';
 import { BOOKS_WITH_TRAD, CANON_LABEL, FUENTES, bloquesDe, libroById } from '../data/libros';
 import { libroSeo } from '../lib/librosSeo';
+import { ogImageForRoute } from '../lib/og';
 import { AUTHOR_ID, articleSchema, breadcrumbSchema, pageGraphSchema } from '../lib/schema';
 import { SITE_URL, useSite, useSeo } from '../lib/site';
 import NotFound from './NotFound';
@@ -44,8 +45,9 @@ export default function LibroFicha() {
   const site = useSite();
   const ficha = libroById(id);
   const seo = ficha ? libroSeo(ficha, site.marca.nombre) : null;
+  const fOgImage = ficha ? ogImageForRoute(`/biblia/libros/${ficha.id}`) : site.seo.ogImage;
   // Sin ficha no hay página: NotFound pone su propio título (un título vacío aquí no lo pisa).
-  useSeo(seo ? { ...seo, type: 'article' } : {});
+  useSeo(seo ? { ...seo, ogImage: fOgImage, type: 'article' } : {});
 
   const crumbs = useMemo(
     () =>
@@ -70,7 +72,7 @@ export default function LibroFicha() {
           titulo: seo.title,
           descripcion: seo.description,
           url,
-          imagen: site.seo.ogImage,
+          imagen: fOgImage,
           publicado: ficha.published || ficha.updated,
           actualizado: ficha.updated || ficha.published,
           autorId: AUTHOR_ID
@@ -78,7 +80,7 @@ export default function LibroFicha() {
         breadcrumbSchema(crumbs, url)
       ]
     });
-  }, [site, ficha, seo, crumbs]);
+  }, [site, ficha, seo, fOgImage, crumbs]);
 
   if (!ficha) return <NotFound />;
 

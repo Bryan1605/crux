@@ -8,6 +8,7 @@ import AuthorByline from '../components/AuthorByline';
 import JsonLd from '../components/JsonLd';
 import { greekMarks, spanishMarks } from '../lib/claves';
 import { splitOverline } from '../lib/greek';
+import { ogImageForRoute } from '../lib/og';
 import { AUTHOR_ID, articleSchema, pageGraphSchema } from '../lib/schema';
 import { SITE_URL, useSeo, useSite } from '../lib/site';
 import ApologeticaDoctrina from './ApologeticaDoctrina';
@@ -358,7 +359,6 @@ export default function ApologeticaFasciculo({
 }) {
   const site = useSite();
   const seoMeta = apologeticaSeo(slug, site.marca.nombre);
-  useSeo({ type: 'article', ...seoMeta });
   const fasc = APOLOGETICA_FASCICULOS.find(f => f.slug === slug);
   const pubDate =
     slug === 'shincheonji-en'
@@ -366,6 +366,8 @@ export default function ApologeticaFasciculo({
       : fasc?.published || data.fuente?.actualizado || '';
   const updDate = data.fuente?.actualizado || fasc?.updated || pubDate;
   const pagePath = seoMeta.path || (slug === 'shincheonji-en' ? '/en/apologetics/shincheonji' : `/apologetica/${slug}`);
+  const ogImg = seoMeta.ogImage || ogImageForRoute(pagePath);
+  useSeo({ type: 'article', ...seoMeta, ogImage: ogImg });
   const jsonLd = useMemo(() => {
     const url = `${SITE_URL}${pagePath}/`;
     return pageGraphSchema({
@@ -377,7 +379,7 @@ export default function ApologeticaFasciculo({
           titulo: seoMeta.title,
           descripcion: seoMeta.description,
           url,
-          imagen: seoMeta.ogImage || site.seo.ogImage,
+          imagen: ogImg,
           publicado: pubDate,
           actualizado: updDate,
           autorId: AUTHOR_ID,
@@ -385,7 +387,7 @@ export default function ApologeticaFasciculo({
         })
       ]
     });
-  }, [site, lang, pagePath, seoMeta, pubDate, updDate]);
+  }, [site, lang, pagePath, seoMeta, ogImg, pubDate, updDate]);
   const [params, setParams] = useSearchParams();
   const ui = UI[lang] || UI.es;
   const hasDoctrina = Boolean(doctrina);

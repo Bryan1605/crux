@@ -12,6 +12,7 @@ import JsonLd from '../components/JsonLd';
 import { parseFrontmatter } from '../lib/frontmatter';
 import { renderProse } from '../lib/markdown';
 import { PERSONAJES, personajeBySlug } from '../data/personajes';
+import { ogImageForRoute } from '../lib/og';
 import { AUTHOR_ID, articleSchema, breadcrumbSchema, pageGraphSchema } from '../lib/schema';
 import { SITE_URL, useSite, useSeo } from '../lib/site';
 
@@ -31,10 +32,12 @@ export default function Personaje() {
 
   const pTitle = personaje ? `${personaje.nombre} — ${site.marca.nombre}` : `${site.marca.nombre} — Personaje`;
   const pDesc = personaje ? personaje.resumen : site.seo.description;
+  const pOgImage = personaje ? ogImageForRoute(`/estudio/personajes/${personaje.slug}`) : site.seo.ogImage;
 
   useSeo({
     title: pTitle,
     description: pDesc,
+    ogImage: pOgImage,
     type: 'article'
   });
 
@@ -62,7 +65,7 @@ export default function Personaje() {
           titulo: pTitle,
           descripcion: pDesc,
           url,
-          imagen: personaje.portada || site.seo.ogImage,
+          imagen: pOgImage,
           publicado: personaje.published || personaje.updated,
           actualizado: personaje.updated || personaje.published,
           autorId: AUTHOR_ID
@@ -70,7 +73,7 @@ export default function Personaje() {
         breadcrumbSchema(crumbs, url)
       ]
     });
-  }, [site, personaje, pTitle, pDesc, crumbs]);
+  }, [site, personaje, pTitle, pDesc, pOgImage, crumbs]);
 
   const [doc, setDoc] = useState({ status: 'idle', html: '' });
   const [lightboxIndex, setLightboxIndex] = useState(null);

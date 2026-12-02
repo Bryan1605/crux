@@ -4,6 +4,7 @@ import Breadcrumb from '../components/Breadcrumb';
 import JsonLd from '../components/JsonLd';
 import { assetUrl } from '../lib/assets';
 import { autorSeo } from '../lib/autorSeo';
+import { ogImageForRoute } from '../lib/og';
 import { AUTHOR_ID, WEBSITE_ID, breadcrumbSchema, pageGraphSchema } from '../lib/schema';
 import { SITE_URL, useSeo, useSite } from '../lib/site';
 
@@ -28,7 +29,7 @@ export default function Autor() {
   const site = useSite();
   const seo = autorSeo(autor, site.marca.nombre);
 
-  useSeo({ ...seo, type: 'website' });
+  useSeo({ ...seo, ogImage: ogImageForRoute('/autor'), type: 'website' });
 
   const pageUrl = `${SITE_URL}/autor/`;
   const crumbs = useMemo(

@@ -191,6 +191,13 @@ function contentGuard() {
         errors.push(`No se pudieron regenerar los índices (estudios/búsqueda) → ${e.message}`);
       }
 
+      // Todas las imágenes OG por ruta deben existir en public/img/og/.
+      for (const r of siteRoutes()) {
+        if (r.ogImage && !fs.existsSync(path.join(PUBLIC, r.ogImage))) {
+          errors.push(`seo: falta public${r.ogImage} (genera las tarjetas sociales con: npm run og)`);
+        }
+      }
+
       // Temas por categoría: categorías reales, keys únicas e imágenes publicadas.
       // Una ficha con una `subcategory` fuera de la lista no rompe el build
       // (se pinta al final de su categoría), pero se avisa.

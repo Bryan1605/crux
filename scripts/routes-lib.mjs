@@ -23,6 +23,7 @@ import { autorSeo } from '../src/lib/autorSeo.js';
 import { GUIA_DATES, guiaLecturaSeo } from '../src/lib/guiaSeo.js';
 import { hebreoSeo } from '../src/lib/hebreoSeo.js';
 import { libroSeo, librosIndexSeo } from '../src/lib/librosSeo.js';
+import { ogImageForRoute } from '../src/lib/og.js';
 import { teologiaSeo } from '../src/lib/teologiaSeo.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -322,7 +323,10 @@ export function siteRoutes() {
     });
   }
 
-  return routes;
+  return routes.map(r => ({
+    ...r,
+    ogImage: r.ogImage && r.ogImage !== OG_IMAGE ? r.ogImage : ogImageForRoute(r.path)
+  }));
 }
 
 /** Rutas que deben responder 200 con HTML propio en producción. */
