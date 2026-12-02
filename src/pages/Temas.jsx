@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 
 import { STUDIES } from '../data/estudios';
+import { BIBLE_BOOKS } from '../data/exegesis';
 import { SERIES } from '../data/series';
 import { CATEGORIAS, tagLabel, TEMAS } from '../data/temas';
 import { useSeo, useSite } from '../lib/site';
@@ -41,17 +42,22 @@ export default function Temas() {
           </p>
 
           <ul className="temas__cats">
-            {CATEGORIAS.map(c => (
-              <li key={c.id}>
-                <Link className="temas__cat" to={`/estudio?cat=${c.id}`}>
-                  <span className="temas__cat-label">{c.label}</span>
-                  <span className="temas__cat-short">{c.short}</span>
-                  <span className="temas__cat-count">
-                    {c.count} {plural(c.count)}
-                  </span>
-                </Link>
-              </li>
-            ))}
+            {CATEGORIAS.map(c => {
+              const esLibros = c.id === '02-libros-biblicos';
+              const to = esLibros ? '/biblia/libros/' : `/estudio/?cat=${c.id}`;
+              const countText = esLibros
+                ? `${BIBLE_BOOKS.length} libros`
+                : `${c.count} ${plural(c.count)}`;
+              return (
+                <li key={c.id}>
+                  <Link className="temas__cat" to={to}>
+                    <span className="temas__cat-label">{c.label}</span>
+                    <span className="temas__cat-short">{c.short}</span>
+                    <span className="temas__cat-count">{countText}</span>
+                  </Link>
+                </li>
+              );
+            })}
           </ul>
         </div>
       </section>

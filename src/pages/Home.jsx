@@ -38,8 +38,13 @@ const CIFRAS = [
 /** Búsquedas sugeridas bajo el buscador del héroe. */
 const SUGERENCIAS = ['Trinidad', 'El hijo pródigo', 'Arrianismo', 'Juan 1:1'];
 
-/** Categorías del mapa: de la que más fichas tiene a la que menos. */
-const CATEGORIAS = [...STUDY_CATEGORIES].sort((a, b) => (b.count || 0) - (a.count || 0));
+/** Categorías del mapa: de la que más elementos tiene a la que menos.
+ *  «Libros bíblicos» apunta al índice real de los 66 libros (/biblia/libros/). */
+const CATEGORIAS = STUDY_CATEGORIES.map(cat =>
+  cat.id === '02-libros-biblicos'
+    ? { ...cat, to: '/biblia/libros/', displayCount: BIBLE_BOOKS.length, unitLabel: 'libros' }
+    : { ...cat, to: `/estudio/?cat=${cat.id}`, displayCount: cat.count, unitLabel: cat.count === 1 ? 'ficha' : 'fichas' }
+).sort((a, b) => (b.displayCount || 0) - (a.displayCount || 0));
 
 const CARDINAL_CAP = {
   1: 'Un',
@@ -382,7 +387,7 @@ export default function Home() {
           <ol className="mapa__list">
             {CATEGORIAS.map((cat, i) => (
               <li key={cat.id}>
-                <Link className="cat-card" to={`/estudio?cat=${cat.id}`}>
+                <Link className="cat-card" to={cat.to}>
                   <span className="cat-card__num" aria-hidden="true">
                     {String(i + 1).padStart(2, '0')}
                   </span>
@@ -391,7 +396,7 @@ export default function Home() {
                     <span className="cat-card__desc">{cat.short}</span>
                   </span>
                   <span className="cat-card__count">
-                    {cat.count} <span className="sr-only">fichas</span>
+                    {cat.displayCount} <span className="sr-only">{cat.unitLabel}</span>
                   </span>
                 </Link>
               </li>
