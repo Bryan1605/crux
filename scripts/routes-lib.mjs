@@ -140,7 +140,14 @@ export function siteRoutes() {
   const nHerejias = concilios.filter(c => c.tipo === 'herejia').length;
   const etiquetas = categories.map(c => c.label).join(', ');
   const destacado = studies.find(s => s.destacado) || null;
+  const origen = site.home?.origen || null;
   const homeBlocks = [];
+  if (origen) {
+    const oriP = (origen.parrafos || []).map(p => `<p>${escapeHtml(p)}</p>`).join('');
+    homeBlocks.push(
+      `<section class="section section--alt home-origen" aria-labelledby="origen-title"><div class="container home-origen__inner"><div class="home-origen__head"><p class="eyebrow home-kicker">${escapeHtml(origen.eyebrow || '')}</p><h2 id="origen-title">${escapeHtml(origen.titulo || '')}</h2></div><div class="home-origen__body">${oriP}<a class="home-link" href="/autor/">Sobre el autor y el método</a></div></div></section>`
+    );
+  }
   if (destacado) {
     const tituloDest = destacado.h1Busqueda || destacado.title;
     homeBlocks.push(

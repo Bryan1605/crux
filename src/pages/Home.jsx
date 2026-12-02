@@ -278,6 +278,26 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Párrafo de origen en primera persona, antes de las cifras */}
+      {home.origen && (
+        <section className="section section--alt home-origen" aria-labelledby="origen-title">
+          <div className="container home-origen__inner">
+            <div className="home-origen__head">
+              <p className="eyebrow home-kicker">{home.origen.eyebrow}</p>
+              <h2 id="origen-title">{home.origen.titulo}</h2>
+            </div>
+            <div className="home-origen__body">
+              {(home.origen.parrafos || []).map((p, i) => (
+                <p key={i}>{p}</p>
+              ))}
+              <Link className="home-link" to="/autor/">
+                Sobre el autor y el método <Flecha />
+              </Link>
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* El estudio en números, pegado al héroe */}
       <section className="stats" aria-labelledby="cifras-title">
         <div className="container">

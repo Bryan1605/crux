@@ -88,6 +88,15 @@ const DEFAULTS = {
       ctaPrimary: { label: 'Explorar el estudio', href: '/estudio' },
       ctaSecondary: { label: 'Ver los videos', href: '/videos' }
     },
+    origen: {
+      eyebrow: 'Por qué existe Crux',
+      titulo: 'Estudiar la Biblia desde el texto original, sin recortes',
+      parrafos: [
+        'Empecé este proyecto reuniendo mis propios apuntes de estudio bíblico para no depender de citas sueltas ni de resúmenes fuera de contexto.',
+        '[COMPLETAR] Cuéntale aquí al lector en primera persona cómo nació Crux y qué te impulsó a contrastar cada tema con la Escritura y la historia de la Iglesia.',
+        'Cada ficha, cada pasaje paralelo del Codex Sinaiticus y cada cita histórica está aquí para que tú mismo abras el texto y lo compruebes.'
+      ]
+    },
     manifesto: [
       'Crux es el punto de partida: una sola cruz, y debajo todo lo que he aprendido estudiando la Biblia.',
       'Cada ficha resume un tema completo: pasaje clave, contexto, exégesis y aplicación, lista para leer en diez minutos o para estudiar con calma.',

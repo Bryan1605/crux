@@ -1260,3 +1260,46 @@
 .home-destacado__cta {
   min-height: 44px;
 }
+
+.home-origen__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: start;
+}
+
+.home-origen__head {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+}
+
+.home-origen__head h2 {
+  margin: 0;
+  font-size: clamp(1.6rem, 3vw, 2.3rem);
+  line-height: 1.15;
+}
+
+.home-origen__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+  color: var(--muted);
+  font-size: 1.02rem;
+  line-height: 1.7;
+}
+
+.home-origen__body p {
+  margin: 0;
+}
+
+.home-origen__body .home-link {
+  align-self: flex-start;
+  margin-top: var(--sp-1);
+}
+
+@media (max-width: 780px) {
+  .home-origen__inner {
+    grid-template-columns: 1fr;
+  }
+}

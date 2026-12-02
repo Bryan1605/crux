@@ -70,6 +70,17 @@ export function validateSite(obj) {
     if (!isString(line)) throw new Error(`home.manifesto[${i}]: debe ser texto`);
   }
 
+  if ('origen' in obj.home) {
+    const ori = required(obj.home, 'origen', 'object', 'home');
+    required(ori, 'eyebrow', 'string', 'home.origen');
+    required(ori, 'titulo', 'string', 'home.origen');
+    const parrafos = required(ori, 'parrafos', 'array', 'home.origen');
+    if (!parrafos.length) throw new Error('home.origen.parrafos: debe incluir al menos un párrafo');
+    for (const [i, p] of parrafos.entries()) {
+      if (!isString(p) || !p.trim()) throw new Error(`home.origen.parrafos[${i}]: texto vacío`);
+    }
+  }
+
   required(obj.home, 'banner', 'object', 'home');
   required(obj.home.banner, 'kicker', 'string', 'home.banner');
   required(obj.home.banner, 'cta', 'object', 'home.banner');
