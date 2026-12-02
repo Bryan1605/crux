@@ -577,11 +577,16 @@ try {
   const pm = await browser.newPage();
   await pm.setViewport({ width: 390, height: 844, isMobile: true, hasTouch: true });
   await pm.goto(`${BASE}/`, { waitUntil: 'domcontentloaded' });
-  await pm.waitForSelector('.hero__cross canvas', { timeout: 30000 });
-  await wait(1500);
-  const m0 = await cruz(pm);
-  const titular = await pm.evaluate(() => Math.round(document.querySelector('.hero__copy h1').getBoundingClientRect().top));
-  check('cruz móvil: cuelga por detrás y el titular queda en la primera pantalla', dentro(m0) && titular < 400, `cruz ${m0.x},${m0.y} · titular a ${titular}px`);
+  await pm.waitForSelector('.hero__copy h1', { timeout: 30000 });
+  await wait(800);
+  const { canvasCount, h2pCount, titular } = await pm.evaluate(() => ({
+    canvasCount: document.querySelectorAll('.hero__cross canvas, canvas').length,
+    h2pCount: document.querySelectorAll('h2 p').length,
+    titular: Math.round(document.querySelector('.hero__copy h1').getBoundingClientRect().top)
+  }));
+  check('cruz móvil: no monta canvas 3D por debajo de 768px', canvasCount === 0, `canvas=${canvasCount}`);
+  check('home: sin párrafos dentro de h2', h2pCount === 0, `h2 p=${h2pCount}`);
+  check('cruz móvil: el titular queda en la primera pantalla', titular < 400, `titular a ${titular}px`);
   const cdp = await pm.createCDPSession();
   const swipe = async (x, y0, dy) => {
     await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x, y: y0 }] });
@@ -591,16 +596,16 @@ try {
     }
     await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
   };
-  await swipe(m0.cl + m0.x, m0.ct + m0.y, [12, 8]);
-  await wait(150);
-  const m1 = await cruz(pm);
-  const scrollCruz = await pm.evaluate(() => window.scrollY);
-  check('cruz móvil: un toque sobre la cruz la arrastra sin desplazar la página', scrollCruz === 0 && Math.hypot(m1.x - m0.x, m1.y - m0.y) > 20, `cruz ${m0.x},${m0.y} → ${m1.x},${m1.y} · scroll ${scrollCruz}`);
-  await wait(3000);
   await swipe(40, 700, [0, -25]);
   await wait(500);
   const scrollFuera = await pm.evaluate(() => window.scrollY);
-  check('cruz móvil: fuera de la cruz el dedo desplaza la página', scrollFuera > 100, `scroll ${scrollFuera}px`);
+  check('cruz móvil: el dedo desplaza la página', scrollFuera > 100, `scroll ${scrollFuera}px`);
+  await pm.setViewport({ width: 1280, height: 900, isMobile: false, hasTouch: false });
+  await pm.goto(`${BASE}/estudio/`, { waitUntil: 'domcontentloaded' });
+  await pm.waitForSelector('h1', { timeout: 30000 });
+  await wait(500);
+  const estudioCanvas = await pm.evaluate(() => document.querySelectorAll('canvas').length);
+  check('estudio: no monta canvas 3D fuera de la home', estudioCanvas === 0, `canvas=${estudioCanvas}`);
   await pm.close();
 
   // ---------------------------------------------------------------- barras de lectura
