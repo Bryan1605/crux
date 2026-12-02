@@ -630,11 +630,13 @@ export default function TeologiaSistematica() {
       ? {
           title: `${activeSelection.chapter.title} — ${site.marca.nombre}`,
           description: activeSelection.chapter.thesis || baseSeo.description,
-          ogImage: site.seo?.ogImage
+          ogImage: site.seo?.ogImage,
+          type: 'article'
         }
       : {
           ...baseSeo,
-          ogImage: site.seo?.ogImage
+          ogImage: site.seo?.ogImage,
+          type: 'website'
         }
   );
 

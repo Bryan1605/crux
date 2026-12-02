@@ -26,7 +26,8 @@ export default function Personaje() {
 
   useSeo({
     title: personaje ? `${personaje.nombre} — ${site.marca.nombre}` : `${site.marca.nombre} — Personaje`,
-    description: personaje ? personaje.resumen : site.seo.description
+    description: personaje ? personaje.resumen : site.seo.description,
+    type: 'article'
   });
 
   const [doc, setDoc] = useState({ status: 'idle', html: '' });

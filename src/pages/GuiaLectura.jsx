@@ -480,7 +480,7 @@ export default function GuiaLectura() {
   const baseId = useId();
   const tabRefs = useRef({});
 
-  useSeo(guiaLecturaSeo(site.marca.nombre));
+  useSeo({ type: 'article', ...guiaLecturaSeo(site.marca.nombre) });
 
   const langParam = params.get('lengua');
   const lang = langParam === 'hebreo' ? 'hebreo' : 'griego';

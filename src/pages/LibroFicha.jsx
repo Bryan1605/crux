@@ -38,7 +38,7 @@ export default function LibroFicha() {
   const site = useSite();
   const ficha = libroById(id);
   // Sin ficha no hay página: NotFound pone su propio título (un título vacío aquí no lo pisa).
-  useSeo(ficha ? libroSeo(ficha, site.marca.nombre) : {});
+  useSeo(ficha ? { ...libroSeo(ficha, site.marca.nombre), type: 'article' } : {});
   if (!ficha) return <NotFound />;
 
   const book = BOOK_BY_ID.get(ficha.id);

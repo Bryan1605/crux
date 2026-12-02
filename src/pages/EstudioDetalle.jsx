@@ -28,7 +28,8 @@ export default function EstudioDetalle() {
   useSeo({
     title: study ? `${study.title} — ${site.marca.nombre}` : `${site.marca.nombre} — Estudio`,
     description: study ? study.description : site.seo.description,
-    ogImage: (study && study.portada) || site.seo.ogImage
+    ogImage: (study && study.portada) || site.seo.ogImage,
+    type: 'article'
   });
 
   useEffect(() => {
