@@ -127,6 +127,7 @@ const emptyForm = category => {
     description: '',
     tags: '',
     aliases: '',
+    destacado: false,
     published: today,
     updated: today
   };
@@ -219,6 +220,7 @@ export default function EstudioEditor({ onDirtyChange }) {
         description: data.description || '',
         tags: (data.tags || []).join(', '),
         aliases: (data.aliases || []).join(', '),
+        destacado: Boolean(data.destacado),
         published: data.published || data.updated || new Date().toISOString().slice(0, 10),
         updated: data.updated || ''
       });
@@ -316,6 +318,7 @@ export default function EstudioEditor({ onDirtyChange }) {
         passage: form.passage.trim(),
         tags: form.tags.split(',').map(s => s.trim()).filter(Boolean),
         aliases: form.aliases.split(',').map(s => s.trim()).filter(Boolean),
+        destacado: Boolean(form.destacado),
         published: form.published || form.updated,
         updated: form.updated
       },
@@ -480,6 +483,17 @@ export default function EstudioEditor({ onDirtyChange }) {
             <Field label="Descripción (aparece en las tarjetas)">
               <textarea rows={3} value={form.description} onChange={e => set('description', e.target.value)} />
             </Field>
+
+            <div className="admin__field">
+              <label style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', cursor: 'pointer', minHeight: '44px' }}>
+                <input
+                  type="checkbox"
+                  checked={Boolean(form.destacado)}
+                  onChange={e => set('destacado', e.target.checked)}
+                />
+                <span>Lectura destacada de la semana en portada</span>
+              </label>
+            </div>
 
             <div className="admin__row">
               <Field label="Etiquetas (separadas por coma)">

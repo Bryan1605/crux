@@ -96,6 +96,7 @@ export function buildIndex(contentDir) {
         aliases: Array.isArray(data.aliases) ? data.aliases : [],
         published: data.published || data.updated || '',
         updated: data.updated || '',
+        ...(data.destacado === true ? { destacado: true } : {}),
         ...studyStats(slug, body)
       });
     }

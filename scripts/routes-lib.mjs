@@ -139,6 +139,17 @@ export function siteRoutes() {
   const nConcilios = concilios.filter(c => c.tipo === 'concilio').length;
   const nHerejias = concilios.filter(c => c.tipo === 'herejia').length;
   const etiquetas = categories.map(c => c.label).join(', ');
+  const destacado = studies.find(s => s.destacado) || null;
+  const homeBlocks = [];
+  if (destacado) {
+    const tituloDest = destacado.h1Busqueda || destacado.title;
+    homeBlocks.push(
+      `<section class="section section--alt home-destacado" aria-labelledby="destacado-title"><div class="container home-destacado__inner"><div class="home-destacado__copy"><p class="eyebrow home-kicker">Lectura destacada de la semana</p><h2 id="destacado-title">${escapeHtml(tituloDest)}</h2><p class="lead">${escapeHtml(destacado.description || '')}</p></div><a class="btn btn--ghost home-destacado__cta" href="/estudio/${escapeHtml(destacado.slug)}/">Leer la ficha destacada</a></div></section>`
+    );
+  }
+  const homePrerenderHtml = homeBlocks.length
+    ? `<main id="main" class="home">${homeBlocks.join('')}</main>`
+    : '';
 
   /** @type {ReturnType<typeof siteRoutes>} */
   const routes = [
@@ -147,6 +158,7 @@ export function siteRoutes() {
       title: seo.title || brand,
       description: seo.description || '',
       type: 'website',
+      ...(homePrerenderHtml ? { prerenderHtml: homePrerenderHtml } : {}),
       indexable: true
     },
     {

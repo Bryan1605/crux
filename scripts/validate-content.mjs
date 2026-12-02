@@ -190,6 +190,9 @@ export function validateEstudio(raw, slug) {
   if ('seoTitle' in fm && fm.seoTitle !== '') {
     required(fm, 'seoTitle', 'string', `estudio/${slug}`);
   }
+  if ('destacado' in fm && typeof fm.destacado !== 'boolean') {
+    throw new Error(`estudio/${slug}: destacado debe ser booleano (true/false)`);
+  }
   if (fm.portada && !isString(fm.portada)) throw new Error(`estudio/${slug}: portada debe ser texto`);
   if (fm.portada && !fm.portada.startsWith('/')) {
     throw new Error(`estudio/${slug}: portada debe empezar por /`);

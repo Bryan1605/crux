@@ -37,6 +37,10 @@ export function parseFrontmatter(text) {
       } catch {
         data[key] = rawVal;
       }
+    } else if (rawVal === 'true') {
+      data[key] = true;
+    } else if (rawVal === 'false') {
+      data[key] = false;
     } else {
       data[key] = rawVal;
     }
@@ -50,6 +54,8 @@ export function serializeFrontmatter(data, body) {
     if (value === undefined || value === null) continue;
     if (Array.isArray(value)) {
       lines.push(`${key}: [${value.map(v => JSON.stringify(String(v))).join(', ')}]`);
+    } else if (typeof value === 'boolean') {
+      if (value) lines.push(`${key}: true`);
     } else if (String(value) === '') {
       continue;
     } else {
