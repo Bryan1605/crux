@@ -17,8 +17,10 @@ function cardData(entry) {
   const d = entry.data;
   if (entry.kind === 'personaje') {
     const images = [d.portada, ...(d.escenas || [])].filter(Boolean);
+    const alt = `Retrato de ${d.nombre}${d.rol ? `, ${d.rol}` : ''}`.slice(0, 125);
     return {
       images,
+      alt,
       position: 'center 18%',
       badge: d.escenas?.length ? `${d.escenas.length} ${d.escenas.length === 1 ? 'escena' : 'escenas'}` : '',
       meta: ['Personaje', d.epoca].filter(Boolean).join(' · '),
@@ -38,6 +40,7 @@ function cardData(entry) {
     const genre = d.genre ? `${d.genre.charAt(0).toUpperCase()}${d.genre.slice(1)}` : '';
     return {
       images: cover,
+      alt: `Portada de ${d.title}`.slice(0, 125),
       position: 'center',
       mark: d.abbr,
       badge: d.badge || '',
@@ -56,6 +59,7 @@ function cardData(entry) {
   // Si el estudio tiene portada en su frontmatter, la mostramos; si no, el libro del pasaje.
   return {
     images: d.portada ? [d.portada] : [],
+    alt: `Ilustración de ${d.title}`.slice(0, 125),
     position: 'center',
     mark: bookMark(d.passage, d.title),
     badge: d.number ? `Nº ${d.number}` : '',
@@ -103,7 +107,7 @@ export default function StudyCard({ entry, headingLevel = 2, index = 0, linked =
             <img
               className="study-card__img"
               src={c.images[shown]}
-              alt=""
+              alt={c.alt}
               loading="lazy"
               draggable={false}
               style={{ objectPosition: c.position }}

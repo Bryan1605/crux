@@ -307,7 +307,7 @@ export default function Home() {
                   <Link className="card puerta" key={i} to={puerta.href}>
                     {puerta.image ? (
                       <div className="puerta__img">
-                        <img src={assetUrl(puerta.image)} alt="" loading="lazy" />
+                        <img src={assetUrl(puerta.image)} alt={`Portada de ${card.title}`.slice(0, 125)} loading="lazy" />
                       </div>
                     ) : (
                       <div className="puerta__img puerta__img--texto" aria-hidden="true">

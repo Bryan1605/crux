@@ -76,7 +76,7 @@ export default function Videos() {
               {VIDEOS.map(v => (
                 <article key={v.id} id={v.id} className="card video-card">
                   <div className="video-card__thumb">
-                    <img src={thumb(v.id)} alt="" loading="lazy" />
+                    <img src={thumb(v.id)} alt={`Miniatura de ${v.title}`.slice(0, 125)} loading="lazy" />
                     <span className="video-card__play" aria-hidden="true">
                       ▶
                     </span>

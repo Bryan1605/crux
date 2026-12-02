@@ -115,7 +115,7 @@ export default function EstudioDetalle() {
           <>
             {study.portada && (
               <figure className="study-detail__hero">
-                <img src={study.portada} alt="" />
+                <img src={study.portada} alt={`Ilustración de ${study.title}`.slice(0, 125)} />
               </figure>
             )}
 

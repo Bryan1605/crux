@@ -759,7 +759,7 @@ export default function TeologiaSistematica() {
       <header ref={heroRef} className="teo-hero">
         {catalog.heroImage && (
           <div className="teo-hero__media" aria-hidden="true">
-            <img src={assetUrl(catalog.heroImage)} alt="" />
+            <img src={assetUrl(catalog.heroImage)} alt={`Portada de ${catalog.title}`.slice(0, 125)} />
           </div>
         )}
         <div className="container teo-hero__inner">
@@ -885,7 +885,7 @@ export default function TeologiaSistematica() {
           >
             <div className="teo-plate__art" aria-hidden="true">
               {activeVol.cover ? (
-                <img src={assetUrl(activeVol.cover)} alt="" loading="lazy" />
+                <img src={assetUrl(activeVol.cover)} alt={`Portada de ${activeVol.title}`.slice(0, 125)} loading="lazy" />
               ) : (
                 <div className="teo-plate__typographic">
                   <span className="teo-plate__roman">{activeVol.num}</span>
