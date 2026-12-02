@@ -172,6 +172,17 @@ function extractSections(body) {
   return sections;
 }
 
+const SLUG_TITLES = {
+  '06B-Pneumatologia-Espiritu-en-los-Dos-Siglos': 'Bloque VI-B · Pneumatología: El Espíritu en los Dos Siglos',
+  '09-Glosario-Terminos-Bibl-Teologicos': 'Glosario · Términos Bíblicos y Teológicos'
+};
+
+function readableTitle(slug, rawTitle) {
+  if (rawTitle) return String(rawTitle);
+  if (SLUG_TITLES[slug]) return SLUG_TITLES[slug];
+  return slug.replace(/^(?:Cap-)?\d+[A-Z]?-/i, '').replace(/[-_]+/g, ' ').trim();
+}
+
 function shortCode(volId, fileName, idx) {
   if (volId === 'tomo-1') {
     if (fileName.startsWith('06B-')) return 'Bloque VI-B';
@@ -230,12 +241,13 @@ for (const vol of VOLUMES) {
     totalChapters += 1;
     totalWords += words;
 
+    const fullTitle = readableTitle(slug, data.title);
     chapters.push({
       id: `${vol.id}/${slug}`,
       slug,
       code: shortCode(vol.id, fileName, idx),
-      title: String(data.title || slug).replace(/^Tomo [IVX]+ · (?:Capítulo \d+:\s*|Bloque [IVX]+(?:-B)?:\s*|Anexo Técnico:\s*)?/i, ''),
-      fullTitle: String(data.title || slug),
+      title: fullTitle.replace(/^Tomo [IVX]+ · (?:Capítulo \d+:\s*|Bloque [IVX]+(?:-B)?:\s*|Anexo Técnico:\s*)?/i, ''),
+      fullTitle,
       subtitle: String(data.subtitle || ''),
       thesis,
       words,
