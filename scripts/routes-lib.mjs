@@ -18,7 +18,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { APOLOGETICA_FASCICULOS, SHINCHEONJI_EN_PATH, shincheonjiEnSeo } from '../src/lib/apologeticaSeo.js';
+import {
+  APOLOGETICA_FASCICULOS,
+  SHINCHEONJI_EN_PATH,
+  shincheonjiBloqueSeo,
+  shincheonjiDoctrinaSeo,
+  shincheonjiEnSeo
+} from '../src/lib/apologeticaSeo.js';
 import { autorSeo } from '../src/lib/autorSeo.js';
 import { GUIA_DATES, guiaLecturaSeo } from '../src/lib/guiaSeo.js';
 import { hebreoSeo } from '../src/lib/hebreoSeo.js';
@@ -280,10 +286,57 @@ export function siteRoutes() {
         ogImage: OG_IMAGE,
         published: f.published,
         lastmod: f.updated,
-        ...(f.slug === 'shincheonji' ? { alternates: scjAlternates } : {}),
+        ...(f.slug === 'shincheonji'
+          ? {
+              alternates: scjAlternates,
+              breadcrumbs: [
+                { label: 'Inicio', to: '/' },
+                { label: 'Apologética', to: '/estudio/?cat=06-apologetica' },
+                { label: 'Shincheonji', to: '/apologetica/shincheonji/' }
+              ]
+            }
+          : {}),
         indexable: true
       });
     }
+  }
+  const scjData = readJson('apologetica/shincheonji-preguntas.json', { bloques: [] });
+  for (const b of scjData.bloques || []) {
+    const bSlug = String(b.id || '').toLowerCase();
+    const bPath = `/apologetica/shincheonji/preguntas/${bSlug}`;
+    routes.push({
+      path: bPath,
+      ...shincheonjiBloqueSeo(b),
+      lang: 'es',
+      type: 'article',
+      published: '2026-11-10',
+      lastmod: scjData.fuente?.actualizado || '2026-11-10',
+      breadcrumbs: [
+        { label: 'Inicio', to: '/' },
+        { label: 'Apologética', to: '/estudio/?cat=06-apologetica' },
+        { label: 'Shincheonji', to: '/apologetica/shincheonji/' },
+        { label: `${b.id}. ${b.titulo}`, to: `${bPath}/` }
+      ],
+      faqItems: b.preguntas || [],
+      indexable: true
+    });
+  }
+  if (fs.existsSync(path.join(CONTENT, 'apologetica', 'shincheonji-doctrina.json'))) {
+    routes.push({
+      path: '/apologetica/shincheonji/doctrina',
+      ...shincheonjiDoctrinaSeo(),
+      lang: 'es',
+      type: 'article',
+      published: '2026-11-10',
+      lastmod: scjData.fuente?.actualizado || '2026-11-10',
+      breadcrumbs: [
+        { label: 'Inicio', to: '/' },
+        { label: 'Apologética', to: '/estudio/?cat=06-apologetica' },
+        { label: 'Shincheonji', to: '/apologetica/shincheonji/' },
+        { label: '¿Qué cree Shincheonji?', to: '/apologetica/shincheonji/doctrina/' }
+      ],
+      indexable: true
+    });
   }
   if (fs.existsSync(path.join(CONTENT, 'apologetica', 'shincheonji-preguntas-en.json'))) {
     routes.push({

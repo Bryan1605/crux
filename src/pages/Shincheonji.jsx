@@ -1,3 +1,5 @@
+import { useParams } from 'react-router-dom';
+
 import data from '../../content/apologetica/shincheonji-preguntas.json';
 import clavesData from '../../content/apologetica/shincheonji-claves.json';
 import doctrina from '../../content/apologetica/shincheonji-doctrina.json';
@@ -31,7 +33,8 @@ const COPY = {
   )
 };
 
-export default function Shincheonji() {
+export default function Shincheonji({ routeMode = 'auto' }) {
+  const { bloque } = useParams();
   return (
     <ApologeticaFasciculo
       slug="shincheonji"
@@ -40,6 +43,9 @@ export default function Shincheonji() {
       doctrina={doctrina}
       copy={COPY}
       altLang={{ label: 'Read in English', to: '/en/apologetics/shincheonji' }}
+      splitMode
+      bloqueParam={bloque || ''}
+      doctrinaRoute={routeMode === 'doctrina'}
     />
   );
 }

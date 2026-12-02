@@ -15,6 +15,44 @@ export const shincheonjiSeo = () => ({
     'Para miembros y estudiantes de Shincheonji: 100 preguntas que se responden leyendo el versículo, en el griego del Codex Sinaiticus y en español, sin recortes.'
 });
 
+export function shincheonjiBloqueSeo(bloque) {
+  const id = String(bloque?.id || 'I');
+  const slug = id.toLowerCase();
+  const titulo = String(bloque?.titulo || 'Preguntas bíblicas');
+  const desde = bloque?.desde ?? 1;
+  const hasta = bloque?.hasta ?? 10;
+  const rawTitle = `Shincheonji · ${id}. ${titulo} (${desde}–${hasta})`;
+  const title = rawTitle.length <= 64 ? rawTitle : `${id}. ${titulo} (${desde}–${hasta}) — Shincheonji`;
+  const candidatos = [
+    `Bloque ${id} (${desde}–${hasta}) de 100 preguntas a Shincheonji solo con la Biblia sobre ${titulo}, con el texto del Codex Sinaiticus y la NTV, versículo a versículo.`,
+    `Bloque ${id} (${desde}–${hasta}) de 100 preguntas a Shincheonji sobre ${titulo}, respondidas con el texto del Codex Sinaiticus y la NTV.`,
+    `Preguntas ${desde}–${hasta} del bloque ${id} a Shincheonji sobre ${titulo}, contrastadas con el Codex Sinaiticus y la NTV.`
+  ];
+  let description = candidatos.find(c => c.length >= 140 && c.length <= 160);
+  if (!description) {
+    const picked = candidatos.find(c => c.length <= 160) || candidatos[candidatos.length - 1];
+    if (picked.length > 160) {
+      const cut = picked.slice(0, 159);
+      const sp = cut.lastIndexOf(' ');
+      description = `${(sp > 100 ? cut.slice(0, sp) : cut).replace(/[,:;.\s]+$/, '')}.`;
+    } else {
+      description = picked;
+    }
+  }
+  return {
+    title,
+    description,
+    path: `/apologetica/shincheonji/preguntas/${slug}`
+  };
+}
+
+export const shincheonjiDoctrinaSeo = () => ({
+  title: '¿Qué cree Shincheonji? Doctrina de Lee Man-hee y la Biblia | Crux',
+  description:
+    'Análisis documental de lo que enseña Shincheonji: 9 temas y 63 citas literales de The Creation of Heaven and Earth de Lee Man-hee contrastadas con la Biblia.',
+  path: '/apologetica/shincheonji/doctrina'
+});
+
 export const shincheonjiEnSeo = brand => ({
   title: `100 questions, only with the Bible — ${brand}`,
   description:

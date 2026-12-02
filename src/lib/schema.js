@@ -137,6 +137,30 @@ export function breadcrumbSchema(items = [], pageUrl, { origin = SITE_URL } = {}
   };
 }
 
+/** Nodo FAQPage para bloques de preguntas con respuesta literal. */
+export function faqPageSchema(preguntas = [], pageUrl, { inLanguage = 'es', origin = SITE_URL } = {}) {
+  if (!Array.isArray(preguntas) || !preguntas.length) return null;
+  const resolved = canonicalPageUrl(pageUrl || '/', origin);
+  return {
+    '@type': 'FAQPage',
+    '@id': `${resolved}#faq`,
+    url: resolved,
+    inLanguage,
+    mainEntity: preguntas.map(p => {
+      const refs = Array.isArray(p.refs) ? p.refs.map(r => r.label).filter(Boolean).join(', ') : '';
+      const answerText = refs ? `${p.clave} (Textos: ${refs}).` : String(p.clave || '');
+      return {
+        '@type': 'Question',
+        name: String(p.texto || ''),
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: answerText
+        }
+      };
+    })
+  };
+}
+
 /** Empaqueta varios nodos en un único grafo JSON-LD Schema.org. */
 export function graphSchema(nodes = []) {
   return {

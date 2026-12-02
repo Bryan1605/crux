@@ -23,6 +23,7 @@ import { OG_IMAGE, autorData, escapeHtml, siteConfig, siteRoutes } from '../scri
 import {
   articleSchema,
   breadcrumbSchema,
+  faqPageSchema,
   pageGraphSchema
 } from '../src/lib/schema.js';
 import { SITE_URL } from '../src/lib/siteUrl.js';
@@ -109,12 +110,15 @@ function headFor(route, { origin }) {
   const crumbNode = route.breadcrumbs?.length
     ? breadcrumbSchema(route.breadcrumbs, url, { origin })
     : null;
+  const faqNode = route.faqItems?.length
+    ? faqPageSchema(route.faqItems, url, { inLanguage: lang, origin })
+    : null;
 
   const jsonld = pageGraphSchema({
     site,
     autor,
     lang,
-    extra: [pageNode, crumbNode],
+    extra: [pageNode, crumbNode, faqNode],
     origin
   });
 

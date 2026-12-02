@@ -181,6 +181,22 @@ export default function App() {
             }
           />
           <Route
+            path="/apologetica/shincheonji/preguntas/:bloque"
+            element={
+              <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
+                <Shincheonji />
+              </Suspense>
+            }
+          />
+          <Route
+            path="/apologetica/shincheonji/doctrina"
+            element={
+              <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
+                <Shincheonji routeMode="doctrina" />
+              </Suspense>
+            }
+          />
+          <Route
             path="/en/apologetics/shincheonji"
             element={
               <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>

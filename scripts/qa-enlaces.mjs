@@ -55,6 +55,8 @@ const PAGINAS = [
   '/autor/',
   '/teologia/',
   '/apologetica/shincheonji',
+  '/apologetica/shincheonji/preguntas/i',
+  '/apologetica/shincheonji/doctrina',
   '/apologetica/adventismo',
   '/apologetica/dispensacionalismo',
   '/buscar?q=nicea',
