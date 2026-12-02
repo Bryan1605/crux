@@ -17,7 +17,13 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-import { OG_IMAGE, escapeHtml, siteConfig, siteRoutes } from '../scripts/routes-lib.mjs';
+import { OG_IMAGE, autorData, escapeHtml, siteConfig, siteRoutes } from '../scripts/routes-lib.mjs';
+import {
+  graphSchema,
+  organizationSchema,
+  personSchema,
+  websiteSchema
+} from '../src/lib/schema.js';
 import { SITE_URL } from '../src/lib/siteUrl.js';
 
 /** Escapa lo que entra dentro de un `<script type="application/ld+json">`. */
@@ -58,31 +64,37 @@ function headFor(route, { origin }) {
     `<meta name="twitter:image" content="${escapeHtml(image)}" />`
   ];
 
-  const jsonld =
+  const site = siteConfig();
+  const autor = autorData();
+  const orgNode = organizationSchema(site, { origin });
+  const webNode = websiteSchema(site, lang, { origin });
+  const personNode = personSchema(autor, { origin });
+
+  const pageNode =
     route.path === '/'
-      ? {
-          '@context': 'https://schema.org',
-          '@type': 'WebSite',
-          '@id': `${origin}/#website`,
-          name: siteConfig().marca?.nombre || 'Crux',
-          url: `${origin}/`,
-          inLanguage: lang,
-          potentialAction: {
-            '@type': 'SearchAction',
-            target: `${origin}/buscar?q={search_term_string}`,
-            'query-input': 'required name=search_term_string'
+      ? null
+      : route.path === '/autor'
+        ? {
+            '@type': 'ProfilePage',
+            '@id': `${url}#profilepage`,
+            name: route.title,
+            description: route.description,
+            url,
+            inLanguage: lang,
+            mainEntity: { '@id': personNode['@id'] },
+            isPartOf: { '@id': webNode['@id'] }
           }
-        }
-      : {
-          '@context': 'https://schema.org',
-          '@type': route.type === 'article' ? 'Article' : 'WebPage',
-          '@id': `${url}#${route.type === 'article' ? 'article' : 'webpage'}`,
-          name: route.title,
-          description: route.description,
-          url,
-          inLanguage: lang,
-          isPartOf: { '@type': 'WebSite', '@id': `${origin}/#website`, name: siteConfig().marca?.nombre || 'Crux', url: `${origin}/` }
-        };
+        : {
+            '@type': route.type === 'article' ? 'Article' : 'WebPage',
+            '@id': `${url}#${route.type === 'article' ? 'article' : 'webpage'}`,
+            name: route.title,
+            description: route.description,
+            url,
+            inLanguage: lang,
+            isPartOf: { '@id': webNode['@id'] }
+          };
+
+  const jsonld = graphSchema([orgNode, webNode, personNode, pageNode]);
 
   tags.push(`<script type="application/ld+json">${escapeJson(jsonld)}</script>`);
   return tags.join('\n    ');
