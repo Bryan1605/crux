@@ -17,6 +17,7 @@ import { STUDIES, STUDY_CATEGORIES } from '../data/estudios';
 import { PERSONAJES } from '../data/personajes';
 import { CONCILIOS, CONCILIOS_LIST } from '../data/concilios';
 import { BIBLE_BOOKS, NT_BOOKS, OT_BOOKS } from '../data/exegesis';
+import { TEOLOGIA_TOMOS, TEOLOGIA_TOTALS } from '../data/teologiaResumen';
 import { VIDEOS } from '../data/videos';
 import { APOLOGETICA_EXAMS, APOLOGETICA_QUOTE } from '../data/apologetica';
 
@@ -254,9 +255,12 @@ export default function Home() {
             </form>
 
             <div className="hero__actions">
-              {/* Una sola acción primaria. La secundaria es un enlace discreto. */}
+              {/* Una sola acción primaria. Los secundarios son enlaces discretos. */}
               <Link className="btn btn--primary" to={home.hero.ctaPrimary.href}>
                 {home.hero.ctaPrimary.label} <Flecha />
+              </Link>
+              <Link className="hero__alt" to="/teologia/">
+                Teología Sistemática
               </Link>
               {hayVideos ? (
                 <Link className="hero__alt" to={home.hero.ctaSecondary.href}>
@@ -419,6 +423,49 @@ export default function Home() {
           </div>
         </section>
       )}
+
+      {/* Teología Sistemática del Preterismo Parcial (3 tomos, 38 capítulos) */}
+      <section className="section teo-home" aria-labelledby="teologia-home-title">
+        <div className="container">
+          <div className="home-head home-head--split">
+            <div>
+              <h2 id="teologia-home-title">Teología Sistemática del Preterismo Parcial</h2>
+              <p className="lead">
+                {TEOLOGIA_TOTALS.volumes} tomos, {TEOLOGIA_TOTALS.chapters} capítulos y{' '}
+                {TEOLOGIA_TOTALS.words.toLocaleString('es-ES')} palabras de exégesis pactual desde la
+                estructura bíblica de los Dos Siglos.
+              </p>
+            </div>
+            <Link className="btn btn--ghost teo-home__all" to="/teologia/">
+              Abrir Teología Sistemática <Flecha />
+            </Link>
+          </div>
+
+          <div className="teo-home__grid">
+            {TEOLOGIA_TOMOS.map(tomo => (
+              <Link key={tomo.id} className="teo-vol" to={`/teologia/?tomo=${tomo.id}`}>
+                <div className="teo-vol__media">
+                  <img
+                    src={assetUrl(tomo.cover)}
+                    alt={`Portada de ${tomo.shortLabel}: ${tomo.title}`.slice(0, 125)}
+                    loading="lazy"
+                  />
+                </div>
+                <div className="teo-vol__body">
+                  <span className="teo-vol__meta">
+                    Tomo {tomo.num} · {tomo.chapterCount} capítulos
+                  </span>
+                  <h3 className="teo-vol__title">{tomo.title}</h3>
+                  <p className="teo-vol__desc">{tomo.subtitle}</p>
+                  <span className="teo-vol__cta">
+                    Leer tomo {tomo.num} <Flecha />
+                  </span>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* Categorías: el mapa del estudio, como índice */}
       <section className="section section--alt mapa" aria-labelledby="categorias-title">
