@@ -10,6 +10,7 @@ import { STUDIES, STUDY_CATEGORIES } from '../data/estudios';
 import { PERSONAJES } from '../data/personajes';
 import { ENTRADAS, temaId, temasDeCategoria } from '../data/temas';
 import { TIMELINE } from '../data/timeline';
+import { readStudySlugs } from '../lib/readingProgress';
 import { useSite, useSeo } from '../lib/site';
 
 import './Estudio.css';
@@ -228,6 +229,25 @@ export default function Estudio() {
   const showSide = Boolean(groups) && view !== 'carousel';
 
   const [activeTema, setActiveTema] = useState(null);
+  const [readSet, setReadSet] = useState(() => new Set());
+
+  useEffect(() => {
+    const sync = () => setReadSet(readStudySlugs());
+    sync();
+    window.addEventListener('focus', sync);
+    window.addEventListener('storage', sync);
+    return () => {
+      window.removeEventListener('focus', sync);
+      window.removeEventListener('storage', sync);
+    };
+  }, []);
+
+  const progress = useMemo(() => {
+    const pool = entries.map(e => e.slug);
+    const done = pool.filter(s => readSet.has(s)).length;
+    const pct = pool.length ? Math.round((done / pool.length) * 100) : 0;
+    return { done, total: pool.length, pct };
+  }, [entries, readSet]);
   const clickLockRef = useRef(0);
   const carouselRef = useRef(null);
   const [carIndex, setCarIndex] = useState(0);
@@ -395,6 +415,26 @@ export default function Estudio() {
             )}
             {filtered.length} {filtered.length === 1 ? 'estudio' : 'estudios'} · {activeLabel}
           </p>
+          {progress.total > 0 && (
+            <div className="estudio__progress">
+              <div className="estudio__progress-label">
+                <span>Progreso de lectura ({activeLabel})</span>
+                <span>
+                  {progress.done} de {progress.total}
+                </span>
+              </div>
+              <div
+                className="estudio__progress-track"
+                role="progressbar"
+                aria-label={`Progreso de lectura en ${activeLabel}`}
+                aria-valuemin={0}
+                aria-valuemax={progress.total}
+                aria-valuenow={progress.done}
+              >
+                <div className="estudio__progress-fill" style={{ width: `${progress.pct}%` }} />
+              </div>
+            </div>
+          )}
           {activeShort && <p className="estudio__cat-desc">{activeShort}</p>}
         </div>
       </header>

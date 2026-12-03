@@ -5,6 +5,7 @@ import autor from '../../content/autor.json';
 import AuthorByline from '../components/AuthorByline';
 import Breadcrumb from '../components/Breadcrumb';
 import JsonLd from '../components/JsonLd';
+import ShareButton from '../components/ShareButton';
 import { BOOK_BY_ID } from '../data/exegesis';
 import { BOOKS_WITH_TRAD, CANON_LABEL, FUENTES, bloquesDe, libroById } from '../data/libros';
 import { libroSeo } from '../lib/librosSeo';
@@ -114,6 +115,13 @@ export default function LibroFicha() {
             {ficha.updated}
           </p>
           <AuthorByline published={ficha.published} updated={ficha.updated} />
+          <div style={{ marginTop: '0.75rem' }}>
+            <ShareButton
+              path={`/biblia/libros/${ficha.id}/`}
+              title={ficha.title}
+              label="Compartir libro"
+            />
+          </div>
           <div className="ficha__lectores">
             {hasNtv && (
               <Link className="btn btn--primary" to={`/biblia/ntv?libro=${ficha.id}&cap=1`}>

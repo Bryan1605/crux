@@ -12,6 +12,7 @@ import CountUp from '../components/CountUp/CountUp';
 import DosSiglosDiagram from '../components/DosSiglosDiagram';
 import JsonLd from '../components/JsonLd';
 import ScriptureDrawer from '../components/ScriptureDrawer';
+import ShareButton from '../components/ShareButton';
 import SynopticComparator from '../components/SynopticComparator';
 import WitnessGallery from '../components/WitnessGallery';
 import { getChapterMedia } from '../data/teologiaMedia';
@@ -486,6 +487,13 @@ function FolioReader({
               published={chapter.published || TEOLOGIA_DEFAULT_DATES.published}
               updated={chapter.updated || TEOLOGIA_DEFAULT_DATES.updated}
             />
+            <div style={{ marginTop: '0.75rem' }}>
+              <ShareButton
+                path={`/teologia/${volume.id}/${chapter.urlSlug}/`}
+                title={chapter.title}
+                label="Compartir capítulo"
+              />
+            </div>
           </header>
 
           <ChapterMediaStage media={chapterMedia} />

@@ -38,6 +38,9 @@ const CIFRAS = [
 /** Búsquedas sugeridas bajo el buscador del héroe. */
 const SUGERENCIAS = ['Trinidad', 'El hijo pródigo', 'Arrianismo', 'Juan 1:1'];
 
+/** Ficha marcada con `destacado: true` para el bloque semanal de portada. */
+const DESTACADO = STUDIES.find(s => s.destacado) || null;
+
 /** Categorías del mapa: de la que más elementos tiene a la que menos.
  *  «Libros bíblicos» apunta al índice real de los 66 libros (/biblia/libros/). */
 const CATEGORIAS = STUDY_CATEGORIES.map(cat =>
@@ -275,6 +278,26 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Párrafo de origen en primera persona, antes de las cifras */}
+      {home.origen && (
+        <section className="section section--alt home-origen" aria-labelledby="origen-title">
+          <div className="container home-origen__inner">
+            <div className="home-origen__head">
+              <p className="eyebrow home-kicker">{home.origen.eyebrow}</p>
+              <h2 id="origen-title">{home.origen.titulo}</h2>
+            </div>
+            <div className="home-origen__body">
+              {(home.origen.parrafos || []).map((p, i) => (
+                <p key={i}>{p}</p>
+              ))}
+              <Link className="home-link" to="/autor/">
+                Sobre el autor y el método <Flecha />
+              </Link>
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* El estudio en números, pegado al héroe */}
       <section className="stats" aria-labelledby="cifras-title">
         <div className="container">
@@ -291,6 +314,37 @@ export default function Home() {
           </dl>
         </div>
       </section>
+
+      {/* Lectura destacada de la semana */}
+      {DESTACADO && (
+        <section className="section section--alt home-destacado" aria-labelledby="destacado-title">
+          <div className="container home-destacado__inner">
+            <div className="home-destacado__copy">
+              <p className="eyebrow home-kicker">Lectura destacada de la semana</p>
+              <h2 id="destacado-title">{DESTACADO.h1Busqueda || DESTACADO.title}</h2>
+              <p className="lead">{DESTACADO.description}</p>
+              <div className="home-destacado__meta">
+                <span>{DESTACADO.categoryLabel}</span>
+                {DESTACADO.passage && (
+                  <>
+                    <span aria-hidden="true">·</span>
+                    <span>{DESTACADO.passage}</span>
+                  </>
+                )}
+                {DESTACADO.minutes && (
+                  <>
+                    <span aria-hidden="true">·</span>
+                    <span>{DESTACADO.minutes} min</span>
+                  </>
+                )}
+              </div>
+            </div>
+            <Link className="btn btn--ghost home-destacado__cta" to={`/estudio/${DESTACADO.slug}/`}>
+              Leer la ficha destacada <Flecha />
+            </Link>
+          </div>
+        </section>
+      )}
 
       {/* Textos que aparecen al bajar */}
       {site.apariencia?.showManifesto !== false && (

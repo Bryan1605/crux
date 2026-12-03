@@ -9,6 +9,7 @@ tags: ["fundamento"]
 aliases: []
 published: "2026-09-26"
 updated: "2026-09-26"
+destacado: true
 ---
 
 ## 1. Definición bíblica

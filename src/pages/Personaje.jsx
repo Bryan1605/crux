@@ -9,10 +9,12 @@ import CycleTimeline from '../components/CycleTimeline/CycleTimeline';
 import AuthorByline from '../components/AuthorByline';
 import Breadcrumb from '../components/Breadcrumb';
 import JsonLd from '../components/JsonLd';
+import ShareButton from '../components/ShareButton';
 import { parseFrontmatter } from '../lib/frontmatter';
 import { renderProse } from '../lib/markdown';
 import { PERSONAJES, personajeBySlug } from '../data/personajes';
 import { ogImageForRoute } from '../lib/og';
+import { markStudyRead } from '../lib/readingProgress';
 import { AUTHOR_ID, articleSchema, breadcrumbSchema, pageGraphSchema } from '../lib/schema';
 import { SITE_URL, useSite, useSeo } from '../lib/site';
 
@@ -79,6 +81,7 @@ export default function Personaje() {
   const [lightboxIndex, setLightboxIndex] = useState(null);
 
   useEffect(() => {
+    if (personaje?.slug) markStudyRead(personaje.slug);
     if (!personaje?.estudio) {
       setDoc({ status: 'idle', html: '' });
       return undefined;
@@ -152,6 +155,11 @@ export default function Personaje() {
             </span>
           </div>
           <AuthorByline published={personaje.published} updated={personaje.updated} />
+          <ShareButton
+            path={`/estudio/personajes/${personaje.slug}/`}
+            title={personaje.nombre}
+            label="Compartir ficha"
+          />
         </header>
 
         <div className="study-detail__meta">

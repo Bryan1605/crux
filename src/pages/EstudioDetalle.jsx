@@ -8,12 +8,14 @@ import AuthorByline from '../components/AuthorByline';
 import Breadcrumb from '../components/Breadcrumb';
 import JsonLd from '../components/JsonLd';
 import ScrapbookGallery from '../components/ScrapbookGallery/ScrapbookGallery';
+import ShareButton from '../components/ShareButton';
 import BibleCta from '../components/BibleCta';
 import { studyBySlug, STUDIES, STUDY_CATEGORIES } from '../data/estudios';
 import { seriesForStudy } from '../data/series';
 import { FUNDAMENTOS_SLUG } from '../data/fundamentosDoctrina';
 import { PERSONAJES } from '../data/personajes';
 import { ogImageForRoute } from '../lib/og';
+import { markStudyRead } from '../lib/readingProgress';
 import { AUTHOR_ID, articleSchema, breadcrumbSchema, pageGraphSchema } from '../lib/schema';
 import { SITE_URL, useSite, useSeo } from '../lib/site';
 
@@ -77,7 +79,9 @@ export default function EstudioDetalle() {
   }, [site, study, studyTitle, studyDesc, studyImage, crumbs]);
 
   useEffect(() => {
-    if (!study || slug === FUNDAMENTOS_SLUG) {
+    if (!study) return undefined;
+    markStudyRead(study.slug);
+    if (slug === FUNDAMENTOS_SLUG) {
       setDoc({ status: 'idle', html: '' });
       return undefined;
     }
@@ -181,6 +185,11 @@ export default function EstudioDetalle() {
                 </span>
               </div>
               <AuthorByline published={study.published} updated={study.updated} />
+              <ShareButton
+                path={`/estudio/${study.slug}/`}
+                title={study.h1Busqueda || study.title}
+                label="Compartir estudio"
+              />
             </header>
 
             {(study.aliases.length > 0 || study.tags.length > 0) && (
