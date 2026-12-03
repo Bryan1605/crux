@@ -4,10 +4,10 @@ import { Link, Navigate, useSearchParams } from 'react-router-dom';
 import autor from '../../content/autor.json';
 import { BOOK_BY_ID, WITNESS_ATTRIBUTION, exegesisPath, ntvPath } from '../data/exegesis';
 import {
-  APOLOGETICA_FASCICULOS,
+  FASCICULO_BY_SLUG,
   apologeticaSeo,
-  shincheonjiBloqueSeo,
-  shincheonjiDoctrinaSeo
+  fasciculoBloqueSeo,
+  fasciculoDoctrinaSeo
 } from '../lib/apologeticaSeo';
 import AuthorByline from '../components/AuthorByline';
 import Breadcrumb from '../components/Breadcrumb';
@@ -31,8 +31,8 @@ import './Shincheonji.css';
 /*
  * Plantilla común para los fascículos de apologética («Preguntas con la Biblia»):
  * cada pregunta trae el versículo completo en el griego del Codex Sinaiticus y
- * en la NTV, y la respuesta («Lo que dice el texto») se abre aparte para pensar
- * antes. Opcionalmente incluye una segunda pestaña doctrinal con citas literales.
+ * en la NTV/WEB, y la respuesta («Lo que dice el texto») se abre aparte para pensar
+ * antes. Opcionalmente incluye una ruta doctrinal con citas literales.
  */
 
 const DEFAULT_CHIPS = {
@@ -42,6 +42,8 @@ const DEFAULT_CHIPS = {
 
 const UI = {
   es: {
+    crumbHome: 'Inicio',
+    crumbApologetics: 'Apologética',
     quire: (q, f) => `cuaderno ${q} · f. ${f}`,
     grcOt: 'Griego · Septuaginta (Codex Sinaiticus)',
     grcNt: 'Griego · Codex Sinaiticus',
@@ -109,9 +111,56 @@ const UI = {
     bibleCreditLabel: 'NTV:',
     bibleCreditBody: ' Nueva Traducción Viviente. Las preguntas y las respuestas son de Crux',
     bibleCreditUpdated: d => ` (revisadas el ${d})`,
-    backTop: 'Volver arriba'
+    backTop: 'Volver arriba',
+    startBlock: id => `Empezar por el bloque ${id} →`,
+    quotesCount: n => `${n} citas`,
+    heroMeta: (total, blocksCount, trans) =>
+      `${total} preguntas · ${blocksCount} bloques · Codex Sinaiticus (s. IV) ↔ ${trans}`,
+    specimenAria: label => `Muestra viva: ${label}`,
+    specimenTag: n => `Muestra · Pregunta ${n}`,
+    openBlock: (id, a, b) => `Abrir bloque ${id} (${a}–${b}) →`,
+    uncut: 'Sin recortes',
+    subnavAria: name => `Navegación del examen · ${name}`,
+    backToHub: '← Todas las preguntas (hub)',
+    goToBlock: (id, a, b) => `Ir al bloque ${id} (${a}–${b}) →`,
+    blockEyebrow: (id, total, a, b, prep) => `Bloque ${id} de ${total} · Preguntas ${a}–${b} ${prep}`,
+    blockH1: (id, title, a, b, prep) => `${id}. ${title} — Preguntas ${a}–${b} ${prep}`,
+    blockLead: (a, b, title, trans) =>
+      `Preguntas ${a}–${b} sobre ${title}, respondidas solo con la Biblia en el griego del Codex Sinaiticus y en ${trans}, sin recortes.`,
+    doctrinaEyebrow: name => `Análisis doctrinal · ${name}`,
+    doctrinaFallbackLead: (parts, quotes, source) =>
+      `Análisis documental en ${parts} temas y ${quotes} citas de ${source} contrastadas directamente con la Escritura y los credos históricos.`,
+    folioHeading: (blocksCount, total) => `Los ${blocksCount} bloques de preguntas (1–${total})`,
+    folioSub: trans =>
+      `Cada bloque reúne preguntas verificables en el griego del Codex Sinaiticus y en ${trans}.`,
+    progressAria: 'Progreso del examen',
+    progressLabel: 'Tu recorrido',
+    progressCount: (v, t) => `${v}/${t} bloques`,
+    progressBarAria: 'Bloques visitados',
+    startAt: id => `Empezar en ${id} →`,
+    continueAt: id => `Continuar en ${id} →`,
+    completed: 'Recorrido completo ✓',
+    visitedTitle: 'Bloque visitado',
+    visitedAria: 'Leído',
+    readAction: 'Leer →',
+    openDoctrinaBtn: (parts, quotes) => `Abrir los ${parts} temas y ${quotes} citas →`,
+    quoteSpecimenAria: 'Cita documental de muestra',
+    partLabel: (source, id) => `${source} · Parte ${id}`,
+    markVisited: id => `Marcar bloque ${id} como leído`,
+    unmarkVisited: id => `✓ Bloque ${id} marcado como leído (desmarcar)`,
+    progressMeta: (v, t) => `${v}/${t} bloques en tu recorrido`,
+    pagerAria: 'Bloque anterior y siguiente',
+    prevBlockDir: '← Bloque anterior',
+    nextBlockDir: 'Bloque siguiente →',
+    indexDir: '← Índice',
+    indexTitle: n => `Los ${n} bloques y muestra del manuscrito`,
+    nextReadingDir: 'Siguiente lectura →',
+    returnDir: 'Volver →',
+    fascicleIndex: 'Índice del fascículo'
   },
   en: {
+    crumbHome: 'Home',
+    crumbApologetics: 'Apologetics',
     quire: (q, f) => `quire ${q} · f. ${f}`,
     grcOt: 'Greek · Septuagint (Codex Sinaiticus)',
     grcNt: 'Greek · Codex Sinaiticus',
@@ -179,7 +228,51 @@ const UI = {
     bibleCreditLabel: 'WEB:',
     bibleCreditBody: ' World English Bible (public domain). Questions and answers by Crux',
     bibleCreditUpdated: d => ` (updated ${d})`,
-    backTop: 'Back to top'
+    backTop: 'Back to top',
+    startBlock: id => `Start with Block ${id} →`,
+    quotesCount: n => `${n} quotes`,
+    heroMeta: (total, blocksCount, trans) =>
+      `${total} questions · ${blocksCount} blocks · Codex Sinaiticus (4th c.) ↔ ${trans}`,
+    specimenAria: label => `Live sample: ${label}`,
+    specimenTag: n => `Sample · Question ${n}`,
+    openBlock: (id, a, b) => `Open Block ${id} (${a}–${b}) →`,
+    uncut: 'Uncut',
+    subnavAria: name => `Test navigation · ${name}`,
+    backToHub: '← All questions (hub)',
+    goToBlock: (id, a, b) => `Go to Block ${id} (${a}–${b}) →`,
+    blockEyebrow: (id, total, a, b, prep) => `Block ${id} of ${total} · Questions ${a}–${b} ${prep}`,
+    blockH1: (id, title, a, b, prep) => `${id}. ${title} — Questions ${a}–${b} ${prep}`,
+    blockLead: (a, b, title, trans) =>
+      `Questions ${a}–${b} on ${title}, answered only from Scripture in Codex Sinaiticus Greek and ${trans}, without cuts.`,
+    doctrinaEyebrow: name => `Doctrinal analysis · ${name}`,
+    doctrinaFallbackLead: (parts, quotes, source) =>
+      `Documentary analysis across ${parts} topics and ${quotes} quotes from ${source}, examined directly against Scripture and historic Christian creeds.`,
+    folioHeading: (blocksCount, total) => `All ${blocksCount} question blocks (1–${total})`,
+    folioSub: trans => `Each block gathers questions verifiable in Codex Sinaiticus Greek and in ${trans}.`,
+    progressAria: 'Reading progress',
+    progressLabel: 'Your progress',
+    progressCount: (v, t) => `${v}/${t} blocks`,
+    progressBarAria: 'Visited blocks',
+    startAt: id => `Start at ${id} →`,
+    continueAt: id => `Continue at ${id} →`,
+    completed: 'All blocks complete ✓',
+    visitedTitle: 'Block visited',
+    visitedAria: 'Read',
+    readAction: 'Read →',
+    openDoctrinaBtn: (parts, quotes) => `Open all ${parts} topics & ${quotes} quotes →`,
+    quoteSpecimenAria: 'Sample documentary quote',
+    partLabel: (source, id) => `${source} · Part ${id}`,
+    markVisited: id => `Mark Block ${id} as read`,
+    unmarkVisited: id => `✓ Block ${id} marked as read (unmark)`,
+    progressMeta: (v, t) => `${v}/${t} blocks in your progress`,
+    pagerAria: 'Previous and next block',
+    prevBlockDir: '← Previous block',
+    nextBlockDir: 'Next block →',
+    indexDir: '← Index',
+    indexTitle: n => `All ${n} blocks & manuscript sample`,
+    nextReadingDir: 'Next reading →',
+    returnDir: 'Back →',
+    fascicleIndex: 'Fascicle index'
   }
 };
 
@@ -235,7 +328,7 @@ function Greek({ text, specs }) {
   return out;
 }
 
-/** NTV con las frases clave resaltadas. */
+/** NTV o WEB con las frases clave resaltadas. */
 function Spanish({ text, specs }) {
   return spanishMarks(text, specs).parts.map((p, i) => (p.mark ? <mark key={i}>{p.text}</mark> : <span key={i}>{p.text}</span>));
 }
@@ -376,6 +469,11 @@ export default function ApologeticaFasciculo({
   const site = useSite();
   const [params, setParams] = useSearchParams();
   const blocks = data.bloques || [];
+  const totalQuestions =
+    data.total ||
+    blocks.reduce((acc, b) => acc + (b.preguntas?.length || 0), 0) ||
+    100;
+
   const isSplitHub = splitMode && !bloqueParam && !doctrinaRoute;
   const isSplitBlock = splitMode && Boolean(bloqueParam);
   const isSplitDoctrina = splitMode && doctrinaRoute;
@@ -385,46 +483,46 @@ export default function ApologeticaFasciculo({
   const activeBlock = activeIndex >= 0 ? blocks[activeIndex] : null;
   const invalidSplitBlock = isSplitBlock && !activeBlock;
 
+  const fasc = FASCICULO_BY_SLUG.get(slug);
+  const baseHubPath = fasc?.path || (lang === 'en' ? `/en/apologetics/${slug.replace(/-en$/, '')}` : `/apologetica/${slug}`);
+  const qSeg = fasc?.questionsSegment || (lang === 'en' ? 'questions' : 'preguntas');
+  const dSeg = fasc?.doctrineSegment || (lang === 'en' ? 'doctrine' : 'doctrina');
+  const movementName = fasc?.movementName || copy.movementName || slug;
+  const movementPrep = fasc?.movementPreposition || copy.movementPreposition || movementName;
+  const transShort = fasc?.transShort || (lang === 'en' ? 'English (WEB)' : 'la NTV');
+  const transColShort = fasc?.transColShort || (lang === 'en' ? 'WEB' : 'NTV');
+  const docSourceLabel = fasc?.docSourceLabel || doctrina?.libro?.autor || movementName;
+  const docHeading = copy.tabDoctrina || fasc?.doctrinaTitle || movementName;
+
   const baseSeo = apologeticaSeo(slug, site.marca.nombre);
   const seoMeta = isSplitDoctrina
-    ? shincheonjiDoctrinaSeo()
+    ? fasciculoDoctrinaSeo(fasc || slug)
     : activeBlock
-      ? shincheonjiBloqueSeo(activeBlock)
+      ? fasciculoBloqueSeo(fasc || slug, activeBlock)
       : baseSeo;
 
-  const fasc = APOLOGETICA_FASCICULOS.find(f => f.slug === slug);
-  const pubDate =
-    slug === 'shincheonji-en'
-      ? '2026-12-01'
-      : fasc?.published || data.fuente?.actualizado || '';
+  const pubDate = fasc?.published || data.fuente?.actualizado || '';
   const updDate = data.fuente?.actualizado || fasc?.updated || pubDate;
-  const pagePath = seoMeta.path || (slug === 'shincheonji-en' ? '/en/apologetics/shincheonji' : `/apologetica/${slug}`);
+  const pagePath = seoMeta.path || baseHubPath;
   const ogImg = seoMeta.ogImage || ogImageForRoute(pagePath);
+
+  const ui = UI[lang] || UI.es;
 
   const crumbs = useMemo(() => {
     if (!splitMode) return null;
+    const baseCrumbs = [
+      { label: ui.crumbHome, to: '/' },
+      { label: ui.crumbApologetics, to: '/estudio/?cat=06-apologetica' },
+      { label: movementName, to: `${baseHubPath}/` }
+    ];
     if (activeBlock) {
-      return [
-        { label: 'Inicio', to: '/' },
-        { label: 'Apologética', to: '/estudio/?cat=06-apologetica' },
-        { label: 'Shincheonji', to: '/apologetica/shincheonji/' },
-        { label: `${activeBlock.id}. ${activeBlock.titulo}`, to: `${pagePath}/` }
-      ];
+      return [...baseCrumbs, { label: `${activeBlock.id}. ${activeBlock.titulo}`, to: `${pagePath}/` }];
     }
     if (isSplitDoctrina) {
-      return [
-        { label: 'Inicio', to: '/' },
-        { label: 'Apologética', to: '/estudio/?cat=06-apologetica' },
-        { label: 'Shincheonji', to: '/apologetica/shincheonji/' },
-        { label: '¿Qué cree Shincheonji?', to: '/apologetica/shincheonji/doctrina/' }
-      ];
+      return [...baseCrumbs, { label: docHeading, to: `${baseHubPath}/${dSeg}/` }];
     }
-    return [
-      { label: 'Inicio', to: '/' },
-      { label: 'Apologética', to: '/estudio/?cat=06-apologetica' },
-      { label: 'Shincheonji', to: '/apologetica/shincheonji/' }
-    ];
-  }, [splitMode, activeBlock, isSplitDoctrina, pagePath]);
+    return baseCrumbs;
+  }, [splitMode, ui, movementName, baseHubPath, activeBlock, pagePath, isSplitDoctrina, docHeading, dSeg]);
 
   useSeo({ type: 'article', ...seoMeta, ogImage: ogImg, noIndex: invalidSplitBlock });
   const jsonLd = useMemo(() => {
@@ -449,13 +547,11 @@ export default function ApologeticaFasciculo({
     return pageGraphSchema({ site, autor, lang, extra });
   }, [invalidSplitBlock, site, lang, pagePath, seoMeta, ogImg, pubDate, updDate, crumbs, activeBlock]);
 
-  const ui = UI[lang] || UI.es;
   const hasDoctrina = Boolean(doctrina);
   const vista = hasDoctrina && params.get('vista') === 'doctrina' ? 'doctrina' : 'preguntas';
   const claves = clavesData.claves || {};
   const chips = copy.chips || DEFAULT_CHIPS[lang] || DEFAULT_CHIPS.es;
   const [visitedBlocks, setVisitedBlocks] = useState(() => new Set());
-  const baseHubPath = `/apologetica/${slug}`;
 
   useEffect(() => {
     const prev = document.documentElement.lang;
@@ -510,7 +606,7 @@ export default function ApologeticaFasciculo({
   }, []);
 
   if (isSplitHub && hasDoctrina && params.get('vista') === 'doctrina') {
-    return <Navigate to="/apologetica/shincheonji/doctrina/" replace />;
+    return <Navigate to={`${baseHubPath}/${dSeg}/`} replace />;
   }
   if (invalidSplitBlock) {
     return <NotFound />;
@@ -531,11 +627,22 @@ export default function ApologeticaFasciculo({
     isSplitBlock && activeIndex >= 0 && activeIndex < blocks.length - 1 ? blocks[activeIndex + 1] : null;
 
   const firstBlock = blocks[0] || null;
-  const specimenQ = firstBlock?.preguntas?.[0] || null;
-  const specimenRef = specimenQ?.refs?.[0] || null;
-  const specimenClave = specimenQ ? (claves[String(specimenQ.n)] || [])[0] || null : null;
+  const specimenQ =
+    (fasc?.specimenQuestion
+      ? firstBlock?.preguntas?.find(q => q.n === fasc.specimenQuestion)
+      : null) ||
+    firstBlock?.preguntas?.find(q => q.refs?.some(r => r.grc?.length && (r.ntv?.length || r.web?.length))) ||
+    firstBlock?.preguntas?.[0] ||
+    null;
+  const specimenRef =
+    specimenQ?.refs?.find(r => r.grc?.length && (r.ntv?.length || r.web?.length)) ||
+    specimenQ?.refs?.[0] ||
+    null;
+  const specimenRefIdx = specimenQ && specimenRef ? Math.max(0, specimenQ.refs.indexOf(specimenRef)) : 0;
+  const specimenClave = specimenQ ? (claves[String(specimenQ.n)] || [])[specimenRefIdx] || null : null;
   const specimenGrc = specimenRef?.grc?.[0] || null;
   const specimenTrans = specimenRef?.ntv?.[0] || specimenRef?.web?.[0] || null;
+  const specimenOt = specimenRef ? BOOK_BY_ID.get(specimenRef.libro)?.testament === 'AT' : false;
 
   const totalDoctrinaCitas = (doctrina?.partes || []).reduce(
     (n, p) => n + (p.lee || p.citas || []).length,
@@ -553,6 +660,35 @@ export default function ApologeticaFasciculo({
     if (!activeBlock) return;
     setVisitedBlocks(new Set(toggleBlockVisited(slug, activeBlock.id)));
   };
+
+  const altFasc = fasc?.alternateSlug ? FASCICULO_BY_SLUG.get(fasc.alternateSlug) : null;
+  const altHref = altLang
+    ? altFasc
+      ? isSplitBlock && activeBlock
+        ? `${altFasc.path}/${altFasc.questionsSegment}/${activeBlock.id.toLowerCase()}/`
+        : vista === 'doctrina' || isSplitDoctrina
+          ? `${altFasc.path}/${altFasc.doctrineSegment}/`
+          : `${altFasc.path}/`
+      : vista === 'doctrina' || isSplitDoctrina
+        ? `${altLang.to}?vista=doctrina`
+        : altLang.to
+    : null;
+
+  const doctrinaSummary =
+    copy.doctrinaLead ||
+    ui.doctrinaFallbackLead((doctrina?.partes || []).length, totalDoctrinaCitas, docSourceLabel);
+
+  const eyebrowText = activeBlock
+    ? ui.blockEyebrow(activeBlock.id, blocks.length, activeBlock.desde, activeBlock.hasta, movementPrep)
+    : isSplitDoctrina
+      ? ui.doctrinaEyebrow(movementName)
+      : copy.eyebrow;
+
+  const leadText = activeBlock
+    ? ui.blockLead(activeBlock.desde, activeBlock.hasta, activeBlock.titulo, transShort)
+    : isSplitDoctrina
+      ? doctrinaSummary
+      : copy.lead;
 
   const preguntasContenido = !splitMode ? (
     <div className="scj-layout">
@@ -588,24 +724,6 @@ export default function ApologeticaFasciculo({
       </div>
     </div>
   ) : null;
-
-  const altHref = altLang
-    ? vista === 'doctrina' || isSplitDoctrina
-      ? `${altLang.to}?vista=doctrina`
-      : altLang.to
-    : null;
-
-  const eyebrowText = activeBlock
-    ? `Bloque ${activeBlock.id} de ${blocks.length} · Preguntas ${activeBlock.desde}–${activeBlock.hasta} a Shincheonji`
-    : isSplitDoctrina
-      ? 'Análisis doctrinal · Shincheonji'
-      : copy.eyebrow;
-
-  const leadText = activeBlock
-    ? `Preguntas ${activeBlock.desde}–${activeBlock.hasta} sobre ${activeBlock.titulo}, respondidas solo con la Biblia en el griego del Codex Sinaiticus y en la NTV, sin recortes.`
-    : isSplitDoctrina
-      ? 'Análisis documental de lo que enseña Shincheonji: 9 temas y 63 citas literales de The Creation of Heaven and Earth de Lee Man-hee contrastadas con la Biblia y los credos históricos.'
-      : copy.lead;
 
   const introCodexGrid = (extraClass = '') => (
     <div className={`scj-intro${extraClass ? ` ${extraClass}` : ''}`}>
@@ -796,7 +914,7 @@ export default function ApologeticaFasciculo({
           {crumbs && <Breadcrumb items={crumbs} />}
           <div className="scj-head__top">
             <p className="eyebrow">{eyebrowText}</p>
-            {altLang && (
+            {altHref && (
               <Link className="scj-lang-switch" to={altHref} hrefLang={lang === 'en' ? 'es' : 'en'}>
                 {altLang.label}
               </Link>
@@ -816,36 +934,34 @@ export default function ApologeticaFasciculo({
                   {firstBlock && (
                     <Link
                       className="scj-cta-primary"
-                      to={`${baseHubPath}/preguntas/${firstBlock.id.toLowerCase()}/`}
+                      to={`${baseHubPath}/${qSeg}/${firstBlock.id.toLowerCase()}/`}
                     >
-                      Empezar por el bloque {firstBlock.id} →
+                      {ui.startBlock(firstBlock.id)}
                     </Link>
                   )}
                   {hasDoctrina && (
-                    <Link className="scj-cta-secondary" to={`${baseHubPath}/doctrina/`}>
-                      {copy.tabDoctrina || '¿Qué cree este movimiento?'} ({totalDoctrinaCitas} citas)
+                    <Link className="scj-cta-secondary" to={`${baseHubPath}/${dSeg}/`}>
+                      {docHeading} ({ui.quotesCount(totalDoctrinaCitas)})
                     </Link>
                   )}
                 </div>
                 <div className="scj-hero-meta">
-                  <span>
-                    {data.total || 100} preguntas · {blocks.length} bloques · Codex Sinaiticus (s. IV) ↔ NTV
-                  </span>
+                  <span>{ui.heroMeta(totalQuestions, blocks.length, transColShort)}</span>
                   <AuthorByline published={pubDate} updated={updDate} lang={lang} />
                 </div>
               </div>
 
               {specimenQ && specimenRef && (
-                <aside className="scj-specimen" aria-label={`Muestra viva: ${specimenRef.label}`}>
+                <aside className="scj-specimen" aria-label={ui.specimenAria(specimenRef.label)}>
                   <div className="scj-specimen__top">
-                    <span>Muestra · {ui.questionPrefix} {specimenQ.n}</span>
+                    <span>{ui.specimenTag(specimenQ.n)}</span>
                     <strong>{specimenRef.label}</strong>
                   </div>
                   <p className="scj-specimen__q">{specimenQ.texto}</p>
                   <div className="scj-specimen__pair">
                     {specimenGrc && (
                       <div className="scj-specimen__col" lang="grc">
-                        <span className="scj-specimen__lab">{ui.grcNt}</span>
+                        <span className="scj-specimen__lab">{specimenOt ? ui.grcOt : ui.grcNt}</span>
                         <p className="scj-specimen__grc">
                           <Greek text={specimenGrc.grc} specs={specimenClave?.grc} />
                         </p>
@@ -864,11 +980,11 @@ export default function ApologeticaFasciculo({
                     <div className="scj-specimen__foot">
                       <Link
                         className="scj-specimen__link"
-                        to={`${baseHubPath}/preguntas/${firstBlock.id.toLowerCase()}/`}
+                        to={`${baseHubPath}/${qSeg}/${firstBlock.id.toLowerCase()}/`}
                       >
-                        Abrir bloque {firstBlock.id} ({firstBlock.desde}–{firstBlock.hasta}) →
+                        {ui.openBlock(firstBlock.id, firstBlock.desde, firstBlock.hasta)}
                       </Link>
-                      <span>Sin recortes</span>
+                      <span>{ui.uncut}</span>
                     </div>
                   )}
                 </aside>
@@ -878,10 +994,10 @@ export default function ApologeticaFasciculo({
             <>
               {activeBlock ? (
                 <h1>
-                  {activeBlock.id}. {activeBlock.titulo} — Preguntas {activeBlock.desde}–{activeBlock.hasta} a Shincheonji
+                  {ui.blockH1(activeBlock.id, activeBlock.titulo, activeBlock.desde, activeBlock.hasta, movementPrep)}
                 </h1>
               ) : isSplitDoctrina ? (
-                <h1>¿Qué cree Shincheonji?</h1>
+                <h1>{docHeading}</h1>
               ) : (
                 <h1>
                   {copy.h1Line1}
@@ -899,18 +1015,21 @@ export default function ApologeticaFasciculo({
                 </ul>
               )}
               {(isSplitBlock || isSplitDoctrina) && (
-                <nav className="scj-subnav" aria-label="Navegación del examen a Shincheonji">
+                <nav className="scj-subnav" aria-label={ui.subnavAria(movementName)}>
                   <Link className="scj-chip" to={`${baseHubPath}/`}>
-                    ← Todas las preguntas (hub)
+                    {ui.backToHub}
                   </Link>
                   {isSplitBlock && hasDoctrina && (
-                    <Link className="scj-chip" to={`${baseHubPath}/doctrina/`}>
-                      {copy.tabDoctrina || '¿Qué cree Shincheonji?'}
+                    <Link className="scj-chip" to={`${baseHubPath}/${dSeg}/`}>
+                      {docHeading}
                     </Link>
                   )}
                   {isSplitDoctrina && firstBlock && (
-                    <Link className="scj-chip" to={`${baseHubPath}/preguntas/${firstBlock.id.toLowerCase()}/`}>
-                      Ir al bloque {firstBlock.id} ({firstBlock.desde}–{firstBlock.hasta}) →
+                    <Link
+                      className="scj-chip"
+                      to={`${baseHubPath}/${qSeg}/${firstBlock.id.toLowerCase()}/`}
+                    >
+                      {ui.goToBlock(firstBlock.id, firstBlock.desde, firstBlock.hasta)}
                     </Link>
                   )}
                 </nav>
@@ -928,26 +1047,20 @@ export default function ApologeticaFasciculo({
             <section className="scj-folio-section" aria-labelledby="scj-index-t">
               <div className="scj-folio-head">
                 <div className="scj-folio-head__copy">
-                  <h2 id="scj-index-t">
-                    Los {blocks.length} bloques de preguntas (1–{data.total || 100})
-                  </h2>
-                  <p className="scj-folio-sub">
-                    Cada bloque reúne 10 preguntas verificables en el griego del Codex Sinaiticus y en español.
-                  </p>
+                  <h2 id="scj-index-t">{ui.folioHeading(blocks.length, totalQuestions)}</h2>
+                  <p className="scj-folio-sub">{ui.folioSub(transShort)}</p>
                 </div>
 
-                <div className="scj-progress-bar" aria-label="Progreso del examen">
+                <div className="scj-progress-bar" aria-label={ui.progressAria}>
                   <div className="scj-progress-bar__info">
                     <div className="scj-progress-bar__labels">
-                      <span>Tu recorrido</span>
-                      <strong>
-                        {visitedCount}/{blocks.length} bloques
-                      </strong>
+                      <span>{ui.progressLabel}</span>
+                      <strong>{ui.progressCount(visitedCount, blocks.length)}</strong>
                     </div>
                     <div
                       className="scj-progress-track"
                       role="progressbar"
-                      aria-label="Bloques visitados"
+                      aria-label={ui.progressBarAria}
                       aria-valuemin={0}
                       aria-valuemax={blocks.length}
                       aria-valuenow={visitedCount}
@@ -959,17 +1072,17 @@ export default function ApologeticaFasciculo({
                     className="scj-progress-cta"
                     to={
                       nextUnreadBlock
-                        ? `${baseHubPath}/preguntas/${nextUnreadBlock.id.toLowerCase()}/`
+                        ? `${baseHubPath}/${qSeg}/${nextUnreadBlock.id.toLowerCase()}/`
                         : hasDoctrina
-                          ? `${baseHubPath}/doctrina/`
-                          : `${baseHubPath}/preguntas/${blocks[0]?.id.toLowerCase() || 'i'}/`
+                          ? `${baseHubPath}/${dSeg}/`
+                          : `${baseHubPath}/${qSeg}/${blocks[0]?.id.toLowerCase() || 'i'}/`
                     }
                   >
                     {visitedCount === 0
-                      ? `Empezar en ${blocks[0]?.id || 'I'} →`
+                      ? ui.startAt(blocks[0]?.id || 'I')
                       : nextUnreadBlock
-                        ? `Continuar en ${nextUnreadBlock.id} →`
-                        : 'Recorrido completo ✓'}
+                        ? ui.continueAt(nextUnreadBlock.id)
+                        : ui.completed}
                   </Link>
                 </div>
               </div>
@@ -985,17 +1098,18 @@ export default function ApologeticaFasciculo({
                     .slice(0, 2)
                     .join(' · ');
                   const hookText = b.preguntas?.[0]?.texto || '';
+                  const hookQuote = lang === 'en' ? `“${hookText}”` : `«${hookText}»`;
                   return (
                     <li key={b.id} className="scj-folio-item">
                       <Link
                         className="scj-index__card scj-folio-row"
-                        to={`${baseHubPath}/preguntas/${idLow}/`}
+                        to={`${baseHubPath}/${qSeg}/${idLow}/`}
                         data-visited={isVisited ? 'true' : undefined}
                         data-next={isNext ? 'true' : undefined}
                       >
                         <span className="scj-folio-row__id">
                           {isVisited ? (
-                            <span className="scj-folio-check" title="Bloque visitado" aria-label="Leído">
+                            <span className="scj-folio-check" title={ui.visitedTitle} aria-label={ui.visitedAria}>
                               ✓
                             </span>
                           ) : isNext ? (
@@ -1014,9 +1128,9 @@ export default function ApologeticaFasciculo({
                           </span>
                         </span>
 
-                        <span className="scj-folio-row__hook">«{hookText}»</span>
+                        <span className="scj-folio-row__hook">{hookQuote}</span>
 
-                        <span className="scj-folio-row__go">Leer →</span>
+                        <span className="scj-folio-row__go">{ui.readAction}</span>
                       </Link>
                     </li>
                   );
@@ -1027,36 +1141,38 @@ export default function ApologeticaFasciculo({
             {hasDoctrina && (
               <section className="scj-doctrina-showcase" aria-labelledby="scj-doctrina-banner-t">
                 <div className="scj-doctrina-showcase__copy">
-                  <h2 id="scj-doctrina-banner-t">{copy.tabDoctrina || '¿Qué cree Shincheonji?'}</h2>
-                  <p>
-                    Contraste documental en {(doctrina.partes || []).length} temas con {totalDoctrinaCitas} citas
-                    literales (texto inglés original, traducción y número de página) de{' '}
-                    <em>The Creation of Heaven and Earth</em> de Lee Man-hee frente a la Escritura y los credos
-                    históricos.
-                  </p>
-                  <Link className="scj-cta-secondary" to={`${baseHubPath}/doctrina/`}>
-                    Abrir los {(doctrina.partes || []).length} temas y {totalDoctrinaCitas} citas →
+                  <h2 id="scj-doctrina-banner-t">{docHeading}</h2>
+                  <p>{doctrinaSummary}</p>
+                  <Link className="scj-cta-secondary" to={`${baseHubPath}/${dSeg}/`}>
+                    {ui.openDoctrinaBtn((doctrina.partes || []).length, totalDoctrinaCitas)}
                   </Link>
                 </div>
 
-                {firstDocQuote && (
-                  <aside className="scj-quote-specimen" aria-label="Cita documental de muestra">
-                    <div className="scj-quote-specimen__top">
-                      <span>Lee Man-hee · Parte {firstDocPart.id}</span>
-                      <strong>
-                        {firstDocQuote.paginas?.length > 1
-                          ? `pp. ${firstDocQuote.paginas.join(', ')}`
-                          : `p. ${firstDocQuote.paginas?.[0] || ''}`}
-                      </strong>
-                    </div>
-                    <blockquote className="scj-quote-specimen__en">
-                      “{firstDocQuote.en || firstDocQuote.es}”
-                    </blockquote>
-                    {firstDocQuote.en && firstDocQuote.es && (
-                      <p className="scj-quote-specimen__es">{firstDocQuote.es}</p>
-                    )}
-                  </aside>
-                )}
+                {firstDocQuote && (() => {
+                  const primaryQuote = firstDocQuote.en || firstDocQuote.es || '';
+                  const qOpen = lang === 'en' || firstDocQuote.en ? '“' : '«';
+                  const qClose = lang === 'en' || firstDocQuote.en ? '”' : '»';
+                  return (
+                    <aside className="scj-quote-specimen" aria-label={ui.quoteSpecimenAria}>
+                      <div className="scj-quote-specimen__top">
+                        <span>{ui.partLabel(docSourceLabel, firstDocPart.id)}</span>
+                        <strong>
+                          {firstDocQuote.paginas?.length > 1
+                            ? `pp. ${firstDocQuote.paginas.join(', ')}`
+                            : `p. ${firstDocQuote.paginas?.[0] || ''}`}
+                        </strong>
+                      </div>
+                      <blockquote className="scj-quote-specimen__en">
+                        {qOpen}
+                        {primaryQuote}
+                        {qClose}
+                      </blockquote>
+                      {lang !== 'en' && firstDocQuote.en && firstDocQuote.es && (
+                        <p className="scj-quote-specimen__es">{firstDocQuote.es}</p>
+                      )}
+                    </aside>
+                  );
+                })()}
               </section>
             )}
 
@@ -1072,7 +1188,7 @@ export default function ApologeticaFasciculo({
                     return (
                       <li key={b.id}>
                         <Link
-                          to={`${baseHubPath}/preguntas/${b.id.toLowerCase()}/`}
+                          to={`${baseHubPath}/${qSeg}/${b.id.toLowerCase()}/`}
                           aria-current={b.id === activeBlock.id ? 'page' : undefined}
                         >
                           <span>
@@ -1107,24 +1223,20 @@ export default function ApologeticaFasciculo({
                     aria-pressed={isCurrentVisited}
                     onClick={onToggleCurrentBlock}
                   >
-                    {isCurrentVisited
-                      ? `✓ Bloque ${activeBlock.id} marcado como leído (desmarcar)`
-                      : `Marcar bloque ${activeBlock.id} como leído`}
+                    {isCurrentVisited ? ui.unmarkVisited(activeBlock.id) : ui.markVisited(activeBlock.id)}
                   </button>
-                  <span className="scj-block-progress__meta">
-                    {visitedCount}/{blocks.length} bloques en tu recorrido
-                  </span>
+                  <span className="scj-block-progress__meta">{ui.progressMeta(visitedCount, blocks.length)}</span>
                 </div>
               </div>
             </div>
 
-            <nav className="scj-pager" aria-label="Bloque anterior y siguiente">
+            <nav className="scj-pager" aria-label={ui.pagerAria}>
               {prevBlock ? (
                 <Link
                   className="scj-pager__link"
-                  to={`${baseHubPath}/preguntas/${prevBlock.id.toLowerCase()}/`}
+                  to={`${baseHubPath}/${qSeg}/${prevBlock.id.toLowerCase()}/`}
                 >
-                  <span className="scj-pager__dir">← Bloque anterior</span>
+                  <span className="scj-pager__dir">{ui.prevBlockDir}</span>
                   <strong>
                     {prevBlock.id}. {prevBlock.titulo}
                   </strong>
@@ -1132,31 +1244,31 @@ export default function ApologeticaFasciculo({
                 </Link>
               ) : (
                 <Link className="scj-pager__link" to={`${baseHubPath}/`}>
-                  <span className="scj-pager__dir">← Índice</span>
-                  <strong>Los {blocks.length} bloques y muestra del manuscrito</strong>
+                  <span className="scj-pager__dir">{ui.indexDir}</span>
+                  <strong>{ui.indexTitle(blocks.length)}</strong>
                 </Link>
               )}
 
               {nextBlock ? (
                 <Link
                   className="scj-pager__link scj-pager__link--next"
-                  to={`${baseHubPath}/preguntas/${nextBlock.id.toLowerCase()}/`}
+                  to={`${baseHubPath}/${qSeg}/${nextBlock.id.toLowerCase()}/`}
                 >
-                  <span className="scj-pager__dir">Bloque siguiente →</span>
+                  <span className="scj-pager__dir">{ui.nextBlockDir}</span>
                   <strong>
                     {nextBlock.id}. {nextBlock.titulo}
                   </strong>
                   <span className="scj-index__range">{ui.questionsRange(nextBlock.desde, nextBlock.hasta)}</span>
                 </Link>
               ) : hasDoctrina ? (
-                <Link className="scj-pager__link scj-pager__link--next" to={`${baseHubPath}/doctrina/`}>
-                  <span className="scj-pager__dir">Siguiente lectura →</span>
-                  <strong>{copy.tabDoctrina || '¿Qué cree Shincheonji?'}</strong>
+                <Link className="scj-pager__link scj-pager__link--next" to={`${baseHubPath}/${dSeg}/`}>
+                  <span className="scj-pager__dir">{ui.nextReadingDir}</span>
+                  <strong>{docHeading}</strong>
                 </Link>
               ) : (
                 <Link className="scj-pager__link scj-pager__link--next" to={`${baseHubPath}/`}>
-                  <span className="scj-pager__dir">Volver →</span>
-                  <strong>Índice del fascículo</strong>
+                  <span className="scj-pager__dir">{ui.returnDir}</span>
+                  <strong>{ui.fascicleIndex}</strong>
                 </Link>
               )}
             </nav>
@@ -1170,7 +1282,7 @@ export default function ApologeticaFasciculo({
             <div className="scj-tabs" id="scj-tabs" role="tablist" aria-label={ui.tabsAria}>
               {[
                 ['preguntas', copy.tabPreguntas || '100 preguntas'],
-                ['doctrina', copy.tabDoctrina || '¿Qué cree este movimiento?']
+                ['doctrina', docHeading]
               ].map(([id, label]) => (
                 <button
                   key={id}

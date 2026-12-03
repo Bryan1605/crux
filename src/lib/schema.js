@@ -148,7 +148,8 @@ export function faqPageSchema(preguntas = [], pageUrl, { inLanguage = 'es', orig
     inLanguage,
     mainEntity: preguntas.map(p => {
       const refs = Array.isArray(p.refs) ? p.refs.map(r => r.label).filter(Boolean).join(', ') : '';
-      const answerText = refs ? `${p.clave} (Textos: ${refs}).` : String(p.clave || '');
+      const label = inLanguage === 'en' ? 'Passages' : 'Textos';
+      const answerText = refs ? `${p.clave} (${label}: ${refs}).` : String(p.clave || '');
       return {
         '@type': 'Question',
         name: String(p.texto || ''),
