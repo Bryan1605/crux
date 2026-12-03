@@ -19,11 +19,10 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import {
-  APOLOGETICA_FASCICULOS,
-  SHINCHEONJI_EN_PATH,
-  shincheonjiBloqueSeo,
-  shincheonjiDoctrinaSeo,
-  shincheonjiEnSeo
+  ALL_APOLOGETICA_FASCICULOS,
+  FASCICULO_BY_SLUG,
+  fasciculoBloqueSeo,
+  fasciculoDoctrinaSeo
 } from '../src/lib/apologeticaSeo.js';
 import { autorSeo } from '../src/lib/autorSeo.js';
 import { GUIA_DATES, guiaLecturaSeo } from '../src/lib/guiaSeo.js';
@@ -300,85 +299,100 @@ export function siteRoutes() {
     });
   }
 
-  // Apologética: fascículos publicados («Preguntas con la Biblia»).
-  const scjAlternates = [
-    { hreflang: 'es', path: '/apologetica/shincheonji' },
-    { hreflang: 'en', path: SHINCHEONJI_EN_PATH },
-    { hreflang: 'x-default', path: '/apologetica/shincheonji' }
-  ];
-  for (const f of APOLOGETICA_FASCICULOS) {
-    if (fs.existsSync(path.join(CONTENT, 'apologetica', f.preguntasFile))) {
-      routes.push({
-        path: f.path,
-        ...f.seo(brand),
-        lang: 'es',
-        type: 'article',
-        ogImage: OG_IMAGE,
-        published: f.published,
-        lastmod: f.updated,
-        ...(f.slug === 'shincheonji'
-          ? {
-              alternates: scjAlternates,
-              breadcrumbs: [
-                { label: 'Inicio', to: '/' },
-                { label: 'Apologética', to: '/estudio/?cat=06-apologetica' },
-                { label: 'Shincheonji', to: '/apologetica/shincheonji/' }
-              ]
-            }
-          : {}),
-        indexable: true
-      });
+  // Apologética: fascículos publicados («Preguntas con la Biblia») en español e inglés.
+  const pairAlternates = (f, suffixFor = () => '') => {
+    const alt = f.alternateSlug ? FASCICULO_BY_SLUG.get(f.alternateSlug) : null;
+    if (!alt || !fs.existsSync(path.join(CONTENT, 'apologetica', alt.preguntasFile))) return undefined;
+    const esFasc = f.lang === 'en' ? alt : f;
+    const enFasc = f.lang === 'en' ? f : alt;
+    const esPath = `${esFasc.path}${suffixFor(esFasc)}`;
+    const enPath = `${enFasc.path}${suffixFor(enFasc)}`;
+    return [
+      { hreflang: 'es', path: esPath },
+      { hreflang: 'en', path: enPath },
+      { hreflang: 'x-default', path: esPath }
+    ];
+  };
+
+  for (const f of ALL_APOLOGETICA_FASCICULOS) {
+    const pFile = path.join(CONTENT, 'apologetica', f.preguntasFile);
+    if (!fs.existsSync(pFile)) continue;
+
+    const fData = readJson(`apologetica/${f.preguntasFile}`, { bloques: [] });
+    const isEn = f.lang === 'en';
+    const rootCrumbs = [
+      { label: isEn ? 'Home' : 'Inicio', to: '/' },
+      { label: isEn ? 'Apologetics' : 'Apologética', to: '/estudio/?cat=06-apologetica' },
+      { label: f.movementName, to: `${f.path}/` }
+    ];
+    const hubAlternates = pairAlternates(f);
+    const hubSeo = f.seo(brand);
+    const lastmod = fData.fuente?.actualizado || f.updated;
+
+    routes.push({
+      path: f.path,
+      ...hubSeo,
+      lang: f.lang || 'es',
+      type: 'article',
+      ogImage: f.ogImage || hubSeo.ogImage || OG_IMAGE,
+      published: f.published,
+      lastmod,
+      breadcrumbs: rootCrumbs,
+      ...(hubAlternates ? { alternates: hubAlternates } : {}),
+      indexable: true
+    });
+
+    if (f.splitMode) {
+      const alt = f.alternateSlug ? FASCICULO_BY_SLUG.get(f.alternateSlug) : null;
+      const altData =
+        alt && fs.existsSync(path.join(CONTENT, 'apologetica', alt.preguntasFile))
+          ? readJson(`apologetica/${alt.preguntasFile}`, { bloques: [] })
+          : null;
+
+      for (const b of fData.bloques || []) {
+        const bSlug = String(b.id || '').toLowerCase();
+        const bPath = `${f.path}/${f.questionsSegment}/${bSlug}`;
+        const hasAltBlock = Boolean(
+          altData?.bloques?.some(ab => String(ab.id || '').toLowerCase() === bSlug)
+        );
+        const blockAlternates = hasAltBlock
+          ? pairAlternates(f, fasc => `/${fasc.questionsSegment}/${bSlug}`)
+          : undefined;
+        routes.push({
+          path: bPath,
+          ...fasciculoBloqueSeo(f, b),
+          lang: f.lang || 'es',
+          type: 'article',
+          published: f.published,
+          lastmod,
+          breadcrumbs: [...rootCrumbs, { label: `${b.id}. ${b.titulo}`, to: `${bPath}/` }],
+          ...(blockAlternates ? { alternates: blockAlternates } : {}),
+          faqItems: b.preguntas || [],
+          indexable: true
+        });
+      }
+
+      if (f.doctrinaFile && fs.existsSync(path.join(CONTENT, 'apologetica', f.doctrinaFile))) {
+        const docPath = `${f.path}/${f.doctrineSegment}`;
+        const hasAltDoc = Boolean(
+          alt?.doctrinaFile && fs.existsSync(path.join(CONTENT, 'apologetica', alt.doctrinaFile))
+        );
+        const docAlternates = hasAltDoc
+          ? pairAlternates(f, fasc => `/${fasc.doctrineSegment}`)
+          : undefined;
+        routes.push({
+          path: docPath,
+          ...fasciculoDoctrinaSeo(f),
+          lang: f.lang || 'es',
+          type: 'article',
+          published: f.published,
+          lastmod,
+          breadcrumbs: [...rootCrumbs, { label: f.doctrinaTitle, to: `${docPath}/` }],
+          ...(docAlternates ? { alternates: docAlternates } : {}),
+          indexable: true
+        });
+      }
     }
-  }
-  const scjData = readJson('apologetica/shincheonji-preguntas.json', { bloques: [] });
-  for (const b of scjData.bloques || []) {
-    const bSlug = String(b.id || '').toLowerCase();
-    const bPath = `/apologetica/shincheonji/preguntas/${bSlug}`;
-    routes.push({
-      path: bPath,
-      ...shincheonjiBloqueSeo(b),
-      lang: 'es',
-      type: 'article',
-      published: '2026-11-10',
-      lastmod: scjData.fuente?.actualizado || '2026-11-10',
-      breadcrumbs: [
-        { label: 'Inicio', to: '/' },
-        { label: 'Apologética', to: '/estudio/?cat=06-apologetica' },
-        { label: 'Shincheonji', to: '/apologetica/shincheonji/' },
-        { label: `${b.id}. ${b.titulo}`, to: `${bPath}/` }
-      ],
-      faqItems: b.preguntas || [],
-      indexable: true
-    });
-  }
-  if (fs.existsSync(path.join(CONTENT, 'apologetica', 'shincheonji-doctrina.json'))) {
-    routes.push({
-      path: '/apologetica/shincheonji/doctrina',
-      ...shincheonjiDoctrinaSeo(),
-      lang: 'es',
-      type: 'article',
-      published: '2026-11-10',
-      lastmod: scjData.fuente?.actualizado || '2026-11-10',
-      breadcrumbs: [
-        { label: 'Inicio', to: '/' },
-        { label: 'Apologética', to: '/estudio/?cat=06-apologetica' },
-        { label: 'Shincheonji', to: '/apologetica/shincheonji/' },
-        { label: '¿Qué cree Shincheonji?', to: '/apologetica/shincheonji/doctrina/' }
-      ],
-      indexable: true
-    });
-  }
-  if (fs.existsSync(path.join(CONTENT, 'apologetica', 'shincheonji-preguntas-en.json'))) {
-    routes.push({
-      path: SHINCHEONJI_EN_PATH,
-      ...shincheonjiEnSeo(brand),
-      lang: 'en',
-      type: 'article',
-      ogImage: '/img/og/shincheonji-en.jpg',
-      lastmod: shincheonjiEnSeo(brand).updated,
-      alternates: scjAlternates,
-      indexable: true
-    });
   }
 
   // Índice de libros y una ruta por ficha que exista (no se publican fichas vacías).

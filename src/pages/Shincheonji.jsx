@@ -18,6 +18,8 @@ const COPY = {
   step1: 'Son 100, en 10 temas. No hace falta hacerlas todas: elige un tema y ve despacio.',
   tabPreguntas: '100 preguntas',
   tabDoctrina: '¿Qué cree Shincheonji?',
+  doctrinaLead:
+    'Análisis documental de lo que enseña Shincheonji: 9 temas y 63 citas literales (texto inglés original, traducción y número de página) de The Creation of Heaven and Earth de Lee Man-hee contrastadas con la Escritura y los credos históricos.',
   libroCredito: (
     <p>
       <strong>Lee Man-hee:</strong> <em>The Creation of Heaven and Earth</em>, Shincheonji Press, 2.ª edición inglesa,

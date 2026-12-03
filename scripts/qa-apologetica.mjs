@@ -1,6 +1,6 @@
 /**
- * QA de /apologetica/adventismo y /apologetica/dispensacionalismo
- * (necesita `npm run dev`; CRUX_BASE para otra base).
+ * QA de /apologetica/adventismo, /apologetica/dispensacionalismo y
+ * /en/apologetics/shincheonji (necesita `npm run dev`; CRUX_BASE para otra base).
  *
  * - Datos:
  *   - Adventismo: 10 bloques y 100 preguntas, 100 % en NTV y Codex sincronizado,
@@ -8,8 +8,12 @@
  *     sección patrística sobre el sábado y el Día del Señor.
  *   - Dispensacionalismo: 7 bloques y 60 preguntas, checkClaves 60/60 y doctrina
  *     de Pentecost (7 partes, 43 citas, 20 preguntas finales).
- * - Página (1280px y 390px): tarjetas activas en portada, preguntas, griego + NTV,
- *   resaltes, notas LXX, avisos AT sin Codex, pestañas doctrinales y 0 errores JS / 0 overflow.
+ *   - Shincheonji EN: 10 bloques y 100 preguntas en WEB + Codex, y doctrina en 9
+ *     partes con 63 citas de Lee Man-hee.
+ * - Página (1280px y 390px): hubs Folio Documental + Progreso (0 .scj-q en hub,
+ *   índice de bloques, barra de progreso, muestra bilingüe viva, showcase doctrinal),
+ *   rutas por bloque con FAQPage JSON-LD, notas LXX/AT, rutas /doctrina/ y
+ *   /doctrine/ con redirección de ?vista=doctrina, lang="en" y 0 errores JS / 0 overflow.
  */
 import puppeteer from 'puppeteer-core';
 import { mkdtempSync, readFileSync } from 'node:fs';
@@ -92,6 +96,20 @@ for (const spec of [
     malClaves.slice(0, 4).join(' | ')
   );
 }
+
+const enData = readJson('../content/apologetica/shincheonji-preguntas-en.json');
+const enPregs = enData.bloques.flatMap(b => b.preguntas);
+const enDoctrina = readJson('../content/apologetica/shincheonji-doctrina-en.json');
+const enCitas = enDoctrina.partes.reduce((n, p) => n + (p.lee || p.citas || []).length, 0);
+check(
+  'shincheonji-en datos: 10 bloques, 100 preguntas y 9 partes doctrinales con 63 citas',
+  enData.bloques.length === 10 &&
+    enPregs.length === 100 &&
+    enPregs.every((p, i) => p.n === i + 1) &&
+    enDoctrina.partes.length === 9 &&
+    enCitas === 63,
+  `${enData.bloques.length} bloques · ${enPregs.length} preguntas · ${enDoctrina.partes.length} partes · ${enCitas} citas`
+);
 
 const ntvRango = label => {
   const m = /^(.+?)\s(\d+):(\d+)(?:-(\d+))?$/.exec(label);
@@ -203,63 +221,93 @@ try {
     await pAdv.setViewport({ width: w, height: h, isMobile: w < 800, hasTouch: w < 800 });
     const advErr = [];
     pAdv.on('pageerror', e => advErr.push(e.message));
-    const resAdv = await pAdv.goto(`${BASE}/apologetica/adventismo`, { waitUntil: 'networkidle2', timeout: 60000 });
-    await pAdv.waitForSelector('.scj-q', { timeout: 30000 });
 
-    const advInfo = await pAdv.evaluate(() => ({
+    const resAdvHub = await pAdv.goto(`${BASE}/apologetica/adventismo/`, { waitUntil: 'networkidle2', timeout: 60000 });
+    await pAdv.waitForSelector('.scj-index__card', { timeout: 30000 });
+    const advHub = await pAdv.evaluate(() => ({
       h1: document.querySelector('h1')?.textContent.replace(/\s+/g, ' ').trim(),
       q: document.querySelectorAll('.scj-q').length,
-      bloques: document.querySelectorAll('#scj-panel-preguntas .scj-block').length,
-      tabs: Boolean(document.getElementById('scj-tabs')),
-      docPanel: Boolean(document.getElementById('scj-panel-doctrina')),
-      folio: document.querySelector('#p-5 .scj-lab span:last-child')?.textContent || '',
+      cards: document.querySelectorAll('.scj-index__card').length,
+      progressBar: Boolean(document.querySelector('.scj-progress-bar')),
+      specimenRef: document.querySelector('.scj-specimen__top strong')?.textContent || '',
+      specimenGrc: document.querySelector('.scj-specimen__grc')?.textContent || '',
+      specimenEs: document.querySelector('.scj-specimen__es')?.textContent || '',
+      doctrinaHref: document.querySelector('a[href*="/apologetica/adventismo/doctrina"]')?.getAttribute('href') || '',
       estudioLink: Boolean(document.querySelector('a[href*="/estudio/06-apologetica--origenes-usa--03-adventismo"]')),
       judaizantesLink: Boolean(document.querySelector('a[href*="/estudio/06-apologetica--judaizantes"]')),
-      p5Grc: document.querySelector('#p-5 .scj-grc')?.textContent || '',
-      p5Es: document.querySelector('#p-5 .scj-es')?.textContent || '',
-      p5MarksGrc: [...document.querySelectorAll('#p-5 .scj-grc mark')].map(m => m.textContent.trim()),
-      p5MarksEs: [...document.querySelectorAll('#p-5 .scj-es mark')].map(m => m.textContent.trim()),
-      p5Exg: Boolean(document.querySelector('#p-5 a[href*="/exegesis?libro=colosenses&cap=2"]')),
-      p5Ms: [...document.querySelectorAll('#p-5 a')].some(a => a.href.includes('codexsinaiticus.org') && a.rel.includes('noopener')),
-      p37Text: document.getElementById('p-37')?.textContent || '',
       over: document.documentElement.scrollWidth - window.innerWidth
     }));
     check(
-      `adventismo ${w}px: 10 bloques, 100 preguntas, folio manuscrito y pestañas`,
-      resAdv?.status() < 400 &&
-        /100 preguntas/.test(advInfo.h1 || '') &&
-        advInfo.bloques === 10 &&
-        advInfo.q === 100 &&
-        advInfo.tabs &&
-        advInfo.docPanel &&
-        /^cuaderno \d+ · f\. \d+[rv]$/.test(advInfo.folio),
-      `${advInfo.bloques} bloques · ${advInfo.q} preg · ${advInfo.folio}`
+      `adventismo ${w}px: hub Folio (10 bloques, 0 preg en hub, muestra Col 2:16-17, progreso y enlaces)`,
+      resAdvHub?.status() < 400 &&
+        /100 preguntas al Adventismo/.test(advHub.h1 || '') &&
+        advHub.cards === 10 &&
+        advHub.q === 0 &&
+        advHub.progressBar &&
+        /Colosenses 2:16-17/.test(advHub.specimenRef) &&
+        /ϲαββατων/.test(advHub.specimenGrc) &&
+        /días de descanso/.test(advHub.specimenEs) &&
+        advHub.doctrinaHref.includes('/apologetica/adventismo/doctrina') &&
+        advHub.estudioLink &&
+        advHub.judaizantesLink &&
+        advHub.over <= 1,
+      `${advHub.cards} bloques · ${advHub.specimenRef} · ${advHub.over}px`
     );
+
+    const resAdvB1 = await pAdv.goto(`${BASE}/apologetica/adventismo/preguntas/i/`, { waitUntil: 'networkidle2', timeout: 60000 });
+    await pAdv.waitForSelector('.scj-q', { timeout: 30000 });
+    const advB1 = await pAdv.evaluate(() => {
+      const ld = [...document.querySelectorAll('script[type="application/ld+json"]')].map(s => s.textContent).join('\n');
+      return {
+        q: document.querySelectorAll('.scj-q').length,
+        hasFaq: /"FAQPage"/.test(ld),
+        hasNext: Boolean(document.querySelector('.scj-pager a[href*="/preguntas/ii"]')),
+        folio: document.querySelector('#p-5 .scj-lab span:last-child')?.textContent || '',
+        p5Grc: document.querySelector('#p-5 .scj-grc')?.textContent || '',
+        p5Es: document.querySelector('#p-5 .scj-es')?.textContent || '',
+        p5MarksGrc: [...document.querySelectorAll('#p-5 .scj-grc mark')].map(m => m.textContent.trim()),
+        p5MarksEs: [...document.querySelectorAll('#p-5 .scj-es mark')].map(m => m.textContent.trim()),
+        p5Exg: Boolean(document.querySelector('#p-5 a[href*="/exegesis?libro=colosenses&cap=2"]')),
+        p5Ms: [...document.querySelectorAll('#p-5 a')].some(a => a.href.includes('codexsinaiticus.org') && a.rel.includes('noopener')),
+        over: document.documentElement.scrollWidth - window.innerWidth
+      };
+    });
     check(
-      `adventismo ${w}px: Col 2:16-17 en griego/NTV, resaltes y enlaces a estudios`,
-      /ϲαββατων/.test(advInfo.p5Grc) &&
-        /días de descanso/.test(advInfo.p5Es) &&
-        advInfo.p5MarksGrc.includes('η ϲαββατων') &&
-        advInfo.p5MarksEs.includes('los días de descanso') &&
-        advInfo.p5Exg &&
-        advInfo.p5Ms &&
-        advInfo.estudioLink &&
-        advInfo.judaizantesLink
-    );
-    check(
-      `adventismo ${w}px: Dn 8:13-14 avisa que el Codex no lo conserva y cita hebreo`,
-      /no conserva este pasaje/.test(advInfo.p37Text) && /hebreo/.test(advInfo.p37Text)
+      `adventismo ${w}px: bloque I (10 preg, FAQPage, folio y Col 2:16-17 con resaltes)`,
+      resAdvB1?.status() < 400 &&
+        advB1.q === 10 &&
+        advB1.hasFaq &&
+        advB1.hasNext &&
+        /^cuaderno \d+ · f\. \d+[rv]$/.test(advB1.folio) &&
+        /ϲαββατων/.test(advB1.p5Grc) &&
+        /días de descanso/.test(advB1.p5Es) &&
+        advB1.p5MarksGrc.includes('η ϲαββατων') &&
+        advB1.p5MarksEs.includes('los días de descanso') &&
+        advB1.p5Exg &&
+        advB1.p5Ms &&
+        advB1.over <= 1,
+      `${advB1.q} preg · FAQPage=${advB1.hasFaq} · ${advB1.folio} · ${advB1.over}px`
     );
     await pAdv.click('#p-5 summary');
     const advOpen = await pAdv.evaluate(() => document.querySelector('#p-5 details').open);
     check(`adventismo ${w}px: <details> abre la respuesta al pulsar`, advOpen);
-    check(`adventismo ${w}px: sin scroll horizontal ni errores JS`, advInfo.over <= 1 && advErr.length === 0, `${advInfo.over}px · err=${advErr.length}`);
 
-    await pAdv.click('#scj-tab-doctrina');
-    await wait(500);
+    const resAdvB4 = await pAdv.goto(`${BASE}/apologetica/adventismo/preguntas/iv/`, { waitUntil: 'networkidle2', timeout: 60000 });
+    await pAdv.waitForSelector('#p-37', { timeout: 30000 });
+    const advB4Text = await pAdv.evaluate(() => ({
+      t: document.getElementById('p-37')?.textContent || '',
+      over: document.documentElement.scrollWidth - window.innerWidth
+    }));
+    check(
+      `adventismo ${w}px: bloque IV Dn 8:13-14 avisa que el Codex no lo conserva y cita hebreo`,
+      resAdvB4?.status() < 400 && /no conserva este pasaje/.test(advB4Text.t) && /hebreo/.test(advB4Text.t) && advB4Text.over <= 1
+    );
+
+    // Doctrina + compatibilidad ?vista=doctrina
+    await pAdv.goto(`${BASE}/apologetica/adventismo?vista=doctrina`, { waitUntil: 'networkidle2', timeout: 60000 });
+    await pAdv.waitForSelector('#scj-panel-doctrina .scj-parte', { timeout: 30000 });
     const advDoc = await pAdv.evaluate(() => ({
-      url: location.search,
-      visible: !document.getElementById('scj-panel-doctrina').hidden,
+      path: location.pathname,
       partes: document.querySelectorAll('#scj-panel-doctrina .scj-parte').length,
       singleCol: document.querySelectorAll('#scj-panel-doctrina .scj-pair--single').length,
       bilingue: document.querySelectorAll('#scj-panel-doctrina .scj-pair:not(.scj-pair--single)').length,
@@ -270,9 +318,8 @@ try {
       over: document.documentElement.scrollWidth - window.innerWidth
     }));
     check(
-      `adventismo ${w}px: pestaña «¿Qué cree?» abre 8 partes, patrística y preguntas con sus libros`,
-      advDoc.url.includes('vista=doctrina') &&
-        advDoc.visible &&
+      `adventismo ${w}px: /doctrina/ (8 partes, patrística, redirect ?vista=doctrina y 0 overflow)`,
+      /\/apologetica\/adventismo\/doctrina\/?$/.test(advDoc.path) &&
         advDoc.partes === 8 &&
         advDoc.singleCol > 0 &&
         advDoc.bilingue > 0 &&
@@ -282,7 +329,7 @@ try {
         advDoc.preguntasFinales >= 12 &&
         advDoc.over <= 1 &&
         advErr.length === 0,
-      `${advDoc.partes} partes · ${advDoc.singleCol}+${advDoc.bilingue} citas · ${advDoc.patrCitas} patr · ${advDoc.patrHist} hist · ${advDoc.over}px`
+      `${advDoc.path} · ${advDoc.partes} partes · ${advDoc.patrCitas} patr · ${advDoc.over}px · err=${advErr.length}`
     );
     await pAdv.close();
 
@@ -291,38 +338,67 @@ try {
     await pDisp.setViewport({ width: w, height: h, isMobile: w < 800, hasTouch: w < 800 });
     const dispErr = [];
     pDisp.on('pageerror', e => dispErr.push(e.message));
-    const resDisp = await pDisp.goto(`${BASE}/apologetica/dispensacionalismo`, { waitUntil: 'networkidle2', timeout: 60000 });
-    await pDisp.waitForSelector('.scj-q', { timeout: 30000 });
 
-    const dispInfo = await pDisp.evaluate(() => ({
+    const resDispHub = await pDisp.goto(`${BASE}/apologetica/dispensacionalismo/`, { waitUntil: 'networkidle2', timeout: 60000 });
+    await pDisp.waitForSelector('.scj-index__card', { timeout: 30000 });
+    const dispHub = await pDisp.evaluate(() => ({
       h1: document.querySelector('h1')?.textContent.replace(/\s+/g, ' ').trim(),
       q: document.querySelectorAll('.scj-q').length,
-      bloques: document.querySelectorAll('#scj-panel-preguntas .scj-block').length,
-      tabs: Boolean(document.getElementById('scj-tabs')),
-      p7Text: document.getElementById('p-7')?.textContent || '',
-      p14Text: document.getElementById('p-14')?.textContent || '',
-      p26Text: document.getElementById('p-26')?.textContent || '',
-      p49Text: document.getElementById('p-49')?.textContent || '',
+      cards: document.querySelectorAll('.scj-index__card').length,
+      progressBar: Boolean(document.querySelector('.scj-progress-bar')),
+      specimenRef: document.querySelector('.scj-specimen__top strong')?.textContent || '',
+      specimenGrc: document.querySelector('.scj-specimen__grc')?.textContent || '',
+      heroMeta: document.querySelector('.scj-hero-meta')?.textContent || '',
+      doctrinaHref: document.querySelector('a[href*="/apologetica/dispensacionalismo/doctrina"]')?.getAttribute('href') || '',
       over: document.documentElement.scrollWidth - window.innerWidth
     }));
     check(
-      `dispensacionalismo ${w}px: 7 bloques, 60 preguntas y pestañas`,
-      resDisp?.status() < 400 && /60 preguntas/.test(dispInfo.h1 || '') && dispInfo.bloques === 7 && dispInfo.q === 60 && dispInfo.tabs
+      `dispensacionalismo ${w}px: hub Folio (7 bloques, 60 preg, 0 preg en hub, Ef 2:14-16 en muestra)`,
+      resDispHub?.status() < 400 &&
+        /60 preguntas al Dispensacionalismo/.test(dispHub.h1 || '') &&
+        /60 preguntas/.test(dispHub.heroMeta) &&
+        dispHub.cards === 7 &&
+        dispHub.q === 0 &&
+        dispHub.progressBar &&
+        /Efesios 2:14-16/.test(dispHub.specimenRef) &&
+        dispHub.specimenGrc.length > 10 &&
+        dispHub.doctrinaHref.includes('/apologetica/dispensacionalismo/doctrina') &&
+        dispHub.over <= 1,
+      `${dispHub.cards} bloques · ${dispHub.specimenRef} · ${dispHub.over}px`
     );
-    check(
-      `dispensacionalismo ${w}px: notas de numeración LXX (Jer 38, Sal 109, Joel 3) y aviso Dn 9`,
-      /38:31-34/.test(dispInfo.p7Text) &&
-        /109:1/.test(dispInfo.p14Text) &&
-        /3:1-5/.test(dispInfo.p26Text) &&
-        /no conserva este pasaje/.test(dispInfo.p49Text)
-    );
-    check(`dispensacionalismo ${w}px: sin scroll horizontal ni errores JS`, dispInfo.over <= 1 && dispErr.length === 0, `${dispInfo.over}px`);
 
-    await pDisp.click('#scj-tab-doctrina');
-    await wait(500);
+    await pDisp.goto(`${BASE}/apologetica/dispensacionalismo/preguntas/i/`, { waitUntil: 'networkidle2', timeout: 60000 });
+    await pDisp.waitForSelector('#p-7', { timeout: 30000 });
+    const dispB1 = await pDisp.evaluate(() => ({
+      q: document.querySelectorAll('.scj-q').length,
+      hasFaq: /"FAQPage"/.test([...document.querySelectorAll('script[type="application/ld+json"]')].map(s => s.textContent).join('\n')),
+      p7: document.getElementById('p-7')?.textContent || '',
+      over: document.documentElement.scrollWidth - window.innerWidth
+    }));
+    await pDisp.goto(`${BASE}/apologetica/dispensacionalismo/preguntas/ii/`, { waitUntil: 'networkidle2', timeout: 60000 });
+    await pDisp.waitForSelector('#p-14', { timeout: 30000 });
+    const p14Text = await pDisp.evaluate(() => document.getElementById('p-14')?.textContent || '');
+    await pDisp.goto(`${BASE}/apologetica/dispensacionalismo/preguntas/iii/`, { waitUntil: 'networkidle2', timeout: 60000 });
+    await pDisp.waitForSelector('#p-26', { timeout: 30000 });
+    const p26Text = await pDisp.evaluate(() => document.getElementById('p-26')?.textContent || '');
+    await pDisp.goto(`${BASE}/apologetica/dispensacionalismo/preguntas/vi/`, { waitUntil: 'networkidle2', timeout: 60000 });
+    await pDisp.waitForSelector('#p-49', { timeout: 30000 });
+    const p49Text = await pDisp.evaluate(() => document.getElementById('p-49')?.textContent || '');
+    check(
+      `dispensacionalismo ${w}px: bloques I-VI (FAQPage, notas LXX Jer 38/Sal 109/Joel 3 y aviso Dn 9)`,
+      dispB1.q === 9 &&
+        dispB1.hasFaq &&
+        dispB1.over <= 1 &&
+        /38:31-34/.test(dispB1.p7) &&
+        /109:1/.test(p14Text) &&
+        /3:1-5/.test(p26Text) &&
+        /no conserva este pasaje/.test(p49Text)
+    );
+
+    await pDisp.goto(`${BASE}/apologetica/dispensacionalismo?vista=doctrina`, { waitUntil: 'networkidle2', timeout: 60000 });
+    await pDisp.waitForSelector('#scj-panel-doctrina .scj-lee', { timeout: 30000 });
     const doc = await pDisp.evaluate(() => ({
-      url: location.search,
-      visible: !document.getElementById('scj-panel-doctrina').hidden,
+      path: location.pathname,
       partes: document.querySelectorAll('#scj-panel-doctrina .scj-parte').length,
       citas: document.querySelectorAll('#scj-panel-doctrina .scj-lee').length,
       singleCol: document.querySelectorAll('#scj-panel-doctrina .scj-pair--single').length,
@@ -335,9 +411,8 @@ try {
       over: document.documentElement.scrollWidth - window.innerWidth
     }));
     check(
-      `dispensacionalismo ${w}px: pestaña «¿Qué enseña?» abre 7 partes, 43 citas de Pentecost y 20 preguntas`,
-      doc.url.includes('vista=doctrina') &&
-        doc.visible &&
+      `dispensacionalismo ${w}px: /doctrina/ (7 partes, 43 citas Pentecost, redirect y 20 preg)`,
+      /\/apologetica\/dispensacionalismo\/doctrina\/?$/.test(doc.path) &&
         doc.partes === 7 &&
         doc.citas === 43 &&
         doc.singleCol === 43 &&
@@ -349,9 +424,87 @@ try {
         doc.preguntasFinales === 20 &&
         doc.over <= 1 &&
         dispErr.length === 0,
-      `${doc.partes} partes · ${doc.citas} citas · ${doc.firstPage} · ${doc.preguntasFinales} preg · ${doc.over}px`
+      `${doc.path} · ${doc.partes} partes · ${doc.citas} citas · ${doc.firstPage} · ${doc.over}px`
     );
     await pDisp.close();
+
+    // -------------------- Shincheonji EN --------------------
+    const pEn = await browser.newPage();
+    await pEn.setViewport({ width: w, height: h, isMobile: w < 800, hasTouch: w < 800 });
+    const enErr = [];
+    pEn.on('pageerror', e => enErr.push(e.message));
+
+    const resEnHub = await pEn.goto(`${BASE}/en/apologetics/shincheonji/`, { waitUntil: 'networkidle2', timeout: 60000 });
+    await pEn.waitForSelector('.scj-index__card', { timeout: 30000 });
+    const enHub = await pEn.evaluate(() => ({
+      htmlLang: document.documentElement.lang,
+      h1: document.querySelector('h1')?.textContent.replace(/\s+/g, ' ').trim(),
+      q: document.querySelectorAll('.scj-q').length,
+      cards: document.querySelectorAll('.scj-index__card').length,
+      progressBar: Boolean(document.querySelector('.scj-progress-bar')),
+      specimenRef: document.querySelector('.scj-specimen__top strong')?.textContent || '',
+      altHref: document.querySelector('.scj-lang-switch')?.getAttribute('href') || '',
+      doctrinaHref: document.querySelector('a[href*="/en/apologetics/shincheonji/doctrine"]')?.getAttribute('href') || '',
+      mainText: document.querySelector('main#main')?.textContent || '',
+      over: document.documentElement.scrollWidth - window.innerWidth
+    }));
+    const spanishLeak = /Empezar por|Tu recorrido|Bloque \d|Sin recortes|Recorrido completo/.test(enHub.mainText);
+    check(
+      `shincheonji-en ${w}px: hub Folio EN (lang=en, 10 bloques, Mt 28:19, sin fugas ES, altHref)`,
+      resEnHub?.status() < 400 &&
+        enHub.htmlLang === 'en' &&
+        /100 questions for Shincheonji/.test(enHub.h1 || '') &&
+        enHub.cards === 10 &&
+        enHub.q === 0 &&
+        enHub.progressBar &&
+        /Matthew 28:19/.test(enHub.specimenRef) &&
+        /\/apologetica\/shincheonji\/?$/.test(enHub.altHref) &&
+        enHub.doctrinaHref.includes('/en/apologetics/shincheonji/doctrine') &&
+        !spanishLeak &&
+        enHub.over <= 1,
+      `${enHub.cards} blocks · ${enHub.specimenRef} · leak=${spanishLeak} · ${enHub.over}px`
+    );
+
+    const resEnB1 = await pEn.goto(`${BASE}/en/apologetics/shincheonji/questions/i/`, { waitUntil: 'networkidle2', timeout: 60000 });
+    await pEn.waitForSelector('.scj-q', { timeout: 30000 });
+    const enB1 = await pEn.evaluate(() => {
+      const ld = [...document.querySelectorAll('script[type="application/ld+json"]')].map(s => s.textContent).join('\n');
+      return {
+        q: document.querySelectorAll('.scj-q').length,
+        hasFaqEn: /"FAQPage"/.test(ld) && /"inLanguage":"en"/.test(ld),
+        altHref: document.querySelector('.scj-lang-switch')?.getAttribute('href') || '',
+        over: document.documentElement.scrollWidth - window.innerWidth
+      };
+    });
+    check(
+      `shincheonji-en ${w}px: /questions/i/ (10 questions, FAQPage en, altHref a bloque I ES)`,
+      resEnB1?.status() < 400 &&
+        enB1.q === 10 &&
+        enB1.hasFaqEn &&
+        /\/apologetica\/shincheonji\/preguntas\/i\/?$/.test(enB1.altHref) &&
+        enB1.over <= 1,
+      `${enB1.q} q · FAQPage=${enB1.hasFaqEn} · alt=${enB1.altHref} · ${enB1.over}px`
+    );
+
+    const resEnDoc = await pEn.goto(`${BASE}/en/apologetics/shincheonji/doctrine/`, { waitUntil: 'networkidle2', timeout: 60000 });
+    await pEn.waitForSelector('#scj-panel-doctrina .scj-lee', { timeout: 30000 });
+    const enDocDom = await pEn.evaluate(() => ({
+      partes: document.querySelectorAll('#scj-panel-doctrina .scj-parte').length,
+      citas: document.querySelectorAll('#scj-panel-doctrina .scj-lee').length,
+      altHref: document.querySelector('.scj-lang-switch')?.getAttribute('href') || '',
+      over: document.documentElement.scrollWidth - window.innerWidth
+    }));
+    check(
+      `shincheonji-en ${w}px: /doctrine/ (9 parts, 63 quotes, altHref a /doctrina/)`,
+      resEnDoc?.status() < 400 &&
+        enDocDom.partes === 9 &&
+        enDocDom.citas === 63 &&
+        /\/apologetica\/shincheonji\/doctrina\/?$/.test(enDocDom.altHref) &&
+        enDocDom.over <= 1 &&
+        enErr.length === 0,
+      `${enDocDom.partes} parts · ${enDocDom.citas} quotes · alt=${enDocDom.altHref} · ${enDocDom.over}px`
+    );
+    await pEn.close();
   }
 } finally {
   await browser.close();

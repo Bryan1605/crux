@@ -9,11 +9,7 @@ import { useSite } from './lib/site';
 
 // El panel de edición solo existe en desarrollo: en el build la rama se elimina.
 const Admin = import.meta.env.DEV ? lazy(() => import('./pages/Admin/Admin')) : null;
-// Las páginas de apologética llevan su propio JSON (~30–50 KB): se cargan solo al entrar.
-const Shincheonji = lazy(() => import('./pages/Shincheonji'));
-const ShincheonjiEn = lazy(() => import('./pages/ShincheonjiEn'));
-const Adventismo = lazy(() => import('./pages/Adventismo'));
-const Dispensacionalismo = lazy(() => import('./pages/Dispensacionalismo'));
+import ApologeticaRuta from './pages/ApologeticaRuta';
 const GuiaLectura = lazy(() => import('./pages/GuiaLectura'));
 const BibliaHebreo = lazy(() => import('./pages/BibliaHebreo'));
 const TeologiaSistematica = lazy(() => import('./pages/TeologiaSistematica'));
@@ -174,53 +170,23 @@ export default function App() {
           <Route path="/temas" element={<Temas />} />
           <Route path="/series/:slug" element={<SerieDetalle />} />
           <Route path="/autor" element={<Autor />} />
+          <Route path="/apologetica/:fasciculo" element={<ApologeticaRuta lang="es" />} />
           <Route
-            path="/apologetica/shincheonji"
-            element={
-              <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
-                <Shincheonji />
-              </Suspense>
-            }
+            path="/apologetica/:fasciculo/preguntas/:bloque"
+            element={<ApologeticaRuta lang="es" />}
           />
           <Route
-            path="/apologetica/shincheonji/preguntas/:bloque"
-            element={
-              <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
-                <Shincheonji />
-              </Suspense>
-            }
+            path="/apologetica/:fasciculo/doctrina"
+            element={<ApologeticaRuta lang="es" routeMode="doctrina" />}
+          />
+          <Route path="/en/apologetics/:fasciculo" element={<ApologeticaRuta lang="en" />} />
+          <Route
+            path="/en/apologetics/:fasciculo/questions/:bloque"
+            element={<ApologeticaRuta lang="en" />}
           />
           <Route
-            path="/apologetica/shincheonji/doctrina"
-            element={
-              <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
-                <Shincheonji routeMode="doctrina" />
-              </Suspense>
-            }
-          />
-          <Route
-            path="/en/apologetics/shincheonji"
-            element={
-              <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
-                <ShincheonjiEn />
-              </Suspense>
-            }
-          />
-          <Route
-            path="/apologetica/adventismo"
-            element={
-              <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
-                <Adventismo />
-              </Suspense>
-            }
-          />
-          <Route
-            path="/apologetica/dispensacionalismo"
-            element={
-              <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
-                <Dispensacionalismo />
-              </Suspense>
-            }
+            path="/en/apologetics/:fasciculo/doctrine"
+            element={<ApologeticaRuta lang="en" routeMode="doctrina" />}
           />
           {import.meta.env.DEV && (
             <Route
