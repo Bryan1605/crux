@@ -154,6 +154,15 @@ export function siteRoutes() {
       `<section class="section section--alt home-destacado" aria-labelledby="destacado-title"><div class="container home-destacado__inner"><div class="home-destacado__copy"><p class="eyebrow home-kicker">Lectura destacada de la semana</p><h2 id="destacado-title">${escapeHtml(tituloDest)}</h2><p class="lead">${escapeHtml(destacado.description || '')}</p></div><a class="btn btn--ghost home-destacado__cta" href="/estudio/${escapeHtml(destacado.slug)}/">Leer la ficha destacada</a></div></section>`
     );
   }
+  const teoIdx = teologiaIndex();
+  if (teoIdx.tomos?.length) {
+    const tomoLinks = teoIdx.tomos
+      .map(t => `<a href="/teologia/?tomo=${escapeHtml(t.id)}">${escapeHtml(t.shortLabel || t.title)} (${t.chapterCount} capítulos)</a>`)
+      .join(' · ');
+    homeBlocks.push(
+      `<section class="section teo-home" aria-labelledby="teologia-home-title"><div class="container"><div><h2 id="teologia-home-title">Teología Sistemática del Preterismo Parcial</h2><p class="lead">${teoIdx.totals?.volumes || 3} tomos y ${teoIdx.totals?.chapters || 38} capítulos de exégesis pactual.</p></div><p>${tomoLinks}</p><a class="btn btn--ghost" href="/teologia/">Abrir Teología Sistemática</a></div></section>`
+    );
+  }
   const homePrerenderHtml = homeBlocks.length
     ? `<main id="main" class="home">${homeBlocks.join('')}</main>`
     : '';

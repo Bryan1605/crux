@@ -1303,3 +1303,118 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* --- Teología Sistemática en portada -------------------------------------- */
+
+.teo-home {
+  scroll-margin-top: calc(var(--marquee-h, 0px) + 96px);
+}
+
+.teo-home__all {
+  min-height: 44px;
+}
+
+.teo-home__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--sp-5);
+}
+
+.teo-vol {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--panel);
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 160ms ease, background-color 160ms ease;
+}
+
+.teo-vol:hover {
+  border-color: var(--border-strong);
+  background: var(--panel-hover);
+}
+
+.teo-vol:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 2px;
+}
+
+.teo-vol__media {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #0d0d10;
+}
+
+.teo-vol__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 280ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.teo-vol:hover .teo-vol__media img {
+  transform: scale(1.03);
+}
+
+.teo-vol__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: var(--sp-5);
+}
+
+.teo-vol__meta {
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #c8a35f;
+  font-variant-numeric: tabular-nums;
+}
+
+.teo-vol__title {
+  margin: 0;
+  font-size: clamp(1.15rem, 1.8vw, 1.35rem);
+  line-height: 1.25;
+}
+
+.teo-vol__desc {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.teo-vol__cta {
+  margin-top: auto;
+  padding-top: var(--sp-2);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.teo-vol:hover .teo-vol__cta .arrow {
+  transform: translateX(4px);
+}
+
+@media (max-width: 860px) {
+  .teo-home__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .teo-vol,
+  .teo-vol__media img {
+    transition: none;
+  }
+
+  .teo-vol:hover .teo-vol__media img {
+    transform: none;
+  }
+}
