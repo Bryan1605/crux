@@ -1,1 +1,2 @@
-https://www.cruxestudios.com/* https://cruxestudios.com/:splat 301!
+# www.cruxestudios.com -> cruxestudios.com (301) vive en la Redirect Rule del borde de Cloudflare.
+# No añadir aquí reglas catch-all (`/* /index.html 200`): las rutas públicas se prerenderizan y los 404 deben seguir siendo 404.
