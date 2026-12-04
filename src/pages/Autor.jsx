@@ -91,14 +91,24 @@ export default function Autor() {
           ))}
         </section>
 
-        <section className="autor-section" aria-labelledby="autor-formacion">
-          <h2 id="autor-formacion">Formación</h2>
-          <p>{autor.formacion}</p>
-        </section>
-
         <section className="autor-section" aria-labelledby="autor-motivo">
           <h2 id="autor-motivo">Por qué existe Crux</h2>
-          <p>{autor.motivo}</p>
+          {String(autor.motivo || '')
+            .split(/\n{2,}/)
+            .filter(Boolean)
+            .map((par, i) => (
+              <p key={i}>{par}</p>
+            ))}
+        </section>
+
+        <section className="autor-section" aria-labelledby="autor-formacion">
+          <h2 id="autor-formacion">Enfoque y preparación</h2>
+          {String(autor.formacion || '')
+            .split(/\n{2,}/)
+            .filter(Boolean)
+            .map((par, i) => (
+              <p key={i}>{par}</p>
+            ))}
         </section>
 
         <section className="autor-section autor-section--contact" aria-labelledby="autor-contacto">
