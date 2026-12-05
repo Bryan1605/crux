@@ -285,18 +285,46 @@ export default function Home() {
       {/* Párrafo de origen en primera persona, antes de las cifras */}
       {home.origen && (
         <section className="section section--alt home-origen" aria-labelledby="origen-title">
-          <div className="container home-origen__inner">
-            <div className="home-origen__head">
-              <p className="eyebrow home-kicker">{home.origen.eyebrow}</p>
-              <h2 id="origen-title">{home.origen.titulo}</h2>
-            </div>
-            <div className="home-origen__body">
-              {(home.origen.parrafos || []).map((p, i) => (
-                <p key={i}>{p}</p>
-              ))}
-              <Link className="home-link" to="/autor/">
-                Sobre el autor y el método <Flecha />
-              </Link>
+          <div className="container">
+            <div className="home-origen__inner">
+              <div className="home-origen__head">
+                <p className="eyebrow home-kicker">{home.origen.eyebrow}</p>
+                <h2 id="origen-title">{home.origen.titulo}</h2>
+                <p className="home-origen__byline">
+                  <strong>{autor.nombre}</strong>
+                  <span aria-hidden="true">·</span>
+                  <span>{autor.rol}</span>
+                </p>
+
+                <dl className="home-origen__pillars">
+                  <div>
+                    <dt>Fuentes primarias</dt>
+                    <dd>Texto hebreo y griego, Codex Sinaiticus y escritos patrísticos cotejados.</dd>
+                  </div>
+                  <div>
+                    <dt>Acceso abierto</dt>
+                    <dd>Traducción y compilación al español sin barreras ni muros de pago.</dd>
+                  </div>
+                  <div>
+                    <dt>1 Pedro 3:15</dt>
+                    <dd>Herramientas prácticas para examinar cada doctrina y dar razón de la fe.</dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div className="home-origen__body">
+                {(home.origen.parrafos || []).map((p, i) => (
+                  <p key={i} className={i === 0 ? 'home-origen__lead' : undefined}>
+                    {p}
+                  </p>
+                ))}
+                <div className="home-origen__actions">
+                  <Link className="btn btn--ghost home-origen__cta" to="/autor/">
+                    <span>Sobre el autor y el método</span>
+                    <Flecha />
+                  </Link>
+                </div>
+              </div>
             </div>
           </div>
         </section>
