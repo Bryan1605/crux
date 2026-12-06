@@ -39,7 +39,8 @@
         { "label": "Biblia Patrística", "href": "/biblia", "ariaLabel": "Leer la Biblia Patrística completa" },
         { "label": "Biblia NTV", "href": "/biblia/ntv", "ariaLabel": "Leer la Biblia NTV capítulo a capítulo" },
         { "label": "Biblia Hebrea", "href": "/biblia/hebreo", "ariaLabel": "Biblia Hebrea: leer el Antiguo Testamento en hebreo y arameo (WLC / OSHB)" },
-        { "label": "Exégesis comparada", "href": "/exegesis", "ariaLabel": "Exégesis comparada: el Codex Sinaiticus y la NTV, versículo a versículo" },
+        { "label": "Lectura Paralela: Sinaiticus y NTV", "href": "/exegesis", "ariaLabel": "Lectura Paralela: el Codex Sinaiticus y la NTV, versículo a versículo" },
+        { "label": "Disputatio Septima", "href": "/biblioteca/turrettini/", "ariaLabel": "Anticristo demostrado: Disputación Séptima de Francisco Turretini" },
         { "label": "Libros de la Biblia", "href": "/biblia/libros", "ariaLabel": "Fichas de los libros de la Biblia" }
       ]
     },
@@ -68,7 +69,8 @@
       { "label": "Biblia NTV", "href": "/biblia/ntv" },
       { "label": "Biblia Hebrea", "href": "/biblia/hebreo" },
       { "label": "Libros de la Biblia", "href": "/biblia/libros" },
-      { "label": "Exégesis comparada", "href": "/exegesis" },
+      { "label": "Lectura Paralela: Sinaiticus y NTV", "href": "/exegesis" },
+      { "label": "Disputatio Septima", "href": "/biblioteca/turrettini/" },
       { "label": "Guía de lectura", "href": "/exegesis/guia" },
       { "label": "Apologética: Shincheonji", "href": "/apologetica/shincheonji" },
       { "label": "Videos", "href": "/videos" },
@@ -105,7 +107,7 @@
     },
     "bridges": {
       "eyebrow": "La biblioteca",
-      "title": "Tres puertas a la Biblia",
+      "title": "Abre los tomos de la biblioteca",
       "cards": [
         {
           "meta1": "Padres de la Iglesia",
@@ -124,7 +126,7 @@
         {
           "meta1": "Codex Sinaiticus",
           "meta2": "frente a la NTV",
-          "title": "Exégesis comparada",
+          "title": "Lectura Paralela: Sinaiticus y NTV",
           "desc": "El texto griego del Codex Sinaiticus con su aparato crítico, puesto al lado de la traducción, versículo a versículo.",
           "cta": "Comparar los textos"
         }

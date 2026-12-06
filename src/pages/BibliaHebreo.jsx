@@ -539,7 +539,7 @@ export default function BibliaHebreo() {
               )}
               {requestedBookMeta && (
                 <Link className="btn btn--ghost" to={`/exegesis?libro=${bookId}&cap=1`}>
-                  Ver en Exégesis comparada
+                  Ver en Lectura Paralela
                 </Link>
               )}
             </p>

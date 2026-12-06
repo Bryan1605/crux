@@ -13,6 +13,7 @@ import ApologeticaRuta from './pages/ApologeticaRuta';
 const GuiaLectura = lazy(() => import('./pages/GuiaLectura'));
 const BibliaHebreo = lazy(() => import('./pages/BibliaHebreo'));
 const TeologiaSistematica = lazy(() => import('./pages/TeologiaSistematica'));
+const Turrettini = lazy(() => import('./pages/Turrettini'));
 
 import Home from './pages/Home';
 import Estudio from './pages/Estudio';
@@ -161,6 +162,14 @@ export default function App() {
             element={
               <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
                 <GuiaLectura />
+              </Suspense>
+            }
+          />
+          <Route
+            path="/biblioteca/turrettini"
+            element={
+              <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
+                <Turrettini />
               </Suspense>
             }
           />

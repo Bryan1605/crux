@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 
 import autor from '../../content/autor.json';
 import JsonLd from '../components/JsonLd';
+import LibraryBookshelf from '../components/LibraryBookshelf/LibraryBookshelf';
 import LiquidSwap from '../components/LiquidSwap/LiquidSwap';
 import ScrollReveal from '../components/ScrollReveal/ScrollReveal';
 import StudyCard from '../components/StudyCard/StudyCard';
@@ -88,16 +89,6 @@ const HITOS = (() => {
 
 /** Línea de tiempo: todos los concilios por año, con los del escaparate marcados. */
 const LINEA = [...CONCILIOS_LIST].sort((a, b) => (a.anio || 0) - (b.anio || 0));
-
-/**
- * Puertas de la biblioteca: mismo orden que las tarjetas editables del panel.
- * La exégesis no lleva imagen: se presenta con Juan 1:1 en los dos testigos.
- */
-const PUERTAS = [
-  { href: '/biblia', image: '/img/biblia/portada.webp' },
-  { href: '/biblia/ntv', image: '/img/biblia/portada-ntv.webp' },
-  { href: '/exegesis', image: null }
-];
 
 /** Recorta un resumen largo sin partir la última palabra. */
 function corto(texto, max = 150) {
@@ -397,7 +388,7 @@ export default function Home() {
         </section>
       )}
 
-      {/* La biblioteca: Biblia Patrística, NTV y exégesis comparada */}
+      {/* La biblioteca: estantería interactiva 3D con los 7 tomos de Crux */}
       {site.apariencia?.showBridges !== false && (
         <section className="section puertas" aria-labelledby="biblia-title">
           <div className="container">
@@ -407,47 +398,12 @@ export default function Home() {
                 <h2 id="biblia-title">{home.bridges.title}</h2>
               </div>
               <p className="lead">
-                El mismo texto desde tres lugares: los Padres que lo leyeron primero, la traducción de hoy
-                y el manuscrito completo más antiguo.
+                Siete obras de consulta directa: los Padres de la Iglesia, la Biblia NTV, el Antiguo
+                Testamento hebreo, el Codex Sinaiticus, tratados clásicos y guías de estudio.
               </p>
             </div>
 
-            <div className="puertas__grid">
-              {home.bridges.cards.map((card, i) => {
-                const puerta = PUERTAS[i] || PUERTAS[0];
-                return (
-                  <Link className="card puerta" key={i} to={puerta.href}>
-                    {puerta.image ? (
-                      <div className="puerta__img">
-                        <img src={assetUrl(puerta.image)} alt={`Portada de ${card.title}`.slice(0, 125)} loading="lazy" />
-                      </div>
-                    ) : (
-                      <div className="puerta__img puerta__img--texto" aria-hidden="true">
-                        <span className="puerta__testigo">Juan 1:1 · Codex Sinaiticus</span>
-                        <span className="puerta__griego" lang="grc">
-                          ΕΝ ΑΡΧΗ ΗΝ Ο ΛΟΓΟϹ ΚΑΙ Ο ΛΟΓΟϹ ΗΝ ΠΡΟϹ ΤΟΝ ΘΝ
-                        </span>
-                        <span className="puerta__regla" />
-                        <span className="puerta__ntv">En el principio la Palabra ya existía. La Palabra estaba con Dios…</span>
-                        <span className="puerta__testigo">NTV</span>
-                      </div>
-                    )}
-                    <div className="puerta__body">
-                      <div className="card__meta">
-                        <span>{card.meta1}</span>
-                        <span aria-hidden="true">·</span>
-                        <span>{card.meta2}</span>
-                      </div>
-                      <h3 className="card__title">{card.title}</h3>
-                      <p className="card__desc">{card.desc}</p>
-                      <p className="puerta__cta">
-                        {card.cta} <Flecha />
-                      </p>
-                    </div>
-                  </Link>
-                );
-              })}
-            </div>
+            <LibraryBookshelf />
           </div>
         </section>
       )}

@@ -31,6 +31,7 @@ import { libroSeo, librosIndexSeo } from '../src/lib/librosSeo.js';
 import { ogImageForRoute } from '../src/lib/og.js';
 import { seriesSeo } from '../src/lib/seriesSeo.js';
 import { TEOLOGIA_DEFAULT_DATES, teologiaCapituloSeo, teologiaSeo } from '../src/lib/teologiaSeo.js';
+import { TURRETTINI_DATES, turrettiniSeo } from '../src/lib/turrettiniSeo.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CONTENT = path.join(ROOT, 'content');
@@ -218,7 +219,7 @@ export function siteRoutes() {
     },
     {
       path: '/exegesis',
-      title: `Exégesis comparada — Codex Sinaiticus y NTV`,
+      title: 'Lectura Paralela: Sinaiticus y NTV',
       description:
         'Lectura paralela de la Biblia, versículo a versículo: la transcripción del Codex Sinaiticus con su aparato crítico frente a la Nueva Traducción Viviente.',
       type: 'website',
@@ -234,8 +235,22 @@ export function siteRoutes() {
       breadcrumbs: [
         { label: 'Inicio', to: '/' },
         { label: 'Biblia', to: '/biblia/' },
-        { label: 'Exégesis comparada', to: '/exegesis/' },
+        { label: 'Lectura Paralela: Sinaiticus y NTV', to: '/exegesis/' },
         { label: 'Guía de lectura', to: '/exegesis/guia/' }
+      ],
+      indexable: true
+    },
+    {
+      path: '/biblioteca/turrettini',
+      ...turrettiniSeo(brand),
+      type: 'article',
+      ogImage: OG_IMAGE,
+      published: TURRETTINI_DATES.published,
+      lastmod: TURRETTINI_DATES.updated,
+      breadcrumbs: [
+        { label: 'Inicio', to: '/' },
+        { label: 'Biblioteca', to: '/#biblia-title' },
+        { label: 'Disputatio Septima', to: '/biblioteca/turrettini/' }
       ],
       indexable: true
     },

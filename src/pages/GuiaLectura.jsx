@@ -376,7 +376,7 @@ function ReadingPractice({ items, isHebrew }) {
         </h3>
         <p className="muted">
           {score >= items.length - 1
-            ? 'Ya lees el alfabeto con soltura. Prueba ahora pulsar palabras reales en Exégesis comparada.'
+            ? 'Ya lees el alfabeto con soltura. Prueba ahora pulsar palabras reales en Lectura Paralela: Sinaiticus y NTV.'
             : 'Buen comienzo. Repasa las letras «falsos amigos» o parecidas y vuelve a intentarlo.'}
         </p>
         <div className="guia-practice__actions">
@@ -387,7 +387,7 @@ function ReadingPractice({ items, isHebrew }) {
             className="btn btn--ghost guia-btn"
             to={isHebrew ? '/biblia/hebreo?libro=genesis&cap=1' : '/exegesis?libro=juan&cap=1'}
           >
-            {isHebrew ? 'Abrir la Biblia Hebrea →' : 'Ir a Exégesis comparada →'}
+            {isHebrew ? 'Abrir la Biblia Hebrea →' : 'Ir a Lectura Paralela →'}
           </Link>
         </div>
       </div>
@@ -504,7 +504,7 @@ export default function GuiaLectura() {
     () => [
       { label: 'Inicio', to: '/' },
       { label: 'Biblia', to: '/biblia/' },
-      { label: fromHebreoTop ? 'Biblia Hebrea' : 'Exégesis comparada', to: backHrefTop },
+      { label: fromHebreoTop ? 'Biblia Hebrea' : 'Lectura Paralela: Sinaiticus y NTV', to: backHrefTop },
       { label: 'Guía de lectura', to: '/exegesis/guia/', current: true }
     ],
     [fromHebreoTop, backHrefTop]
@@ -552,7 +552,7 @@ export default function GuiaLectura() {
       : 'Volver a la Biblia Hebrea'
     : backBook
       ? `Volver a ${backBook.name} ${backCap}`
-      : 'Abrir Exégesis comparada';
+      : 'Abrir Lectura Paralela';
 
   useEffect(() => {
     if (langParam && !GUIDES[langParam]) {

@@ -50,7 +50,7 @@ const DEFAULTS = {
       links: [
         { label: 'Biblia Patrística', href: '/biblia', ariaLabel: 'Leer la Biblia Patrística completa' },
         { label: 'Biblia NTV', href: '/biblia/ntv', ariaLabel: 'Leer la Biblia NTV capítulo a capítulo' },
-        { label: 'Exégesis comparada', href: '/exegesis', ariaLabel: 'Exégesis comparada: el Codex Sinaiticus y la NTV, versículo a versículo' }
+        { label: 'Lectura Paralela: Sinaiticus y NTV', href: '/exegesis', ariaLabel: 'Lectura Paralela: el Codex Sinaiticus y la NTV, versículo a versículo' }
       ]
     },
     {
@@ -74,7 +74,7 @@ const DEFAULTS = {
       { label: 'Buscar', href: '/buscar' },
       { label: 'Biblia Patrística', href: '/biblia' },
       { label: 'Biblia NTV', href: '/biblia/ntv' },
-      { label: 'Exégesis comparada', href: '/exegesis' },
+      { label: 'Lectura Paralela: Sinaiticus y NTV', href: '/exegesis' },
       { label: 'Videos', href: '/videos' }
     ],
     copyright: '© {year} Crux',
@@ -127,7 +127,7 @@ const DEFAULTS = {
         {
           meta1: 'Codex Sinaiticus',
           meta2: 'frente a la NTV',
-          title: 'Exégesis comparada',
+          title: 'Lectura Paralela: Sinaiticus y NTV',
           desc: 'El texto griego del Codex Sinaiticus con su aparato crítico, puesto al lado de la traducción, versículo a versículo.',
           cta: 'Comparar los textos'
         }

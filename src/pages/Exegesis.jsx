@@ -998,8 +998,8 @@ export default function Exegesis() {
           ? 'Codex Sinaiticus'
           : 'NTV';
   const seoTitle = bookMeta
-    ? `Exégesis · ${bookMeta.name} ${chapterNum} — ${seoWitness}`
-    : `Exégesis comparada — ${seoWitness}`;
+    ? `Lectura Paralela · ${bookMeta.name} ${chapterNum} — ${seoWitness}`
+    : 'Lectura Paralela: Sinaiticus y NTV';
 
   useSeo({
     title: seoTitle,
@@ -1323,17 +1323,17 @@ export default function Exegesis() {
           <span aria-hidden="true">/</span>
           <Link to="/biblia">Biblia</Link>
           <span aria-hidden="true">/</span>
-          <span aria-current="page">Exégesis comparada</span>
+          <span aria-current="page">Lectura Paralela: Sinaiticus y NTV</span>
         </nav>
 
         <header className="exg__head">
           <p className="eyebrow">
             {includeHebreoRows
               ? shown.length > 1
-                ? 'Exégesis comparada'
+                ? 'Lectura Paralela: Sinaiticus y NTV'
                 : 'Texto masorético · WLC / OSHB'
               : chapterHasCodex && chapterHasNtv
-                ? 'Exégesis comparada'
+                ? 'Lectura Paralela: Sinaiticus y NTV'
                 : chapterHasCodex
                   ? 'Codex Sinaiticus'
                   : 'Biblia NTV'}
@@ -1346,7 +1346,7 @@ export default function Exegesis() {
                   ? 'Hebreo (WLC) × Nueva Traducción Viviente'
                   : 'Biblia Hebrea (WLC / OSHB)'
               : chapterHasCodex && chapterHasNtv
-                ? 'Codex Sinaiticus × Nueva Traducción Viviente'
+                ? 'Lectura Paralela: Sinaiticus y NTV'
                 : chapterHasCodex && chapterHasTrad
                   ? 'Codex Sinaiticus × traducción de trabajo'
                   : chapterHasCodex

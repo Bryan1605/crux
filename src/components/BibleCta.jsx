@@ -40,7 +40,7 @@ const CARDS = [
   {
     id: 'exegesis',
     glyph: '⌘',
-    eyebrow: 'Exégesis comparada',
+    eyebrow: 'Lectura Paralela: Sinaiticus y NTV',
     title: 'Codex × NTV',
     text: 'El uncial griego del siglo IV con su aparato crítico, versículo a versículo, junto al español.',
     to: '/exegesis'

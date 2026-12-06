@@ -1,0 +1,475 @@
+/* ==========================================================================
+   Estantería 3D interactiva de la Biblioteca Crux (estilo ReactBits showcase-9)
+   100 % HTML + SVG + CSS 3D, sin WebGL, con container queries y reduced-motion.
+   ========================================================================== */
+
+.lbs-card {
+  position: relative;
+  border-radius: var(--r-lg, 18px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background:
+    radial-gradient(ellipse 80% 55% at 50% 8%, rgba(214, 188, 139, 0.07), transparent 68%),
+    linear-gradient(180deg, #17171c 0%, #101014 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    0 24px 64px rgba(0, 0, 0, 0.42);
+  overflow: hidden;
+}
+
+.lbs-stage {
+  container-type: inline-size;
+  padding: clamp(2.4rem, 4.5vw, 3.8rem) clamp(1rem, 2.5vw, 2rem) 0;
+  font-size: clamp(7.4px, 1.24cqw, 13.5px);
+}
+
+.lbs-row {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 2.2em;
+}
+
+.lbs-books {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 0.48em;
+  min-height: 31.4em;
+  position: relative;
+  z-index: 2;
+}
+
+.lbs-item {
+  position: relative;
+  flex: 0 0 auto;
+  z-index: 1;
+  transform: translate3d(var(--shift-x, 0em), 0, 0);
+  transition: transform 0.62s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.lbs-item.is-open {
+  z-index: 4;
+}
+
+.lbs-btn {
+  position: relative;
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  width: var(--spine);
+  height: var(--height);
+  perspective: 220em;
+  perspective-origin: 50% 48%;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  outline: none;
+}
+
+.lbs-btn:focus-visible .lbs-spine,
+.lbs-btn:focus-visible .lbs-cover {
+  outline: 2px solid #e7d2a8;
+  outline-offset: 3px;
+}
+
+/* Sombra proyectada sobre la repisa */
+.lbs-shadow {
+  position: absolute;
+  left: 50%;
+  bottom: -0.55em;
+  width: 118%;
+  height: 1.4em;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.68) 0%, rgba(0, 0, 0, 0) 74%);
+  transition:
+    width 0.58s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.5s ease;
+  pointer-events: none;
+}
+
+.lbs-item.is-open .lbs-shadow {
+  width: calc(var(--cover-w) * 1.06);
+  opacity: 0.92;
+}
+
+/* Caja 3D del libro */
+.lbs-book-3d {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transform-origin: 0% 50%;
+  transform: translate3d(0, 0, 0) rotateY(0deg);
+  transition: transform 0.66s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+/* Hover sutil cuando el libro está cerrado */
+.lbs-item:not(.is-open) .lbs-btn:hover .lbs-book-3d,
+.lbs-item:not(.is-open) .lbs-btn:focus-visible .lbs-book-3d {
+  transform: translate3d(0, -0.75em, 0) rotateY(0deg);
+}
+
+/* Libro abierto: se desliza al frente y gira -90deg para mostrar portada */
+.lbs-item.is-open .lbs-book-3d {
+  transform: translate3d(calc((100% - var(--cover-w)) / 2), -0.15em, 8em) rotateY(-90deg);
+}
+
+/* --- Lomo (cara frontal por defecto) ------------------------------------- */
+
+.lbs-spine {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.55em 0.45em 1.25em;
+  border-radius: 0.24em 0.2em 0.14em 0.14em;
+  background-color: var(--spine-bg);
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.19) 0%,
+      rgba(255, 255, 255, 0.06) 14%,
+      rgba(0, 0, 0, 0.04) 45%,
+      rgba(0, 0, 0, 0.22) 86%,
+      rgba(0, 0, 0, 0.42) 100%
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.018) 0px,
+      rgba(255, 255, 255, 0.018) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+  color: var(--spine-text);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    inset 0 -2px 4px rgba(0, 0, 0, 0.38),
+    -1px 0 2px rgba(0, 0, 0, 0.4);
+  backface-visibility: hidden;
+  overflow: hidden;
+}
+
+.lbs-spine__band {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 0.34em;
+  background: linear-gradient(90deg, transparent, var(--spine-accent), transparent);
+  opacity: 0.42;
+}
+
+.lbs-spine__band--top {
+  top: 0.9em;
+}
+
+.lbs-spine__band--bot {
+  bottom: 0.85em;
+}
+
+.lbs-spine__top {
+  font-family: var(--font-sans, system-ui, sans-serif);
+  font-size: 0.62em;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--spine-accent);
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  opacity: 0.85;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.lbs-spine__title {
+  font-family: var(--font-display, Georgia, serif);
+  font-size: 1.24em;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1.1;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-height: 16em;
+  color: var(--spine-text);
+}
+
+.lbs-spine__emblem {
+  width: 1.35em;
+  height: 1.35em;
+  color: var(--spine-accent);
+  opacity: 0.78;
+  flex-shrink: 0;
+}
+
+/* --- Portada (cara derecha a +90deg respecto al lomo) -------------------- */
+
+.lbs-cover {
+  position: absolute;
+  top: 0;
+  left: 100%;
+  width: var(--cover-w);
+  height: 100%;
+  transform-origin: 0% 50%;
+  transform: rotateY(90deg);
+  border-radius: 0.12em 0.42em 0.42em 0.12em;
+  background: #141418;
+  overflow: hidden;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.15),
+    0 18px 34px rgba(0, 0, 0, 0.52),
+    3px 0 0 rgba(235, 227, 212, 0.22);
+  backface-visibility: hidden;
+}
+
+.lbs-cover__img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  background: #050507;
+}
+
+.lbs-cover-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Hendidura realista de bisagra en el borde izquierdo de la portada */
+.lbs-cover__hinge {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.42) 0%,
+      rgba(255, 255, 255, 0.16) 2.8%,
+      rgba(0, 0, 0, 0.22) 5.2%,
+      transparent 10.5%,
+      transparent 95%,
+      rgba(0, 0, 0, 0.24) 100%
+    );
+}
+
+.lbs-cover__hint {
+  position: absolute;
+  left: 50%;
+  bottom: 1.05em;
+  transform: translate(-50%, 0.4em);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  padding: 0.45em 0.9em;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(14, 14, 18, 0.84);
+  backdrop-filter: blur(8px);
+  color: #f6efe4;
+  font-family: var(--font-sans, system-ui, sans-serif);
+  font-size: 0.86em;
+  font-weight: 500;
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  pointer-events: none;
+}
+
+.lbs-item.is-open .lbs-btn:hover .lbs-cover__hint,
+.lbs-item.is-open .lbs-btn:focus-visible .lbs-cover__hint {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+/* --- Repisa de dos planos (estilo showcase-9) ---------------------------- */
+
+.lbs-ledge {
+  width: 100%;
+  position: relative;
+  z-index: 1;
+  margin-top: -0.05em;
+}
+
+.lbs-ledge__lip {
+  height: 0.72em;
+  margin-inline: 0.4em;
+  border-radius: 0.25em 0.25em 0 0;
+  background: linear-gradient(180deg, #2d2c33 0%, #201f25 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+.lbs-ledge__face {
+  height: 1.75em;
+  border-radius: 0 0 0.35em 0.35em;
+  background: linear-gradient(180deg, #1b1a20 0%, #111115 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    0 14px 28px rgba(0, 0, 0, 0.55);
+}
+
+/* --- Barra inferior de metadatos del tomo activo ------------------------- */
+
+.lbs-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.25rem 2rem;
+  padding: clamp(1.35rem, 2.6vw, 2rem) clamp(1.25rem, 3vw, 2.25rem);
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  background: rgba(10, 10, 14, 0.62);
+}
+
+.lbs-footer__info {
+  flex: 1 1 320px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.lbs-footer__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.6rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  color: var(--muted, #a1a1aa);
+}
+
+.lbs-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.18rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid rgba(214, 188, 139, 0.42);
+  background: rgba(214, 188, 139, 0.12);
+  color: #e9d2a4;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.lbs-footer__title {
+  margin: 0;
+  font-family: var(--font-display, Georgia, serif);
+  font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--text, #f4f4f5);
+}
+
+.lbs-footer__sub {
+  font-weight: 400;
+  font-style: italic;
+  color: #d6bc8b;
+}
+
+.lbs-footer__desc {
+  margin: 0;
+  max-width: 62ch;
+  font-size: 0.94rem;
+  line-height: 1.55;
+  color: var(--muted, #b4b4bd);
+}
+
+.lbs-footer__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.lbs-footer__cta {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  white-space: nowrap;
+}
+
+.lbs-footer__tip {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.44);
+}
+
+/* --- Móvil (< 768 px): 2 filas compactas (4 + 3) ------------------------- */
+
+@media (max-width: 767px) {
+  .lbs-stage {
+    padding: 1.5rem 0.55rem 0;
+    font-size: clamp(6.2px, 1.96cqw, 9.6px);
+  }
+
+  .lbs-row {
+    padding-top: 1.35em;
+  }
+
+  .lbs-row + .lbs-row {
+    margin-top: 1.2rem;
+  }
+
+  .lbs-books {
+    min-height: 30.8em;
+    gap: 0.42em;
+  }
+
+  .lbs-btn {
+    min-width: 44px;
+  }
+
+  .lbs-spine__top {
+    font-size: 0.58em;
+  }
+
+  .lbs-spine__title {
+    font-size: 1.18em;
+  }
+
+  .lbs-footer {
+    padding: 1.25rem 1.1rem;
+    align-items: stretch;
+  }
+
+  .lbs-footer__actions {
+    width: 100%;
+    align-items: stretch;
+  }
+
+  .lbs-footer__cta {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .lbs-footer__tip {
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lbs-item,
+  .lbs-book-3d,
+  .lbs-shadow,
+  .lbs-cover__hint {
+    transition-duration: 0.01ms !important;
+  }
+}

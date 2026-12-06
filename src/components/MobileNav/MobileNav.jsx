@@ -39,19 +39,26 @@ function readScale() {
 
 /** Determina el contexto de lectura según la ruta actual. */
 function routeContext(pathname, search = '') {
-  if (pathname === '/teologia' && new URLSearchParams(search).get('doc')) {
-    return { label: 'Tomos', isReader: false, isLongReading: true, isTeologiaDoc: true };
+  const cleanPath = pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname;
+  if (
+    (cleanPath === '/teologia' && new URLSearchParams(search).get('doc')) ||
+    /^\/teologia\/[^/]+\/[^/]+$/.test(cleanPath)
+  ) {
+    return { label: 'Tomos', isReader: false, isLongReading: true, isTeologiaDoc: true, hasPaperPicker: true };
   }
-  if (pathname === '/biblia') return { label: 'Biblia Patrística', isReader: true, isLongReading: false };
-  if (pathname === '/biblia/ntv') return { label: 'Biblia NTV', isReader: true, isLongReading: false };
-  if (pathname === '/biblia/hebreo') return { label: 'Biblia Hebrea', isReader: true, isLongReading: false };
-  if (pathname === '/exegesis') return { label: 'Exégesis', isReader: true, isLongReading: false };
+  if (cleanPath === '/biblioteca/turrettini') {
+    return { label: 'Turrettini', isReader: false, isLongReading: true, isTeologiaDoc: false, hasPaperPicker: true };
+  }
+  if (cleanPath === '/biblia') return { label: 'Biblia Patrística', isReader: true, isLongReading: false };
+  if (cleanPath === '/biblia/ntv') return { label: 'Biblia NTV', isReader: true, isLongReading: false };
+  if (cleanPath === '/biblia/hebreo') return { label: 'Biblia Hebrea', isReader: true, isLongReading: false };
+  if (cleanPath === '/exegesis') return { label: 'Lectura Paralela', isReader: true, isLongReading: false };
 
-  if (pathname.startsWith('/estudio/personajes/')) return { label: 'Personaje', isReader: false, isLongReading: true };
-  if (pathname.startsWith('/estudio/')) return { label: 'Estudio', isReader: false, isLongReading: true };
-  if (pathname.startsWith('/biblia/libros/')) return { label: 'Ficha', isReader: false, isLongReading: true };
-  if (pathname === '/exegesis/guia') return { label: 'Guía', isReader: false, isLongReading: true };
-  if (pathname.startsWith('/apologetica/')) return { label: 'Apologética', isReader: false, isLongReading: true };
+  if (cleanPath.startsWith('/estudio/personajes/')) return { label: 'Personaje', isReader: false, isLongReading: true };
+  if (cleanPath.startsWith('/estudio/')) return { label: 'Estudio', isReader: false, isLongReading: true };
+  if (cleanPath.startsWith('/biblia/libros/')) return { label: 'Ficha', isReader: false, isLongReading: true };
+  if (cleanPath === '/exegesis/guia') return { label: 'Guía', isReader: false, isLongReading: true };
+  if (cleanPath.startsWith('/apologetica/')) return { label: 'Apologética', isReader: false, isLongReading: true };
 
   return { label: '', isReader: false, isLongReading: false };
 }
@@ -468,7 +475,7 @@ export default function MobileNav({ logo, logoAlt = 'Crux', items = [] }) {
         {aaOpen && (
           <div id="mnav-aa-panel" className="mnav-pop" role="region" aria-label="Opciones de lectura">
             <div className="mnav-pop__head">
-              <span>{ctx.isTeologiaDoc ? 'Lectura y papel' : 'Tamaño de lectura'}</span>
+              <span>{ctx.hasPaperPicker ? 'Lectura y papel' : 'Tamaño de lectura'}</span>
               <button
                 type="button"
                 className="mnav-pop__close"
@@ -478,7 +485,7 @@ export default function MobileNav({ logo, logoAlt = 'Crux', items = [] }) {
                 ×
               </button>
             </div>
-            {ctx.isTeologiaDoc && (
+            {ctx.hasPaperPicker && (
               <div className="mnav-paper" role="group" aria-label="Tema de papel">
                 {TEOLOGIA_PAPERS.map(p => (
                   <button

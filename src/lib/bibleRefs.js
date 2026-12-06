@@ -196,8 +196,9 @@ export function parseBibleRef(rawText, context = {}) {
   }
 
   // 3. Rango entre capítulos o cita capítulo:versículo sin libro cuando existe contexto (`8:2-11:19`, `24:36ss`)
-  if (context.bookId && /^\d{1,3}:/.test(raw)) {
-    const crossBare = /^(\d{1,3}):(\d{1,3})[a-d]?\s*-\s*(\d{1,3}):(\d{1,3})[a-d]?\.?$/i.exec(raw);
+  const sep = context.allowCommaChapterVerse ? '[:,]' : ':';
+  if (context.bookId && new RegExp(`^\\d{1,3}${sep}`).test(raw)) {
+    const crossBare = new RegExp(`^(\\d{1,3})${sep}(\\d{1,3})[a-d]?\\s*-\\s*(\\d{1,3})${sep}(\\d{1,3})[a-d]?\\.?$`, 'i').exec(raw);
     const book = BOOK_BY_ID.get(context.bookId);
     if (crossBare && book) {
       const c1 = Number(crossBare[1]);
@@ -217,10 +218,10 @@ export function parseBibleRef(rawText, context = {}) {
       }
     }
 
-    const simpleBare = /^(\d{1,3}):([0-9][0-9a-d,\-\s]*(?:ss\.?)?)\.?$/i.exec(raw);
+    const simpleBare = new RegExp(`^(\\d{1,3})${sep}([0-9][0-9a-d.,\\-\\s]*(?:ss\\.?)?)\\.?$`, 'i').exec(raw);
     if (simpleBare && book) {
       const ch = Number(simpleBare[1]);
-      const verses = parseVerseSpec(simpleBare[2]);
+      const verses = parseVerseSpec(context.allowCommaChapterVerse ? simpleBare[2].replace(/\.(?=\d)/g, ',') : simpleBare[2]);
       if (verses && ch >= 1 && ch <= 150) {
         return {
           bookId: book.id,
@@ -236,7 +237,10 @@ export function parseBibleRef(rawText, context = {}) {
   }
 
   // 4. Cita con libro explícito + rango intercapítulo (`Mt 24:36-25:46`, `Ez 2:8-3:3`)
-  const crossFull = /^([1-3]?\s?[A-Za-zÁÉÍÓÚáéíóúñÑ.]{1,26})\s+(\d{1,3}):(\d{1,3})[a-d]?\s*-\s*(\d{1,3}):(\d{1,3})[a-d]?\.?$/i.exec(raw);
+  const crossFull = new RegExp(
+    `^([1-3]?\\s?[A-Za-zÁÉÍÓÚáéíóúñÑ.]{1,26})\\s+(\\d{1,3})${sep}(\\d{1,3})[a-d]?\\s*-\\s*(\\d{1,3})${sep}(\\d{1,3})[a-d]?\\.?$`,
+    'i'
+  ).exec(raw);
   if (crossFull) {
     const bookId = resolveBookId(crossFull[1]);
     const book = bookId ? BOOK_BY_ID.get(bookId) : null;
@@ -259,13 +263,19 @@ export function parseBibleRef(rawText, context = {}) {
     }
   }
 
-  // 5. Cita con libro explícito + capítulo:versículos (`Dt 32:35, 41-43`, `Mt 24:3a`, `Ap 1:1`)
-  const fullWithVerses = /^([1-3]?\s?[A-Za-zÁÉÍÓÚáéíóúñÑ.]{1,26})\s+(\d{1,3}):([0-9][0-9a-d,\-\s]*(?:ss\.?)?)\.?$/i.exec(raw);
+  // 5. Cita con libro explícito + capítulo:versículos (`Dt 32:35, 41-43`, `2 Tes 2,4`, `Ap 17,9`)
+  const fullWithVerses = new RegExp(
+    `^([1-3]?\\s?[A-Za-zÁÉÍÓÚáéíóúñÑ.]{1,26})\\s+(\\d{1,3})${sep}([0-9][0-9a-d.,\\-\\s]*(?:ss\\.?)?)\\.?$`,
+    'i'
+  ).exec(raw);
   if (fullWithVerses) {
     const bookId = resolveBookId(fullWithVerses[1]);
     const book = bookId ? BOOK_BY_ID.get(bookId) : null;
     const ch = Number(fullWithVerses[2]);
-    const verses = parseVerseSpec(fullWithVerses[3]);
+    const rawVerseSpec = context.allowCommaChapterVerse
+      ? fullWithVerses[3].replace(/\.(?=\d)/g, ',')
+      : fullWithVerses[3];
+    const verses = parseVerseSpec(rawVerseSpec);
     if (book && verses && ch >= 1 && ch <= 150) {
       return {
         bookId: book.id,
@@ -335,14 +345,18 @@ export function parseBibleRef(rawText, context = {}) {
 const PLAIN_REF_RE =
   /(?<![A-Za-zÁÉÍÓÚáéíóúñÑ0-9])((?:[1-3]\s)?[A-ZÁÉÍÓÚÑ][A-Za-zÁÉÍÓÚáéíóúñÑ]{1,22}\.?\s+\d{1,3}(?::\d{1,3}(?:[a-d]|ss\.?)?(?:\s*[-–,]\s*\d{1,3}(?::\d{1,3})?(?:[a-d]|ss\.?)?)*|\s*[–-]\s*\d{1,3})?(?:\s*;\s*\d{1,3}:\d{1,3}(?:[a-d]|ss\.?)?(?:\s*[-–,]\s*\d{1,3}(?::\d{1,3})?(?:[a-d]|ss\.?)?)*)*)/g;
 
+const PLAIN_REF_COMMA_RE =
+  /(?<![A-Za-zÁÉÍÓÚáéíóúñÑ0-9])((?:[1-3]\s)?[A-ZÁÉÍÓÚÑ][A-Za-zÁÉÍÓÚáéíóúñÑ]{1,22}\.?\s+\d{1,3}(?:[:,]\d{1,3}(?:[a-d]|ss\.?)?(?:(?:\s*[-–]\s*|\.)\d{1,3}(?:[:,]\d{1,3})?(?:[a-d]|ss\.?)?)*|\s*[–-]\s*\d{1,3})?(?:\s*;\s*\d{1,3}[:,]\d{1,3}(?:[a-d]|ss\.?)?(?:(?:\s*[-–]\s*|\.)\d{1,3}(?:[:,]\d{1,3})?(?:[a-d]|ss\.?)?)*)*)/g;
+
 export function findPlainBibleRefs(text, context = {}) {
   const src = String(text || '');
   if (!src || !/\d/.test(src)) return [];
 
+  const re = context.allowCommaChapterVerse ? PLAIN_REF_COMMA_RE : PLAIN_REF_RE;
   const matches = [];
-  PLAIN_REF_RE.lastIndex = 0;
+  re.lastIndex = 0;
   let m;
-  while ((m = PLAIN_REF_RE.exec(src))) {
+  while ((m = re.exec(src))) {
     const rawGroup = m[1];
     const startIdx = m.index;
     const chunks = rawGroup.split(';');
@@ -354,7 +368,9 @@ export function findPlainBibleRefs(text, context = {}) {
       const chunkRaw = chunks[i];
       const leadingWs = chunkRaw.length - chunkRaw.trimStart().length;
       const trimmed = chunkRaw.trim();
-      const ctx = lastBook ? { bookId: lastBook.bookId, bookName: lastBook.bookName } : context;
+      const ctx = lastBook
+        ? { ...context, bookId: lastBook.bookId, bookName: lastBook.bookName }
+        : context;
       const parsed = parseBibleRef(trimmed, ctx);
       if (parsed) {
         lastBook = parsed;

@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { loadPassageData } from '../lib/bibleRefs';
+import './ScriptureDrawer.css';
 
 const TABS = [
   { id: 'paralelo', label: 'Paralelo' },
@@ -195,7 +196,7 @@ export default function ScriptureDrawer({ passageRef, onClose }) {
             <Link to={exegesisHref} className="teo-drawer__link">
               {data?.book?.testament === 'AT' && !data?.hasGreek
                 ? 'Abrir en Hebreo WLC →'
-                : 'Abrir en Exégesis Comparada →'}
+                : 'Abrir en Lectura Paralela →'}
             </Link>
           </div>
           <p className="teo-drawer__credit">
