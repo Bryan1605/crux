@@ -1,7 +1,8 @@
 ---
 title: "La muerte que produce el pecado (Santiago 1:14-16)"
+h1Busqueda: "Qué significa que el pecado produce muerte según la Biblia"
 category: "04-doctrinas"
-description: "Esta pregunta une dos cosas que la Biblia mantiene juntas: la realidad del pecado (la concupiscencia existe en todo ser humano (Santiago 1:14-16)."
+description: "Qué muerte da a luz el pecado según Santiago 1:14-16, la distinción entre tentación, muerte espiritual y muerte física en el creyente."
 passage: "Santiago 1:14-16"
 tags: ["doctrina/hamartiologia", "doctrina/soteriologia", "estudio"]
 aliases: []

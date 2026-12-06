@@ -1,5 +1,6 @@
 ---
 title: "El Pecado Imperdonable / Blasfemia contra el Espíritu Santo"
+h1Busqueda: "Cuál es el pecado imperdonable o blasfemia contra el Espíritu"
 seoTitle: "Pecado imperdonable: Mateo 12:31-32 | Crux"
 description: "Qué es la blasfemia contra el Espíritu Santo en Mateo 12:31-32 y por qué un creyente arrepentido no la ha cometido: contexto histórico ante los fariseos."
 category: "01-fundamentos"

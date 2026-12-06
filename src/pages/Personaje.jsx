@@ -115,7 +115,7 @@ export default function Personaje() {
             <h1 className="study-detail__missing">Personaje no encontrado</h1>
             <p>La ficha que buscas no existe o cambió de nombre.</p>
             <p>
-              <Link className="btn btn--primary" to={`/estudio?cat=${personajesCat}`}>
+              <Link className="btn btn--primary" to={`/estudio/?cat=${personajesCat}`}>
                 Volver a personajes
               </Link>
             </p>
@@ -268,7 +268,7 @@ export default function Personaje() {
             caption: `${p.nombre} · ${p.epoca}`
           }))}
           footer={
-            <Link className="btn btn--ghost" to={`/estudio?cat=${personajesCat}`}>
+            <Link className="btn btn--ghost" to={`/estudio/?cat=${personajesCat}`}>
               Ver todos
             </Link>
           }

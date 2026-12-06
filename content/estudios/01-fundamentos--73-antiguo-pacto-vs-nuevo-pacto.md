@@ -1,5 +1,6 @@
 ---
 title: "Antiguo Pacto vs Nuevo Pacto"
+h1Busqueda: "Qué diferencia al Antiguo Pacto del Nuevo Pacto"
 category: "01-fundamentos"
 subcategory: "Vida cristiana"
 description: "El Antiguo Pacto (la Ley de Moisés) fue un sistema temporal de sacrificios, ceremonias y mandamientos que revelaba el pecado pero no podía quitarlo."

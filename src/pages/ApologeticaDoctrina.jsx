@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 
-import { exegesisPath } from '../data/exegesis';
+import { exegesisPath, webPath } from '../data/exegesis';
 
 /*
  * Pestaña doctrinal de los fascículos de apologética.
@@ -170,6 +170,7 @@ function Patristica({ patristica }) {
 }
 
 function Parte({ p, etiquetas, ui, lang }) {
+  const refPath = ref => (lang === 'en' ? webPath(ref) : exegesisPath(ref));
   const { ortodoxia = [], reforma = [] } = p.confiesa || {};
   const citas = p.citas || p.lee || [];
   const citasNota = p.citasNota || p.leeNota;
@@ -242,7 +243,7 @@ function Parte({ p, etiquetas, ui, lang }) {
                 {closeQ}
               </p>
               <footer>
-                <Link to={exegesisPath(p.biblia.cita.esRef || p.biblia.cita.ref)}>{p.biblia.cita.ref}</Link> ·{' '}
+                <Link to={refPath(p.biblia.cita.esRef || p.biblia.cita.ref)}>{p.biblia.cita.ref}</Link> ·{' '}
                 {ui.bibleTrans}
               </footer>
             </blockquote>
@@ -250,7 +251,7 @@ function Parte({ p, etiquetas, ui, lang }) {
           <ul className="scj-doc-list">
             {p.biblia.puntos.map(b => (
               <li key={b.ref}>
-                <Link to={exegesisPath(b.esRefs?.[0] || b.refs[0])}>{b.ref}</Link>: {b.texto}
+                <Link to={refPath(b.esRefs?.[0] || b.refs[0])}>{b.ref}</Link>: {b.texto}
               </li>
             ))}
           </ul>
@@ -361,7 +362,7 @@ export default function ApologeticaDoctrina({ doctrina, lang = 'es' }) {
                 <li key={`${q.obra || ''}-${q.pagina}-${q.ref}-${q.texto.slice(0, 16)}`}>
                   <span className="scj-doc-questions__ref">
                     {q.obra ? `${q.obra} · ` : ''}p. {q.pagina} ·{' '}
-                    <Link to={exegesisPath(q.esRef || q.ref)}>{q.ref}</Link>
+                    <Link to={lang === 'en' ? webPath(q.esRef || q.ref) : exegesisPath(q.esRef || q.ref)}>{q.ref}</Link>
                   </span>
                   {q.texto}
                 </li>

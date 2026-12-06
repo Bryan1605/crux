@@ -1,5 +1,6 @@
 ---
 title: "Guía de Análisis: Veracidad Histórica y Doctrinal"
+h1Busqueda: "Cómo evaluar el rigor histórico y doctrinal de un libro cristiano"
 category: "07-herramientas"
 description: "Esta guía proporciona un marco metodológico detallado para diseccionar un texto y evaluar tanto su rigor histórico como su solidez doctrinal."
 tags: ["analisis/literario", "historia", "doctrina", "metodologia", "documentacion"]

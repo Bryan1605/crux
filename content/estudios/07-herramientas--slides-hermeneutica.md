@@ -1,7 +1,8 @@
 ---
 title: "Introducción a la Hermenéutica Bíblica"
+h1Busqueda: "Cómo interpretar la Biblia: introducción a la hermenéutica"
 category: "07-herramientas"
-description: "- Arte y ciencia de interpretar la Biblia - No es solo leer, sino entender lo que Dios comunica - Requiere disciplina y método"
+description: "Principios esenciales de hermenéutica bíblica: qué significa interpretar con método, el sentido histórico-gramatical y los errores más comunes."
 tags: ["slides/enseñanza", "estudio/hermeneutica"]
 aliases: []
 published: "2026-08-22"

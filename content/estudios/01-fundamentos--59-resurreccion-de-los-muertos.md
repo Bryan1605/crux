@@ -1,8 +1,9 @@
 ---
 title: "Resurrección de los Muertos"
+h1Busqueda: "Qué enseña la Biblia sobre la resurrección de los muertos"
 category: "01-fundamentos"
 subcategory: "Últimos tiempos"
-description: "La resurrección de los muertos es el acto soberano de Dios mediante el cual los cuerpos de todos los hombres, justos e injustos (1 Corintios 15:42-44)."
+description: "Qué dice 1 Corintios 15:42-44 sobre la resurrección corporal de justos e injustos, el cuerpo glorificado y la esperanza cristiana final."
 passage: "1 Corintios 15:42-44"
 tags: ["fundamento", "escatologia"]
 aliases: []

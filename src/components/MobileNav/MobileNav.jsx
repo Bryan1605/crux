@@ -131,8 +131,9 @@ function TocIcon() {
  *  - Barra inferior fija con 4 accesos (Inicio, Estudio, Buscar, Menú) + auto-hide al bajar scroll + Safe Area.
  *  - Drawer tipo Hoja Inferior (Bottom Sheet) con todas las secciones de `content/site.json` + Guía de lectura.
  */
-export default function MobileNav({ logo, logoAlt = 'Crux', items = [] }) {
+export default function MobileNav({ logo, logoAlt = 'Crux', items = [], lang = 'es' }) {
   const { pathname, search } = useLocation();
+  const isEn = lang === 'en' || pathname === '/en' || pathname.startsWith('/en/');
   const ctx = useMemo(() => routeContext(pathname, search), [pathname, search]);
 
   const [drawerOpen, setDrawerOpen] = useState(false);
@@ -363,30 +364,32 @@ export default function MobileNav({ logo, logoAlt = 'Crux', items = [] }) {
     window.scrollTo({ top: Math.max(0, top), behavior: reduced ? 'auto' : 'smooth' });
   };
 
-  // Añade Guía de lectura dentro de Biblia en el Drawer móvil sin duplicarla
+  // Añade Guía de lectura dentro de Biblia en el Drawer móvil sin duplicarla (solo en ES)
   const drawerGroups = useMemo(
     () =>
-      (items || []).map(group => {
-        if (group.label !== 'Biblia') return group;
-        const hasGuia = group.links?.some(l => l.href === '/exegesis/guia');
-        if (hasGuia) return group;
-        return {
-          ...group,
-          links: [
-            ...(group.links || []),
-            {
-              label: 'Guía de lectura',
-              href: '/exegesis/guia',
-              ariaLabel: 'Guía de lectura para principiantes de griego y hebreo'
-            }
-          ]
-        };
-      }),
-    [items]
+      isEn
+        ? items || []
+        : (items || []).map(group => {
+            if (group.label !== 'Biblia') return group;
+            const hasGuia = group.links?.some(l => l.href === '/exegesis/guia');
+            if (hasGuia) return group;
+            return {
+              ...group,
+              links: [
+                ...(group.links || []),
+                {
+                  label: 'Guía de lectura',
+                  href: '/exegesis/guia',
+                  ariaLabel: 'Guía de lectura para principiantes de griego y hebreo'
+                }
+              ]
+            };
+          }),
+    [items, isEn]
   );
 
-  const onHome = pathname === '/';
-  const onEstudio = pathname === '/estudio' || pathname.startsWith('/estudio/');
+  const onHome = isEn ? pathname === '/en/apologetics/shincheonji' || pathname === '/en/apologetics/shincheonji/' : pathname === '/';
+  const onEstudio = isEn ? pathname.startsWith('/en/bible') : pathname === '/estudio' || pathname.startsWith('/estudio/');
   const onBuscar = pathname === '/buscar';
 
   return (
@@ -395,7 +398,11 @@ export default function MobileNav({ logo, logoAlt = 'Crux', items = [] }) {
       <header className="mnav-top" ref={topPanelRef} aria-label="Barra superior">
         <div className="mnav-top__inner">
           <div className="mnav-top__left">
-            <Link to="/" className="mnav-top__brand" aria-label={`${logoAlt} — Inicio`}>
+            <Link
+              to={isEn ? '/en/apologetics/shincheonji/' : '/'}
+              className="mnav-top__brand"
+              aria-label={isEn ? `${logoAlt} — Home` : `${logoAlt} — Inicio`}
+            >
               <img src={logo} alt={logoAlt} className="mnav-top__logo" />
             </Link>
             {ctx.isTeologiaDoc ? (
@@ -536,27 +543,27 @@ export default function MobileNav({ logo, logoAlt = 'Crux', items = [] }) {
       <nav
         ref={bottomRef}
         className={`mnav-bottom${hiddenBar && !drawerOpen ? ' is-hidden' : ''}`}
-        aria-label="Navegación principal móvil"
+        aria-label={isEn ? 'Mobile navigation' : 'Navegación principal móvil'}
       >
         <div className="mnav-bottom__grid">
           <Link
-            to="/"
+            to={isEn ? '/en/apologetics/shincheonji/' : '/'}
             className={`mnav-bottom__btn${onHome && !drawerOpen ? ' is-active' : ''}`}
             aria-current={onHome ? 'page' : undefined}
             onClick={() => drawerOpen && closeDrawer(false)}
           >
             <CruxIcon size={20} />
-            <span>Inicio</span>
+            <span>{isEn ? 'Home' : 'Inicio'}</span>
           </Link>
 
           <Link
-            to="/estudio"
+            to={isEn ? '/en/bible/' : '/estudio/'}
             className={`mnav-bottom__btn${onEstudio && !drawerOpen ? ' is-active' : ''}`}
             aria-current={onEstudio ? 'page' : undefined}
             onClick={() => drawerOpen && closeDrawer(false)}
           >
             <StudyIcon />
-            <span>Estudio</span>
+            <span>{isEn ? 'Bible' : 'Estudio'}</span>
           </Link>
 
           <Link
@@ -566,7 +573,7 @@ export default function MobileNav({ logo, logoAlt = 'Crux', items = [] }) {
             onClick={() => drawerOpen && closeDrawer(false)}
           >
             <SearchIcon />
-            <span>Buscar</span>
+            <span>{isEn ? 'Search' : 'Buscar'}</span>
           </Link>
 
           <button
@@ -578,7 +585,7 @@ export default function MobileNav({ logo, logoAlt = 'Crux', items = [] }) {
             onClick={() => (drawerOpen ? closeDrawer(false) : setDrawerOpen(true))}
           >
             <MenuGridIcon />
-            <span>Menú</span>
+            <span>{isEn ? 'Menu' : 'Menú'}</span>
           </button>
         </div>
       </nav>
@@ -602,16 +609,16 @@ export default function MobileNav({ logo, logoAlt = 'Crux', items = [] }) {
               <div className="mnav-drawer__handle" aria-hidden="true" />
               <div className="mnav-drawer__head-row">
                 <div>
-                  <p className="mnav-drawer__eyebrow">Índice del sitio</p>
+                  <p className="mnav-drawer__eyebrow">{isEn ? 'Site index' : 'Índice del sitio'}</p>
                   <h2 id="mnav-drawer-title" className="mnav-drawer__title">
-                    Todas las secciones
+                    {isEn ? 'English resources' : 'Todas las secciones'}
                   </h2>
                 </div>
                 <button
                   ref={closeDrawerBtnRef}
                   type="button"
                   className="mnav-drawer__close"
-                  aria-label="Cerrar menú de secciones"
+                  aria-label={isEn ? 'Close navigation menu' : 'Cerrar menú de secciones'}
                   onClick={() => closeDrawer(true)}
                 >
                   ×

@@ -18,7 +18,11 @@ const CardNav = ({
   buttonBgColor,
   buttonTextColor,
   ctaLabel = 'Ver estudios',
-  ctaHref = '/estudio'
+  ctaHref = '/estudio',
+  homeHref = '/',
+  homeAria = 'Crux — inicio',
+  openLabel = 'Abrir menú',
+  closeLabel = 'Cerrar menú'
 }) => {
   const [isHamburgerOpen, setIsHamburgerOpen] = useState(false);
   const [isExpanded, setIsExpanded] = useState(false);
@@ -152,7 +156,7 @@ const CardNav = ({
               }
             }}
             role="button"
-            aria-label={isExpanded ? 'Cerrar menú' : 'Abrir menú'}
+            aria-label={isExpanded ? closeLabel : openLabel}
             aria-expanded={isExpanded}
             tabIndex={0}
             style={{ color: menuColor || '#000' }}
@@ -162,7 +166,7 @@ const CardNav = ({
           </div>
 
           <div className="logo-container">
-            <Link to="/" aria-label="Crux — inicio">
+            <Link to={homeHref} aria-label={homeAria}>
               <img src={logo} alt={logoAlt} className="logo" />
             </Link>
           </div>

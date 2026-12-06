@@ -1,8 +1,9 @@
 ---
 title: "La Trinidad"
+h1Busqueda: "Qué enseña la Biblia sobre la Trinidad"
 seoTitle: "La Trinidad en la Biblia: un Dios, tres | Crux"
 description: "Fundamento bíblico de la Trinidad con Mateo 28:19, 2 Corintios 13:14 y Juan 1:1: un solo Dios eterno en tres personas distintas: Padre, Hijo y Espíritu."
-category: "01-fundamentos"
+category: "04-doctrinas"
 subcategory: "Dios y la Trinidad"
 passage: "2 Corintios 13:14"
 tags: ["fundamento", "doctrina/trinidad"]

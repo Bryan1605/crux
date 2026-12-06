@@ -1,5 +1,6 @@
 ---
 title: "El Espíritu Santo (Trinidad)"
+h1Busqueda: "Quién es el Espíritu Santo en la Trinidad"
 category: "01-fundamentos"
 subcategory: "Dios y la Trinidad"
 description: "El Espíritu Santo es la tercera Persona de la Trinidad: Dios presente con nosotros, que habita en los creyentes, nos transforma y nos guía hacia toda la verdad."

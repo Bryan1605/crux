@@ -1,7 +1,7 @@
 {
   "v": 1,
   "tipos": {
-    "estudio": 184,
+    "estudio": 185,
     "personaje": 17,
     "concilio": 8,
     "herejia": 9,
@@ -21,18 +21,6 @@
         "fundamento"
       ],
       "fold": "perdon fundamentos salvacion 1 juan 1:9 que es el perdon biblico segun 1 juan 1:9 y efesios 1:7: dios quita la culpa y la deuda del pecado mediante la sangre de cristo y restaura la relacion con el. fundamento"
-    },
-    {
-      "tipo": "estudio",
-      "id": "01-fundamentos--02-justificacion",
-      "href": "/estudio/01-fundamentos--02-justificacion",
-      "title": "Justificación",
-      "sub": "Fundamentos · Romanos 3:22-24",
-      "desc": "Qué significa ser justificado ante Dios según Romanos 3:21-26 y 5:1: no es reforma moral gradual, sino el veredicto legal definitivo de justicia en Cristo.",
-      "tags": [
-        "fundamento"
-      ],
-      "fold": "justificacion fundamentos salvacion romanos 3:22-24 que significa ser justificado ante dios segun romanos 3:21-26 y 5:1: no es reforma moral gradual, sino el veredicto legal definitivo de justicia en cristo. fundamento"
     },
     {
       "tipo": "estudio",
@@ -364,18 +352,6 @@
     },
     {
       "tipo": "estudio",
-      "id": "01-fundamentos--29-encarnacion",
-      "href": "/estudio/01-fundamentos--29-encarnacion",
-      "title": "La encarnación — por qué Jesús tuvo que ser 100% Dios y 100% hombre",
-      "sub": "Fundamentos · Juan 1:14",
-      "desc": "Por qué Jesús tuvo que ser verdadero Dios y verdadero hombre según Juan 1:14, Filipenses 2:6-7 y Hebreos 2:14-17 para mediar el rescate ante Dios Padre.",
-      "tags": [
-        "fundamento"
-      ],
-      "fold": "la encarnacion — por que jesus tuvo que ser 100% dios y 100% hombre fundamentos cristo juan 1:14 por que jesus tuvo que ser verdadero dios y verdadero hombre segun juan 1:14, filipenses 2:6-7 y hebreos 2:14-17 para mediar el rescate ante dios padre. fundamento"
-    },
-    {
-      "tipo": "estudio",
       "id": "01-fundamentos--30-virginidad-de-jesus",
       "href": "/estudio/01-fundamentos--30-virginidad-de-jesus",
       "title": "La virginidad de Jesús",
@@ -415,19 +391,6 @@
     },
     {
       "tipo": "estudio",
-      "id": "01-fundamentos--33-resurreccion-de-cristo",
-      "href": "/estudio/01-fundamentos--33-resurreccion-de-cristo",
-      "title": "La resurrección de Cristo — centralidad, evidencia y significado",
-      "sub": "Fundamentos · 1 Corintios 15:17",
-      "desc": "Centralidad y evidencia histórica de la resurrección corporal de Jesús en 1 Corintios 15:1-20: por qué sin tumba vacía no hay perdón ni fe salvadora viva.",
-      "tags": [
-        "fundamento",
-        "doctrina/cristologia"
-      ],
-      "fold": "la resurreccion de cristo — centralidad, evidencia y significado fundamentos cristo 1 corintios 15:17 centralidad y evidencia historica de la resurreccion corporal de jesus en 1 corintios 15:1-20: por que sin tumba vacia no hay perdon ni fe salvadora viva. fundamento doctrina/cristologia"
-    },
-    {
-      "tipo": "estudio",
       "id": "01-fundamentos--34-ascension-y-exaltacion",
       "href": "/estudio/01-fundamentos--34-ascension-y-exaltacion",
       "title": "La ascensión y exaltación de Cristo",
@@ -451,19 +414,6 @@
         "doctrina/cristologia"
       ],
       "fold": "cristo como mediador y sumo sacerdote fundamentos cristo 1 timoteo 2:5-6 cristo es nuestro mediador porque es el unico puente entre dios y los hombres (1 timoteo 2:5-6). fundamento doctrina/cristologia"
-    },
-    {
-      "tipo": "estudio",
-      "id": "01-fundamentos--36-la-trinidad",
-      "href": "/estudio/01-fundamentos--36-la-trinidad",
-      "title": "La Trinidad",
-      "sub": "Fundamentos · 2 Corintios 13:14",
-      "desc": "Fundamento bíblico de la Trinidad con Mateo 28:19, 2 Corintios 13:14 y Juan 1:1: un solo Dios eterno en tres personas distintas: Padre, Hijo y Espíritu.",
-      "tags": [
-        "fundamento",
-        "doctrina/trinidad"
-      ],
-      "fold": "la trinidad fundamentos dios y la trinidad 2 corintios 13:14 fundamento biblico de la trinidad con mateo 28:19, 2 corintios 13:14 y juan 1:1: un solo dios eterno en tres personas distintas: padre, hijo y espiritu. fundamento doctrina/trinidad"
     },
     {
       "tipo": "estudio",
@@ -744,12 +694,12 @@
       "href": "/estudio/01-fundamentos--58-segunda-venida-de-cristo",
       "title": "Segunda Venida de Cristo",
       "sub": "Fundamentos · Hechos 1:11",
-      "desc": "La segunda venida de Cristo es el regreso personal, visible y bodily de Jesús a la tierra para juzgar al mundo, resucitar a los muertos (Hechos 1:11).",
+      "desc": "La segunda venida de Cristo es el regreso personal, visible y corporal de Jesús para juzgar al mundo y resucitar a los muertos según Hechos 1:11.",
       "tags": [
         "fundamento",
         "escatologia"
       ],
-      "fold": "segunda venida de cristo fundamentos ultimos tiempos hechos 1:11 la segunda venida de cristo es el regreso personal, visible y bodily de jesus a la tierra para juzgar al mundo, resucitar a los muertos (hechos 1:11). fundamento escatologia"
+      "fold": "segunda venida de cristo fundamentos ultimos tiempos hechos 1:11 la segunda venida de cristo es el regreso personal, visible y corporal de jesus para juzgar al mundo y resucitar a los muertos segun hechos 1:11. fundamento escatologia"
     },
     {
       "tipo": "estudio",
@@ -757,12 +707,12 @@
       "href": "/estudio/01-fundamentos--59-resurreccion-de-los-muertos",
       "title": "Resurrección de los Muertos",
       "sub": "Fundamentos · 1 Corintios 15:42-44",
-      "desc": "La resurrección de los muertos es el acto soberano de Dios mediante el cual los cuerpos de todos los hombres, justos e injustos (1 Corintios 15:42-44).",
+      "desc": "Qué dice 1 Corintios 15:42-44 sobre la resurrección corporal de justos e injustos, el cuerpo glorificado y la esperanza cristiana final.",
       "tags": [
         "fundamento",
         "escatologia"
       ],
-      "fold": "resurreccion de los muertos fundamentos ultimos tiempos 1 corintios 15:42-44 la resurreccion de los muertos es el acto soberano de dios mediante el cual los cuerpos de todos los hombres, justos e injustos (1 corintios 15:42-44). fundamento escatologia"
+      "fold": "resurreccion de los muertos fundamentos ultimos tiempos 1 corintios 15:42-44 que dice 1 corintios 15:42-44 sobre la resurreccion corporal de justos e injustos, el cuerpo glorificado y la esperanza cristiana final. fundamento escatologia"
     },
     {
       "tipo": "estudio",
@@ -1049,19 +999,6 @@
         "otros"
       ],
       "fold": "la providencia de dios fundamentos soberania y mision romanos 8:28 la providencia de dios es el gobierno soberano de dios sobre todas las cosas para que cumplan su proposito. no es una fuerza impersonal ni \"suerte\". fundamento otros"
-    },
-    {
-      "tipo": "estudio",
-      "id": "01-fundamentos--82-la-eleccion-y-predestinacion",
-      "href": "/estudio/01-fundamentos--82-la-eleccion-y-predestinacion",
-      "title": "La Elección / Predestinación",
-      "sub": "Fundamentos · Romanos 8:29-30",
-      "desc": "La elección o predestinación es la doctrina de que Dios, antes de la fundación del mundo, eligió soberanamente a quienes serían salvos (Romanos 8:29-30).",
-      "tags": [
-        "fundamento",
-        "otros"
-      ],
-      "fold": "la eleccion / predestinacion fundamentos soberania y mision romanos 8:29-30 la eleccion o predestinacion es la doctrina de que dios, antes de la fundacion del mundo, eligio soberanamente a quienes serian salvos (romanos 8:29-30). fundamento otros"
     },
     {
       "tipo": "estudio",
@@ -1407,30 +1344,93 @@
     },
     {
       "tipo": "estudio",
+      "id": "01-fundamentos--02-justificacion",
+      "href": "/estudio/01-fundamentos--02-justificacion",
+      "title": "Justificación",
+      "sub": "Doctrinas · Romanos 3:22-24",
+      "desc": "Qué significa ser justificado ante Dios según Romanos 3:21-26 y 5:1: no es reforma moral gradual, sino el veredicto legal definitivo de justicia en Cristo.",
+      "tags": [
+        "fundamento"
+      ],
+      "fold": "justificacion doctrinas salvacion romanos 3:22-24 que significa ser justificado ante dios segun romanos 3:21-26 y 5:1: no es reforma moral gradual, sino el veredicto legal definitivo de justicia en cristo. fundamento"
+    },
+    {
+      "tipo": "estudio",
+      "id": "01-fundamentos--29-encarnacion",
+      "href": "/estudio/01-fundamentos--29-encarnacion",
+      "title": "La encarnación — por qué Jesús tuvo que ser 100% Dios y 100% hombre",
+      "sub": "Doctrinas · Juan 1:14",
+      "desc": "Por qué Jesús tuvo que ser verdadero Dios y verdadero hombre según Juan 1:14, Filipenses 2:6-7 y Hebreos 2:14-17 para mediar el rescate ante Dios Padre.",
+      "tags": [
+        "fundamento"
+      ],
+      "fold": "la encarnacion — por que jesus tuvo que ser 100% dios y 100% hombre doctrinas cristo juan 1:14 por que jesus tuvo que ser verdadero dios y verdadero hombre segun juan 1:14, filipenses 2:6-7 y hebreos 2:14-17 para mediar el rescate ante dios padre. fundamento"
+    },
+    {
+      "tipo": "estudio",
+      "id": "01-fundamentos--33-resurreccion-de-cristo",
+      "href": "/estudio/01-fundamentos--33-resurreccion-de-cristo",
+      "title": "La resurrección de Cristo — centralidad, evidencia y significado",
+      "sub": "Doctrinas · 1 Corintios 15:17",
+      "desc": "Centralidad y evidencia histórica de la resurrección corporal de Jesús en 1 Corintios 15:1-20: por qué sin tumba vacía no hay perdón ni fe salvadora viva.",
+      "tags": [
+        "fundamento",
+        "doctrina/cristologia"
+      ],
+      "fold": "la resurreccion de cristo — centralidad, evidencia y significado doctrinas cristo 1 corintios 15:17 centralidad y evidencia historica de la resurreccion corporal de jesus en 1 corintios 15:1-20: por que sin tumba vacia no hay perdon ni fe salvadora viva. fundamento doctrina/cristologia"
+    },
+    {
+      "tipo": "estudio",
+      "id": "01-fundamentos--36-la-trinidad",
+      "href": "/estudio/01-fundamentos--36-la-trinidad",
+      "title": "La Trinidad",
+      "sub": "Doctrinas · 2 Corintios 13:14",
+      "desc": "Fundamento bíblico de la Trinidad con Mateo 28:19, 2 Corintios 13:14 y Juan 1:1: un solo Dios eterno en tres personas distintas: Padre, Hijo y Espíritu.",
+      "tags": [
+        "fundamento",
+        "doctrina/trinidad"
+      ],
+      "fold": "la trinidad doctrinas dios y la trinidad 2 corintios 13:14 fundamento biblico de la trinidad con mateo 28:19, 2 corintios 13:14 y juan 1:1: un solo dios eterno en tres personas distintas: padre, hijo y espiritu. fundamento doctrina/trinidad"
+    },
+    {
+      "tipo": "estudio",
+      "id": "01-fundamentos--82-la-eleccion-y-predestinacion",
+      "href": "/estudio/01-fundamentos--82-la-eleccion-y-predestinacion",
+      "title": "La Elección / Predestinación",
+      "sub": "Doctrinas · Romanos 8:29-30",
+      "desc": "La elección o predestinación es la doctrina de que Dios, antes de la fundación del mundo, eligió soberanamente a quienes serían salvos (Romanos 8:29-30).",
+      "tags": [
+        "fundamento",
+        "otros"
+      ],
+      "fold": "la eleccion / predestinacion doctrinas soberania y mision romanos 8:29-30 la eleccion o predestinacion es la doctrina de que dios, antes de la fundacion del mundo, eligio soberanamente a quienes serian salvos (romanos 8:29-30). fundamento otros"
+    },
+    {
+      "tipo": "estudio",
       "id": "04-doctrinas--la-muerte-que-produce-el-pecado",
       "href": "/estudio/04-doctrinas--la-muerte-que-produce-el-pecado",
       "title": "La muerte que produce el pecado (Santiago 1:14-16)",
       "sub": "Doctrinas · Santiago 1:14-16",
-      "desc": "Esta pregunta une dos cosas que la Biblia mantiene juntas: la realidad del pecado (la concupiscencia existe en todo ser humano (Santiago 1:14-16).",
+      "desc": "Qué muerte da a luz el pecado según Santiago 1:14-16, la distinción entre tentación, muerte espiritual y muerte física en el creyente.",
       "tags": [
         "doctrina/hamartiologia",
         "doctrina/soteriologia",
         "estudio"
       ],
-      "fold": "la muerte que produce el pecado (santiago 1:14-16) doctrinas santiago 1:14-16 esta pregunta une dos cosas que la biblia mantiene juntas: la realidad del pecado (la concupiscencia existe en todo ser humano (santiago 1:14-16). doctrina/hamartiologia doctrina/soteriologia estudio"
+      "fold": "la muerte que produce el pecado (santiago 1:14-16) doctrinas santiago 1:14-16 que muerte da a luz el pecado segun santiago 1:14-16, la distincion entre tentacion, muerte espiritual y muerte fisica en el creyente. doctrina/hamartiologia doctrina/soteriologia estudio"
     },
     {
       "tipo": "estudio",
       "id": "04-doctrinas--soteriologia",
       "href": "/estudio/04-doctrinas--soteriologia",
       "title": "Análisis Soteriológico — NTV (Nueva Traducción Viviente)",
-      "sub": "Doctrinas",
+      "sub": "Doctrinas · Romanos 3–8, Efesios 2 y 1 Juan 1–3",
       "desc": "Síntesis soteriológica en la NTV desde Romanos y Efesios: justificación, redención, reconciliación, regeneración, sello del Espíritu y seguridad del creyente.",
       "tags": [
         "doctrina/soteriologia",
         "estudio"
       ],
-      "fold": "analisis soteriologico — ntv (nueva traduccion viviente) doctrinas sintesis soteriologica en la ntv desde romanos y efesios: justificacion, redencion, reconciliacion, regeneracion, sello del espiritu y seguridad del creyente. doctrina/soteriologia estudio"
+      "fold": "analisis soteriologico — ntv (nueva traduccion viviente) doctrinas romanos 3–8, efesios 2 y 1 juan 1–3 sintesis soteriologica en la ntv desde romanos y efesios: justificacion, redencion, reconciliacion, regeneracion, sello del espiritu y seguridad del creyente. doctrina/soteriologia estudio"
     },
     {
       "tipo": "estudio",
@@ -1438,12 +1438,12 @@
       "href": "/estudio/05-estudios--galardones-reino-y-mision",
       "title": "Galardones, Reino Venidero y tu misión personal",
       "sub": "Estudios temáticos",
-      "desc": "Pablo habla de dos tipos de materiales para edificar sobre el fundamento (Cristo):",
+      "desc": "Qué significan las recompensas ante el tribunal de Cristo (1 Corintios 3:12-15), la diferencia con la salvación por gracia y tu propósito cristiano.",
       "tags": [
         "estudio",
         "escatologia"
       ],
-      "fold": "galardones, reino venidero y tu mision personal estudios tematicos pablo habla de dos tipos de materiales para edificar sobre el fundamento (cristo): estudio escatologia"
+      "fold": "galardones, reino venidero y tu mision personal estudios tematicos que significan las recompensas ante el tribunal de cristo (1 corintios 3:12-15), la diferencia con la salvacion por gracia y tu proposito cristiano. estudio escatologia"
     },
     {
       "tipo": "estudio",
@@ -1451,7 +1451,7 @@
       "href": "/estudio/05-estudios--legalismo-mandamientos-modernos",
       "title": "Legalismo y Mandamientos Modernos",
       "sub": "Estudios temáticos · Colosenses 2:16-17",
-      "desc": "Una de las greatest amenazas para la iglesia contemporánea no es el pecado obvio, sino el legalismo disfrazado de piedad (Colosenses 2:16-17).",
+      "desc": "Qué enseña Colosenses 2:16-17 sobre las normas humanas disfrazadas de piedad, cómo evitar el legalismo y vivir la libertad bíblica en Cristo.",
       "tags": [
         "estudio",
         "legalismo",
@@ -1459,7 +1459,7 @@
         "libertad-cristiana",
         "adiaphora"
       ],
-      "fold": "legalismo y mandamientos modernos estudios tematicos colosenses 2:16-17 una de las greatest amenazas para la iglesia contemporanea no es el pecado obvio, sino el legalismo disfrazado de piedad (colosenses 2:16-17). estudio legalismo gracia libertad-cristiana adiaphora"
+      "fold": "legalismo y mandamientos modernos estudios tematicos colosenses 2:16-17 que ensena colosenses 2:16-17 sobre las normas humanas disfrazadas de piedad, como evitar el legalismo y vivir la libertad biblica en cristo. estudio legalismo gracia libertad-cristiana adiaphora"
     },
     {
       "tipo": "estudio",
@@ -1736,16 +1736,30 @@
     },
     {
       "tipo": "estudio",
+      "id": "07-herramientas--metodo-historico-gramatical",
+      "href": "/estudio/07-herramientas--metodo-historico-gramatical",
+      "title": "El método histórico-gramatical paso a paso",
+      "sub": "Herramientas · Nehemías 8:8",
+      "desc": "Guía práctica en cinco pasos del método histórico-gramatical aplicada a Nehemías 8:8: contexto, género literario, sintaxis, paralelo canónico y aplicación.",
+      "tags": [
+        "metodologia",
+        "hermeneutica",
+        "estudio"
+      ],
+      "fold": "el metodo historico-gramatical paso a paso herramientas hermeneutica nehemias 8:8 guia practica en cinco pasos del metodo historico-gramatical aplicada a nehemias 8:8: contexto, genero literario, sintaxis, paralelo canonico y aplicacion. metodologia hermeneutica estudio"
+    },
+    {
+      "tipo": "estudio",
       "id": "07-herramientas--slides-hermeneutica",
       "href": "/estudio/07-herramientas--slides-hermeneutica",
       "title": "Introducción a la Hermenéutica Bíblica",
       "sub": "Herramientas",
-      "desc": "- Arte y ciencia de interpretar la Biblia - No es solo leer, sino entender lo que Dios comunica - Requiere disciplina y método",
+      "desc": "Principios esenciales de hermenéutica bíblica: qué significa interpretar con método, el sentido histórico-gramatical y los errores más comunes.",
       "tags": [
         "slides/enseñanza",
         "estudio/hermeneutica"
       ],
-      "fold": "introduccion a la hermeneutica biblica herramientas - arte y ciencia de interpretar la biblia - no es solo leer, sino entender lo que dios comunica - requiere disciplina y metodo slides/ensenanza estudio/hermeneutica"
+      "fold": "introduccion a la hermeneutica biblica herramientas principios esenciales de hermeneutica biblica: que significa interpretar con metodo, el sentido historico-gramatical y los errores mas comunes. slides/ensenanza estudio/hermeneutica"
     },
     {
       "tipo": "estudio",

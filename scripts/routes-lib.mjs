@@ -25,6 +25,7 @@ import {
   fasciculoDoctrinaSeo
 } from '../src/lib/apologeticaSeo.js';
 import { autorSeo } from '../src/lib/autorSeo.js';
+import { CONTACTO_DATES, contactoSeo } from '../src/lib/contactoSeo.js';
 import { GUIA_DATES, guiaLecturaSeo } from '../src/lib/guiaSeo.js';
 import { hebreoSeo } from '../src/lib/hebreoSeo.js';
 import { libroSeo, librosIndexSeo } from '../src/lib/librosSeo.js';
@@ -32,6 +33,7 @@ import { ogImageForRoute } from '../src/lib/og.js';
 import { seriesSeo } from '../src/lib/seriesSeo.js';
 import { TEOLOGIA_DEFAULT_DATES, teologiaCapituloSeo, teologiaSeo } from '../src/lib/teologiaSeo.js';
 import { TURRETTINI_DATES, turrettiniSeo } from '../src/lib/turrettiniSeo.js';
+import { WEB_BIBLE_DATES, webBibleSeo } from '../src/lib/webBibleSeo.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CONTENT = path.join(ROOT, 'content');
@@ -139,6 +141,11 @@ export function siteRoutes() {
   const nConcilios = concilios.filter(c => c.tipo === 'concilio').length;
   const nHerejias = concilios.filter(c => c.tipo === 'herejia').length;
   const etiquetas = categories.map(c => c.label).join(', ');
+  const latestStudyDate =
+    studies.reduce((max, s) => {
+      const d = s.updated || s.published || '';
+      return d > max ? d : max;
+    }, '2026-12-06') || '2026-12-06';
   const destacado = studies.find(s => s.destacado) || null;
   const origen = site.home?.origen || null;
   const homeBlocks = [];
@@ -174,6 +181,7 @@ export function siteRoutes() {
       title: seo.title || brand,
       description: seo.description || '',
       type: 'website',
+      lastmod: latestStudyDate,
       ...(homePrerenderHtml ? { prerenderHtml: homePrerenderHtml } : {}),
       indexable: true
     },
@@ -182,12 +190,14 @@ export function siteRoutes() {
       title: `${brand} — Estudio`,
       description: `${studies.length} fichas en ${categories.length} categorías: ${etiquetas}.`,
       type: 'website',
+      lastmod: latestStudyDate,
       indexable: true
     },
     {
       path: '/teologia',
       ...teologiaSeo(brand),
       type: 'website',
+      lastmod: TEOLOGIA_DEFAULT_DATES.updated,
       ogImage: OG_IMAGE,
       breadcrumbs: [
         { label: 'Inicio', to: '/' },
@@ -200,6 +210,7 @@ export function siteRoutes() {
       title: `Biblia Patrística — ${brand}`,
       description: 'Los Padres de la Iglesia: sus cartas, homilías y tratados, del siglo I al VIII.',
       type: 'website',
+      lastmod: '2026-11-15',
       indexable: true
     },
     {
@@ -208,12 +219,14 @@ export function siteRoutes() {
       description:
         'La Nueva Traducción Viviente completa, versículo a versículo: 39 libros del Antiguo Testamento y 27 del Nuevo, en rejilla o en pliego de dos páginas, con sus notas del traductor y un buscador por palabras.',
       type: 'website',
+      lastmod: '2026-11-29',
       indexable: true
     },
     {
       path: '/biblia/hebreo',
       ...hebreoSeo(brand),
       type: 'website',
+      lastmod: '2026-11-20',
       ogImage: OG_IMAGE,
       indexable: true
     },
@@ -223,6 +236,7 @@ export function siteRoutes() {
       description:
         'Lectura paralela de la Biblia, versículo a versículo: la transcripción del Codex Sinaiticus con su aparato crítico frente a la Nueva Traducción Viviente.',
       type: 'website',
+      lastmod: '2026-12-05',
       indexable: true
     },
     {
@@ -255,10 +269,24 @@ export function siteRoutes() {
       indexable: true
     },
     {
+      path: '/en/bible',
+      ...webBibleSeo(brand),
+      lang: 'en',
+      type: 'website',
+      ogImage: OG_IMAGE,
+      lastmod: WEB_BIBLE_DATES.updated,
+      breadcrumbs: [
+        { label: 'Home', to: '/en/apologetics/shincheonji/' },
+        { label: 'World English Bible', to: '/en/bible/' }
+      ],
+      indexable: true
+    },
+    {
       path: '/concilios',
       title: `${brand} — Concilios y herejías`,
       description: `${nConcilios} concilios y ${nHerejias} herejías de la historia de la Iglesia: año, decisiones y a quién condenaron.`,
       type: 'website',
+      lastmod: '2026-11-01',
       indexable: true
     },
     {
@@ -266,16 +294,30 @@ export function siteRoutes() {
       title: `${brand} — Temas`,
       description: 'Todas las categorías y las etiquetas del estudio bíblico, para entrar por donde prefieras.',
       type: 'website',
+      lastmod: latestStudyDate,
       indexable: true
     },
     {
       path: '/autor',
       ...autorSeo(autorData(), brand),
       type: 'website',
+      lastmod: '2026-12-05',
       ogImage: OG_IMAGE,
       breadcrumbs: [
         { label: 'Inicio', to: '/' },
         { label: 'Autor', to: '/autor/' }
+      ],
+      indexable: true
+    },
+    {
+      path: '/contacto',
+      ...contactoSeo(brand),
+      type: 'website',
+      lastmod: CONTACTO_DATES.updated,
+      ogImage: OG_IMAGE,
+      breadcrumbs: [
+        { label: 'Inicio', to: '/' },
+        { label: 'Contacto', to: '/contacto/' }
       ],
       indexable: true
     },
@@ -285,7 +327,7 @@ export function siteRoutes() {
       description: seo.description || '',
       type: 'website',
       videos,
-      indexable: videos.length > 0
+      indexable: false
     },
     {
       path: '/buscar',
@@ -336,13 +378,31 @@ export function siteRoutes() {
     const fData = readJson(`apologetica/${f.preguntasFile}`, { bloques: [] });
     const isEn = f.lang === 'en';
     const rootCrumbs = [
-      { label: isEn ? 'Home' : 'Inicio', to: '/' },
+      { label: isEn ? 'Home' : 'Inicio', to: isEn ? '/en/apologetics/shincheonji/' : '/' },
       { label: isEn ? 'Apologetics' : 'Apologética', to: '/estudio/?cat=06-apologetica' },
       { label: f.movementName, to: `${f.path}/` }
     ];
     const hubAlternates = pairAlternates(f);
     const hubSeo = f.seo(brand);
     const lastmod = fData.fuente?.actualizado || f.updated;
+
+    const hubBlocksHtml = (fData.bloques || [])
+      .map(b => {
+        const bSlug = String(b.id || '').toLowerCase();
+        const bPath = `${f.path}/${f.questionsSegment}/${bSlug}/`;
+        const hook = b.preguntas?.[0]?.texto ? `<p>${escapeHtml(b.preguntas[0].texto)}</p>` : '';
+        return `<li><a href="${escapeHtml(bPath)}"><strong>${escapeHtml(b.id)}. ${escapeHtml(b.titulo)}</strong> (${escapeHtml(b.desde)}–${escapeHtml(b.hasta)})</a>${hook}</li>`;
+      })
+      .join('');
+    const specimenQ = fData.bloques?.[0]?.preguntas?.[0];
+    const specimenHtml = specimenQ
+      ? `<aside class="scj-specimen"><h2>${escapeHtml(specimenQ.texto)}</h2><p>${escapeHtml(specimenQ.clave || '')}</p></aside>`
+      : '';
+    const hasDocRoute = Boolean(f.doctrinaFile && fs.existsSync(path.join(CONTENT, 'apologetica', f.doctrinaFile)));
+    const docLinkHtml = hasDocRoute
+      ? `<p><a href="${escapeHtml(`${f.path}/${f.doctrineSegment}/`)}">${escapeHtml(f.doctrinaTitle)}</a></p>`
+      : '';
+    const hubPrerenderHtml = `<main id="main" class="scj-page scj-page--folio" lang="${escapeHtml(f.lang || 'es')}"><header class="scj-head scj-head--hub"><div class="container"><h1>${escapeHtml(hubSeo.title.replace(/\s+[—-]\s+Crux$/i, ''))}</h1><p class="lead">${escapeHtml(hubSeo.description)}</p>${docLinkHtml}</div></header><div class="container">${specimenHtml}<section aria-labelledby="scj-index-t"><h2 id="scj-index-t">${isEn ? 'Question Blocks' : 'Bloques de preguntas'}</h2><ol>${hubBlocksHtml}</ol></section></div></main>`;
 
     routes.push({
       path: f.path,
@@ -354,6 +414,7 @@ export function siteRoutes() {
       lastmod,
       breadcrumbs: rootCrumbs,
       ...(hubAlternates ? { alternates: hubAlternates } : {}),
+      prerenderHtml: hubPrerenderHtml,
       indexable: true
     });
 

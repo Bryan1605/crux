@@ -348,10 +348,18 @@ function seoFiles(env) {
         .map(r => {
           const loc = `${siteUrl}${r.path === '/' ? '/' : `${r.path}/`}`;
           const lastmod = r.lastmod ? `\n    <lastmod>${r.lastmod}</lastmod>` : '';
-          return `  <url>\n    <loc>${loc}</loc>${lastmod}\n  </url>`;
+          const altLinks = Array.isArray(r.alternates)
+            ? r.alternates
+                .map(a => {
+                  const href = `${siteUrl}${a.path === '/' ? '/' : `${a.path}/`}`;
+                  return `\n    <xhtml:link rel="alternate" hreflang="${a.hreflang}" href="${href}" />`;
+                })
+                .join('')
+            : '';
+          return `  <url>\n    <loc>${loc}</loc>${lastmod}${altLinks}\n  </url>`;
         })
         .join('\n');
-      const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
+      const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls}\n</urlset>\n`;
 
       this.emitFile({ type: 'asset', fileName: 'sitemap.xml', source: sitemap });
       this.emitFile({

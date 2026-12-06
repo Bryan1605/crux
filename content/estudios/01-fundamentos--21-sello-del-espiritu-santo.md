@@ -1,5 +1,6 @@
 ---
 title: "El sello del Espíritu Santo"
+h1Busqueda: "Qué significa estar sellado con el Espíritu Santo"
 seoTitle: "Sello del Espíritu Santo: Efesios 1:13 | Crux"
 description: "Qué es el sello y las arras del Espíritu Santo en Efesios 1:13-14 y 4:30: garantía de propiedad divina y seguridad hasta el día de la redención completa."
 category: "01-fundamentos"

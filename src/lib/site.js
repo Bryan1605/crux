@@ -30,17 +30,9 @@ const DEFAULTS = {
       bgColor: '#1b1b21',
       textColor: '#f4f4f5',
       links: [
-        { label: 'Fundamentos', href: '/estudio?cat=01-fundamentos', ariaLabel: 'Estudios de fundamentos doctrinales' },
-        { label: 'Parábolas', href: '/estudio?cat=09-parabolas', ariaLabel: 'Estudios de las parábolas de Jesús' },
-        { label: 'Apologética', href: '/estudio?cat=06-apologetica', ariaLabel: 'Estudios de apologética' }
-      ]
-    },
-    {
-      label: 'Videos',
-      bgColor: '#16161b',
-      textColor: '#f4f4f5',
-      links: [
-        { label: 'Todos los videos', href: '/videos', ariaLabel: 'Ver todos los videos' }
+        { label: 'Fundamentos', href: '/estudio/?cat=01-fundamentos', ariaLabel: 'Estudios de fundamentos doctrinales' },
+        { label: 'Parábolas', href: '/estudio/?cat=09-parabolas', ariaLabel: 'Estudios de las parábolas de Jesús' },
+        { label: 'Apologética', href: '/estudio/?cat=06-apologetica', ariaLabel: 'Estudios de apologética' }
       ]
     },
     {
@@ -60,7 +52,9 @@ const DEFAULTS = {
       links: [
         { label: 'Concilios', href: '/concilios', ariaLabel: 'Concilios y herejías de la historia de la Iglesia' },
         { label: 'Temas', href: '/temas', ariaLabel: 'Explorar todos los temas del estudio' },
-        { label: 'Buscar', href: '/buscar', ariaLabel: 'Buscar en todo el sitio' }
+        { label: 'Buscar', href: '/buscar', ariaLabel: 'Buscar en todo el sitio' },
+        { label: 'Autor', href: '/autor/', ariaLabel: 'Sobre el autor y editor de Crux' },
+        { label: 'Contacto', href: '/contacto/', ariaLabel: 'Escribir o contactar con Crux' }
       ]
     }
   ],
@@ -74,8 +68,9 @@ const DEFAULTS = {
       { label: 'Buscar', href: '/buscar' },
       { label: 'Biblia Patrística', href: '/biblia' },
       { label: 'Biblia NTV', href: '/biblia/ntv' },
-      { label: 'Lectura Paralela: Sinaiticus y NTV', href: '/exegesis' },
-      { label: 'Videos', href: '/videos' }
+      { label: 'Lectura Paralela: Sinaiticus y NTV', href: '/exegesis/' },
+      { label: 'Autor', href: '/autor/' },
+      { label: 'Contacto', href: '/contacto/' }
     ],
     copyright: '© {year} Crux',
     note: 'Estudios bíblicos, exégesis y recursos abiertos para leer la Escritura con contexto.'
@@ -85,26 +80,26 @@ const DEFAULTS = {
       eyebrow: 'Crux',
       title: 'La fe se estudia, no se improvisa',
       lead: 'Estudios, videos y notas reunidos en un solo lugar para abrir la Escritura con tiempo, método y contexto.',
-      ctaPrimary: { label: 'Explorar el estudio', href: '/estudio' },
-      ctaSecondary: { label: 'Ver los videos', href: '/videos' }
+      ctaPrimary: { label: 'Explorar el estudio', href: '/estudio/' },
+      ctaSecondary: { label: 'Leer la Biblia NTV', href: '/biblia/ntv/' }
     },
     origen: {
       eyebrow: 'Por qué existe Crux',
       titulo: 'Estudiar la Biblia desde el texto original, sin recortes',
       parrafos: [
-        'Empecé este proyecto reuniendo mis propios apuntes de estudio bíblico para no depender de citas sueltas ni de resúmenes fuera de contexto.',
-        '[COMPLETAR] Cuéntale aquí al lector en primera persona cómo nació Crux y qué te impulsó a contrastar cada tema con la Escritura y la historia de la Iglesia.',
-        'Cada ficha, cada pasaje paralelo del Codex Sinaiticus y cada cita histórica está aquí para que tú mismo abras el texto y lo compruebes.'
+        'Empecé Crux como investigador autodidacta para cerrar la brecha entre la exégesis bíblica profunda y el lector hispanohablante, sin depender de citas sueltas ni de resúmenes fuera de contexto.',
+        'Dedico mi trabajo a reunir, traducir del griego, latín e inglés y cotejar directamente las fuentes primarias —desde el texto bíblico hasta la Didajé, los Padres de la Iglesia y los historiadores del primer siglo— bajo un método histórico-gramatical consistente.',
+        'Cada ficha, cada pasaje paralelo del Codex Sinaiticus y cada cita histórica está abierta de manera gratuita para que tú mismo examines las fuentes y puedas presentar defensa de tu fe con rigor (1 Pedro 3:15).'
       ]
     },
     manifesto: [
       'Crux es el punto de partida: una sola cruz, y debajo todo lo que he aprendido estudiando la Biblia.',
       'Cada ficha resume un tema completo: pasaje clave, contexto, exégesis y aplicación, lista para leer en diez minutos o para estudiar con calma.',
-      'Y los videos acompañan lo que la página enseña: lo mismo, contado en voz alta.'
+      'Y los textos originales acompañan lo que la página enseña, línea a línea.'
     ],
     banner: {
       kicker: 'Del banner al estudio',
-      cta: { label: 'Empezar por los fundamentos', href: '/estudio?cat=01-fundamentos' }
+      cta: { label: 'Empezar por los fundamentos', href: '/estudio/?cat=01-fundamentos' }
     },
     bridges: {
       eyebrow: 'La biblioteca',

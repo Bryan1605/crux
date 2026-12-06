@@ -1,5 +1,6 @@
 ---
 title: "Naturaleza de la Iglesia"
+h1Busqueda: "Qué es la Iglesia verdadera según el Nuevo Testamento"
 category: "01-fundamentos"
 subcategory: "La Iglesia"
 description: "La Iglesia no es un edificio, una organización humana o una denominación (Efesios 1:22-23)."

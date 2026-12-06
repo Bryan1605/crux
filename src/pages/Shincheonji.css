@@ -43,6 +43,46 @@
   color: var(--scj-ink);
 }
 
+.scj-lang-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.25rem 0.45rem;
+  border: 1px solid rgba(212, 180, 124, 0.42);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.scj-lang-pill {
+  min-width: 40px;
+  min-height: 36px;
+  padding: 0 0.7rem;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  color: var(--scj-gold);
+}
+
+.scj-lang-pill.is-current {
+  background: var(--scj-gold);
+  color: var(--scj-ink);
+}
+
+.scj-lang-pill:not(.is-current):hover,
+.scj-lang-pill:not(.is-current):focus-visible {
+  background: rgba(212, 180, 124, 0.16);
+}
+
+.scj-lang-sep {
+  opacity: 0.4;
+  font-size: 0.82rem;
+}
+
 .scj-head h1 {
   margin: var(--sp-3) 0 var(--sp-4);
 }

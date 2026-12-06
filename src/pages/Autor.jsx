@@ -1,7 +1,10 @@
 import { useMemo } from 'react';
+import { Link } from 'react-router-dom';
 import autor from '../../content/autor.json';
 import Breadcrumb from '../components/Breadcrumb';
 import JsonLd from '../components/JsonLd';
+import { STUDIES } from '../data/estudios';
+import { TEOLOGIA_TOMOS } from '../data/teologiaResumen';
 import { assetUrl } from '../lib/assets';
 import { autorSeo } from '../lib/autorSeo';
 import { ogImageForRoute } from '../lib/og';
@@ -89,6 +92,18 @@ export default function Autor() {
   const extraLinks = useMemo(
     () => (autor.sameAs || []).filter(url => url !== ig?.url),
     [ig]
+  );
+
+  const latestStudies = useMemo(
+    () =>
+      [...STUDIES]
+        .sort((a, b) =>
+          String(b.updated || b.published || '').localeCompare(
+            String(a.updated || a.published || '')
+          )
+        )
+        .slice(0, 5),
+    []
   );
 
   return (
@@ -193,6 +208,58 @@ export default function Autor() {
               .map((par, i) => (
                 <p key={i}>{par}</p>
               ))}
+          </section>
+
+          <section className="autor-section autor-next" aria-labelledby="autor-siguientes">
+            <h2 id="autor-siguientes">Por dónde empezar a leer</h2>
+
+            <div className="autor-next__grid">
+              <div className="autor-next__col">
+                <h3>Últimos cinco estudios</h3>
+                <ul className="autor-next__list">
+                  {latestStudies.map(s => (
+                    <li key={s.slug}>
+                      <Link to={`/estudio/${s.slug}/`}>{s.h1Busqueda || s.title}</Link>
+                      {s.categoryLabel && (
+                        <span className="autor-next__meta">{s.categoryLabel}</span>
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div className="autor-next__col">
+                <h3>Teología Sistemática (tres tomos)</h3>
+                <ul className="autor-next__list">
+                  {TEOLOGIA_TOMOS.map(tomo => (
+                    <li key={tomo.id}>
+                      <Link to={`/teologia/?tomo=${tomo.id}`}>
+                        Tomo {tomo.num}: {tomo.title}
+                      </Link>
+                      <span className="autor-next__meta">
+                        {tomo.chapterCount} capítulos · {tomo.words.toLocaleString('es-ES')} palabras
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+
+            <div className="autor-next__links">
+              <Link className="autor-btn autor-btn--ghost" to="/contacto/">
+                Ir a contacto
+              </Link>
+              {ig && (
+                <a
+                  className="autor-btn autor-btn--ghost"
+                  href={ig.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Seguir en Instagram ({ig.handle})
+                </a>
+              )}
+            </div>
           </section>
         </div>
       </div>

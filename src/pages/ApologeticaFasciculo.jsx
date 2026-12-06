@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link, Navigate, useSearchParams } from 'react-router-dom';
 
 import autor from '../../content/autor.json';
-import { BOOK_BY_ID, WITNESS_ATTRIBUTION, exegesisPath, ntvPath } from '../data/exegesis';
+import { BOOK_BY_ID, WITNESS_ATTRIBUTION, exegesisPath, ntvPath, webPath } from '../data/exegesis';
 import {
   FASCICULO_BY_SLUG,
   apologeticaSeo,
@@ -382,8 +382,8 @@ function Passage({ r, clave, ui, lang }) {
           ))}
         </p>
         <p className="scj-mini-links">
-          <Link to={ntvPath(exgRef)}>{ui.readChapter}</Link>
-          <Link to={exegesisPath(exgRef)}>{ui.viewExegesis}</Link>
+          <Link to={lang === 'en' ? webPath(exgRef) : ntvPath(exgRef)}>{ui.readChapter}</Link>
+          {lang !== 'en' && <Link to={exegesisPath(exgRef)}>{ui.viewExegesis}</Link>}
           {facsimil && (
             <a href={facsimil} target="_blank" rel="noopener noreferrer">
               {ui.manuscript} <span aria-hidden="true">↗</span>
@@ -438,7 +438,9 @@ function Question({ p, claveLista, ui, lang }) {
             {p.claveRefs.map((r, i) => (
               <span key={r.label}>
                 {i > 0 && ' · '}
-                <Link to={exegesisPath(r.esLabel || r.label)}>{r.label}</Link>
+                <Link to={lang === 'en' ? webPath(r.esLabel || r.label) : exegesisPath(r.esLabel || r.label)}>
+                  {r.label}
+                </Link>
               </span>
             ))}
           </p>
@@ -754,7 +756,7 @@ export default function ApologeticaFasciculo({
         </ol>
         <p className="scj-berea">
           {ui.bereaPre}
-          <Link to={ntvPath(ui.bereaHref)}>{ui.bereaRef}</Link>).
+          <Link to={lang === 'en' ? webPath(ui.bereaHref) : ntvPath(ui.bereaHref)}>{ui.bereaRef}</Link>).
         </p>
         {copy.bereaExtra}
         {data.reglas.length > 0 && (
@@ -915,9 +917,23 @@ export default function ApologeticaFasciculo({
           <div className="scj-head__top">
             <p className="eyebrow">{eyebrowText}</p>
             {altHref && (
-              <Link className="scj-lang-switch" to={altHref} hrefLang={lang === 'en' ? 'es' : 'en'}>
-                {altLang.label}
-              </Link>
+              <nav className="scj-lang-group" aria-label={lang === 'en' ? 'Language' : 'Idioma'}>
+                {lang === 'es' ? (
+                  <span className="scj-lang-pill is-current" aria-current="page">ES</span>
+                ) : (
+                  <Link className="scj-lang-pill" to={altHref} hrefLang="es" title="Leer en español">
+                    ES
+                  </Link>
+                )}
+                <span aria-hidden="true" className="scj-lang-sep">|</span>
+                {lang === 'en' ? (
+                  <span className="scj-lang-pill is-current" aria-current="page">EN</span>
+                ) : (
+                  <Link className="scj-lang-pill" to={altHref} hrefLang="en" title="Read in English">
+                    EN
+                  </Link>
+                )}
+              </nav>
             )}
           </div>
 

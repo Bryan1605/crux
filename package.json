@@ -27,6 +27,7 @@
     "exegesis:lexico": "node scripts/build-lexico.mjs",
     "exegesis:trad": "node scripts/build-trad.mjs",
     "teologia:build": "node scripts/build-teologia.mjs",
+    "web:build": "node scripts/build-web-bible.mjs",
     "exegesis": "npm run exegesis:ntv && npm run exegesis:codex && npm run exegesis:index && npm run exegesis:search && npm run exegesis:lemas && npm run exegesis:lexico",
     "hebreo:fetch": "node scripts/fetch-hebreo.mjs",
     "hebreo:build": "node scripts/build-hebreo.mjs",

@@ -3,10 +3,11 @@
  * y sus 38 capítulos. Módulo puro compartido entre `TeologiaSistematica.jsx`
  * (`useSeo`) y `scripts/routes-lib.mjs`.
  */
+import { TEOLOGIA_CHAPTER_DESCRIPTIONS } from './teologiaDescriptions.js';
 
 export const TEOLOGIA_DEFAULT_DATES = {
   published: '2026-11-15',
-  updated: '2026-11-15'
+  updated: '2026-12-06'
 };
 
 export const teologiaSeo = brand => ({
@@ -28,20 +29,20 @@ function fitDescription(text, min = 150, max = 160) {
 }
 
 export function teologiaCapituloSeo(tomo, cap, brand = 'Crux') {
-  const tomoNum = tomo?.num || 'I';
   const cleanTitle = String(cap?.title || 'Capítulo').trim();
   const shortBase = `${cleanTitle} — ${brand}`;
   const title = shortBase.length <= 68 ? shortBase : `${cleanTitle.slice(0, 60).trim()} — ${brand}`;
+
+  const key = tomo?.id && cap?.urlSlug ? `${tomo.id}/${cap.urlSlug}` : '';
+  const manual = key ? TEOLOGIA_CHAPTER_DESCRIPTIONS[key] : '';
+  if (manual) {
+    return { title, description: manual };
+  }
 
   const rawThesis = String(cap?.thesis || '')
     .replace(/[…]+/g, '')
     .replace(/\s+/g, ' ')
     .trim();
-  const prefix = `Tomo ${tomoNum} (${cap?.code || 'Teología'}): ${cap?.words?.toLocaleString('es-ES') || ''} palabras. `;
-  const baseDesc = `${prefix}${rawThesis || `${cleanTitle} en el marco bíblico de los Dos Siglos y el amilenialismo reformado.`}`;
-  let description = fitDescription(baseDesc);
-  if (description.length < 145) {
-    description = fitDescription(`${description.replace(/\.$/, '')}. Estudio bíblico en ${brand} con citas y exégesis.`);
-  }
-  return { title, description };
+  const baseDesc = rawThesis || `${cleanTitle} dentro del estudio de los Dos Siglos y la exégesis pactual en ${brand}.`;
+  return { title, description: fitDescription(baseDesc) };
 }

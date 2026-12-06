@@ -28,6 +28,26 @@ const contentModules = import.meta.glob('../../content/estudios/*.md', {
   import: 'default'
 });
 
+const _normHeading = t =>
+  String(t || '')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .toLowerCase();
+
+function stripDuplicateInitialHeading(html, study) {
+  if (!html || !study || typeof DOMParser === 'undefined') return html;
+  const doc = new DOMParser().parseFromString(html, 'text/html');
+  const firstH2 = doc.body.firstElementChild;
+  if (firstH2 && firstH2.tagName === 'H2') {
+    const txt = _normHeading(firstH2.textContent);
+    if (txt === _normHeading(study.title) || (study.h1Busqueda && txt === _normHeading(study.h1Busqueda))) {
+      firstH2.remove();
+      return doc.body.innerHTML;
+    }
+  }
+  return html;
+}
+
 export default function EstudioDetalle() {
   const { slug } = useParams();
   const site = useSite();
@@ -96,7 +116,7 @@ export default function EstudioDetalle() {
       .then(raw => {
         if (!alive) return;
         const { body } = parseFrontmatter(raw);
-        setDoc({ status: 'ok', html: renderProse(body) });
+        setDoc({ status: 'ok', html: stripDuplicateInitialHeading(renderProse(body), study) });
       })
       .catch(() => {
         if (alive) setDoc({ status: 'missing', html: '' });
@@ -174,9 +194,11 @@ export default function EstudioDetalle() {
               <p className="lead">{study.description}</p>
 
               <div className="study-detail__facts">
-                <span className="fact">
-                  Pasaje clave <strong>{study.passage || '—'}</strong>
-                </span>
+                {study.passage && (
+                  <span className="fact">
+                    Pasaje clave <strong>{study.passage}</strong>
+                  </span>
+                )}
                 <span className="fact">
                   Categoría <strong>{category?.label || study.categoryLabel}</strong>
                 </span>
@@ -299,7 +321,7 @@ export default function EstudioDetalle() {
             caption: `${s.categoryLabel} · ${s.passage || 'Estudio'}`
           }))}
           footer={
-            <Link className="btn btn--ghost" to={`/estudio?cat=${study.category}`}>
+            <Link className="btn btn--ghost" to={`/estudio/?cat=${study.category}`}>
               Ver {study.categoryLabel}
             </Link>
           }

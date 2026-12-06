@@ -331,6 +331,15 @@ export const ntvPath = passage => {
   return `/biblia/ntv?${query.toString()}`;
 };
 
+/** Ruta al lector WEB en inglés (/en/bible/) para una referencia. */
+export const webPath = passage => {
+  const parsed = typeof passage === 'string' ? parsePassage(passage) : passage;
+  if (!parsed) return '/en/bible/';
+  const query = new URLSearchParams({ book: parsed.bookId, ch: String(parsed.chapter) });
+  if (parsed.verse) query.set('v', String(parsed.verse));
+  return `/en/bible/?${query.toString()}`;
+};
+
 /** Ruta a la exégesis comparada para una referencia. */
 export const exegesisPath = passage => {
   const parsed = typeof passage === 'string' ? parsePassage(passage) : passage;

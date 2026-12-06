@@ -1,5 +1,6 @@
 ---
 title: "Alma, espíritu y cuerpo"
+h1Busqueda: "Cuál es la diferencia entre alma y espíritu en la Biblia"
 category: "01-fundamentos"
 subcategory: "El ser humano"
 description: "El ser humano está compuesto por cuerpo, alma y espíritu. Esta visión tricotómica (tres partes) se basa en 1 Tesalonicenses 5:23."

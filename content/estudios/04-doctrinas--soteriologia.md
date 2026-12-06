@@ -2,6 +2,7 @@
 title: "Análisis Soteriológico — NTV (Nueva Traducción Viviente)"
 h1Busqueda: "Soteriología bíblica: qué es la salvación según la Escritura"
 seoTitle: "Soteriología bíblica: doctrina de salvación | Crux"
+passage: "Romanos 3–8, Efesios 2 y 1 Juan 1–3"
 description: "Síntesis soteriológica en la NTV desde Romanos y Efesios: justificación, redención, reconciliación, regeneración, sello del Espíritu y seguridad del creyente."
 category: "04-doctrinas"
 tags: ["doctrina/soteriologia", "estudio"]
@@ -10,9 +11,7 @@ published: "2026-09-26"
 updated: "2026-09-26"
 ---
 
-# Análisis Soteriológico — NTV (Nueva Traducción Viviente)
-
-## Fuente ú nica
+## Fuente única
 - Nueva Traducción Viviente (NTV)
 - Traducción por equivalencia funcional (NTV)
 
@@ -123,8 +122,8 @@ Ambas verdades coexisten en **tensión bíblica**. Ningún sistema (calvinismo, 
 
 ## 3. Seguridad de salvación a pesar del pecado continuo
 
-### Contexto personal del análisis
-El usuario lucha con: lujuria, pornografía, masturbación, faltas de respeto a su madre. Siente hipocresía al pedir perdón y caer repetidamente.
+### Cuando la lucha diaria parece contradecir la fe
+Cuando atraviesas una batalla constante contra la tentación —ya sea la lujuria, la pornografía o el trato áspero en casa—, es fácil sentir hipocresía al pedir perdón y volver a caer repetidamente.
 
 ### Evidencia bíblica
 

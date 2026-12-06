@@ -84,7 +84,7 @@ function NavEditor({ site, set }) {
               />
               <input
                 value={link.href}
-                placeholder="/ruta o /estudio?cat=xx"
+                placeholder="/ruta o /estudio/?cat=xx"
                 onChange={e => setLink(i, li, 'href', e.target.value)}
               />
               <input

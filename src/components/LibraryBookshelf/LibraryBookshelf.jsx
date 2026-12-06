@@ -253,16 +253,16 @@ export default function LibraryBookshelf({
                         className="lbs-btn"
                         aria-pressed={isOpen}
                         tabIndex={isOpen ? 0 : -1}
-                        aria-label={
-                          isOpen
-                            ? `Abrir ${book.title}`
-                            : `Mostrar portada de ${book.title} (${book.author})`
-                        }
                         onClick={() => handleBookActivate(book)}
                         onKeyDown={e => handleKeyDown(e, globalIdx)}
                       >
+                        <span className="sr-only">
+                          {isOpen
+                            ? `Abrir ${book.title}`
+                            : `Mostrar portada de ${book.title} (${book.author})`}
+                        </span>
                         <span className="lbs-shadow" aria-hidden="true" />
-                        <span className="lbs-book-3d">
+                        <span className="lbs-book-3d" aria-hidden="true">
                           <span className="lbs-spine">
                             <span className="lbs-spine__band lbs-spine__band--top" aria-hidden="true" />
                             <span className="lbs-spine__top">{book.spineTop}</span>
@@ -276,7 +276,7 @@ export default function LibraryBookshelf({
                               <img
                                 className="lbs-cover__img"
                                 src={assetUrl(book.coverImage)}
-                                alt={book.coverAlt}
+                                alt=""
                                 loading={book.id === defaultOpenId ? 'eager' : 'lazy'}
                                 decoding="async"
                               />

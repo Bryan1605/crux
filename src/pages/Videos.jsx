@@ -19,7 +19,7 @@ export default function Videos() {
   const [active, setActive] = useState(null);
   const dialogRef = useRef(null);
 
-  useSeo({ title: `${site.marca.nombre} — Videos`, description: site.seo.description });
+  useSeo({ title: `${site.marca.nombre} — Videos`, description: site.seo.description, noIndex: true });
   const jsonLd = useMemo(
     () =>
       pageGraphSchema({

@@ -1,8 +1,9 @@
 ---
 title: "Justificación"
+h1Busqueda: "Qué es la justificación por la fe en la Biblia"
 seoTitle: "Justificación por la fe: Romanos 3 y 5 | Crux"
 description: "Qué significa ser justificado ante Dios según Romanos 3:21-26 y 5:1: no es reforma moral gradual, sino el veredicto legal definitivo de justicia en Cristo."
-category: "01-fundamentos"
+category: "04-doctrinas"
 subcategory: "Salvación"
 passage: "Romanos 3:22-24"
 tags: ["fundamento"]

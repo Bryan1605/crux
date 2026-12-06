@@ -1,5 +1,6 @@
 ---
 title: "La persona del Espíritu Santo"
+h1Busqueda: "Por qué el Espíritu Santo es una Persona y no una fuerza"
 category: "01-fundamentos"
 subcategory: "Espíritu Santo"
 description: "El Espíritu Santo no es una fuerza, una energía, una influencia o un \"poder\" impersonal (Hechos 13:2)."

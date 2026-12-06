@@ -1,5 +1,6 @@
 ---
 title: "La salvación no se pierde (refutación bíblica)"
+h1Busqueda: "Por qué la salvación no se pierde según la Biblia"
 seoTitle: "Seguridad eterna: la salvación no se pierde | Crux"
 description: "Refutación bíblica con Juan 10:27-29, Romanos 8:38-39 y Efesios 1:13-14 a la idea de perder la salvación: promesa de Cristo, sello del Espíritu y custodia."
 category: "01-fundamentos"

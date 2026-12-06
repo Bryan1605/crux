@@ -16,19 +16,11 @@
       "bgColor": "#1b1b21",
       "textColor": "#f4f4f5",
       "links": [
-        { "label": "Fundamentos", "href": "/estudio?cat=01-fundamentos", "ariaLabel": "Estudios de fundamentos doctrinales" },
-        { "label": "Teología Sistemática", "href": "/teologia", "ariaLabel": "Teología Sistemática del Preterismo Parcial en tres tomos" },
-        { "label": "Parábolas", "href": "/estudio?cat=09-parabolas", "ariaLabel": "Estudios de las parábolas de Jesús" },
-        { "label": "Apologética", "href": "/estudio?cat=06-apologetica", "ariaLabel": "Estudios de apologética" },
+        { "label": "Fundamentos", "href": "/estudio/?cat=01-fundamentos", "ariaLabel": "Estudios de fundamentos doctrinales" },
+        { "label": "Teología Sistemática", "href": "/teologia/", "ariaLabel": "Teología Sistemática del Preterismo Parcial en tres tomos" },
+        { "label": "Parábolas", "href": "/estudio/?cat=09-parabolas", "ariaLabel": "Estudios de las parábolas de Jesús" },
+        { "label": "Apologética", "href": "/estudio/?cat=06-apologetica", "ariaLabel": "Estudios de apologética" },
         { "label": "Preguntas con la Biblia", "href": "/#preguntas-con-la-biblia", "ariaLabel": "Preguntas con la Biblia: todos los fascículos de apologética" }
-      ]
-    },
-    {
-      "label": "Videos",
-      "bgColor": "#16161b",
-      "textColor": "#f4f4f5",
-      "links": [
-        { "label": "Todos los videos", "href": "/videos", "ariaLabel": "Ver todos los videos" }
       ]
     },
     {
@@ -52,7 +44,8 @@
         { "label": "Concilios", "href": "/concilios", "ariaLabel": "Concilios y herejías de la historia de la Iglesia" },
         { "label": "Temas", "href": "/temas", "ariaLabel": "Explorar todos los temas del estudio" },
         { "label": "Buscar", "href": "/buscar", "ariaLabel": "Buscar en todo el sitio" },
-        { "label": "Autor", "href": "/autor/", "ariaLabel": "Sobre el autor y editor de Crux" }
+        { "label": "Autor", "href": "/autor/", "ariaLabel": "Sobre el autor y editor de Crux" },
+        { "label": "Contacto", "href": "/contacto/", "ariaLabel": "Escribir o contactar con Crux" }
       ]
     }
   ],
@@ -72,9 +65,9 @@
       { "label": "Lectura Paralela: Sinaiticus y NTV", "href": "/exegesis" },
       { "label": "Disputatio Septima", "href": "/biblioteca/turrettini/" },
       { "label": "Guía de lectura", "href": "/exegesis/guia" },
-      { "label": "Apologética: Shincheonji", "href": "/apologetica/shincheonji" },
-      { "label": "Videos", "href": "/videos" },
-      { "label": "Autor", "href": "/autor/" }
+      { "label": "Apologética: Shincheonji", "href": "/apologetica/shincheonji/" },
+      { "label": "Autor", "href": "/autor/" },
+      { "label": "Contacto", "href": "/contacto/" }
     ],
     "copyright": "© {year} Crux",
     "note": "Estudios bíblicos, exégesis y recursos abiertos para leer la Escritura con contexto."
@@ -84,8 +77,8 @@
       "eyebrow": "Crux",
       "title": "La fe se estudia, no se improvisa",
       "lead": "Estudios, videos y notas reunidos en un solo lugar para abrir la Escritura con tiempo, método y contexto.",
-      "ctaPrimary": { "label": "Explorar el estudio", "href": "/estudio" },
-      "ctaSecondary": { "label": "Ver los videos", "href": "/videos" }
+      "ctaPrimary": { "label": "Explorar el estudio", "href": "/estudio/" },
+      "ctaSecondary": { "label": "Leer la Biblia NTV", "href": "/biblia/ntv/" }
     },
     "origen": {
       "eyebrow": "Por qué existe Crux",
@@ -103,7 +96,7 @@
     ],
     "banner": {
       "kicker": "Del banner al estudio",
-      "cta": { "label": "Empezar por los fundamentos", "href": "/estudio?cat=01-fundamentos" }
+      "cta": { "label": "Empezar por los fundamentos", "href": "/estudio/?cat=01-fundamentos" }
     },
     "bridges": {
       "eyebrow": "La biblioteca",

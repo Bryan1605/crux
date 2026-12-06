@@ -1,5 +1,6 @@
 ---
 title: "Ley vs Gracia"
+h1Busqueda: "Cuál es la diferencia entre la ley y la gracia"
 seoTitle: "Ley frente a gracia: Gálatas 3 y Romanos | Crux"
 description: "Diferencia entre vivir bajo la Ley de Moisés o bajo la gracia en Romanos 6:14 y Gálatas 3:24-25: el fin de la Ley como ayo y la obediencia en el Espíritu."
 category: "01-fundamentos"

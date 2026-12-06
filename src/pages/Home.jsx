@@ -156,7 +156,6 @@ export default function Home() {
   const site = useSite();
   const { home } = site;
   const navigate = useNavigate();
-  const hayVideos = VIDEOS.length > 0;
   const [slide, setSlide] = useState(0);
   const [showCross, setShowCross] = useState(false);
   const heroRef = useRef(null);
@@ -253,15 +252,9 @@ export default function Home() {
               <Link className="hero__alt" to="/teologia/">
                 Teología Sistemática
               </Link>
-              {hayVideos ? (
-                <Link className="hero__alt" to={home.hero.ctaSecondary.href}>
-                  {home.hero.ctaSecondary.label}
-                </Link>
-              ) : (
-                <Link className="hero__alt" to="/biblia/ntv">
-                  Leer la Biblia NTV
-                </Link>
-              )}
+              <Link className="hero__alt" to={home.hero.ctaSecondary?.href || '/biblia/ntv/'}>
+                {home.hero.ctaSecondary?.label || 'Leer la Biblia NTV'}
+              </Link>
             </div>
           </div>
 
@@ -320,23 +313,6 @@ export default function Home() {
           </div>
         </section>
       )}
-
-      {/* El estudio en números, pegado al héroe */}
-      <section className="stats" aria-labelledby="cifras-title">
-        <div className="container">
-          <h2 id="cifras-title" className="sr-only">
-            El estudio en números
-          </h2>
-          <dl className="stats__grid">
-            {CIFRAS.map(c => (
-              <div className="stats__item" key={c.label}>
-                <dt className="stats__label">{c.label}</dt>
-                <dd className="stats__value">{c.valor}</dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-      </section>
 
       {/* Lectura destacada de la semana */}
       {DESTACADO && (
@@ -407,6 +383,23 @@ export default function Home() {
           </div>
         </section>
       )}
+
+      {/* El estudio en números, después del propósito y la biblioteca */}
+      <section className="stats" aria-labelledby="cifras-title">
+        <div className="container">
+          <h2 id="cifras-title" className="sr-only">
+            El estudio en números
+          </h2>
+          <dl className="stats__grid">
+            {CIFRAS.map(c => (
+              <div className="stats__item" key={c.label}>
+                <dt className="stats__label">{c.label}</dt>
+                <dd className="stats__value">{c.valor}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </section>
 
       {/* Teología Sistemática del Preterismo Parcial (3 tomos, 38 capítulos) */}
       <section className="section teo-home" aria-labelledby="teologia-home-title">
@@ -544,7 +537,7 @@ export default function Home() {
               <p className="eyebrow home-kicker">Vidas</p>
               <h2 id="personajes-title">Personajes con historia</h2>
             </div>
-            <Link className="home-link" to="/estudio?cat=03-personajes">
+            <Link className="home-link" to="/estudio/?cat=03-personajes">
               Los {PERSONAJES.length} personajes <Flecha />
             </Link>
           </div>
@@ -688,7 +681,7 @@ export default function Home() {
                 ¿Buscas un cotejo bíblico sobre otro movimiento?{' '}
                 <strong>Publicamos nuevos cuestionarios periódicamente.</strong>
               </p>
-              <Link className="apolo-bar__link" to="/estudio?cat=06-apologetica">
+              <Link className="apolo-bar__link" to="/estudio/?cat=06-apologetica">
                 Explorar estudios de apologética <Flecha />
               </Link>
             </div>

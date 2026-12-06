@@ -1,5 +1,6 @@
 ---
 title: "El Espíritu Santo en el AT y el NT"
+h1Busqueda: "Cómo obró el Espíritu Santo en el Antiguo y Nuevo Testamento"
 category: "01-fundamentos"
 subcategory: "Espíritu Santo"
 description: "El Espíritu Santo obró en el Antiguo Testamento y obra de manera diferente en el Nuevo Testamento (Joel 2:28-29 / Hechos 2:16-18)."

@@ -1,7 +1,8 @@
 ---
 title: "Galardones, Reino Venidero y tu misión personal"
+h1Busqueda: "Qué son los galardones bíblicos y cómo vivir tu propósito en Cristo"
 category: "05-estudios"
-description: "Pablo habla de dos tipos de materiales para edificar sobre el fundamento (Cristo):"
+description: "Qué significan las recompensas ante el tribunal de Cristo (1 Corintios 3:12-15), la diferencia con la salvación por gracia y tu propósito cristiano."
 tags: ["estudio", "escatologia"]
 aliases: []
 published: "2026-09-26"

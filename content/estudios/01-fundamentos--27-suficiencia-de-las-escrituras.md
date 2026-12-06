@@ -1,5 +1,6 @@
 ---
 title: "Suficiencia de las Escrituras"
+h1Busqueda: "Qué significa que la Biblia es suficiente"
 seoTitle: "Suficiencia de las Escrituras: 2 Timoteo 3 | Crux"
 description: "Qué implica la suficiencia bíblica según 2 Timoteo 3:16-17: por qué la Escritura equipa por completo al creyente sin añadir revelaciones o tradiciones humanas."
 category: "01-fundamentos"

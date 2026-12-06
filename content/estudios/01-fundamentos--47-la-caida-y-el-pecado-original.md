@@ -1,5 +1,6 @@
 ---
 title: "La caída y el pecado original"
+h1Busqueda: "Qué es el pecado original y qué ocurrió en la caída"
 category: "01-fundamentos"
 subcategory: "El ser humano"
 description: "La caída es el evento en que Adán y Eva desobedecieron a Dios en el Jardín del Edén, resultando en la entrada del pecado (Romanos 5:12)."

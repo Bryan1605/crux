@@ -1,7 +1,8 @@
 ---
 title: "Legalismo y Mandamientos Modernos"
+h1Busqueda: "Qué es el legalismo cristiano y cómo distinguirlo de la obediencia"
 category: "05-estudios"
-description: "Una de las greatest amenazas para la iglesia contemporánea no es el pecado obvio, sino el legalismo disfrazado de piedad (Colosenses 2:16-17)."
+description: "Qué enseña Colosenses 2:16-17 sobre las normas humanas disfrazadas de piedad, cómo evitar el legalismo y vivir la libertad bíblica en Cristo."
 passage: "Colosenses 2:16-17"
 tags: ["estudio", "legalismo", "gracia", "libertad-cristiana", "adiaphora"]
 aliases: []

@@ -1,6 +1,7 @@
 ---
 title: "La Elección / Predestinación"
-category: "01-fundamentos"
+h1Busqueda: "Qué enseña la Biblia sobre la elección y predestinación"
+category: "04-doctrinas"
 subcategory: "Soberanía y misión"
 description: "La elección o predestinación es la doctrina de que Dios, antes de la fundación del mundo, eligió soberanamente a quienes serían salvos (Romanos 8:29-30)."
 passage: "Romanos 8:29-30"

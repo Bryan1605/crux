@@ -6,12 +6,10 @@ import BendingMarquee from '../BendingMarquee/BendingMarquee';
 
 import './MarqueeBar.css';
 
-const STORAGE_KEY = 'crux-marquee-closed';
-
 /**
  * Barra fija superior, encima del menú, en todas las rutas: anuncios importantes + un versículo
  * aleatorio que se renueva en cada carga y en cada cambio de ruta.
- * El cierre (✕) dura la sesión (sessionStorage): en la siguiente visita vuelve.
+ * Al cerrarla (✕) se oculta durante la visita actual y reaparece al recargar la página.
  * En dev, los datos vienen de /api/content/anuncios y /api/content/versiculos.
  * En build, se importan estáticamente desde content/.
  */
@@ -66,13 +64,7 @@ export default function MarqueeBar() {
     return versiculos[Math.floor(Math.random() * versiculos.length)];
   };
 
-  const [closed, setClosed] = useState(() => {
-    try {
-      return sessionStorage.getItem(STORAGE_KEY) === '1';
-    } catch {
-      return false;
-    }
-  });
+  const [closed, setClosed] = useState(false);
   const [verse, setVerse] = useState(pickVerse);
 
   useEffect(() => {
@@ -135,14 +127,7 @@ export default function MarqueeBar() {
           type="button"
           className="marquee-bar__close"
           aria-label="Cerrar aviso"
-          onClick={() => {
-            try {
-              sessionStorage.setItem(STORAGE_KEY, '1');
-            } catch {
-              /* modo privado: el cierre vive solo en memoria */
-            }
-            setClosed(true);
-          }}
+          onClick={() => setClosed(true)}
         >
           ✕
         </button>

@@ -5,7 +5,7 @@
       "label": "Fundamentos",
       "short": "Doctrina fundamental desde la NTV",
       "orden": 1,
-      "count": 92
+      "count": 87
     },
     {
       "id": "02-libros-biblicos",
@@ -26,7 +26,7 @@
       "label": "Doctrinas",
       "short": "Sistematización bíblica",
       "orden": 4,
-      "count": 2
+      "count": 7
     },
     {
       "id": "05-estudios",
@@ -47,7 +47,7 @@
       "label": "Herramientas",
       "short": "Métodos y guías de estudio",
       "orden": 7,
-      "count": 2
+      "count": 3
     },
     {
       "id": "09-parabolas",
@@ -88,29 +88,6 @@
       "citations": 15,
       "sections": 6,
       "number": "01"
-    },
-    {
-      "slug": "01-fundamentos--02-justificacion",
-      "title": "Justificación",
-      "h1Busqueda": "",
-      "seoTitle": "Justificación por la fe: Romanos 3 y 5 | Crux",
-      "category": "01-fundamentos",
-      "categoryLabel": "Fundamentos",
-      "categoryShort": "Doctrina fundamental desde la NTV",
-      "subcategory": "Salvación",
-      "description": "Qué significa ser justificado ante Dios según Romanos 3:21-26 y 5:1: no es reforma moral gradual, sino el veredicto legal definitivo de justicia en Cristo.",
-      "portada": "",
-      "passage": "Romanos 3:22-24",
-      "tags": [
-        "fundamento"
-      ],
-      "aliases": [],
-      "published": "2026-09-26",
-      "updated": "2026-09-26",
-      "minutes": 5,
-      "citations": 21,
-      "sections": 6,
-      "number": "02"
     },
     {
       "slug": "01-fundamentos--03-reconciliacion",
@@ -470,7 +447,7 @@
     {
       "slug": "01-fundamentos--18-la-salvacion-no-se-pierde",
       "title": "La salvación no se pierde (refutación bíblica)",
-      "h1Busqueda": "",
+      "h1Busqueda": "Por qué la salvación no se pierde según la Biblia",
       "seoTitle": "Seguridad eterna: la salvación no se pierde | Crux",
       "category": "01-fundamentos",
       "categoryLabel": "Fundamentos",
@@ -541,7 +518,7 @@
     {
       "slug": "01-fundamentos--21-sello-del-espiritu-santo",
       "title": "El sello del Espíritu Santo",
-      "h1Busqueda": "",
+      "h1Busqueda": "Qué significa estar sellado con el Espíritu Santo",
       "seoTitle": "Sello del Espíritu Santo: Efesios 1:13 | Crux",
       "category": "01-fundamentos",
       "categoryLabel": "Fundamentos",
@@ -681,7 +658,7 @@
     {
       "slug": "01-fundamentos--27-suficiencia-de-las-escrituras",
       "title": "Suficiencia de las Escrituras",
-      "h1Busqueda": "",
+      "h1Busqueda": "Qué significa que la Biblia es suficiente",
       "seoTitle": "Suficiencia de las Escrituras: 2 Timoteo 3 | Crux",
       "category": "01-fundamentos",
       "categoryLabel": "Fundamentos",
@@ -725,29 +702,6 @@
       "citations": 22,
       "sections": 6,
       "number": "28"
-    },
-    {
-      "slug": "01-fundamentos--29-encarnacion",
-      "title": "La encarnación — por qué Jesús tuvo que ser 100% Dios y 100% hombre",
-      "h1Busqueda": "",
-      "seoTitle": "Encarnación de Cristo: Dios y hombre | Crux",
-      "category": "01-fundamentos",
-      "categoryLabel": "Fundamentos",
-      "categoryShort": "Doctrina fundamental desde la NTV",
-      "subcategory": "Cristo",
-      "description": "Por qué Jesús tuvo que ser verdadero Dios y verdadero hombre según Juan 1:14, Filipenses 2:6-7 y Hebreos 2:14-17 para mediar el rescate ante Dios Padre.",
-      "portada": "",
-      "passage": "Juan 1:14",
-      "tags": [
-        "fundamento"
-      ],
-      "aliases": [],
-      "published": "2026-09-26",
-      "updated": "2026-09-26",
-      "minutes": 8,
-      "citations": 41,
-      "sections": 9,
-      "number": "29"
     },
     {
       "slug": "01-fundamentos--30-virginidad-de-jesus",
@@ -822,30 +776,6 @@
       "number": "32"
     },
     {
-      "slug": "01-fundamentos--33-resurreccion-de-cristo",
-      "title": "La resurrección de Cristo — centralidad, evidencia y significado",
-      "h1Busqueda": "",
-      "seoTitle": "Resurrección de Cristo: 1 Corintios 15 | Crux",
-      "category": "01-fundamentos",
-      "categoryLabel": "Fundamentos",
-      "categoryShort": "Doctrina fundamental desde la NTV",
-      "subcategory": "Cristo",
-      "description": "Centralidad y evidencia histórica de la resurrección corporal de Jesús en 1 Corintios 15:1-20: por qué sin tumba vacía no hay perdón ni fe salvadora viva.",
-      "portada": "",
-      "passage": "1 Corintios 15:17",
-      "tags": [
-        "fundamento",
-        "doctrina/cristologia"
-      ],
-      "aliases": [],
-      "published": "2026-09-26",
-      "updated": "2026-09-26",
-      "minutes": 11,
-      "citations": 59,
-      "sections": 8,
-      "number": "33"
-    },
-    {
       "slug": "01-fundamentos--34-ascension-y-exaltacion",
       "title": "La ascensión y exaltación de Cristo",
       "h1Busqueda": "",
@@ -892,30 +822,6 @@
       "citations": 28,
       "sections": 7,
       "number": "35"
-    },
-    {
-      "slug": "01-fundamentos--36-la-trinidad",
-      "title": "La Trinidad",
-      "h1Busqueda": "",
-      "seoTitle": "La Trinidad en la Biblia: un Dios, tres | Crux",
-      "category": "01-fundamentos",
-      "categoryLabel": "Fundamentos",
-      "categoryShort": "Doctrina fundamental desde la NTV",
-      "subcategory": "Dios y la Trinidad",
-      "description": "Fundamento bíblico de la Trinidad con Mateo 28:19, 2 Corintios 13:14 y Juan 1:1: un solo Dios eterno en tres personas distintas: Padre, Hijo y Espíritu.",
-      "portada": "",
-      "passage": "2 Corintios 13:14",
-      "tags": [
-        "fundamento",
-        "doctrina/trinidad"
-      ],
-      "aliases": [],
-      "published": "2026-08-23",
-      "updated": "2026-08-23",
-      "minutes": 7,
-      "citations": 30,
-      "sections": 6,
-      "number": "36"
     },
     {
       "slug": "01-fundamentos--37-el-padre",
@@ -968,7 +874,7 @@
     {
       "slug": "01-fundamentos--39-el-espiritu-santo-trinidad",
       "title": "El Espíritu Santo (Trinidad)",
-      "h1Busqueda": "",
+      "h1Busqueda": "Quién es el Espíritu Santo en la Trinidad",
       "seoTitle": "",
       "category": "01-fundamentos",
       "categoryLabel": "Fundamentos",
@@ -1016,7 +922,7 @@
     {
       "slug": "01-fundamentos--41-la-persona-del-espiritu-santo",
       "title": "La persona del Espíritu Santo",
-      "h1Busqueda": "",
+      "h1Busqueda": "Por qué el Espíritu Santo es una Persona y no una fuerza",
       "seoTitle": "",
       "category": "01-fundamentos",
       "categoryLabel": "Fundamentos",
@@ -1040,7 +946,7 @@
     {
       "slug": "01-fundamentos--42-espiritu-en-at-y-nt",
       "title": "El Espíritu Santo en el AT y el NT",
-      "h1Busqueda": "",
+      "h1Busqueda": "Cómo obró el Espíritu Santo en el Antiguo y Nuevo Testamento",
       "seoTitle": "",
       "category": "01-fundamentos",
       "categoryLabel": "Fundamentos",
@@ -1160,7 +1066,7 @@
     {
       "slug": "01-fundamentos--47-la-caida-y-el-pecado-original",
       "title": "La caída y el pecado original",
-      "h1Busqueda": "",
+      "h1Busqueda": "Qué es el pecado original y qué ocurrió en la caída",
       "seoTitle": "",
       "category": "01-fundamentos",
       "categoryLabel": "Fundamentos",
@@ -1184,7 +1090,7 @@
     {
       "slug": "01-fundamentos--48-alma-espiritu-y-cuerpo",
       "title": "Alma, espíritu y cuerpo",
-      "h1Busqueda": "",
+      "h1Busqueda": "Cuál es la diferencia entre alma y espíritu en la Biblia",
       "seoTitle": "",
       "category": "01-fundamentos",
       "categoryLabel": "Fundamentos",
@@ -1256,7 +1162,7 @@
     {
       "slug": "01-fundamentos--51-naturaleza-de-la-iglesia",
       "title": "Naturaleza de la Iglesia",
-      "h1Busqueda": "",
+      "h1Busqueda": "Qué es la Iglesia verdadera según el Nuevo Testamento",
       "seoTitle": "",
       "category": "01-fundamentos",
       "categoryLabel": "Fundamentos",
@@ -1424,13 +1330,13 @@
     {
       "slug": "01-fundamentos--58-segunda-venida-de-cristo",
       "title": "Segunda Venida de Cristo",
-      "h1Busqueda": "",
+      "h1Busqueda": "Cómo será la segunda venida de Cristo según la Biblia",
       "seoTitle": "",
       "category": "01-fundamentos",
       "categoryLabel": "Fundamentos",
       "categoryShort": "Doctrina fundamental desde la NTV",
       "subcategory": "Últimos tiempos",
-      "description": "La segunda venida de Cristo es el regreso personal, visible y bodily de Jesús a la tierra para juzgar al mundo, resucitar a los muertos (Hechos 1:11).",
+      "description": "La segunda venida de Cristo es el regreso personal, visible y corporal de Jesús para juzgar al mundo y resucitar a los muertos según Hechos 1:11.",
       "portada": "",
       "passage": "Hechos 1:11",
       "tags": [
@@ -1448,13 +1354,13 @@
     {
       "slug": "01-fundamentos--59-resurreccion-de-los-muertos",
       "title": "Resurrección de los Muertos",
-      "h1Busqueda": "",
+      "h1Busqueda": "Qué enseña la Biblia sobre la resurrección de los muertos",
       "seoTitle": "",
       "category": "01-fundamentos",
       "categoryLabel": "Fundamentos",
       "categoryShort": "Doctrina fundamental desde la NTV",
       "subcategory": "Últimos tiempos",
-      "description": "La resurrección de los muertos es el acto soberano de Dios mediante el cual los cuerpos de todos los hombres, justos e injustos (1 Corintios 15:42-44).",
+      "description": "Qué dice 1 Corintios 15:42-44 sobre la resurrección corporal de justos e injustos, el cuerpo glorificado y la esperanza cristiana final.",
       "portada": "",
       "passage": "1 Corintios 15:42-44",
       "tags": [
@@ -1760,7 +1666,7 @@
     {
       "slug": "01-fundamentos--72-ley-vs-gracia",
       "title": "Ley vs Gracia",
-      "h1Busqueda": "",
+      "h1Busqueda": "Cuál es la diferencia entre la ley y la gracia",
       "seoTitle": "Ley frente a gracia: Gálatas 3 y Romanos | Crux",
       "category": "01-fundamentos",
       "categoryLabel": "Fundamentos",
@@ -1784,7 +1690,7 @@
     {
       "slug": "01-fundamentos--73-antiguo-pacto-vs-nuevo-pacto",
       "title": "Antiguo Pacto vs Nuevo Pacto",
-      "h1Busqueda": "",
+      "h1Busqueda": "Qué diferencia al Antiguo Pacto del Nuevo Pacto",
       "seoTitle": "",
       "category": "01-fundamentos",
       "categoryLabel": "Fundamentos",
@@ -1998,30 +1904,6 @@
       "number": "81"
     },
     {
-      "slug": "01-fundamentos--82-la-eleccion-y-predestinacion",
-      "title": "La Elección / Predestinación",
-      "h1Busqueda": "",
-      "seoTitle": "",
-      "category": "01-fundamentos",
-      "categoryLabel": "Fundamentos",
-      "categoryShort": "Doctrina fundamental desde la NTV",
-      "subcategory": "Soberanía y misión",
-      "description": "La elección o predestinación es la doctrina de que Dios, antes de la fundación del mundo, eligió soberanamente a quienes serían salvos (Romanos 8:29-30).",
-      "portada": "",
-      "passage": "Romanos 8:29-30",
-      "tags": [
-        "fundamento",
-        "otros"
-      ],
-      "aliases": [],
-      "published": "2026-08-23",
-      "updated": "2026-08-23",
-      "minutes": 5,
-      "citations": 27,
-      "sections": 6,
-      "number": "82"
-    },
-    {
       "slug": "01-fundamentos--83-llamado-eficaz-vs-llamado-general",
       "title": "Llamado Eficaz vs Llamado General",
       "h1Busqueda": "",
@@ -2120,7 +2002,7 @@
     {
       "slug": "01-fundamentos--87-el-pecado-imperdonable",
       "title": "El Pecado Imperdonable / Blasfemia contra el Espíritu Santo",
-      "h1Busqueda": "",
+      "h1Busqueda": "Cuál es el pecado imperdonable o blasfemia contra el Espíritu",
       "seoTitle": "Pecado imperdonable: Mateo 12:31-32 | Crux",
       "category": "01-fundamentos",
       "categoryLabel": "Fundamentos",
@@ -2708,15 +2590,133 @@
       "number": ""
     },
     {
+      "slug": "01-fundamentos--02-justificacion",
+      "title": "Justificación",
+      "h1Busqueda": "Qué es la justificación por la fe en la Biblia",
+      "seoTitle": "Justificación por la fe: Romanos 3 y 5 | Crux",
+      "category": "04-doctrinas",
+      "categoryLabel": "Doctrinas",
+      "categoryShort": "Sistematización bíblica",
+      "subcategory": "Salvación",
+      "description": "Qué significa ser justificado ante Dios según Romanos 3:21-26 y 5:1: no es reforma moral gradual, sino el veredicto legal definitivo de justicia en Cristo.",
+      "portada": "",
+      "passage": "Romanos 3:22-24",
+      "tags": [
+        "fundamento"
+      ],
+      "aliases": [],
+      "published": "2026-09-26",
+      "updated": "2026-09-26",
+      "minutes": 5,
+      "citations": 21,
+      "sections": 6,
+      "number": "02"
+    },
+    {
+      "slug": "01-fundamentos--29-encarnacion",
+      "title": "La encarnación — por qué Jesús tuvo que ser 100% Dios y 100% hombre",
+      "h1Busqueda": "Por qué Jesús tuvo que ser Dios y hombre verdadero",
+      "seoTitle": "Encarnación de Cristo: Dios y hombre | Crux",
+      "category": "04-doctrinas",
+      "categoryLabel": "Doctrinas",
+      "categoryShort": "Sistematización bíblica",
+      "subcategory": "Cristo",
+      "description": "Por qué Jesús tuvo que ser verdadero Dios y verdadero hombre según Juan 1:14, Filipenses 2:6-7 y Hebreos 2:14-17 para mediar el rescate ante Dios Padre.",
+      "portada": "",
+      "passage": "Juan 1:14",
+      "tags": [
+        "fundamento"
+      ],
+      "aliases": [],
+      "published": "2026-09-26",
+      "updated": "2026-09-26",
+      "minutes": 8,
+      "citations": 41,
+      "sections": 9,
+      "number": "29"
+    },
+    {
+      "slug": "01-fundamentos--33-resurreccion-de-cristo",
+      "title": "La resurrección de Cristo — centralidad, evidencia y significado",
+      "h1Busqueda": "Por qué la resurrección de Cristo es el centro de la fe",
+      "seoTitle": "Resurrección de Cristo: 1 Corintios 15 | Crux",
+      "category": "04-doctrinas",
+      "categoryLabel": "Doctrinas",
+      "categoryShort": "Sistematización bíblica",
+      "subcategory": "Cristo",
+      "description": "Centralidad y evidencia histórica de la resurrección corporal de Jesús en 1 Corintios 15:1-20: por qué sin tumba vacía no hay perdón ni fe salvadora viva.",
+      "portada": "",
+      "passage": "1 Corintios 15:17",
+      "tags": [
+        "fundamento",
+        "doctrina/cristologia"
+      ],
+      "aliases": [],
+      "published": "2026-09-26",
+      "updated": "2026-09-26",
+      "minutes": 11,
+      "citations": 59,
+      "sections": 8,
+      "number": "33"
+    },
+    {
+      "slug": "01-fundamentos--36-la-trinidad",
+      "title": "La Trinidad",
+      "h1Busqueda": "Qué enseña la Biblia sobre la Trinidad",
+      "seoTitle": "La Trinidad en la Biblia: un Dios, tres | Crux",
+      "category": "04-doctrinas",
+      "categoryLabel": "Doctrinas",
+      "categoryShort": "Sistematización bíblica",
+      "subcategory": "Dios y la Trinidad",
+      "description": "Fundamento bíblico de la Trinidad con Mateo 28:19, 2 Corintios 13:14 y Juan 1:1: un solo Dios eterno en tres personas distintas: Padre, Hijo y Espíritu.",
+      "portada": "",
+      "passage": "2 Corintios 13:14",
+      "tags": [
+        "fundamento",
+        "doctrina/trinidad"
+      ],
+      "aliases": [],
+      "published": "2026-08-23",
+      "updated": "2026-08-23",
+      "minutes": 7,
+      "citations": 30,
+      "sections": 6,
+      "number": "36"
+    },
+    {
+      "slug": "01-fundamentos--82-la-eleccion-y-predestinacion",
+      "title": "La Elección / Predestinación",
+      "h1Busqueda": "Qué enseña la Biblia sobre la elección y predestinación",
+      "seoTitle": "",
+      "category": "04-doctrinas",
+      "categoryLabel": "Doctrinas",
+      "categoryShort": "Sistematización bíblica",
+      "subcategory": "Soberanía y misión",
+      "description": "La elección o predestinación es la doctrina de que Dios, antes de la fundación del mundo, eligió soberanamente a quienes serían salvos (Romanos 8:29-30).",
+      "portada": "",
+      "passage": "Romanos 8:29-30",
+      "tags": [
+        "fundamento",
+        "otros"
+      ],
+      "aliases": [],
+      "published": "2026-08-23",
+      "updated": "2026-08-23",
+      "minutes": 5,
+      "citations": 27,
+      "sections": 6,
+      "number": "82"
+    },
+    {
       "slug": "04-doctrinas--la-muerte-que-produce-el-pecado",
       "title": "La muerte que produce el pecado (Santiago 1:14-16)",
-      "h1Busqueda": "",
+      "h1Busqueda": "Qué significa que el pecado produce muerte según la Biblia",
       "seoTitle": "",
       "category": "04-doctrinas",
       "categoryLabel": "Doctrinas",
       "categoryShort": "Sistematización bíblica",
       "subcategory": "",
-      "description": "Esta pregunta une dos cosas que la Biblia mantiene juntas: la realidad del pecado (la concupiscencia existe en todo ser humano (Santiago 1:14-16).",
+      "description": "Qué muerte da a luz el pecado según Santiago 1:14-16, la distinción entre tentación, muerte espiritual y muerte física en el creyente.",
       "portada": "",
       "passage": "Santiago 1:14-16",
       "tags": [
@@ -2743,7 +2743,7 @@
       "subcategory": "",
       "description": "Síntesis soteriológica en la NTV desde Romanos y Efesios: justificación, redención, reconciliación, regeneración, sello del Espíritu y seguridad del creyente.",
       "portada": "",
-      "passage": "",
+      "passage": "Romanos 3–8, Efesios 2 y 1 Juan 1–3",
       "tags": [
         "doctrina/soteriologia",
         "estudio"
@@ -2759,13 +2759,13 @@
     {
       "slug": "05-estudios--galardones-reino-y-mision",
       "title": "Galardones, Reino Venidero y tu misión personal",
-      "h1Busqueda": "",
+      "h1Busqueda": "Qué son los galardones bíblicos y cómo vivir tu propósito en Cristo",
       "seoTitle": "",
       "category": "05-estudios",
       "categoryLabel": "Estudios temáticos",
       "categoryShort": "Planes de estudio prácticos",
       "subcategory": "",
-      "description": "Pablo habla de dos tipos de materiales para edificar sobre el fundamento (Cristo):",
+      "description": "Qué significan las recompensas ante el tribunal de Cristo (1 Corintios 3:12-15), la diferencia con la salvación por gracia y tu propósito cristiano.",
       "portada": "",
       "passage": "",
       "tags": [
@@ -2783,13 +2783,13 @@
     {
       "slug": "05-estudios--legalismo-mandamientos-modernos",
       "title": "Legalismo y Mandamientos Modernos",
-      "h1Busqueda": "",
+      "h1Busqueda": "Qué es el legalismo cristiano y cómo distinguirlo de la obediencia",
       "seoTitle": "",
       "category": "05-estudios",
       "categoryLabel": "Estudios temáticos",
       "categoryShort": "Planes de estudio prácticos",
       "subcategory": "",
-      "description": "Una de las greatest amenazas para la iglesia contemporánea no es el pecado obvio, sino el legalismo disfrazado de piedad (Colosenses 2:16-17).",
+      "description": "Qué enseña Colosenses 2:16-17 sobre las normas humanas disfrazadas de piedad, cómo evitar el legalismo y vivir la libertad bíblica en Cristo.",
       "portada": "",
       "passage": "Colosenses 2:16-17",
       "tags": [
@@ -3322,7 +3322,7 @@
     {
       "slug": "07-herramientas--guia-analisis-historico",
       "title": "Guía de Análisis: Veracidad Histórica y Doctrinal",
-      "h1Busqueda": "",
+      "h1Busqueda": "Cómo evaluar el rigor histórico y doctrinal de un libro cristiano",
       "seoTitle": "",
       "category": "07-herramientas",
       "categoryLabel": "Herramientas",
@@ -3347,15 +3347,40 @@
       "number": ""
     },
     {
+      "slug": "07-herramientas--metodo-historico-gramatical",
+      "title": "El método histórico-gramatical paso a paso",
+      "h1Busqueda": "Cómo aplicar el método histórico-gramatical para estudiar la Biblia",
+      "seoTitle": "Método histórico-gramatical paso a paso | Crux",
+      "category": "07-herramientas",
+      "categoryLabel": "Herramientas",
+      "categoryShort": "Métodos y guías de estudio",
+      "subcategory": "Hermenéutica",
+      "description": "Guía práctica en cinco pasos del método histórico-gramatical aplicada a Nehemías 8:8: contexto, género literario, sintaxis, paralelo canónico y aplicación.",
+      "portada": "",
+      "passage": "Nehemías 8:8",
+      "tags": [
+        "metodologia",
+        "hermeneutica",
+        "estudio"
+      ],
+      "aliases": [],
+      "published": "2026-12-06",
+      "updated": "2026-12-06",
+      "minutes": 5,
+      "citations": 4,
+      "sections": 5,
+      "number": ""
+    },
+    {
       "slug": "07-herramientas--slides-hermeneutica",
       "title": "Introducción a la Hermenéutica Bíblica",
-      "h1Busqueda": "",
+      "h1Busqueda": "Cómo interpretar la Biblia: introducción a la hermenéutica",
       "seoTitle": "",
       "category": "07-herramientas",
       "categoryLabel": "Herramientas",
       "categoryShort": "Métodos y guías de estudio",
       "subcategory": "",
-      "description": "- Arte y ciencia de interpretar la Biblia - No es solo leer, sino entender lo que Dios comunica - Requiere disciplina y método",
+      "description": "Principios esenciales de hermenéutica bíblica: qué significa interpretar con método, el sentido histórico-gramatical y los errores más comunes.",
       "portada": "",
       "passage": "",
       "tags": [
