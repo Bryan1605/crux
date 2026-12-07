@@ -3,10 +3,10 @@
 A lo largo de los siete bloques anteriores hemos visto cómo la estructura bíblica de los **dos siglos** reordena y unifica la teología entera sin romper la ortodoxia reformada:
 - La **Bibliología** (Bloque II) mostró que el canon se escribió en el cruce entre pactos para certificar la clausura de la era mosaica y regir a la Iglesia hasta la Parusía.
 - La **Teología Propia** (Bloque III) demostró que el juicio del año 70 d. C. fue una teofanía judicial fiel a Levítico 26 y Deuteronomio 32, no una «tercera venida corporal».
-- La **Antropología** (Bloque IV) blindó la bondad del cuerpo material y definió la muerte física como el «último enemigo» aún por destruir.
-- La **Cristología** (Bloque V) confesó a *Christus Victor* ya entronizado en el trono de David y resucitado como primicia física de la cosecha corporal futura.
-- La **Soteriología** (Bloque VI) distinguió entre la primera resurrección espiritual (*«ahora es»*) y la segunda resurrección corporal (*«vendrá hora»*).
-- La **Eclesiología** (Bloque VII) identificó a la Iglesia como el único pueblo reconstituido de Dios y mostró por qué la Cena del Señor y la misión permanecen vigentes *«hasta que él venga»* (1 Co 11:26).
+- La **Antropología** (Bloque VI) blindó la bondad del cuerpo material y definió la muerte física como el «último enemigo» aún por destruir.
+- La **Cristología** (Bloque VII) confesó a *Christus Victor* ya entronizado en el trono de David y resucitado como primicia física de la cosecha corporal futura.
+- La **Soteriología** (Bloque VIII) distinguió entre la primera resurrección espiritual (*«ahora es»*) y la segunda resurrección corporal (*«vendrá hora»*).
+- La **Eclesiología** (Bloque X) identificó a la Iglesia como el único pueblo reconstituido de Dios y mostró por qué la Cena del Señor y la misión permanecen vigentes *«hasta que él venga»* (1 Co 11:26).
 
 Este último bloque del **Tomo I** reúne esas líneas en la exposición directa de la **Escatología** en sus tres tiempos —cumplida (30–70 d. C.), presente (el milenio amilenial en diálogo con el postmilenialismo) y futura (Parusía física, resurrección general, Gran Trono Blanco y nueva creación consumada)—, y cierra con un **Apéndice Apologético y Patrístico** que prepara el terreno para el comentario capítulo por capítulo del **Tomo II**.
 
@@ -151,7 +151,7 @@ A diferencia del preterismo total, el **Preterismo Parcial Amilenial** confiesa 
 
 ---
 
-## 8.5 Síntesis del Bloque VIII, cierre del Tomo I y fuentes
+## 8.5 Síntesis del Bloque XII, cierre del Tomo I y fuentes
 
 ### Siete tesis escatológicas conclusivas del Tomo I
 
@@ -174,22 +174,22 @@ A diferencia del preterismo total, el **Preterismo Parcial Amilenial** confiesa 
 
 - **Curso base y monografías escatológicas:**
   - `Clases escritas/Clases escritas de preterismo (completo).md` (Nivel 1: Clases 1–12; Nivel 2: Clases 1–20 sobre Rufat)
-  - `Libros para Estudio/Preterismo/Gilberto Miguel Rufat/El milenio, antes o después de la segunda venida de Jesucristo.pdf`
-  - `Libros para Estudio/Preterismo/Gilberto Miguel Rufat/El hombre de pecado o el hijo de perdición.pdf`
-  - `Libros para Estudio/Preterismo/Gilberto Miguel Rufat/La mitología del rapto secreto - Gilberto Miguel Rufat.pdf`
-  - `Libros para Estudio/Preterismo/Gilberto Miguel Rufat/La Gran Ramera De Apocalipsis 17 al 19 - Una demostración Hermenéutica.pdf`
-  - `Libros para Estudio/Preterismo/Gilberto Miguel Rufat/Escatología Bíblica de Génesis hasta Apocalipsis.pdf`
+  - Rufat, Gilberto Miguel, *El milenio, antes o después de la segunda venida de Jesucristo*
+  - Rufat, Gilberto Miguel, *El hombre de pecado o el hijo de perdición*
+  - Rufat, Gilberto Miguel, *La mitología del rapto secreto*
+  - Rufat, Gilberto Miguel, *La Gran Ramera de Apocalipsis 17 al 19: Una demostración hermenéutica*
+  - Rufat, Gilberto Miguel, *Escatología bíblica de Génesis hasta Apocalipsis*
 - **Diálogo Amilenialismo, Postmilenialismo y contraste crítico:**
-  - `Libros para Estudio/Literatura Apocalíptica/Apocalipsis Comentario - Exegetico Baker - Sobre El N T Thomas R Schreiner.pdf`
-  - `Libros para Estudio/Preterismo/Gentry Kenneth L - 2013 - Cuatro Puntos de Vista Sobre el Apocalipsis.pdf`
-  - `Libros para Estudio/Preterismo/Días de Retribucion- David Chilton.pdf`
-  - `Libros para Estudio/Preterismo/La Parusia - James Stuart Russell.pdf` *(leído con reserva crítica en su cierre para no deslizarse hacia el preterismo pleno)*
+  - Schreiner, Thomas R., *Apocalipsis* (Comentario Exegético Baker sobre el Nuevo Testamento)
+  - Gentry, Kenneth L., Jr. (et al.), *Cuatro puntos de vista sobre el Apocalipsis* (2013)
+  - Chilton, David, *Días de retribución*
+  - Russell, James Stuart, *La Parusía* *(leído con reserva crítica en su cierre para no deslizarse hacia el preterismo pleno)*
 - **Fuentes patrísticas y escolásticas reformadas:**
-  - `Libros para Estudio/Literatura Apocalíptica/Orgenes De Alejandra Contra Celso.pdf`
-  - `Libros para Estudio/Escatología Turrentini/Francisci Turrettini opera.md`
+  - Orígenes de Alejandría, *Contra Celso*
+  - Turrettini, Francisco, *Francisci Turrettini Opera* (ed. de Edimburgo, 1847–1848)
   - En el proyecto web hermano: biblioteca del proyecto
 
 ---
 
-**Bloque anterior:** *Bloque VII · Eclesiología: El Israel Reconstituido y el Nuevo Templo* (`07-Eclesiologia-Israel-Reconstituido-y-Templo.md`).  
+**Bloque anterior:** *Bloque XI · Ética Cristiana y Mandato Cultural* (`07B-Etica-Cristiana-y-Mandato-Cultural.md`).  
 **Continuación del proyecto:** **Tomo II · Comentario Exegético al Apocalipsis (Capítulos 1 al 22)** (`../Tomo-2-Comentario-Apocalipsis/README.md`).

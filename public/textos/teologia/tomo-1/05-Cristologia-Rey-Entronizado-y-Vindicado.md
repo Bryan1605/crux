@@ -108,7 +108,7 @@ Lejos de exigir un paréntesis arbitrario, Daniel 9:24–27 confirma que Cristo 
 
 ---
 
-## 5.4 Síntesis del Bloque V y mapa de fuentes
+## 5.4 Síntesis del Bloque VII y mapa de fuentes
 
 ### Seis tesis cristológicas fundamentales
 
@@ -130,17 +130,17 @@ Lejos de exigir un paréntesis arbitrario, Daniel 9:24–27 confirma que Cristo 
 
 - **Cristología de la entronización y vindicación del año 70 d. C.:**
   - `Clases escritas/Clases escritas de preterismo (completo).md` (Nivel 1: Clases 2, 5 y 10; Nivel 2: Clases 1, 4, 6 y 18 sobre Rufat)
-  - `Libros para Estudio/Preterismo/Gilberto Miguel Rufat/LA ROCA Y EL REINO_ Un Comentar - Pastor Dr. Gilberto Miguel Rufa.pdf`
-  - `Libros para Estudio/Preterismo/Gilberto Miguel Rufat/La venida del Hijo del Hombre en las nubes.pdf`
-  - `Libros para Estudio/Preterismo/Gilberto Miguel Rufat/El milenio, antes o después de la segunda venida de Jesucristo.pdf`
-  - `Libros para Estudio/Rufat variados/La profecía de las setenta semas de Daniel - Gilberto Miguel Rufat.pdf`
-  - `Libros para Estudio/Preterismo/Gentry Kenneth L - 2013 - Cuatro Puntos de Vista Sobre el Apocalipsis.pdf`
-  - `Libros para Estudio/Preterismo/Días de Retribucion- David Chilton.pdf`
+  - Rufat, Gilberto Miguel, *La roca y el reino: Un comentario*
+  - Rufat, Gilberto Miguel, *La venida del Hijo del Hombre en las nubes*
+  - Rufat, Gilberto Miguel, *El milenio, antes o después de la segunda venida de Jesucristo*
+  - Rufat, Gilberto Miguel, *La profecía de las setenta semanas de Daniel*
+  - Gentry, Kenneth L., Jr. (et al.), *Cuatro puntos de vista sobre el Apocalipsis* (2013)
+  - Chilton, David, *Días de retribución*
 - **Resurrección histórica y corporal de Jesús:**
-  - `Libros para Estudio/Apologetica/Habermas Gary R y Licona Michael R (2004) - El Caso de la Resurreccion de Jesús.pdf`
-  - `Libros para Estudio/Apologetica/Fe Razonable - Apologetica y Veracidad Cristiana - William Lane Craig.pdf`
+  - Habermas, Gary R. y Licona, Michael R., *El caso de la resurrección de Jesús* (2004)
+  - Craig, William Lane, *Fe razonable: Apologética y veracidad cristiana*
 
 ---
 
-**Bloque anterior:** *Bloque IV · Antropología y Hamartiología: Unidad Psicosomática y Muerte* (`04-Antropologia-y-Hamartiologia-Creacion-y-Muerte.md`).  
-**Siguiente bloque del Tomo I:** *Bloque VI · Soteriología: El «Ya, pero Todavía No»* (`06-Soteriologia-Ya-pero-Todavia-No.md`).
+**Bloque anterior:** *Bloque VI · Antropología y Hamartiología: Unidad Psicosomática y Muerte* (`04-Antropologia-y-Hamartiologia-Creacion-y-Muerte.md`).  
+**Siguiente bloque del Tomo I:** *Bloque VIII · Soteriología: El «Ya, pero Todavía No»* (`06-Soteriologia-Ya-pero-Todavia-No.md`).

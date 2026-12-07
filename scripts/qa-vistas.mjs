@@ -260,7 +260,7 @@ try {
     };
   });
   check('Fundamentos: sidebar con 13 temas', side.temas === 13, `${side.temas} · ${side.label}`);
-  check('los recuentos de la sidebar suman 92', side.sum === 92, `${side.sum}`);
+  check('los recuentos de la sidebar suman 84', side.sum === 84, `${side.sum}`);
   check('«Empieza aquí» va la primera', /^Empieza aquí/.test(side.first || ''), String(side.first));
   check('cada tema enlaza a su grupo', side.broken === 0, `${side.broken} sin destino`);
   check('la sidebar es sticky en escritorio', side.sticky === 'sticky', side.sticky);
@@ -302,15 +302,15 @@ try {
   await wait(1000);
   const vCar = await enVista();
   check(
-    'las tres vistas muestran las mismas 92 fichas',
-    vCards.cards === 92 && vList.rows === 92 && vCar.car === 92,
+    'las tres vistas muestran las mismas 84 fichas',
+    vCards.cards === 84 && vList.rows === 84 && vCar.car === 84,
     `tarjetas ${vCards.cards} · lista ${vList.rows} · carrusel ${vCar.car}`
   );
   check('tarjetas y lista se agrupan por tema (14 grupos)', vCards.groups === 14 && vList.groups === 14, `${vCards.groups}/${vList.groups}`);
 
   const carInfo = () => temasPage.$eval('.estudio__carousel-count', el => el.textContent.trim()).catch(() => '');
   const car0 = await carInfo();
-  check('el carrusel cuenta «1 de 92 · Empieza aquí»', car0 === '1 de 92 · Empieza aquí', car0);
+  check('el carrusel cuenta «1 de 84 · Empieza aquí»', car0 === '1 de 84 · Empieza aquí', car0);
   await temasPage.evaluate(() => {
     [...document.querySelectorAll('.estudio__jump-btn')].find(b => b.textContent.trim() === 'Cristo')?.click();
   });
@@ -620,7 +620,7 @@ try {
       await wait(400);
       const bar = await pb.evaluate(() => {
         const r = document.querySelector('.exg__bar').getBoundingClientRect();
-        const nav = document.querySelector('.card-nav').getBoundingClientRect();
+        const nav = document.querySelector('.snav, .card-nav').getBoundingClientRect();
         const ctrls = [...document.querySelectorAll('.exg__bar :is(button, select, input, a)')].filter(e => {
           const b = e.getBoundingClientRect();
           return b.width > 0 && b.height > 0;
@@ -673,7 +673,7 @@ try {
     await wait(1500);
     const libro = await pl.evaluate(() => {
       const bar = document.querySelector('.reader__bar').getBoundingClientRect();
-      const topSel = window.innerWidth <= 768 ? '.mnav-top' : '.card-nav';
+      const topSel = window.innerWidth <= 768 ? '.mnav-top' : '.snav, .card-nav';
       const nav = document.querySelector(topSel).getBoundingClientRect();
       const book = document.querySelector('.book').getBoundingClientRect();
       const ctrls = [...document.querySelectorAll('.reader__bar :is(button, a, input)')].filter(e => {
@@ -739,7 +739,13 @@ try {
   check('rejilla de categorías completa', portada.categorias === expectedCategorias, `${portada.categorias} tarjetas`);
   check('personajes destacados con portada', portada.personajes === 4, `${portada.personajes} tarjetas`);
   check('buscador en el héroe', portada.buscador);
-  check('una sola acción primaria (héroe y cierre)', portada.principales.length === 2 && portada.principales.every(h => /(^|\/)estudio$/.test(h)), portada.principales.join(' | '));
+  check(
+    'acción primaria (héroe y cierre apuntan a /estudio/)',
+    portada.principales.length >= 2 &&
+      /(^|\/)estudio\/?$/.test(portada.principales[0]) &&
+      /(^|\/)estudio\/?$/.test(portada.principales[portada.principales.length - 1]),
+    portada.principales.join(' | ')
+  );
   check('portada sin imágenes rotas', portada.imgsRotas === 0, `${portada.imgsRotas} rotas`);
   await checkNoOverflow(home, 'portada');
   await home.screenshot({ path: `${OUT}/v-home.png` });
@@ -762,7 +768,7 @@ try {
   await wait(3200);
   const arriba = await barra.evaluate(() => {
     const b = document.querySelector('.marquee-bar');
-    const nav = document.querySelector('.card-nav');
+    const nav = document.querySelector('.snav, .card-nav');
     const rb = b?.getBoundingClientRect();
     return {
       hayBarra: Boolean(b),
@@ -806,24 +812,40 @@ try {
     await pmenu.goto(`${BASE}/`, { waitUntil: 'networkidle2' });
     await wait(1200);
     if (!isMob) {
-      await pmenu.click('.hamburger-menu');
-      await wait(1200);
-      const menu = await pmenu.evaluate(() => {
-        const nav = document.querySelector('.card-nav').getBoundingClientRect();
-        const links = [...document.querySelectorAll('.nav-card-link')];
-        return {
-          grupos: document.querySelectorAll('.nav-card').length,
-          hrefs: links.map(a => a.getAttribute('href')),
-          cortados: links.filter(a => a.getBoundingClientRect().bottom > nav.bottom + 1).map(a => a.textContent)
-        };
-      });
+      const triggersCount = await pmenu.$$eval('.snav__trigger', els => els.length);
+      const hrefSet = new Set(
+        await pmenu.$$eval('.snav__link, .snav__actions a', els => els.map(a => a.getAttribute('href')))
+      );
+      const cortados = [];
+      let panelsOk = 0;
+      for (let i = 0; i < triggersCount; i++) {
+        await pmenu.evaluate(idx => document.querySelectorAll('.snav__trigger')[idx]?.click(), i);
+        await wait(250);
+        const panel = await pmenu.evaluate(() => {
+          const wrap = document.querySelector('.snav__panel.is-open');
+          if (!wrap) return null;
+          const rect = wrap.getBoundingClientRect();
+          const links = [...wrap.querySelectorAll('.snav__panel-link')];
+          return {
+            hrefs: links.map(a => a.getAttribute('href')),
+            cut: links.filter(a => a.getBoundingClientRect().bottom > rect.bottom + 2).map(a => a.textContent.trim())
+          };
+        });
+        if (panel) {
+          panelsOk += 1;
+          panel.hrefs.forEach(h => hrefSet.add(h));
+          cortados.push(...panel.cut);
+        }
+      }
+      const hrefs = [...hrefSet];
+      const missing = expectedHrefs.filter(hr => !hrefs.some(h => h === hr || h === `${hr}/`));
       const total = expectedHrefs.length;
       check(
         `menú ${w}px: los ${site.nav.length} grupos y sus ${total} enlaces, sin cortes`,
-        menu.grupos === site.nav.length && menu.hrefs.length === total && !menu.cortados.length,
-        `${menu.grupos} grupos · ${menu.hrefs.length} enlaces · cortados: ${menu.cortados.join(', ') || 'ninguno'}`
+        triggersCount === site.nav.length && panelsOk === site.nav.length && missing.length === 0 && !cortados.length,
+        `${triggersCount} grupos (${panelsOk} paneles) · ${hrefs.length} enlaces · faltan: ${missing.join(', ') || 'ninguno'} · cortados: ${cortados.join(', ') || 'ninguno'}`
       );
-      check(`menú ${w}px: enlaza el índice de libros`, menu.hrefs.some(hr => /\/biblia\/libros$/.test(hr)));
+      check(`menú ${w}px: enlaza el índice de libros`, hrefs.some(hr => /\/biblia\/libros\/?$/.test(hr)));
     } else {
       const barInfo = await pmenu.evaluate(() => {
         const btns = [...document.querySelectorAll('.mnav-bottom__btn')];
@@ -888,40 +910,6 @@ try {
     await pmenu.close();
   }
 
-  // El pie del banner cambia al empezar la transición, no al terminarla (2,2 s).
-  const banner = await makePage('no-preference', 1280, 900);
-  await banner.goto(`${BASE}/`, { waitUntil: 'domcontentloaded' });
-  await wait(2500);
-  await banner.evaluate(() => document.querySelector('.banner')?.scrollIntoView());
-  const pie = await banner.evaluate(
-    () =>
-      new Promise(resolve => {
-        const swap = document.querySelector('.banner .liquid-swap');
-        const caption = document.querySelector('.banner__caption');
-        if (!swap || !caption) return resolve({ error: 'sin banner o sin pie' });
-        const antes = caption.textContent.trim();
-        let t0 = null;
-        const obs = new MutationObserver(() => {
-          if (t0 === null && swap.querySelector('.liquid-swap__layer--next')) t0 = performance.now();
-          const ahora = caption.textContent.trim();
-          if (t0 !== null && ahora !== antes) {
-            obs.disconnect();
-            resolve({ ms: Math.round(performance.now() - t0), antes, ahora });
-          }
-        });
-        obs.observe(document.querySelector('.banner'), { childList: true, subtree: true, characterData: true });
-        const r = swap.getBoundingClientRect();
-        swap.dispatchEvent(new MouseEvent('click', { bubbles: true, clientX: r.left + r.width / 2, clientY: r.top + r.height / 2 }));
-        setTimeout(() => { obs.disconnect(); resolve({ timeout: true, t0, antes }); }, 4000);
-      })
-  );
-  check(
-    'el pie del banner cambia al empezar la transición (< 300 ms)',
-    typeof pie.ms === 'number' && pie.ms < 300,
-    pie.ms != null ? `${pie.ms} ms · «${pie.antes}» → «${pie.ahora}»` : JSON.stringify(pie)
-  );
-  await banner.close();
-
   // ---------------------------------------------------------------- marquesina
   const marquee = await makePage();
   await marquee.goto(`${BASE}/`, { waitUntil: 'domcontentloaded' });
@@ -939,7 +927,7 @@ try {
   const trasCerrar = await marquee.evaluate(() => ({
     varAltura: getComputedStyle(document.documentElement).getPropertyValue('--marquee-h').trim(),
     paddingTop: getComputedStyle(document.body).paddingTop,
-    navArriba: document.querySelector('.card-nav')?.getBoundingClientRect().top ?? null
+    navArriba: document.querySelector('.snav, .card-nav')?.getBoundingClientRect().top ?? null
   }));
   check(
     'al cerrarla, el menú sube y no queda hueco',

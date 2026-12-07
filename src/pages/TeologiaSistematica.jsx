@@ -8,7 +8,6 @@ import AuthorByline from '../components/AuthorByline';
 import Breadcrumb from '../components/Breadcrumb';
 import ChapterMediaStage from '../components/ChapterMediaStage';
 import ChapterMotionAid from '../components/ChapterMotionAid';
-import CountUp from '../components/CountUp/CountUp';
 import DosSiglosDiagram from '../components/DosSiglosDiagram';
 import JsonLd from '../components/JsonLd';
 import ScriptureDrawer from '../components/ScriptureDrawer';
@@ -421,7 +420,7 @@ function FolioReader({
                 className="teo-ctrl"
                 onClick={() => setFontSize(f => Math.max(FS_MIN, f - 1))}
                 disabled={fontSize <= FS_MIN}
-                aria-label="Reducir tamaño de letra"
+                aria-label="A− Reducir tamaño de letra"
               >
                 A−
               </button>
@@ -430,7 +429,7 @@ function FolioReader({
                 className="teo-ctrl"
                 onClick={() => setFontSize(f => Math.min(FS_MAX, f + 1))}
                 disabled={fontSize >= FS_MAX}
-                aria-label="Aumentar tamaño de letra"
+                aria-label="A+ Aumentar tamaño de letra"
               >
                 A+
               </button>
@@ -801,7 +800,7 @@ export default function TeologiaSistematica() {
       <main id="main" className="teo-page">
         <div className="container teo-state">
           <h1>Teología Sistemática del Preterismo Parcial</h1>
-          <p className="muted">No se pudo cargar el catálogo de los tres tomos.</p>
+          <p className="muted">No se pudo cargar el catálogo de los cuatro tomos.</p>
         </div>
       </main>
     );
@@ -811,7 +810,7 @@ export default function TeologiaSistematica() {
     return (
       <main id="main" className="teo-page">
         <div className="container teo-state" aria-busy="true">
-          <p className="muted">Cargando los tres tomos de Teología Sistemática…</p>
+          <p className="muted">Cargando los cuatro tomos de Teología Sistemática…</p>
         </div>
       </main>
     );
@@ -852,7 +851,7 @@ export default function TeologiaSistematica() {
           <div className="teo-hero__grid">
             <div className="teo-hero__copy">
               <p className="teo-hero__lead">
-                Obra doctrinal en tres tomos sobre el amilenialismo reformado y el preterismo parcial ortodoxo: la estructura bíblica de los Dos Siglos aplicada desde la teología sistemática hasta el Apocalipsis completo y el Discurso del Monte de los Olivos.
+                Obra doctrinal en cuatro tomos sobre el amilenialismo reformado y el preterismo parcial ortodoxo: la estructura bíblica de los Dos Siglos aplicada desde la teología sistemática hasta el Apocalipsis completo, el Discurso del Monte de los Olivos, los textos críticos epistolares y la apologética comparativa.
               </p>
               <div className="teo-hero__actions">
                 <Link
@@ -880,27 +879,19 @@ export default function TeologiaSistematica() {
             <dl className="teo-hero__ledger">
               <div>
                 <dt>Volúmenes</dt>
-                <dd>
-                  <CountUp to={catalog.totals.volumes} duration={0.65} /> tomos
-                </dd>
+                <dd className="tabular-nums">{catalog.totals.volumes} tomos</dd>
               </div>
               <div>
                 <dt>Extensión total</dt>
-                <dd>
-                  <CountUp to={catalog.totals.chapters} duration={0.75} /> capítulos
-                </dd>
+                <dd className="tabular-nums">{catalog.totals.chapters} capítulos</dd>
               </div>
               <div>
                 <dt>Cuerpo escrito</dt>
-                <dd>
-                  <CountUp to={catalog.totals.words} separator="." duration={0.85} /> palabras
-                </dd>
+                <dd className="tabular-nums">{catalog.totals.words.toLocaleString('es-ES')} palabras</dd>
               </div>
               <div>
                 <dt>Lectura estimada</dt>
-                <dd>
-                  ~<CountUp to={catalog.totals.hours} duration={0.65} /> horas
-                </dd>
+                <dd className="tabular-nums">~{catalog.totals.hours} horas</dd>
               </div>
             </dl>
           </div>
@@ -916,7 +907,7 @@ export default function TeologiaSistematica() {
       >
         <div className="container">
           <div className="teo-catalog__head">
-            <h2 id="teo-catalog-heading">Índice de los Tres Tomos</h2>
+            <h2 id="teo-catalog-heading">Índice de los Cuatro Tomos</h2>
             <p className="muted">
               Elige un volumen para navegar por sus capítulos o filtra por pasaje bíblico, doctrina o término teológico.
             </p>
@@ -1009,7 +1000,7 @@ export default function TeologiaSistematica() {
               aria-pressed={searchAll}
               onClick={() => setSearchAll(s => !s)}
             >
-              {searchAll ? 'Buscando en los 3 tomos' : `Solo en Tomo ${activeVol.num}`}
+              {searchAll ? 'Buscando en los 4 tomos' : `Solo en Tomo ${activeVol.num}`}
             </button>
           </div>
 
@@ -1094,6 +1085,250 @@ export default function TeologiaSistematica() {
           </div>
         </div>
       </section>
+
+      <ApparatusIndices />
     </main>
+  );
+}
+
+function ApparatusIndices() {
+  const [data, setData] = useState(null);
+  const [tab, setTab] = useState('scripture');
+  const [filter, setFilter] = useState('');
+
+  useEffect(() => {
+    let alive = true;
+    fetch(assetUrl('/textos/teologia/indices.json'))
+      .then(r => (r.ok ? r.json() : null))
+      .then(json => {
+        if (alive && json) setData(json);
+      })
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, []);
+
+  const normFilter = useMemo(
+    () =>
+      filter
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .toLowerCase()
+        .trim(),
+    [filter]
+  );
+
+  const filteredBooks = useMemo(() => {
+    if (!data?.scripture) return [];
+    if (!normFilter) return data.scripture;
+    const fold = s =>
+      String(s)
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .toLowerCase()
+        .replace(/\./g, '');
+    return data.scripture
+      .map(book => {
+        const name = fold(book.bookName);
+        const abbr = fold(book.abbr);
+        // «Daniel 9» / «Dn 9:24»: libro + referencia dentro del libro
+        const prefix = [name, abbr].find(
+          n => normFilter === n || normFilter.startsWith(`${n} `)
+        );
+        if (prefix) {
+          const rest = normFilter.slice(prefix.length).trim();
+          const passages = rest
+            ? book.passages.filter(p => {
+                const ref = fold(p.label).slice(abbr.length).trim();
+                return ref === rest || ref.startsWith(`${rest}:`) || ref.startsWith(rest + '–');
+              })
+            : book.passages;
+          return passages.length ? { ...book, passages } : null;
+        }
+        if (name.includes(normFilter) || abbr.includes(normFilter)) return book;
+        const passages = book.passages.filter(p => fold(p.label).includes(normFilter));
+        return passages.length ? { ...book, passages } : null;
+      })
+      .filter(Boolean);
+  }, [data, normFilter]);
+
+  const filteredSources = useMemo(() => {
+    if (!data?.sources) return [];
+    if (!normFilter) return data.sources;
+    return data.sources.filter(src => {
+      const hay = `${src.name} ${src.period}`
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .toLowerCase();
+      return hay.includes(normFilter);
+    });
+  }, [data, normFilter]);
+
+  const totalPassages = useMemo(
+    () => (data?.scripture || []).reduce((acc, b) => acc + b.passageCount, 0),
+    [data]
+  );
+
+  const chaptersDict = data?.chapters || {};
+
+  return (
+    <section className="teo-indices" aria-labelledby="teo-indices-heading">
+      <div className="container">
+        <div className="teo-indices__head">
+          <div>
+            <span className="eyebrow">Aparato crítico</span>
+            <h2 id="teo-indices-heading">Índices de consulta rápida</h2>
+            <p className="muted">
+              Localiza dónde se cita y expone cada pasaje bíblico o fuente patrística e histórica a lo largo de los cuatro tomos.
+            </p>
+          </div>
+          {data && (
+            <div className="teo-indices__stats">
+              <span>{data.scripture.length} libros · {totalPassages.toLocaleString('es-ES')} pasajes</span>
+              <span>{data.sources.length} fuentes patrísticas e históricas</span>
+            </div>
+          )}
+        </div>
+
+        <div className="teo-indices__controls">
+          <div className="teo-indices__tabs" role="tablist" aria-label="Tipo de índice">
+            <button
+              type="button"
+              role="tab"
+              id="tab-scripture"
+              aria-selected={tab === 'scripture'}
+              aria-controls="panel-scripture"
+              className={`teo-indices__tab ${tab === 'scripture' ? 'is-active' : ''}`}
+              onClick={() => setTab('scripture')}
+            >
+              Pasajes bíblicos ({data ? data.scripture.length : '…'})
+            </button>
+            <button
+              type="button"
+              role="tab"
+              id="tab-sources"
+              aria-selected={tab === 'sources'}
+              aria-controls="panel-sources"
+              className={`teo-indices__tab ${tab === 'sources' ? 'is-active' : ''}`}
+              onClick={() => setTab('sources')}
+            >
+              Fuentes patrísticas e históricas ({data ? data.sources.length : '…'})
+            </button>
+          </div>
+
+          <label className="teo-indices__search">
+            <span className="visually-hidden">Filtrar índice</span>
+            <Icon name="search" />
+            <input
+              type="search"
+              value={filter}
+              onChange={e => setFilter(e.target.value)}
+              placeholder={
+                tab === 'scripture'
+                  ? 'Buscar libro o cita (ej. Daniel 9, Ro 11, Apocalipsis)…'
+                  : 'Buscar autor o fuente (ej. Josefo, Eusebio, Turrettini)…'
+              }
+            />
+          </label>
+        </div>
+
+        {!data ? (
+          <p className="muted">Cargando índices de aparato crítico…</p>
+        ) : tab === 'scripture' ? (
+          <div
+            id="panel-scripture"
+            role="tabpanel"
+            aria-labelledby="tab-scripture"
+            className="teo-indices__books"
+          >
+            {filteredBooks.length === 0 ? (
+              <p className="muted">No hay pasajes que coincidan con «{filter}».</p>
+            ) : (
+              filteredBooks.map(book => (
+                <details
+                  key={book.bookId}
+                  className="teo-indices__book"
+                  open={Boolean(normFilter)}
+                >
+                  <summary>
+                    <span className="teo-indices__book-meta">
+                      <span className="teo-indices__testament">{book.testament}</span>
+                      <strong>{book.bookName}</strong>
+                    </span>
+                    <span className="teo-indices__count">
+                      {book.passages.length} {book.passages.length === 1 ? 'cita' : 'citas'}
+                    </span>
+                  </summary>
+                  <ul className="teo-indices__passages">
+                    {book.passages.slice(0, normFilter ? 80 : 40).map(p => (
+                      <li key={p.label} className="teo-indices__passage">
+                        <span className="teo-indices__ref">{p.label}</span>
+                        <div className="teo-indices__links">
+                          {p.c.map(chKey => {
+                            const ch = chaptersDict[chKey];
+                            if (!ch) return null;
+                            return (
+                              <Link
+                                key={chKey}
+                                to={`/teologia/${ch.tomoId}/${ch.urlSlug}/`}
+                                className="teo-indices__chip"
+                                title={ch.title}
+                              >
+                                T.{ch.tomoNum} · {ch.code}
+                              </Link>
+                            );
+                          })}
+                        </div>
+                      </li>
+                    ))}
+                  </ul>
+                  {!normFilter && book.passages.length > 40 && (
+                    <p className="teo-indices__more muted">
+                      Mostrando 40 de {book.passages.length} citas de {book.bookName}. Usa el filtro superior para acotar por capítulo (ej. «{book.abbr} 24»).
+                    </p>
+                  )}
+                </details>
+              ))
+            )}
+          </div>
+        ) : (
+          <div
+            id="panel-sources"
+            role="tabpanel"
+            aria-labelledby="tab-sources"
+            className="teo-indices__sources"
+          >
+            {filteredSources.length === 0 ? (
+              <p className="muted">No hay fuentes que coincidan con «{filter}».</p>
+            ) : (
+              filteredSources.map(src => (
+                <article key={src.id} className="teo-indices__source">
+                  <div className="teo-indices__source-head">
+                    <h3>{src.name}</h3>
+                    <span className="teo-indices__period">{src.period}</span>
+                  </div>
+                  <div className="teo-indices__links">
+                    {src.c.map(chKey => {
+                      const ch = chaptersDict[chKey];
+                      if (!ch) return null;
+                      return (
+                        <Link
+                          key={chKey}
+                          to={`/teologia/${ch.tomoId}/${ch.urlSlug}/`}
+                          className="teo-indices__chip"
+                        >
+                          Tomo {ch.tomoNum} · {ch.title}
+                        </Link>
+                      );
+                    })}
+                  </div>
+                </article>
+              ))
+            )}
+          </div>
+        )}
+      </div>
+    </section>
   );
 }

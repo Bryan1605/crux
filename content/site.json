@@ -17,7 +17,7 @@
       "textColor": "#f4f4f5",
       "links": [
         { "label": "Fundamentos", "href": "/estudio/?cat=01-fundamentos", "ariaLabel": "Estudios de fundamentos doctrinales" },
-        { "label": "Teología Sistemática", "href": "/teologia/", "ariaLabel": "Teología Sistemática del Preterismo Parcial en tres tomos" },
+        { "label": "Teología Sistemática", "href": "/teologia/", "ariaLabel": "Teología Sistemática del Preterismo Parcial en cuatro tomos" },
         { "label": "Parábolas", "href": "/estudio/?cat=09-parabolas", "ariaLabel": "Estudios de las parábolas de Jesús" },
         { "label": "Apologética", "href": "/estudio/?cat=06-apologetica", "ariaLabel": "Estudios de apologética" },
         { "label": "Preguntas con la Biblia", "href": "/#preguntas-con-la-biblia", "ariaLabel": "Preguntas con la Biblia: todos los fascículos de apologética" }
@@ -133,8 +133,8 @@
     "separator": " ✝ "
   },
   "seo": {
-    "title": "Crux — Estudios bíblicos y videos",
-    "description": "Crux: estudios bíblicos, videos y recursos para aprender la Escritura con fundamento.",
+    "title": "Crux — Exégesis Bíblica, Fuentes Patrísticas y Teología",
+    "description": "Estudios de exégesis bíblica desde el texto original hebreo y griego, Codex Sinaiticus, fuentes patrísticas y Teología Sistemática en cuatro tomos abiertos.",
     "ogImage": "/img/og/crux.jpg"
   },
   "personajesCategoryId": "03-personajes"

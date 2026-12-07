@@ -117,7 +117,7 @@ export default function DosSiglosDiagram({ onOpenChapter }) {
                 Arquitectura de los Dos Siglos
               </h2>
               <p className="teo-diagram__lead">
-                Esquema interactivo del hilo conductor que une los tres tomos: selecciona un hito pactual para ver su fundamento bíblico y abrir el capítulo clave.
+                Esquema interactivo del hilo conductor que une los cuatro tomos: selecciona un hito pactual para ver su fundamento bíblico y abrir el capítulo clave.
               </p>
             </div>
             <span className="teo-diagram__badge">Eje hermenéutico · 30–70 d. C. → Consumación</span>

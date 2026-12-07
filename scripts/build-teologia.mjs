@@ -8,6 +8,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { ALL_BOOKS } from '../src/data/exegesis.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SOURCE_ROOT =
@@ -20,9 +21,9 @@ const VOLUMES = [
     num: 'I',
     shortLabel: 'Tomo I · Sistemática',
     title: 'Teología Sistemática del Preterismo Parcial',
-    subtitle: 'Bloques I al VIII, Pneumatología y Glosario Técnico',
+    subtitle: 'Bloques I al XII y Glosario Técnico',
     summary:
-      'Arquitectura doctrinal reformada desde la estructura bíblica de los Dos Siglos: bibliología, soberanía pactual, antropología psicosomática, cristología, pneumatología, eclesiología y escatología consumada.',
+      'Arquitectura doctrinal reformada desde la estructura bíblica de los Dos Siglos: bibliología, pactos, angelología, antropología psicosomática, cristología, pneumatología, eclesiología, ética cristiana y escatología consumada.',
     accent: '#d4b47c',
     folder: 'Tomo-1-Teologia-Sistematica',
     filter: f => /^[0-9]{2}[A-Z]?-.*\.md$/i.test(f),
@@ -59,6 +60,20 @@ const VOLUMES = [
     filter: f => /^\d{2}-.*\.md$/i.test(f),
     sortKey: f => f,
     cover: '/img/teologia/tomo-3-sinopticos.webp'
+  },
+  {
+    id: 'tomo-4',
+    num: 'IV',
+    shortLabel: 'Tomo IV · Textos Críticos y Apologética',
+    title: 'Textos Críticos, Consumación y Apologética Comparativa',
+    subtitle: 'Escatología futura, exégesis de textos difíciles y matriz comparativa',
+    summary:
+      'La segunda mitad de la escatología bíblica (Estado Intermedio, Parusía corporal, Resurrección física y Juicio Final), exégesis de Daniel 2–12, Romanos 9–11, Tesalonicenses, 2 Pedro 3 y 1 Corintios 15, y refutación frente a sistemas rivales.',
+    accent: '#9b8ec4',
+    folder: 'Tomo-4-Textos-Criticos-y-Apologetica',
+    filter: f => /^\d{2}-.*\.md$/i.test(f),
+    sortKey: f => f,
+    cover: '/img/teologia/tomo-1-arquitectura.webp'
   }
 ];
 
@@ -125,6 +140,10 @@ function cleanPublicBody(body) {
   );
   out = out.replace(/\s*\(`[A-Za-z]:\\[^`]+`\)/g, '');
   out = out.replace(/`[A-Za-z]:\\[^`]+`/g, 'biblioteca del proyecto');
+  out = out.replace(/`?Libros para Estudio\/[^`\r\n)]+\/([^/`\r\n)]+)`?/g, (_, file) => {
+    const clean = file.replace(/\.(pdf|md)$/i, '').replace(/[_-]+/g, ' ').trim();
+    return `*${clean}*`;
+  });
 
   return out.trimEnd() + '\n';
 }
@@ -173,12 +192,28 @@ function extractSections(body) {
 }
 
 const SLUG_TITLES = {
-  '06B-Pneumatologia-Espiritu-en-los-Dos-Siglos': 'Bloque VI-B · Pneumatología: El Espíritu en los Dos Siglos',
+  '06B-Pneumatologia-Espiritu-en-los-Dos-Siglos': 'Bloque IX · Pneumatología: El Espíritu en los Dos Siglos',
   '09-Glosario-Terminos-Bibl-Teologicos': 'Glosario · Términos Bíblicos y Teológicos'
 };
 
 const SLUG_OVERRIDES = {
   '09-Glosario-Terminos-Bibl-Teologicos': 'glosario-terminos-biblicos-y-teologicos'
+};
+
+const TOMO1_CODES = {
+  '01-Prolegomenos-Hermeneutica-de-los-Dos-Siglos.md': 'Bloque I',
+  '02-Bibliologia-Revelacion-Pactos-y-Canon.md': 'Bloque II',
+  '03-Teologia-Propia-Soberania-Pacto-y-Juicio.md': 'Bloque III',
+  '03B-Teologia-del-Pacto-Federalismo-y-Continuidad.md': 'Bloque IV',
+  '03C-Angelologia-y-Demonologia-Pactual.md': 'Bloque V',
+  '04-Antropologia-y-Hamartiologia-Creacion-y-Muerte.md': 'Bloque VI',
+  '05-Cristologia-Rey-Entronizado-y-Vindicado.md': 'Bloque VII',
+  '06-Soteriologia-Ya-pero-Todavia-No.md': 'Bloque VIII',
+  '06B-Pneumatologia-Espiritu-en-los-Dos-Siglos.md': 'Bloque IX',
+  '07-Eclesiologia-Israel-Reconstituido-y-Templo.md': 'Bloque X',
+  '07B-Etica-Cristiana-y-Mandato-Cultural.md': 'Bloque XI',
+  '08-Escatologia-Juicio-Historico-y-Consumacion.md': 'Bloque XII',
+  '09-Glosario-Terminos-Bibl-Teologicos.md': 'Glosario'
 };
 
 export function chapterUrlSlug(slug) {
@@ -196,11 +231,8 @@ function readableTitle(slug, rawTitle) {
 
 function shortCode(volId, fileName, idx) {
   if (volId === 'tomo-1') {
-    if (fileName.startsWith('06B-')) return 'Bloque VI-B';
-    if (fileName.startsWith('09-')) return 'Glosario';
-    const romans = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'];
-    const n = parseInt(fileName.slice(0, 2), 10);
-    return `Bloque ${romans[n - 1] || n}`;
+    if (TOMO1_CODES[fileName]) return TOMO1_CODES[fileName];
+    return `Bloque ${idx + 1}`;
   }
   if (volId === 'tomo-2') {
     const m = /^Cap-(\d{2})/i.exec(fileName);
@@ -208,6 +240,85 @@ function shortCode(volId, fileName, idx) {
   }
   return `Cap. ${idx + 1}`;
 }
+
+const BOOK_META = new Map(ALL_BOOKS.map(b => [b.id, b]));
+const BOOK_ALIAS_MAP = (() => {
+  const m = new Map();
+  const norm = s =>
+    String(s || '')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase()
+      .replace(/\./g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+  for (const b of ALL_BOOKS) {
+    m.set(norm(b.name), b.id);
+    m.set(norm(b.abbr), b.id);
+    m.set(norm(b.id.replace(/-/g, ' ')), b.id);
+  }
+  const extra = {
+    gn: 'genesis', gen: 'genesis', ex: 'exodo', exo: 'exodo', exod: 'exodo',
+    lv: 'levitico', lev: 'levitico', nm: 'numeros', num: 'numeros',
+    dt: 'deuteronomio', deut: 'deuteronomio', jos: 'josue', jue: 'jueces', jz: 'jueces',
+    rt: 'rut', '1 s': '1-samuel', '1 sam': '1-samuel', '2 s': '2-samuel', '2 sam': '2-samuel',
+    '1 r': '1-reyes', '1 re': '1-reyes', '1 rey': '1-reyes', '2 r': '2-reyes', '2 re': '2-reyes', '2 rey': '2-reyes',
+    '1 cr': '1-cronicas', '1 cro': '1-cronicas', '2 cr': '2-cronicas', '2 cro': '2-cronicas',
+    esd: 'esdras', neh: 'nehemias', est: 'ester', job: 'job', sal: 'salmos', sl: 'salmos',
+    pr: 'proverbios', prov: 'proverbios', ec: 'eclesiastes', ecl: 'eclesiastes', cnt: 'cantares',
+    is: 'isaias', isa: 'isaias', jer: 'jeremias', jr: 'jeremias', lm: 'lamentaciones',
+    ez: 'ezequiel', eze: 'ezequiel', dn: 'daniel', dan: 'daniel', os: 'oseas', jl: 'joel',
+    am: 'amos', abd: 'abdias', jon: 'jonas', miq: 'miqueas', nah: 'nahum', hab: 'habacuc',
+    sof: 'sofonias', hag: 'hageo', zac: 'zacarias', zc: 'zacarias', mal: 'malaquias',
+    mt: 'mateo', mat: 'mateo', mc: 'marcos', mr: 'marcos', lc: 'lucas', luc: 'lucas',
+    jn: 'juan', hch: 'hechos', ro: 'romanos', rom: 'romanos',
+    '1 co': '1-corintios', '1 cor': '1-corintios', '2 co': '2-corintios', '2 cor': '2-corintios',
+    ga: 'galatas', gal: 'galatas', ef: 'efesios', fil: 'filipenses', flp: 'filipenses',
+    col: 'colosenses', '1 ts': '1-tesalonicenses', '1 tes': '1-tesalonicenses',
+    '2 ts': '2-tesalonicenses', '2 tes': '2-tesalonicenses',
+    '1 ti': '1-timoteo', '1 tim': '1-timoteo', '2 ti': '2-timoteo', '2 tim': '2-timoteo',
+    tit: 'tito', flm: 'filemon', he: 'hebreos', heb: 'hebreos', stg: 'santiago', st: 'santiago',
+    '1 p': '1-pedro', '1 pe': '1-pedro', '2 p': '2-pedro', '2 pe': '2-pedro',
+    '1 jn': '1-juan', '2 jn': '2-juan', '3 jn': '3-juan', jud: 'judas', ap: 'apocalipsis', apoc: 'apocalipsis'
+  };
+  for (const [k, v] of Object.entries(extra)) m.set(k, v);
+  return { norm, map: m };
+})();
+
+function extractScriptureRefs(cleaned) {
+  const src = cleaned.replace(/`([^`]+)`/g, ' $1 ');
+  const re = /(?<![A-Za-zÁÉÍÓÚáéíóúñÑ0-9])((?:[1-3]\s)?[A-ZÁÉÍÓÚÑ][A-Za-zÁÉÍÓÚáéíóúñÑ]{1,20})\.?\s+(\d{1,3})(?::(\d{1,3})(?:[a-d])?(?:\s*[-–]\s*(\d{1,3}))?)?/g;
+  const out = [];
+  let m;
+  while ((m = re.exec(src))) {
+    const bookId = BOOK_ALIAS_MAP.map.get(BOOK_ALIAS_MAP.norm(m[1]));
+    if (!bookId) continue;
+    const ch = Number(m[2]);
+    const v1 = m[3] ? Number(m[3]) : 0;
+    const v2 = m[4] ? Number(m[4]) : v1;
+    if (ch < 1 || ch > 150) continue;
+    out.push({ bookId, chapter: ch, v1, v2 });
+  }
+  return out;
+}
+const PATRISTIC_SOURCES = [
+  { id: 'josefo', name: 'Flavio Josefo', period: '37–c. 100 d. C. · Historiador judío', re: /\bJosefo\b|Guerra de los Judíos|Antigüedades judías/i },
+  { id: 'tacito', name: 'Publio Cornelio Tácito', period: 'c. 56–120 d. C. · Historiador romano', re: /\bTácito\b|\bAnales\b|Historias V/i },
+  { id: 'suetonio', name: 'Cayo Suetonio Tranquilo', period: 'c. 69–122 d. C. · Biógrafo imperial', re: /\bSuetonio\b/i },
+  { id: 'eusebio', name: 'Eusebio de Cesarea', period: 'c. 260–339 d. C. · Historia Eclesiástica', re: /\bEusebio\b|Demostración Evangélica/i },
+  { id: 'didaje', name: 'Didajé (Enseñanza de los Doce)', period: 'Siglo I–II d. C. · Padre apostólico', re: /\bDidajé\b|\bDidaché\b/i },
+  { id: 'clemente', name: 'Clemente de Roma', period: 'fl. c. 95 d. C. · 1 Clemente', re: /Clemente de Roma|\b1 Clemente\b|\b1 Clem\./i },
+  { id: 'ignacio', name: 'Ignacio de Antioquía', period: 'c. 35–110 d. C. · Epístolas', re: /Ignacio de Antioquía|\bEsmirn\.|\bEsmirniotas\b/i },
+  { id: 'policarpo', name: 'Policarpo de Esmirna', period: 'c. 69–155 d. C. · A los Filipenses', re: /\bPolicarpo\b/i },
+  { id: 'justino', name: 'Justino Mártir', period: 'c. 100–165 d. C. · Apologías y Trifón', re: /Justino Mártir|Diálogo con Trifón|Apología I|Apología II/i },
+  { id: 'ireneo', name: 'Ireneo de Lyon', period: 'c. 130–202 d. C. · Contra las Herejías', re: /\bIreneo\b|Contra las Herejías/i },
+  { id: 'tertuliano', name: 'Tertuliano de Cartago', period: 'c. 155–220 d. C. · Apologética y tratados', re: /\bTertuliano\b|Contra los Judíos|Adversus Praxean/i },
+  { id: 'origenes', name: 'Orígenes de Alejandría', period: 'c. 185–254 d. C. · Contra Celso', re: /\bOrígenes\b|Contra Celso/i },
+  { id: 'crisostomo', name: 'Juan Crisóstomo', period: 'c. 347–407 d. C. · Homilías', re: /\bCrisóstomo\b/i },
+  { id: 'agustin', name: 'Agustín de Hipona', period: '354–430 d. C. · La Ciudad de Dios', re: /\bAgustín\b|Ciudad de Dios/i },
+  { id: 'turrettini', name: 'Francisco Turrettini', period: '1623–1687 · Teología Reformada de Ginebra', re: /\bTurrettini\b|Disputación Séptima/i },
+  { id: 'credo-niceno', name: 'Credo Niceno-Constantinopolitano', period: '325 / 381 d. C. · Símbolo ecuménico', re: /Credo Niceno|Nicea–Constantinopla/i }
+];
 
 if (!fs.existsSync(SOURCE_ROOT)) {
   console.error(`No se encuentra la carpeta fuente: ${SOURCE_ROOT}`);
@@ -220,6 +331,9 @@ fs.mkdirSync(OUT_ROOT, { recursive: true });
 const catalogTomos = [];
 let totalChapters = 0;
 let totalWords = 0;
+const scriptureMap = new Map(); // bookId -> Map(passageKey -> { label, chapter, firstVerse, chapters: Set<chKey> })
+const sourceHitsMap = new Map(PATRISTIC_SOURCES.map(s => [s.id, []]));
+const chapterDict = {};
 
 for (const vol of VOLUMES) {
   const srcDir = path.join(SOURCE_ROOT, vol.folder);
@@ -253,19 +367,53 @@ for (const vol of VOLUMES) {
     totalWords += words;
 
     const fullTitle = readableTitle(slug, data.title);
+    const urlSlug = chapterUrlSlug(slug);
+    const code = shortCode(vol.id, fileName, idx);
+    const shortTitle = fullTitle.replace(/^Tomo [IVX]+ · (?:Capítulo \d+:\s*|Bloque [IVX]+(?:-B)?:\s*|Anexo Técnico:\s*)?/i, '');
+    const chKey = `${vol.id}/${urlSlug}`;
+    chapterDict[chKey] = {
+      tomoId: vol.id,
+      tomoNum: vol.num,
+      urlSlug,
+      code,
+      title: shortTitle
+    };
+
+    // Indexar citas bíblicas del capítulo
+    for (const ref of extractScriptureRefs(cleaned)) {
+      if (!BOOK_META.has(ref.bookId)) continue;
+      if (!scriptureMap.has(ref.bookId)) scriptureMap.set(ref.bookId, new Map());
+      const bookPassages = scriptureMap.get(ref.bookId);
+      const key = `${ref.chapter}:${ref.v1}`;
+      const label = ref.v1
+        ? `${BOOK_META.get(ref.bookId).abbr} ${ref.chapter}:${ref.v1}${ref.v2 > ref.v1 ? `–${ref.v2}` : ''}`
+        : `${BOOK_META.get(ref.bookId).abbr} ${ref.chapter}`;
+      if (!bookPassages.has(key)) {
+        bookPassages.set(key, { key, label, chapter: ref.chapter, firstVerse: ref.v1, chapters: new Set() });
+      }
+      bookPassages.get(key).chapters.add(chKey);
+    }
+
+    // Indexar fuentes patrísticas e históricas citadas
+    for (const src of PATRISTIC_SOURCES) {
+      if (src.re.test(cleaned)) {
+        sourceHitsMap.get(src.id).push(chKey);
+      }
+    }
+
     chapters.push({
       id: `${vol.id}/${slug}`,
       slug,
-      urlSlug: chapterUrlSlug(slug),
-      code: shortCode(vol.id, fileName, idx),
-      title: fullTitle.replace(/^Tomo [IVX]+ · (?:Capítulo \d+:\s*|Bloque [IVX]+(?:-B)?:\s*|Anexo Técnico:\s*)?/i, ''),
+      urlSlug,
+      code,
+      title: shortTitle,
       fullTitle,
       subtitle: String(data.subtitle || ''),
       thesis,
       words,
       minutes,
       published: '2026-11-15',
-      updated: '2026-11-15',
+      updated: '2026-12-07',
       file: `/textos/teologia/${vol.id}/${fileName}`,
       sections
     });
@@ -290,7 +438,7 @@ for (const vol of VOLUMES) {
 const indexPayload = {
   title: 'Teología Sistemática del Preterismo Parcial',
   author: 'Bryan Colmenares',
-  updated: 'Noviembre de 2026',
+  updated: 'Diciembre de 2026',
   heroImage: '/img/teologia/hero-dos-siglos.webp',
   totals: {
     volumes: catalogTomos.length,
@@ -307,6 +455,40 @@ fs.writeFileSync(
   'utf8'
 );
 
+const scriptureIndex = [...scriptureMap.entries()]
+  .map(([bookId, passageMap]) => {
+    const meta = BOOK_META.get(bookId);
+    const passages = [...passageMap.values()]
+      .sort((a, b) => a.chapter - b.chapter || a.firstVerse - b.firstVerse)
+      .map(p => ({
+        label: p.label,
+        c: [...p.chapters]
+      }));
+    return {
+      bookId,
+      bookName: meta.name,
+      abbr: meta.abbr,
+      testament: meta.testament,
+      order: meta.order,
+      passageCount: passages.length,
+      passages
+    };
+  })
+  .sort((a, b) => a.order - b.order);
+
+const sourcesIndex = PATRISTIC_SOURCES.map(s => ({
+  id: s.id,
+  name: s.name,
+  period: s.period,
+  c: sourceHitsMap.get(s.id) || []
+})).filter(s => s.c.length > 0);
+
+fs.writeFileSync(
+  path.join(OUT_ROOT, 'indices.json'),
+  `${JSON.stringify({ chapters: chapterDict, scripture: scriptureIndex, sources: sourcesIndex })}\n`,
+  'utf8'
+);
+
 console.log(
-  `Teología generada en public/textos/teologia/: ${catalogTomos.length} tomos · ${totalChapters} capítulos · ${totalWords.toLocaleString('es-ES')} palabras.`
+  `Teología generada en public/textos/teologia/: ${catalogTomos.length} tomos · ${totalChapters} capítulos · ${totalWords.toLocaleString('es-ES')} palabras · ${scriptureIndex.length} libros indexados · ${sourcesIndex.length} fuentes patrísticas/históricas.`
 );

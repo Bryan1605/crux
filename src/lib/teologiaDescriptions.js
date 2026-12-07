@@ -11,6 +11,10 @@ export const TEOLOGIA_CHAPTER_DESCRIPTIONS = {
     'La Escritura progresa de pacto en pacto y se cierra con el testimonio apostólico, asegurando su claridad, suficiencia e inerrancia para la Iglesia.',
   'tomo-1/teologia-propia-soberania-pacto-y-juicio':
     'La soberanía pactual de Dios explica por qué los juicios históricos —incluido el del 70 d. C.— vindican su fidelidad y muestran su justicia real.',
+  'tomo-1/teologia-del-pacto-federalismo-y-continuidad':
+    'Estructura unitaria de los seis pactos bíblicos en un solo Pacto de Gracia y continuidad orgánica del único olivo pactual entre Israel y la Iglesia.',
+  'tomo-1/angelologia-y-demonologia-pactual':
+    'Los ángeles como administradores del Antiguo Pacto, la caída judicial del Acusador y el desarme de principados en la cruz y durante el Milenio Presente.',
   'tomo-1/antropologia-y-hamartiologia-creacion-y-muerte':
     'El ser humano es una unidad psicosomática creada para la comunión con Dios; el pecado fractura esa vida e introduce la muerte espiritual y física.',
   'tomo-1/cristologia-rey-entronizado-y-vindicado':
@@ -21,10 +25,12 @@ export const TEOLOGIA_CHAPTER_DESCRIPTIONS = {
     'Pentecostés derrama el Espíritu Santo como arras reales del siglo venidero, uniendo el ya de la redención consumada con el todavía no de la gloria.',
   'tomo-1/eclesiologia-israel-reconstituido-y-templo':
     'La Iglesia no sustituye a Israel desde fuera: es el Israel fiel reconstituido alrededor del Mesías, convertido en templo vivo del Espíritu Santo.',
+  'tomo-1/etica-cristiana-y-mandato-cultural':
+    'Vocación, familia, ciudadanía sobria y Gran Comisión bajo el reinado actual de Cristo, entre el escapismo dispensacional y la teonomía posmilenial.',
   'tomo-1/escatologia-juicio-historico-y-consumacion':
     'El Nuevo Testamento distingue con rigor la venida en juicio histórico sobre Jerusalén en el año 70 d. C. del retorno visible y final de Cristo Jesús.',
   'tomo-1/glosario-terminos-biblicos-y-teologicos':
-    'Definición precisa de términos clave en griego y hebreo —parousía, aión, en táchei, néfesh y pacto— para estudiar sin ambigüedades los tres tomos.',
+    'Definición precisa de términos clave en griego y hebreo —parousía, aión, en táchei, néfesh y pacto— para estudiar sin ambigüedades los cuatro tomos.',
 
   // Tomo II — Comentario Exegético al Apocalipsis
   'tomo-2/prologo-y-hijo-del-hombre':
@@ -84,5 +90,19 @@ export const TEOLOGIA_CHAPTER_DESCRIPTIONS = {
   'tomo-3/la-bisagra-de-mateo-24-36-y-vigilancia':
     'Con «Pero en cuanto a aquel día y la hora» (Mt 24:36), Jesús cambia del juicio datado del 70 d. C. a la vigilancia ante el retorno final sin fecha.',
   'tomo-3/parabolas-del-reino-y-juicio-final-mateo-25':
-    'Las vírgenes, los talentos y la separación de ovejas y cabras en Mateo 25 culminan la segunda mitad del discurso hacia el Juicio Final universal.'
+    'Las vírgenes, los talentos y la separación de ovejas y cabras en Mateo 25 culminan la segunda mitad del discurso hacia el Juicio Final universal.',
+
+  // Tomo IV — Textos Críticos, Consumación y Apologética Comparativa
+  'tomo-4/segunda-mitad-escatologia-consumacion-final':
+    'Estado Intermedio consciente con Cristo, retorno corporal visible, resurrección física general y Cielos Nuevos frente al hiperpreterismo pleno.',
+  'tomo-4/exegesis-de-daniel-2-7-9-y-12':
+    'Los cuatro imperios hasta Roma, la entronización del Hijo del Hombre, las setenta semanas continuas hasta Cristo y el 70 d. C. sin paréntesis artificiales.',
+  'tomo-4/exegesis-de-romanos-9-al-11':
+    'Remanente fiel por gracia, endurecimiento parcial, único olivo patriarcal y sentido modal de «todo Israel será salvo» en Cristo sin dos pueblos.',
+  'tomo-4/exegesis-de-1-y-2-tesalonicenses':
+    'La recepción cívica de la Parusía (apántēsis) en 1 Tesalonicenses 4 y el katéjon romano de 2 Tesalonicenses 2 frente al futurismo y Turrettini.',
+  'tomo-4/exegesis-de-2-pedro-3-y-1-corintios-15':
+    'Disolución apocalíptica en 2 Pedro 3 y reinado mediatorial junto a la resurrección corporal futura de 1 Corintios 15 frente al hiperpreterismo.',
+  'tomo-4/apologetica-comparativa-sistemas-escatologicos':
+    'Tabla comparativa y refutación bíblica del preterismo parcial frente al hiperpreterismo, dispensacionalismo, adventismo de 1844 y secta Shincheonji.'
 };

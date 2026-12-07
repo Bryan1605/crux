@@ -99,7 +99,7 @@ La diferencia entre ambos enfoques aparece solo al proyectar el alcance de la gr
 
 ---
 
-## 4.4 Síntesis del Bloque IV y mapa de fuentes
+## 4.4 Síntesis del Bloque VI y mapa de fuentes
 
 ### Seis tesis antropológicas y hamartiológicas fundamentales
 
@@ -120,17 +120,17 @@ La diferencia entre ambos enfoques aparece solo al proyectar el alcance de la gr
 ### Fuentes de estudio vinculadas en la biblioteca local
 
 - **Teología reformada clásica (Antropología, Caída, Resurrección y Juicio):**
-  - `Libros para Estudio/Escatología Turrentini/Francisci Turrettini opera.md`
-  - `Libros para Estudio/Escatología Turrentini/Tomo 4 de la edición de Edimburgo (1847–1848) de Francisci Turrettini Opera (Latín).md`
+  - Turrettini, Francisco, *Francisci Turrettini Opera* (ed. de Edimburgo, 1847–1848)
+  - Turrettini, Francisco, *De necessaria secessione nostra ab ecclesia Romana... Disputatio septima* (*Opera*, t. IV, Edimburgo, 1847–1848)
 - **Crítica directa al Preterismo Total (Hiperpreterismo):**
   - `Clases escritas/Clases escritas de preterismo (completo).md` (Nivel 1: Clases 1 y 12; Nivel 2: Clases 1, 19 y 20 sobre Rufat)
-  - `Libros para Estudio/Preterismo/Gilberto Miguel Rufat/Preterismo Total a la luz de la - Rufat, Gilberto Miguel.pdf`
-  - `Libros para Estudio/Preterismo/Gilberto Miguel Rufat/Escatología Bíblica de Génesis hasta Apocalipsis.pdf`
+  - Rufat, Gilberto Miguel, *Preterismo total a la luz de la Biblia*
+  - Rufat, Gilberto Miguel, *Escatología bíblica de Génesis hasta Apocalipsis*
 - **Evidencia histórica de la resurrección corporal de Cristo:**
-  - `Libros para Estudio/Apologetica/Habermas Gary R y Licona Michael R (2004) - El Caso de la Resurreccion de Jesús.pdf`
-  - `Libros para Estudio/Apologetica/Fe Razonable - Apologetica y Veracidad Cristiana - William Lane Craig.pdf`
+  - Habermas, Gary R. y Licona, Michael R., *El caso de la resurrección de Jesús* (2004)
+  - Craig, William Lane, *Fe razonable: Apologética y veracidad cristiana*
 
 ---
 
-**Bloque anterior:** *Bloque III · Teología Propia: Soberanía, Pacto y Juicio en la Historia* (`03-Teologia-Propia-Soberania-Pacto-y-Juicio.md`).  
-**Siguiente bloque del Tomo I:** *Bloque V · Cristología: El Rey Entronizado y Vindicado* (`05-Cristologia-Rey-Entronizado-y-Vindicado.md`).
+**Bloque anterior:** *Bloque V · Angelología y Demonología Pactual* (`03C-Angelologia-y-Demonologia-Pactual.md`).  
+**Siguiente bloque del Tomo I:** *Bloque VII · Cristología: El Rey Entronizado y Vindicado* (`05-Cristologia-Rey-Entronizado-y-Vindicado.md`).

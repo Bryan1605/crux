@@ -219,18 +219,18 @@ Dentro de la ortodoxia preterista parcial, el estudiante encontrará autores de 
 
 - **Base narrativa y clases del curso:** `Clases escritas/Clases escritas de preterismo (completo).md` (Nivel 1: Clases 1–4 y 12; Nivel 2: Clases 1–3 sobre Rufat).
 - **Hermenéutica y método exegético:**
-  - `Libros para Estudio/Hermenéutica y Exégetica Bíblica/Falacias Exegeticas - Da Carson.pdf`
-  - `Libros para Estudio/Hermenéutica y Exégetica Bíblica/Exegesis_del_Nuevo_Testamento_Gordon_Fee.pdf`
-  - `Libros para Estudio/Hermenéutica y Exégetica Bíblica/La Lectura Eficaz de la Biblia- Gordon d Fee.pdf`
-  - `Libros para Estudio/Hermenéutica y Exégetica Bíblica/Jose M Martinez Hermeneutica Biblica.pdf`
-  - `Libros para Estudio/Hermenéutica y Exégetica Bíblica/Michael J Gorman -  Elementos de Exegesis Biblica.pdf`
-  - `Libros para Estudio/Preterismo/Gilberto Miguel Rufat/Reglas de interpretación bíblica Principios de Hermenéutica.pdf`
+  - Carson, D. A., *Falacias exegéticas*
+  - Fee, Gordon D., *Exégesis del Nuevo Testamento*
+  - Fee, Gordon D. y Stuart, Douglas, *La lectura eficaz de la Biblia*
+  - Martínez, José M., *Hermenéutica bíblica*
+  - Gorman, Michael J., *Elementos de exégesis bíblica*
+  - Rufat, Gilberto Miguel, *Reglas de interpretación bíblica: Principios de hermenéutica*
 - **Teología del Apocalipsis y diálogo milenial:**
-  - `Libros para Estudio/Literatura Apocalíptica/The Theology Of The Book Of Revelation - RichardBauckham.pdf`
-  - `Libros para Estudio/Literatura Apocalíptica/Apocalipsis Comentario - Exegetico Baker - Sobre El N T Thomas R Schreiner.pdf`
-  - `Libros para Estudio/Preterismo/Gentry Kenneth L - 2013 - Cuatro Puntos de Vista Sobre el Apocalipsis.pdf`
-  - `Libros para Estudio/Preterismo/Gilberto Miguel Rufat/Preterismo Total a la luz de la - Rufat, Gilberto Miguel.pdf`
-  - `Libros para Estudio/Preterismo/Gilberto Miguel Rufat/Escatología Bíblica de Génesis hasta Apocalipsis.pdf`
+  - Bauckham, Richard, *The Theology of the Book of Revelation*
+  - Schreiner, Thomas R., *Apocalipsis* (Comentario Exegético Baker sobre el Nuevo Testamento)
+  - Gentry, Kenneth L., Jr. (et al.), *Cuatro puntos de vista sobre el Apocalipsis* (2013)
+  - Rufat, Gilberto Miguel, *Preterismo total a la luz de la Biblia*
+  - Rufat, Gilberto Miguel, *Escatología bíblica de Génesis hasta Apocalipsis*
 
 ---
 

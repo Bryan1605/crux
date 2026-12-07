@@ -106,7 +106,7 @@ Dentro de la misma ortodoxia preterista parcial, autores notables como **Kenneth
 
 ---
 
-## 7.5 Síntesis del Bloque VII y mapa de fuentes
+## 7.5 Síntesis del Bloque X y mapa de fuentes
 
 ### Seis tesis eclesiológicas fundamentales
 
@@ -128,16 +128,16 @@ Dentro de la misma ortodoxia preterista parcial, autores notables como **Kenneth
 
 - **Eclesiología, Israel y las Bodas del Cordero:**
   - `Clases escritas/Clases escritas de preterismo (completo).md` (Nivel 1: Clases 4, 6, 10 y 12; Nivel 2: Clases 8, 18 y 19)
-  - `Libros para Estudio/Preterismo/Gilberto Miguel Rufat/Siete fundamentos de la iglesia de Jesucristo - Mateo 16.18-19.pdf`
-  - `Libros para Estudio/Preterismo/Gilberto Miguel Rufat/La Futura Restauración de Israel.pdf`
-  - `Libros para Estudio/Preterismo/Gilberto Miguel Rufat/Las Bodas del Cordero - Un comentario a Apocalipsis 19.pdf`
+  - Rufat, Gilberto Miguel, *Siete fundamentos de la iglesia de Jesucristo (Mateo 16:18–19)*
+  - Rufat, Gilberto Miguel, *La futura restauración de Israel*
+  - Rufat, Gilberto Miguel, *Las bodas del Cordero: Un comentario a Apocalipsis 19*
 - **Diálogo Amilenialismo vs. Postmilenialismo:**
-  - `Libros para Estudio/Preterismo/Gilberto Miguel Rufat/El milenio, antes o después de la segunda venida de Jesucristo.pdf`
-  - `Libros para Estudio/Preterismo/Gentry Kenneth L - 2013 - Cuatro Puntos de Vista Sobre el Apocalipsis.pdf`
-  - `Libros para Estudio/Preterismo/Días de Retribucion- David Chilton.pdf`
-  - `Libros para Estudio/Literatura Apocalíptica/Apocalipsis Comentario - Exegetico Baker - Sobre El N T Thomas R Schreiner.pdf`
+  - Rufat, Gilberto Miguel, *El milenio, antes o después de la segunda venida de Jesucristo*
+  - Gentry, Kenneth L., Jr. (et al.), *Cuatro puntos de vista sobre el Apocalipsis* (2013)
+  - Chilton, David, *Días de retribución*
+  - Schreiner, Thomas R., *Apocalipsis* (Comentario Exegético Baker sobre el Nuevo Testamento)
 
 ---
 
-**Bloque anterior:** *Bloque VI · Soteriología: El «Ya, pero Todavía No»* (`06-Soteriologia-Ya-pero-Todavia-No.md`).  
-**Siguiente bloque del Tomo I:** *Bloque VIII · Escatología: Juicio Histórico, Consumación y Apologética* (`08-Escatologia-Juicio-Historico-y-Consumacion.md`).
+**Bloque anterior:** *Bloque IX · Pneumatología: El Espíritu Santo en los Dos Siglos* (`06B-Pneumatologia-Espiritu-en-los-Dos-Siglos.md`).  
+**Siguiente bloque del Tomo I:** *Bloque XI · Ética Cristiana y Mandato Cultural* (`07B-Etica-Cristiana-y-Mandato-Cultural.md`).

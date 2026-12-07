@@ -104,7 +104,7 @@ Para ambos, sin embargo, la salvación individual sigue siendo idéntica en todo
 
 ---
 
-## 6.4 Síntesis del Bloque VI y mapa de fuentes
+## 6.4 Síntesis del Bloque VIII y mapa de fuentes
 
 ### Seis tesis soteriológicas fundamentales
 
@@ -125,16 +125,16 @@ Para ambos, sin embargo, la salvación individual sigue siendo idéntica en todo
 ### Fuentes de estudio vinculadas en la biblioteca local
 
 - **Soteriología de la gracia, seguridad eterna y comentario a Romanos:**
-  - `Libros para Estudio/Rufat variados/Las Doctrinas de la Gracia - Una introducción a la teología reformada.pdf`
-  - `Libros para Estudio/Rufat variados/El Evangelio de la Gracia - Un comentario a la carta a los Romanos.pdf`
-  - `Libros para Estudio/Rufat variados/Puede perderse la salvación.pdf`
+  - Rufat, Gilberto Miguel, *Las doctrinas de la gracia: Introducción a la teología reformada*
+  - Rufat, Gilberto Miguel, *El evangelio de la gracia: Comentario a Romanos*
+  - Rufat, Gilberto Miguel, *¿Puede perderse la salvación?*
 - **Las dos resurrecciones y crítica al hiperpreterismo:**
   - `Clases escritas/Clases escritas de preterismo (completo).md` (Nivel 1: Clases 1, 10 y 12; Nivel 2: Clases 1, 19 y 20 sobre Rufat)
-  - `Libros para Estudio/Preterismo/Gilberto Miguel Rufat/Preterismo Total a la luz de la - Rufat, Gilberto Miguel.pdf`
-  - `Libros para Estudio/Preterismo/Gilberto Miguel Rufat/El milenio, antes o después de la segunda venida de Jesucristo.pdf`
-  - `Libros para Estudio/Escatología Turrentini/Francisci Turrettini opera.md`
+  - Rufat, Gilberto Miguel, *Preterismo total a la luz de la Biblia*
+  - Rufat, Gilberto Miguel, *El milenio, antes o después de la segunda venida de Jesucristo*
+  - Turrettini, Francisco, *Francisci Turrettini Opera* (ed. de Edimburgo, 1847–1848)
 
 ---
 
-**Bloque anterior:** *Bloque V · Cristología: El Rey Entronizado y Vindicado* (`05-Cristologia-Rey-Entronizado-y-Vindicado.md`).  
-**Siguiente bloque del Tomo I:** *Bloque VII · Eclesiología: El Israel Reconstituido y el Nuevo Templo* (`07-Eclesiologia-Israel-Reconstituido-y-Templo.md`).
+**Bloque anterior:** *Bloque VII · Cristología: El Rey Entronizado y Vindicado* (`05-Cristologia-Rey-Entronizado-y-Vindicado.md`).  
+**Siguiente bloque del Tomo I:** *Bloque IX · Pneumatología: El Espíritu en los Dos Siglos* (`06B-Pneumatologia-Espiritu-en-los-Dos-Siglos.md`).

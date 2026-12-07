@@ -227,6 +227,10 @@ export default function Home() {
                 Explorar la biblioteca
               </a>
             </div>
+            <p className="hero__eeat">
+              Método histórico-gramatical · Cotejo directo con Biblia Hebrea, Codex Sinaiticus y Padres de la Iglesia ·{' '}
+              <Link to="/autor/">Sobre el autor</Link>
+            </p>
           </div>
 
           <div className="hero__stage" ref={stageRef}>
@@ -256,7 +260,7 @@ export default function Home() {
         </section>
       )}
 
-      {/* 3. Teología Sistemática del Preterismo Parcial (3 tomos, 38 capítulos) */}
+      {/* 3. Teología Sistemática del Preterismo Parcial (4 tomos, 47 capítulos) */}
       <section className="section section--alt teo-home" aria-labelledby="teologia-home-title">
         <div className="container">
           <div className="home-head home-head--split">
@@ -269,7 +273,7 @@ export default function Home() {
               </p>
             </div>
             <Link className="btn btn--ghost teo-home__all" to="/teologia/">
-              Abrir Teología Sistemática <Flecha />
+              Explorar los 4 tomos de Teología Sistemática <Flecha />
             </Link>
           </div>
 
@@ -328,7 +332,7 @@ export default function Home() {
                     {DESTACADO.minutes ? ` · ${DESTACADO.minutes} min` : ''}
                   </span>
                   <Link className="home-link" to={`/estudio/${DESTACADO.slug}/`}>
-                    Leer ficha <Flecha />
+                    Leer estudio: {DESTACADO.shortTitle || DESTACADO.title} <Flecha />
                   </Link>
                 </div>
               </aside>

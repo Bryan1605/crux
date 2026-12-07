@@ -136,15 +136,15 @@ Una bibliología preterista parcial debe blindar la **vigencia contemporánea** 
 
 - **Base narrativa y debate de datación:**
   - `Clases escritas/Clases escritas de preterismo (completo).md` (Nivel 1: Clases 1 y 3; Nivel 2: Clases 1–3 y 10 sobre Rufat)
-  - `Libros para Estudio/Preterismo/Gentry Jr Kenneth L - 2022 - La Caida de Jerusalen.pdf`
-  - `Libros para Estudio/Preterismo/Gilberto Miguel Rufat/Verdades centrales de la Biblia.pdf`
-  - `Libros para Estudio/Rufat variados/La profecía de las setenta semas de Daniel - Gilberto Miguel Rufat.pdf`
+  - Gentry, Kenneth L., Jr., *La caída de Jerusalén* (2022)
+  - Rufat, Gilberto Miguel, *Verdades centrales de la Biblia*
+  - Rufat, Gilberto Miguel, *La profecía de las setenta semanas de Daniel*
 - **Contrapunto académico y exégesis del Apocalipsis:**
-  - `Libros para Estudio/Literatura Apocalíptica/Apocalipsis Comentario - Exegetico Baker - Sobre El N T Thomas R Schreiner.pdf`
-  - `Libros para Estudio/Literatura Apocalíptica/The Theology Of The Book Of Revelation - RichardBauckham.pdf`
+  - Schreiner, Thomas R., *Apocalipsis* (Comentario Exegético Baker sobre el Nuevo Testamento)
+  - Bauckham, Richard, *The Theology of the Book of Revelation*
 - **Hermenéutica e inspiración:**
-  - `Libros para Estudio/Hermenéutica y Exégetica Bíblica/Exegesis_del_Nuevo_Testamento_Gordon_Fee.pdf`
-  - `Libros para Estudio/Hermenéutica y Exégetica Bíblica/Jose M Martinez Hermeneutica Biblica.pdf`
+  - Fee, Gordon D., *Exégesis del Nuevo Testamento*
+  - Martínez, José M., *Hermenéutica bíblica*
 
 ---
 

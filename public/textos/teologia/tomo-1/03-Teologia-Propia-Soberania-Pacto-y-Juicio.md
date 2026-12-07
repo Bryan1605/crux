@@ -119,17 +119,17 @@ La historia no está en manos ni de Jerusalén ni de Roma: **solo Cristo es *«e
 ### Fuentes de estudio vinculadas en la biblioteca local
 
 - **Teología reformada clásica de la Providencia y Juicio:**
-  - `Libros para Estudio/Escatología Turrentini/Francisci Turrettini opera.md`
-  - `Libros para Estudio/Escatología Turrentini/Tomo 4 de la edición de Edimburgo (1847–1848) de Francisci Turrettini Opera (Latín).md`
+  - Turrettini, Francisco, *Francisci Turrettini Opera* (ed. de Edimburgo, 1847–1848)
+  - Turrettini, Francisco, *De necessaria secessione nostra ab ecclesia Romana... Disputatio septima* (*Opera*, t. IV, Edimburgo, 1847–1848)
 - **Pacto, Levítico, Deuteronomio 32 y teofanía de las nubes:**
   - `Clases escritas/Clases escritas de preterismo (completo).md` (Nivel 1: Clases 2, 4 y 12; Nivel 2: Clases 4, 7, 15, 16 y 18)
-  - `Libros para Estudio/Preterismo/Gilberto Miguel Rufat/El cántico profético de Moisés - Deuteronomio 32.1-47.pdf`
-  - `Libros para Estudio/Preterismo/Gilberto Miguel Rufat/Introducción al libro de Levítico.pdf`
-  - `Libros para Estudio/Preterismo/Gilberto Miguel Rufat/El libro de Zacarias_ Una profe - Gilberto Miguel Rufat.pdf`
-  - `Libros para Estudio/Preterismo/Gilberto Miguel Rufat/La venida del Hijo del Hombre en las nubes.pdf`
-  - `Libros para Estudio/Preterismo/Gilberto Miguel Rufat/Escatología Bíblica de Génesis hasta Apocalipsis.pdf`
+  - Rufat, Gilberto Miguel, *El cántico profético de Moisés: Deuteronomio 32:1–47*
+  - Rufat, Gilberto Miguel, *Introducción al libro de Levítico*
+  - Rufat, Gilberto Miguel, *El libro de Zacarías: Una profecía*
+  - Rufat, Gilberto Miguel, *La venida del Hijo del Hombre en las nubes*
+  - Rufat, Gilberto Miguel, *Escatología bíblica de Génesis hasta Apocalipsis*
 
 ---
 
 **Bloque anterior:** *Bloque II · Bibliología: Revelación, Pactos y Cierre del Canon* (`02-Bibliologia-Revelacion-Pactos-y-Canon.md`).  
-**Siguiente bloque del Tomo I:** *Bloque IV · Antropología y Hamartiología: Unidad Psicosomática y Muerte* (`04-Antropologia-y-Hamartiologia-Creacion-y-Muerte.md`).
+**Siguiente bloque del Tomo I:** *Bloque IV · Teología del Pacto: Federalismo y Continuidad entre Israel y la Iglesia* (`03B-Teologia-del-Pacto-Federalismo-y-Continuidad.md`).

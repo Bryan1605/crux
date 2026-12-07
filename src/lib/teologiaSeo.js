@@ -7,13 +7,13 @@ import { TEOLOGIA_CHAPTER_DESCRIPTIONS } from './teologiaDescriptions.js';
 
 export const TEOLOGIA_DEFAULT_DATES = {
   published: '2026-11-15',
-  updated: '2026-12-06'
+  updated: '2026-12-07'
 };
 
 export const teologiaSeo = brand => ({
   title: `Teología Sistemática del Preterismo Parcial — ${brand}`,
   description:
-    'Obra completa en tres tomos: arquitectura doctrinal amilenial de los Dos Siglos, comentario exegético versículo por versículo al Apocalipsis (caps. 1–22) y comentario sinóptico al Discurso del Monte de los Olivos (Mt 24–25, Mc 13, Lc 21).'
+    'Obra completa en cuatro tomos: arquitectura doctrinal de los Dos Siglos, Apocalipsis completo, Monte de los Olivos, textos críticos y apologética comparativa.'
 });
 
 function fitDescription(text, min = 150, max = 160) {

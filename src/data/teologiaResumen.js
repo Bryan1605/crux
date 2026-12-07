@@ -1,12 +1,12 @@
 /**
- * Resumen estático de los 3 tomos de Teología Sistemática (`public/textos/teologia/index.json`),
+ * Resumen estático de los 4 tomos de Teología Sistemática (`public/textos/teologia/index.json`),
  * usado en la portada para acceso directo sin esperar un fetch inicial.
  */
 export const TEOLOGIA_TOTALS = {
-  volumes: 3,
-  chapters: 38,
-  words: 129219,
-  hours: 10
+  volumes: 4,
+  chapters: 47,
+  words: 143421,
+  hours: 11
 };
 
 export const TEOLOGIA_TOMOS = [
@@ -15,9 +15,9 @@ export const TEOLOGIA_TOMOS = [
     num: 'I',
     shortLabel: 'Tomo I · Sistemática',
     title: 'Teología Sistemática del Preterismo Parcial',
-    subtitle: 'Bloques I al VIII, Pneumatología y Glosario Técnico',
-    chapterCount: 10,
-    words: 32778,
+    subtitle: 'Bloques I al XII (Pactos, Angelología, Pneumatología y Ética) + Glosario',
+    chapterCount: 13,
+    words: 37609,
     cover: '/img/teologia/tomo-1-arquitectura.webp'
   },
   {
@@ -39,5 +39,15 @@ export const TEOLOGIA_TOMOS = [
     chapterCount: 6,
     words: 23786,
     cover: '/img/teologia/tomo-3-sinopticos.webp'
+  },
+  {
+    id: 'tomo-4',
+    num: 'IV',
+    shortLabel: 'Tomo IV · Textos Críticos y Apologética',
+    title: 'Escatología Futura, Textos Críticos y Apologética Comparativa',
+    subtitle: 'Consumación final, Daniel 9, Romanos 9–11, 1–2 Tesalonicenses, 2 Pedro 3 y sistemas',
+    chapterCount: 6,
+    words: 9371,
+    cover: '/img/teologia/tomo-1-arquitectura.webp'
   }
 ];

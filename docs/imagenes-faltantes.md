@@ -14,8 +14,8 @@ Catálogo completo de todas las ilustraciones pendientes de generar para la web,
 | **P2** | Escenas de vida faltantes de Personajes (13 fichas) | **46** | `16:9` (`1600×900`) |
 | **P3** | Concilios Ecuménicos (`content/concilios.json`) | **8** | `16:9` (`1600×900`) |
 | **P4** | Fascículos de Apologética (`3` activos + `6` próximos) | **9** | `16:9` (`1600×900`) |
-| **P5** | Cabeceras de categorías y estudio Turrettini | **5** | `16:9` (`1600×900`) |
-| **Total** | | **77** | |
+| **P5** | Cabeceras de categorías, Turrettini y portada Tomo IV | **6** | `16:9` (`1600×900`) |
+| **Total** | | **78** | |
 
 ---
 
@@ -156,7 +156,7 @@ Guardar en `src/assets/imgs/Apologetica/` → `public/img/apologetica/` (`16:9`,
 
 ---
 
-## Prioridad 5 — Categorías y Estudio Resumen de Turrettini (`5` imágenes)
+## Prioridad 5 — Categorías, Turrettini y Portada Tomo IV (`6` imágenes)
 
 Guardar en `src/assets/imgs/Categorias/` → `public/img/estudios/categorias/` (`16:9`, `1600×900`):
 
@@ -165,3 +165,4 @@ Guardar en `src/assets/imgs/Categorias/` → `public/img/estudios/categorias/` (
 3. **`parabolas-banner.webp`**: Semillas de trigo doradas cayendo sobre tierra fértil y lámpara de barro encendida al atardecer en Galilea.
 4. **`herramientas-banner.webp`**: Compás antiguo de bronce, léxico griego-hebreo abierto y pluma sobre escritorio de estudio oscuro.
 5. **`turrettini-resumen-banner.webp`**: Escritorio académico del siglo XVII en Ginebra con infolio abierto en latín junto a Biblia griega y reloj de péndulo en penumbra cálida (`16:9` panorámica para complementar la portada vertical `3:4` en `/estudio/06-apologetica--resumen-disputacion-septima-turrettini/`).
+6. **`public/img/teologia/tomo-4-critica-apologetica.webp`** (fuente `src/assets/imgs/Teologia/tomo-4-critica-apologetica.jpg`): Balanza de bronce clásico junto a cuatro pergaminos proféticos sellados y códice griego abierto bajo luz cenital dorada sobre mesa de piedra oscura (portada dedicada para el Tomo IV en `/teologia/`).

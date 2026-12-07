@@ -643,7 +643,7 @@ export default function MobileNav({ logo, logoAlt = 'Crux', items = [], lang = '
                         <Link
                           className="mnav-drawer__link"
                           to={link.href}
-                          aria-label={link.ariaLabel}
+                          title={link.ariaLabel}
                           onClick={() => closeDrawer(false)}
                         >
                           <span>{link.label}</span>

@@ -6,27 +6,27 @@
 
 | Término | Original | Campo semántico clave | Bloque en Tomo I |
 |---|---|---|---|
-| *Aiōn* | αἰών | Siglo, era o economía pactual | Bloque I, VII, VIII |
-| *Anástasis* | ἀνάστασις | Resurrección / levantamiento corporal o espiritual | Bloque V, VI, VIII |
-| *Apántēsis* | ἀπάντησις | Recibimiento oficial de un soberano que llega | Bloque VIII |
-| *Aparchē* | ἀπαρχή | Primicias de una cosecha asegurada | Bloque V, VI-B |
-| *Apokálypsis* | ἀποκάλυψις | Revelación, desvelamiento, manifestación | Bloque I, II, VIII |
-| *Arrabōn* | ἀρραβών | Arras, depósito jurídico garantizado | Bloque VI-B |
-| *Diathēkē* (*Berit*) | διαθήκη / בְּרִית | Pacto soberano o disposición testamentaria | Bloque II, III, VII |
-| *En táchei* | ἐν τάχει | En breve, prontamente, con rapidez | Bloque I, VIII |
-| *Engýs* | ἐγγύς | Cerca, inminente en el tiempo o espacio | Bloque I, VIII |
-| *Gē* (*Eretz*) | γῆ / אֶרֶץ | Tierra, país, territorio pactual o suelo | Bloque I, VII, VIII |
-| *Hierón* vs. *Naós* | ἱερόν / ναός | Recinto del Templo vs. Santuario o Iglesia | Bloque VII |
-| *Houtōs* | οὕτως | «Así», «de esta manera» (adverbio modal) | Bloque VII |
-| *Kainós* vs. *Néos* | καινός / νέος | Nuevo en cualidad/renovado vs. reciente en tiempo | Bloque IV, VIII |
-| *Kósmos* | κόσμος | Orden creado, humanidad caída u orden religioso | Bloque I, IV, VIII |
-| *Néfesh jayáh* | נֶפֶשׁ חַיָּה | Ser viviente psicosomático (alma viviente) | Bloque IV |
-| *Oikoumenē* | οἰκουμένη | Mundo habitado o ámbito del Imperio romano | Bloque I, VIII |
-| *Parousía* | παρουσία | Presencia, venida o visitación real (juicio o gloria) | Bloque I, V, VIII |
-| *Peri de* | περὶ δέ | «En cuanto a» (marcador de transición discursiva) | Bloque I, VIII |
-| *Stoicheia* | στοιχεῖα | Elementos básicos, rudimentos legales o cuerpos celestes | Bloque VIII |
-| *Syntéleia tou aiōnos* | συντέλεια τοῦ αἰῶνος | Consumación o cierre de la era/siglo | Bloque I, VIII |
-| *Yom YHWH* | יוֹם יְהוָה | Día del Señor: visitación judicial histórica o final | Bloque I, III, VIII |
+| *Aiōn* | αἰών | Siglo, era o economía pactual | Bloque I, X, XII |
+| *Anástasis* | ἀνάστασις | Resurrección / levantamiento corporal o espiritual | Bloque VII, VIII, XII |
+| *Apántēsis* | ἀπάντησις | Recibimiento oficial de un soberano que llega | Bloque XII |
+| *Aparchē* | ἀπαρχή | Primicias de una cosecha asegurada | Bloque VII, IX |
+| *Apokálypsis* | ἀποκάλυψις | Revelación, desvelamiento, manifestación | Bloque I, II, XII |
+| *Arrabōn* | ἀρραβών | Arras, depósito jurídico garantizado | Bloque IX |
+| *Diathēkē* (*Berit*) | διαθήκη / בְּרִית | Pacto soberano o disposición testamentaria | Bloque II, III, IV, X |
+| *En táchei* | ἐν τάχει | En breve, prontamente, con rapidez | Bloque I, XII |
+| *Engýs* | ἐγγύς | Cerca, inminente en el tiempo o espacio | Bloque I, XII |
+| *Gē* (*Eretz*) | γῆ / אֶרֶץ | Tierra, país, territorio pactual o suelo | Bloque I, X, XII |
+| *Hierón* vs. *Naós* | ἱερόν / ναός | Recinto del Templo vs. Santuario o Iglesia | Bloque X |
+| *Houtōs* | οὕτως | «Así», «de esta manera» (adverbio modal) | Bloque X |
+| *Kainós* vs. *Néos* | καινός / νέος | Nuevo en cualidad/renovado vs. reciente en tiempo | Bloque VI, XII |
+| *Kósmos* | κόσμος | Orden creado, humanidad caída u orden religioso | Bloque I, VI, XII |
+| *Néfesh jayáh* | נֶפֶשׁ חַיָּה | Ser viviente psicosomático (alma viviente) | Bloque VI |
+| *Oikoumenē* | οἰκουμένη | Mundo habitado o ámbito del Imperio romano | Bloque I, XII |
+| *Parousía* | παρουσία | Presencia, venida o visitación real (juicio o gloria) | Bloque I, VII, XII |
+| *Peri de* | περὶ δέ | «En cuanto a» (marcador de transición discursiva) | Bloque I, XII |
+| *Stoicheia* | στοιχεῖα | Elementos básicos, rudimentos legales o cuerpos celestes | Bloque XII |
+| *Syntéleia tou aiōnos* | συντέλεια τοῦ αἰῶνος | Consumación o cierre de la era/siglo | Bloque I, XII |
+| *Yom YHWH* | יוֹם יְהוָה | Día del Señor: visitación judicial histórica o final | Bloque I, III, XII |
 
 ---
 
@@ -90,7 +90,7 @@
 ### 12. *Houtōs* (οὕτως)
 - **Definición bíblica:** Adverbio modal de manera: «así», «de este modo», «de esta forma». No es por sí mismo equivalente a *tóte* («después», adverbio temporal de sucesión).
 - **Pasajes clave:** Ro 11:26 (*kai houtōs pas Israēl sōthēsetai*); Hch 7:8; 17:33; 1 Co 11:28.
-- **Función en el sistema:** Clave exegética de Romanos 11:26 (Bloque VII): indica el *método* histórico-pactual mediante el cual Dios salva a «todo Israel» (a través del injerto continuo de judíos y gentiles y la provocación a celos del remanente según el plan descrito en Ro 11:11–25), excluyendo una salvación étnica automática separada de la fe en Cristo o un regreso dispensacional al sistema levítico.
+- **Función en el sistema:** Clave exegética de Romanos 11:26 (Bloque X): indica el *método* histórico-pactual mediante el cual Dios salva a «todo Israel» (a través del injerto continuo de judíos y gentiles y la provocación a celos del remanente según el plan descrito en Ro 11:11–25), excluyendo una salvación étnica automática separada de la fe en Cristo o un regreso dispensacional al sistema levítico.
 
 ### 13. *Kainós* (καινός) vs. *Néos* (νέος)
 - **Definición bíblica:** *Néos* denota novedad cronológica o de origen reciente; *kainós* denota novedad cualitativa, renovación, restauración o transformación de algo existente.
@@ -105,7 +105,7 @@
 ### 15. *Néfesh jayáh* (נֶפֶשׁ חַיָּה)
 - **Definición bíblica:** «Ser viviente» o «alma viviente»; describe al ser humano íntegro como unidad psicosomática animada por el aliento de Dios, no como un espíritu encarcelado en un cuerpo malo.
 - **Pasajes clave:** Gn 1:20–24; 2:7 (citado como *psychēn zōsan* en 1 Co 15:45).
-- **Función en el sistema:** Fundamento antropológico (Bloque IV) contra cualquier dualismo gnóstico o espiritualización hiperpreterista: porque Dios creó al hombre como unidad de polvo y aliento, la redención definitiva exige también la resurrección del cuerpo físico (1 Co 15:44–49).
+- **Función en el sistema:** Fundamento antropológico (Bloque VI) contra cualquier dualismo gnóstico o espiritualización hiperpreterista: porque Dios creó al hombre como unidad de polvo y aliento, la redención definitiva exige también la resurrección del cuerpo físico (1 Co 15:44–49).
 
 ### 16. *Oikoumenē* (οἰκουμένη)
 - **Definición bíblica:** «El mundo habitado» o la ecúmene civilizada bajo administración imperial conocida en el Mediterráneo grecorromano.
@@ -120,12 +120,12 @@
 ### 18. *Peri de* (περὶ δέ)
 - **Definición bíblica:** Fórmula epistolar y discursiva de transición temática: «pero en cuanto a…», «respecto de…».
 - **Pasajes clave:** Mt 24:36 (*peri de tēs hēméras ekeinēs*); 1 Co 7:1, 25; 8:1; 12:1; 16:1; 1 Ts 4:9; 5:1.
-- **Función en el sistema:** Marcador estructural decisivo en el Discurso del Monte de los Olivos (Bloque I y VIII). Señala en Mateo 24:36 el cambio de tema entre la señal inminente y datable de Jerusalén dentro de aquella generación (vv. 4–34, «todas estas cosas» cercanas como la higuera) y «aquel día y hora» desconocido por los ángeles y por el Hijo respecto de la consumación final (24:36–25:46).
+- **Función en el sistema:** Marcador estructural decisivo en el Discurso del Monte de los Olivos (Bloque I y XII). Señala en Mateo 24:36 el cambio de tema entre la señal inminente y datable de Jerusalén dentro de aquella generación (vv. 4–34, «todas estas cosas» cercanas como la higuera) y «aquel día y hora» desconocido por los ángeles y por el Hijo respecto de la consumación final (24:36–25:46).
 
 ### 19. *Stoicheia* (στοιχεῖα)
 - **Definición bíblica:** «Elementos», «principios rudimentarios» o componentes básicos de un orden (en Pablo designa invariablemente los rudimentos o principios elementales del sistema legal-cósmico antiguo bajo tutela mosaica o pagana; en el griego clásico y helenístico también designa los cuatro elementos físicos o los astros).
 - **Pasajes clave:** Gá 4:3, 9; Col 2:8, 20; He 5:12; 2 P 3:10, 12.
-- **Función en el sistema:** En 2 Pedro 3:10–12 (Bloque VIII) explica por qué la disolución de los *stoicheia* con fuego describe ante todo el juicio purificador de Dios que desmantela el orden caído (sea leído como rudimentos de la edad antigua o como elementos cósmicos que pasan por el crisol de la renovación, en paralelo con el diluvio de 2 P 3:6) para dar paso a la tierra donde mora la justicia.
+- **Función en el sistema:** En 2 Pedro 3:10–12 (Bloque XII) explica por qué la disolución de los *stoicheia* con fuego describe ante todo el juicio purificador de Dios que desmantela el orden caído (sea leído como rudimentos de la edad antigua o como elementos cósmicos que pasan por el crisol de la renovación, en paralelo con el diluvio de 2 P 3:6) para dar paso a la tierra donde mora la justicia.
 
 ### 20. *Syntéleia tou aiōnos* (συντέλεια τοῦ αἰῶνος)
 - **Definición bíblica:** «Consumación» o «término conjunto» de una era (*aiōn*); designa el cierre progresivo o el punto culminante en que una época histórica da paso a otra, distinto de una mera aniquilación súbita (*télos* absoluto del planeta).

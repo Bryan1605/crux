@@ -295,7 +295,6 @@ export default function SiteNav({
                     key={`${activeGroup.id}-${lnk.href}-${i}`}
                     to={lnk.href}
                     className="snav__panel-link"
-                    aria-label={lnk.ariaLabel}
                     onClick={() => setOpenGroup(null)}
                   >
                     <span className="snav__panel-title">

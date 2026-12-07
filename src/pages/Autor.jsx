@@ -229,7 +229,7 @@ export default function Autor() {
               </div>
 
               <div className="autor-next__col">
-                <h3>Teología Sistemática (tres tomos)</h3>
+                <h3>Teología Sistemática (cuatro tomos)</h3>
                 <ul className="autor-next__list">
                   {TEOLOGIA_TOMOS.map(tomo => (
                     <li key={tomo.id}>
