@@ -1,8 +1,9 @@
 ---
 title: "Gobierno de la Iglesia"
+h1Busqueda: "Cómo se gobierna una iglesia local según el Nuevo Testamento"
 category: "01-fundamentos"
 subcategory: "La Iglesia"
-description: "El gobierno de la Iglesia no es democrático, ni papal, ni episcopal (1 Timoteo 3:1-7)."
+description: "Cómo organiza el Nuevo Testamento la iglesia local en 1 Timoteo 3 y Tito 1: pluralidad de ancianos, diáconos y el señorío único de Cristo."
 passage: "1 Timoteo 3:1-7"
 tags: ["fundamento", "eclesiologia"]
 aliases: []
@@ -61,6 +62,11 @@ En el NT, **obispo** (ἐπίσκοπος — *episkopos*), **anciano** (πρε�
 | 1 Tesalonicenses 5:12-13 | Reconozcan a los que trabajan entre ustedes |
 | Filipenses 1:1 | A los santos con sus obispos y diáconos |
 
+## Otras lecturas y testimonio histórico
+
+- **Modelos históricos de gobierno eclesiástico:** Las tradiciones cristianas han organizado estos textos bíblicos en tres grandes familias: el **episcopalismo** (un obispo sobre varias parroquias, desarrollado desde el siglo II), el **presbiterianismo** (ancianos locales en comunión con sínodos o presbiterios regionales, cf. Hch 15) y el **congregacionalismo** (autonomía de cada asamblea local bajo sus propios ancianos y diáconos).
+- **Evidencia neotestamentaria y patrística:** En el Nuevo Testamento, los términos *episkopos* («obispo/supervisor») y *presbyteros* («anciano») se usan de modo intercambiable para el mismo oficio colegiado en cada ciudad (Hch 20:17, 28; Tit 1:5-7). Al final del siglo I, la **Didajé** (cap. 15, en [la Biblia Patrística](/biblia/)) confirma esa doble estructura sencilla: *«Elegíos, pues, obispos y diáconos dignos del Señor, hombres mansos, no amantes del dinero, veraces y probados»*. Nuestra lectura prioriza la **pluralidad de ancianos** rendidos a la autoridad suprema de Cristo y a la Palabra escrita.
+
 ## 4. Aplicación práctica
 
 **¿Cómo reconocer un buen líder cristiano?**
@@ -75,7 +81,7 @@ En el NT, **obispo** (ἐπίσκοπος — *episkopos*), **anciano** (πρε�
 - Codicia ("la Bendición" como herramienta de poder)
 - Vida privada contradictoria con la pública
 - Falta de transparencia financiera
-- Aislamiento de accountability
+- Aislamiento y falta de rendición de cuentas
 
 **Laicos responsabilidades:**
 - Orar por sus líderes (Ef 6:18-19)

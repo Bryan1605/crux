@@ -1,13 +1,14 @@
 ---
 title: "El Amigo de Medianoche"
+h1Busqueda: "Qué enseña la parábola del amigo de medianoche en Lucas 11:5-8"
 category: "09-parabolas"
 subcategory: "Oracion"
-description: "En la cultura del antiguo Medio Oriente, la hospitalidad era un deber sagrado (Lucas 11:5-8)."
+description: "Exégesis de Lucas 11:5-8 sobre la hospitalidad en Oriente y la persistencia en la oración: confianza filial ante la generosidad del Padre."
 passage: "Lucas 11:5-8"
 tags: ["parabola", "oracion", "perseverancia", "luke"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica
@@ -18,7 +19,7 @@ updated: "2026-09-05"
 
 ## 2. Contexto histórico
 
-En la cultura del antiguo Medio Oriente, la hospitalidad era un deber sagrado. Un huésped inesperado a medianoche requería pan, pero el anfitrión no tenía provisiones. Pedir prestado a un vecino era común, pero a esa hora significaba despertar a toda la familia. El origo (gr. ὀργή) mencionado se refiere a la vergüenza social por negar ayuda, no a la ira divina.
+En la cultura del antiguo Medio Oriente, la hospitalidad era un deber sagrado. Un huésped inesperado a medianoche requería pan, pero el anfitrión no tenía provisiones. Pedir prestado a un vecino era común, pero a esa hora significaba despertar a toda la familia. En aquella cultura, negar hospitalidad a medianoche acarreaba vergüenza pública para toda la aldea.
 
 ## 3. Texto bíblico (NTV)
 
@@ -27,7 +28,7 @@ En la cultura del antiguo Medio Oriente, la hospitalidad era un deber sagrado. U
 ## 4. Exégesis
 
 ### La palabra clave: ἀναίδεια (anaideia)
-En griego, ἀναίδ🇪ΙΑ significa "descaro" o "persistencia vergonzosa". No se refiere a la vergüenza del que pide, sino a la persistencia que supera la resistencia del otro. Jesús usa esta imagen para enseñar que la oración perseverante prevalece.
+En griego, **ἀναίδεια** (*anaídeia*) significa "descaro" o "persistencia vergonzosa". No se refiere a la vergüenza del que pide, sino a la persistencia que supera la resistencia del otro. Jesús usa esta imagen para enseñar que la oración perseverante prevalece.
 
 ### El contraste con Dios
 La parábola tiene un argumento a menor: si un ser humano egoísta responde a la importunidad, ¡cuánto más el Padre celestial dará a quienes le pidan! La lógica es de menor a mayor (qal wahomer en rabínico).

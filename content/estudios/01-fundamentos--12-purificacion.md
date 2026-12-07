@@ -1,8 +1,9 @@
 ---
 title: "Purificación"
+h1Busqueda: "Cómo funciona la purificación diaria del creyente"
 category: "01-fundamentos"
 subcategory: "Santificación"
-description: "Purificación es el proceso por el cual Dios limpia al creyente del pecado que daña la comunión diaria (1 Juan 1:7-9)."
+description: "Qué significa la purificación continua en 1 Juan 1:7-9 y Juan 13:10: restauración de la comunión diaria del creyente cuando confiesa su pecado."
 passage: "1 Juan 1:7-9"
 tags: ["fundamento"]
 aliases: []

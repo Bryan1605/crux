@@ -1,5 +1,6 @@
 ---
 title: "Los dones del Espíritu Santo"
+h1Busqueda: "Qué son los dones del Espíritu Santo y para qué sirven"
 category: "01-fundamentos"
 subcategory: "Espíritu Santo"
 description: "Los dones del Espíritu Santo son habilidades sobrenaturales que el Espíritu distribuye a cada creyente para edificar la iglesia y servir a otros."

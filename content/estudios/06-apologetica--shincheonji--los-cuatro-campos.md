@@ -1,13 +1,14 @@
 ---
 title: "Los Cuatro Campos del Corazón — Clase Shincheonji"
+h1Busqueda: "Cómo reinterpreta Shincheonji la parábola de los cuatro campos"
 category: "06-apologetica"
 subcategory: "Shincheonji"
-description: "Clase del nivel introductorio de Shincheonji sobre la Parábola del Sembrador (Mateo 13, Marcos 4, Lucas 8) (Mateo 13:3-23)."
+description: "Análisis de la clase de Shincheonji sobre Mateo 13 y Lucas 8: cómo convierten la Parábola del Sembrador en un sistema de obras y control sectario."
 passage: "Mateo 13:3-23"
 tags: ["shincheonji/clase", "hermeneutica/alegorica", "doctrina/herejia"]
 aliases: ["Cuatro Campos del Corazón", "Parábola del Sembrador"]
 published: "2026-09-26"
-updated: "2026-09-26"
+updated: "2026-12-06"
 ---
 
 # Los Cuatro Campos del Corazón — Clase Shincheonji
@@ -70,10 +71,10 @@ Shincheonji reinterpreta la parábola como un **sistema de auto-esfuerzo**:
 
 ## Conexiones
 
-- La Parábola del Fuego — clase complementaria que retoma los 4 campos
-- Análisis Doctrinal — contexto del curso completo y hermenéutica de Marcos 4:10-12
-- Refutación Doctrinal — punto 3: refutación de los 4 campos
-- Santificación — contraste bíblico: la transformación es obra de Dios, no esfuerzo humano
+- [Dossier principal: 100 preguntas sobre Shincheonji](/apologetica/shincheonji/) — análisis completo del curso virtual.
+- [La Parábola del Fuego](/estudio/06-apologetica--shincheonji--la-parabola-del-fuego/) — clase complementaria que retoma los 4 campos.
+- [Refutación Doctrinal](/estudio/06-apologetica--shincheonji--refutacion-doctrinal/) — punto 3: refutación bíblica de los 4 campos.
+- [La Parábola del Sembrador](/estudio/09-parabolas--01-reino--01-el-sembrador/) — exégesis sana del pasaje sin código sectario.
 
 ---
 

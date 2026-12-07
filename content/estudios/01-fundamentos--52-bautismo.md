@@ -1,5 +1,6 @@
 ---
 title: "Bautismo"
+h1Busqueda: "Qué es el bautismo cristiano y qué simboliza"
 category: "01-fundamentos"
 subcategory: "La Iglesia"
 description: "El bautismo es el acto de obediencia público mediante el cual un creyente profesante se identifica con la muerte, sepultura y resurrección de Cristo."

@@ -1,8 +1,9 @@
 ---
 title: "Testigo de Jesús"
+h1Busqueda: "Qué significa ser testigo de Jesús en el mundo"
 category: "01-fundamentos"
 subcategory: "Identidad y servicio"
-description: "Un testigo de Jesús es alguien que habla de Cristo por experiencia personal (Hechos 1:8)."
+description: "Qué significa ser testigo de Jesús en Hechos 1:8: anunciar con fidelidad lo que Cristo ha hecho y dar testimonio en el poder del Espíritu Santo."
 passage: "Hechos 1:8"
 tags: ["fundamento", "discipulado"]
 aliases: []

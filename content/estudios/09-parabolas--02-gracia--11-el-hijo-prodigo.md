@@ -1,14 +1,15 @@
 ---
 title: "El Hijo Pródigo"
+h1Busqueda: "Qué enseña la parábola del hijo pródigo en Lucas 15:11-32"
 seoTitle: "El hijo pródigo: exégesis de Lucas 15 | Crux"
-description: "Estudio de Lucas 15:11-32 sobre los dos hijos perdidos y el padre compasivo: qué enseña Jesús a los fariseos sobre el arrepentimiento y el orgullo religioso."
+description: "Exégesis de Lucas 15:11-32 sobre los dos hijos perdidos y el padre compasivo: qué enseña Jesús a los fariseos sobre el arrepentimiento."
 category: "09-parabolas"
 subcategory: "Gracia"
 passage: "Lucas 15:11-32"
 tags: ["parabola", "gracia"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica
@@ -35,19 +36,19 @@ Pero el padre dijo a sus siervos: '¡Traigan rápidamente la mejor ropa y vísta
 El padre le dijo: 'Hijo, tú siempre has estado conmigo, y todo lo mío es tuyo. Pero era necesario celebrar y alegrarnos, porque este hermano tuyo estaba muerto, y ahora está vivo; estaba perdido, y ha sido encontrado.'"
 
 ## 4. Exégesis
-### El_viaje al país lejano ( searchData:13)
+### El viaje al país lejano (Lucas 15:13)
 La frase griega εἰς χώραν μακράν (eis chōran makran) literalmente "a un país distante" — sugiere separación espiritual de Israel y la Torah. El hijo se "dilapidó" (διεσκόρπισεν, dieskorpisen) todo — la raíz implica dispersión, no solo gasto.
 
-### El_surco de los cerdos ( searchData:15)
+### El hambre y los cerdos (Lucas 15:15)
 «ἐβόσκεν χοίρους» — el verbo βόσκω (boskō) implica alimentar/trigar. Un judío alimentando cerdos (animales impuros, Lev 11:7) representa la degradación absoluta: ritual, social y moral.
 
-### La Compasión del padre ( searchData:19)
+### La compasión del padre (Lucas 15:20)
 «ἐσπλαγχνίσθη» (esplanchnisthē) — del verbo σπλαγχνίζομαι, "sentir entrañas de compasión" — la misma palabra usada para la compasión de Jesús hacia las multitudes (Mt 9:36). El padre «corrió» (ἔδραμεν, edramen) — en la cultura del antiguo Oriente, un patriarca anciano no corría públicamente; lo hace porque ama más que la dignidad social.
 
-### El_anillo y las sandalias ( searchData:22-23)
+### El anillo y las sandalias (Lucas 15:22-23)
 El anillo (δακτύλιον, daktylion) era insignia de autoridad familiar. Las sandalias indicaban que no era esclavo (los esclavos iban descalzos). El becerro cebado (σιτευτόν, siteutón) era alimento de celebración de alta categoría. El padre no solo lo recibe; lo restaura a posición de hijo.
 
-### La parábola de los dos hijos ( searchData:31)
+### El hijo mayor ante la fiesta (Lucas 15:31)
 El padre nunca dice "tenías razón" al hijo mayor. Simplemente le recuerda que todo lo suyo sigue siendo suyo. El peligro del hijo mayor es el legalismo: obediencia sin relación, servicio sin amor.
 
 ## 5. Personajes

@@ -25,7 +25,14 @@
   ],
   "06-apologetica": [
     { "key": "Origenes Usa", "label": "Orígenes (EE. UU.)" },
-    { "key": "Shincheonji", "label": "Shincheonji" }
+    { "key": "Shincheonji", "label": "Shincheonji" },
+    { "key": "Refutaciones bíblicas", "label": "Refutaciones bíblicas" }
+  ],
+  "10-apocalipsis": [
+    { "key": "Acto I · Claves", "label": "Acto I · Claves", "lema": "Marco temporal, audiencia del siglo I y método" },
+    { "key": "Acto II · Iglesia y Trono", "label": "Acto II · Iglesia y Trono", "lema": "Las siete iglesias y la entronización del Cordero" },
+    { "key": "Acto III · Juicio y Bestias", "label": "Acto III · Juicio y Bestias", "lema": "Ciclos de juicio, Bestias, 666 y Babilonia" },
+    { "key": "Acto IV · Consumación", "label": "Acto IV · Consumación", "lema": "Milenio, Juicio Final, Tierra Nueva y errores" }
   ],
   "03-personajes": [
     { "key": "Apostoles", "label": "Apóstoles" }

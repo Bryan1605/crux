@@ -1,8 +1,9 @@
 ---
 title: "Legalismo de Francisco Israel"
-category: "01-fundamentos"
-subcategory: "Salvación"
-description: "A continuación se presenta el resumen, los puntos principales fundamentados en los versículos compartidos y la postura del autor Francisco Israel en su."
+h1Busqueda: "Por qué la obediencia cristiana no es una condición legalista para salvarse"
+category: "06-apologetica"
+subcategory: "Refutaciones bíblicas"
+description: "Respuesta bíblica a los argumentos de Francisco Israel contra la seguridad eterna: análisis de Gálatas, Santiago y la justificación por gracia."
 tags: ["estudio", "doctrina/soteriologia"]
 aliases: []
 published: "2026-09-26"

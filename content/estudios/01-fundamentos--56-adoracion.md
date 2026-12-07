@@ -1,5 +1,6 @@
 ---
 title: "Adoración"
+h1Busqueda: "Qué es la verdadera adoración en espíritu y verdad"
 category: "01-fundamentos"
 subcategory: "La Iglesia"
 description: "La adoración es la respuesta total del ser humano a la naturaleza y obras de Dios. No es un estilo musical, un lugar sagrado o una hora del domingo."
@@ -35,7 +36,7 @@ No "en emoción" ni "en experiencia subjetiva". **En espíritu** significa:
 ### "En verdad" — ἐν ἀληθείᾳ (*en alētheia*)
 **Conforme a la verdad de Dios** — no en tradiciones humanas ni en fabricaciones:
 - **Basada en la Escritura**: adoramos como Él dice, no como nos gusta
-- **Con sinceridad**: no hipocresía, no表演
+- **Con sinceridad**: no hipocresía, no actuación
 - **Con conocimiento**: "mi pueblo perece por falta de conocimiento" (Os 4:6)
 
 ### La adoración en el AT vs NT

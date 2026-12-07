@@ -1,13 +1,14 @@
 ---
 title: "La lámpara debajo del almud"
+h1Busqueda: "Qué significa poner la lámpara debajo del almud en Mateo 5:14-16"
 category: "09-parabolas"
 subcategory: "Vida Cristiana"
-description: "Mateo sitúa la parábola en el Sermón del Monte, como continuación de la imagen de la sal y la luz (Mateo 5:14-15)."
+description: "Exégesis de Mateo 5:14-16 y Marcos 4:21 sobre la lámpara bajo el almud: testimonio público de la fe y buenas obras para gloria del Padre."
 passage: "Mateo 5:14-15"
 tags: ["parabola", "vida-cristiana"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica

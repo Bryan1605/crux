@@ -1,18 +1,20 @@
 ---
 title: "La carta de Judas — Estudio completo"
+h1Busqueda: "Qué enseña la carta de Judas en la Biblia: resumen y estudio"
 category: "02-libros-biblicos"
-description: "La carta de Judas es un escrito breve de 25 versículos, ubicado en el NT entre las cartas de Juan y el Apocalipsis."
+description: "Estudio completo de la Carta de Judas (25 versículos): estructura, defensa de la fe apostólica, retratos de falsos maestros y citas de Enoc."
+passage: "Judas 1:3-4"
 tags: ["estudio", "carta", "judas"]
 aliases: ["Carta de Judas", "Epístola de Judas", "Judas 1"]
 published: "2026-09-26"
-updated: "2026-09-26"
+updated: "2026-12-06"
 ---
 
 # La carta de Judas — Estudio completo
 
 ## 1. Identificación del texto
 
-La carta de Judas es un escrito breve de **25 versículos**, ubicado en el NT entre las cartas de Juan y el Apocalipsis. No es la más corta del NT (2 Juan tiene 13 versículos y 3 Juan, 15), pero sí una de las más breves. `[Estudio]`
+La carta de Judas es un escrito breve de **25 versículos**, ubicado en el NT entre las cartas de Juan y el Apocalipsis. No es la más corta del NT (2 Juan tiene 13 versículos y 3 Juan, 15), pero sí una de las más breves.
 
 | Dato | Contenido | Versículo |
 |:---|:---|:---|
@@ -21,13 +23,13 @@ La carta de Judas es un escrito breve de **25 versículos**, ubicado en el NT en
 | **Bendición inicial** | "misericordia, paz y amor" | v.2 |
 | **Cierre** | Doxología (vv.24-25) | v.24-25 |
 
-**Nota sobre el autor**: la carta se firma "Judas... hermano de Santiago". El NT **no** aclara si es el apóstol Judas (Lucas 6:16; Hechos 1:13) o Judas, hermano del Señor (Mateo 13:55; Marcos 6:3). Ver Judas Tadeo. `[Estudio]`
+**Nota sobre el autor**: la carta se firma "Judas... hermano de Santiago". El NT **no** aclara si es el apóstol Judas (Lucas 6:16; Hechos 1:13) o Judas, hermano del Señor (Mateo 13:55; Marcos 6:3). Ver Judas Tadeo.
 
-**Sobre los destinatarios**: a diferencia de otras cartas, **no** se dirige a una iglesia concreta (no hay "a la iglesia en..."). Se dirige a "todos los que han sido llamados" — un escrito de alcance general. `[NTV]`
+**Sobre los destinatarios**: a diferencia de otras cartas, **no** se dirige a una iglesia concreta (no hay "a la iglesia en..."). Se dirige a "todos los que han sido llamados" — un escrito de alcance general.
 
 ## 2. Estructura
 
-La carta se ordena en **cuatro movimientos**: `[Estudio]`
+La carta se ordena en **cuatro movimientos**:
 
 | # | Movimiento | Versículos | Contenido |
 |:---|:---|:---|:---|
@@ -38,11 +40,11 @@ La carta se ordena en **cuatro movimientos**: `[Estudio]`
 
 ## 3. El motivo: defender la fe entregada (v.3-4)
 
-El autor empieza confesando un **cambio de plan**. Quería escribir sobre "la salvación que compartimos", pero la situación lo obliga a otra cosa: `[NTV]`
+El autor empieza confesando un **cambio de plan**. Quería escribir sobre "la salvación que compartimos", pero la situación lo obliga a otra cosa:
 
-> "Queridos amigos, con gran anhelo tenía pensado escribirles acerca de la salvación que compartimos. Sin embargo, ahora me doy cuenta de que **debo escribirles sobre otro tema** para rogarles que **defiendan la fe que Dios ha confiado una vez y para siempre a su pueblo santo**." (v.3) `[NTV]`
+> "Queridos amigos, con gran anhelo tenía pensado escribirles acerca de la salvación que compartimos. Sin embargo, ahora me doy cuenta de que **debo escribirles sobre otro tema** para rogarles que **defiendan la fe que Dios ha confiado una vez y para siempre a su pueblo santo**." (v.3)
 
-Tres ideas clave en un solo versículo: `[Estudio]`
+Tres ideas clave en un solo versículo:
 
 | Expresión | Sentido |
 |:---|:---|
@@ -54,13 +56,13 @@ Tres ideas clave en un solo versículo: `[Estudio]`
 
 El motivo inmediato es una **infiltración**:
 
-> "algunas personas que no tienen a Dios **se han infiltrado en sus iglesias** diciendo que la maravillosa gracia de Dios nos permite llevar una **vida inmoral**... han **negado a Jesucristo, nuestro único Dueño y Señor**." (v.4) `[NTV]`
+> "algunas personas que no tienen a Dios **se han infiltrado en sus iglesias** diciendo que la maravillosa gracia de Dios nos permite llevar una **vida inmoral**... han **negado a Jesucristo, nuestro único Dueño y Señor**." (v.4)
 
-Se describe así una herejía de **libertinaje**: convertir la gracia en permiso para el pecado. La carta no discute teoría, sino conducta. `[Estudio]`
+Se describe así una herejía de **libertinaje**: convertir la gracia en permiso para el pecado. La carta no discute teoría, sino conducta.
 
 ### 4.1 El perfil completo
 
-La carta acumula descripciones a lo largo de todo el texto: `[NTV]`
+La carta acumula descripciones a lo largo de todo el texto:
 
 | Versículo | Rasgo |
 |:---|:---|
@@ -74,7 +76,7 @@ La carta acumula descripciones a lo largo de todo el texto: `[NTV]`
 
 ## 5. Los tres juicios del pasado (v.5-7)
 
-Antes de retratar a los falsos, la carta pone **tres precedentes de juicio**: `[NTV]`
+Antes de retratar a los falsos, la carta pone **tres precedentes de juicio**:
 
 | # | Caso | Contenido | Versículo |
 |:---|:---|:---|:---|
@@ -82,31 +84,31 @@ Antes de retratar a los falsos, la carta pone **tres precedentes de juicio**: `[
 | 2 | **Los ángeles** | "no se mantuvieron dentro de los límites... Dios los ha tenido encadenados en prisiones de oscuridad" | v.6 |
 | 3 | **Sodoma y Gomorra** | "llenas de inmoralidad y de toda clase de perversión sexual... destruidas con fuego" | v.7 |
 
-El patrón es constante: **haber sido rescatado no excusa la infidelidad posterior**. `[Estudio]`
+El patrón es constante: **haber sido rescatado no excusa la infidelidad posterior**.
 
 ### 5.1 Una variante importante: "Jesús" o "el Señor" (v.5)
 
-La NTV lee "**Jesús** primero rescató de Egipto a la nación de Israel". Su nota al pie `[b]` advierte: "**Igual que en los mejores manuscritos; otros manuscritos dicen [el] Señor, o Dios, o Cristo; uno de ellos dice Dios Cristo**". `[NTV]`
+La NTV lee "**Jesús** primero rescató de Egipto a la nación de Israel". Su nota al pie `[b]` advierte: "**Igual que en los mejores manuscritos; otros manuscritos dicen [el] Señor, o Dios, o Cristo; uno de ellos dice Dios Cristo**".
 
-Es un caso textual notable: el sujeto del éxodo es, según la lectura escogida por la NTV, **Jesús mismo**. `[Estudio]`
+Es un caso textual notable: el sujeto del éxodo es, según la lectura escogida por la NTV, **Jesús mismo**.
 
 ## 6. Miguel y el cuerpo de Moisés (v.9)
 
 Un pasaje singular:
 
-> "Pero **ni siquiera Miguel**, uno de los ángeles más poderosos, se atrevió a acusar al diablo de blasfemia, sino que simplemente le dijo: **¡Que el Señor te reprenda!** (Esto ocurrió cuando Miguel disputaba con el diablo acerca del **cuerpo de Moisés**)." (v.9) `[NTV]`
+> "Pero **ni siquiera Miguel**, uno de los ángeles más poderosos, se atrevió a acusar al diablo de blasfemia, sino que simplemente le dijo: **¡Que el Señor te reprenda!** (Esto ocurrió cuando Miguel disputaba con el diablo acerca del **cuerpo de Moisés**)." (v.9)
 
-La nota `[d]` aclara: "En griego **Miguel, el arcángel**". `[NTV]`
+La nota `[d]` aclara: "En griego **Miguel, el arcángel**".
 
 ### 6.1 Fuente no señalada
 
-El episodio del cuerpo de Moisés **no está en el AT**. Proviene de literatura judía posterior. La NTV, sin embargo, **no señala aquí su fuente** — a diferencia de lo que hace en el v.14 (ver sección 7). `[Estudio]`
+El episodio del cuerpo de Moisés **no está en el AT**. Proviene de literatura judía posterior. La NTV, sin embargo, **no señala aquí su fuente** — a diferencia de lo que hace en el v.14 (ver sección 7).
 
 ## 7. Caín, Balaam y Coré (v.11)
 
 Tres nombres del AT condensan tres formas de maldad:
 
-> "¡Qué aflicción les espera! Pues siguen los pasos de **Caín**, quien mató a su hermano. Al igual que **Balaam**, engañan a la gente por dinero; y, como **Coré**, perecen en su propia rebelión." (v.11) `[NTV]`
+> "¡Qué aflicción les espera! Pues siguen los pasos de **Caín**, quien mató a su hermano. Al igual que **Balaam**, engañan a la gente por dinero; y, como **Coré**, perecen en su propia rebelión." (v.11)
 
 | Nombre | Falta | Patrón |
 |:---|:---|:---|
@@ -127,15 +129,15 @@ La carta describe a estas personas con una ráfaga de **imágenes**:
 | **Olas violentas** | "arrojan la espuma de sus actos vergonzosos" | v.13 |
 | **Estrellas sin rumbo** | "condenadas para siempre a la más negra oscuridad" | v.13 |
 
-La nota `[e]` de la NTV anota sobre los arrecifes: "O **son contaminantes** entre ustedes; o **son manchas**." `[NTV]`
+La nota `[e]` de la NTV anota sobre los arrecifes: "O **son contaminantes** entre ustedes; o **son manchas**."
 
 ## 9. La cita de Enoc (v.14-15)
 
 La carta apela a una profecía de **Enoc**:
 
-> "**Enoc, quien vivió en la séptima generación después de Adán**, profetizó acerca de estas personas. Dijo: ¡Escuchen! **El Señor viene con incontables millares de sus santos** para ejecutar juicio sobre la gente de este mundo..." (vv.14-15) `[NTV]`
+> "**Enoc, quien vivió en la séptima generación después de Adán**, profetizó acerca de estas personas. Dijo: ¡Escuchen! **El Señor viene con incontables millares de sus santos** para ejecutar juicio sobre la gente de este mundo..." (vv.14-15)
 
-Aquí la NTV **sí** señala la fuente. La nota `[f]` dice: "**La cita proviene de literatura intertestamentaria: Enoc 1:9**." `[NTV]`
+Aquí la NTV **sí** señala la fuente. La nota `[f]` dice: "**La cita proviene de literatura intertestamentaria: Enoc 1:9**."
 
 ### 9.1 La asimetría de la NTV
 
@@ -144,11 +146,11 @@ Aquí la NTV **sí** señala la fuente. La nota `[f]` dice: "**La cita proviene 
 | El cuerpo de Moisés (v.9) | Literatura judía posterior | **No** |
 | La profecía de Enoc (v.14-15) | "Enoc 1:9" | **Sí** |
 
-Es un dato de estudio: la misma edición señala una de las dos fuentes y no la otra. `[Estudio]`
+Es un dato de estudio: la misma edición señala una de las dos fuentes y no la otra.
 
 ## 10. La respuesta pastoral (v.20-23)
 
-Tras el diagnóstico, la carta pasa a la **instrucción**. Primero, cuatro acciones para los creyentes: `[NTV]`
+Tras el diagnóstico, la carta pasa a la **instrucción**. Primero, cuatro acciones para los creyentes:
 
 | Acción | Texto | Versículo |
 |:---|:---|:---|
@@ -157,11 +159,11 @@ Tras el diagnóstico, la carta pasa a la **instrucción**. Primero, cuatro accio
 | **Esperar** | "esperar la misericordia de nuestro Señor Jesucristo" | v.21 |
 | **Mantenerse** | "se mantendrán seguros en el amor de Dios" | v.21 |
 
-La nota `[g]` precisa que el griego dice "**orar en el Espíritu Santo**". `[NTV]`
+La nota `[g]` precisa que el griego dice "**orar en el Espíritu Santo**".
 
 ### 10.1 Tres grupos, tres tratos (v.22-23)
 
-La actitud hacia los vacilantes se gradúa: `[NTV]`
+La actitud hacia los vacilantes se gradúa:
 
 | Grupo | Trato | Versículo |
 |:---|:---|:---|
@@ -169,15 +171,15 @@ La actitud hacia los vacilantes se gradúa: `[NTV]`
 | "**otros**" | "Rescátenlos arrebatándolos de las llamas del juicio" | v.23 |
 | "**incluso a otros**" | Compasión, "pero háganlo con mucho cuidado, aborreciendo los pecados" | v.23 |
 
-**Variantes textuales** en este pasaje: la nota `[h]` del v.22 dice "**Algunos manuscritos dicen Deben reprender a**"; la nota `[i]` del v.23 advierte que "**algunos manuscritos sólo tienen dos categorías de personas**"; y la nota `[j]` precisa el griego "**con temor, aborreciendo hasta la ropa manchada por la carne**". `[NTV]`
+**Variantes textuales** en este pasaje: la nota `[h]` del v.22 dice "**Algunos manuscritos dicen Deben reprender a**"; la nota `[i]` del v.23 advierte que "**algunos manuscritos sólo tienen dos categorías de personas**"; y la nota `[j]` precisa el griego "**con temor, aborreciendo hasta la ropa manchada por la carne**".
 
 ## 11. La doxología (v.24-25)
 
 La carta cierra con una de las doxologías más completas del NT:
 
-> "Y ahora, que toda la gloria sea para Dios, **quien es poderoso para evitar que caigan, y para llevarlos sin mancha y con gran alegría a su gloriosa presencia**. Que toda la gloria sea para él, **quien es el único Dios, nuestro Salvador por medio de Jesucristo nuestro Señor**. ¡Toda la gloria, la majestad, el poder y la autoridad le pertenecen a él **desde antes de todos los tiempos, en el presente y por toda la eternidad**! Amén." (vv.24-25) `[NTV]`
+> "Y ahora, que toda la gloria sea para Dios, **quien es poderoso para evitar que caigan, y para llevarlos sin mancha y con gran alegría a su gloriosa presencia**. Que toda la gloria sea para él, **quien es el único Dios, nuestro Salvador por medio de Jesucristo nuestro Señor**. ¡Toda la gloria, la majestad, el poder y la autoridad le pertenecen a él **desde antes de todos los tiempos, en el presente y por toda la eternidad**! Amén." (vv.24-25)
 
-Elementos destacables: `[Estudio]`
+Elementos destacables:
 
 | Elemento | Texto |
 |:---|:---|
@@ -201,7 +203,7 @@ Elementos destacables: `[Estudio]`
 
 ### 13.1 Síntesis
 
-La carta de Judas es un **aviso urgente** ante un peligro interno: personas infiltradas que usan la gracia como permiso para el pecado. `[Estudio]`
+La carta de Judas es un **aviso urgente** ante un peligro interno: personas infiltradas que usan la gracia como permiso para el pecado.
 
 Su respuesta tiene tres pasos: (1) **recordar los juicios del pasado** (Israel, los ángeles, Sodoma); (2) **retratar sin ambigüedad** a los falsos maestros; (3) **llamar a edificar, orar, esperar y rescatar a los vacilantes** — sin confundir la compasión con la tolerancia del pecado.
 
@@ -218,18 +220,19 @@ Su respuesta tiene tres pasos: (1) **recordar los juicios del pasado** (Israel, 
 
 ### 13.3 Dudas abiertas
 
-- **¿Quién escribió?** El texto solo dice "Judas... hermano de Santiago". El NT no resuelve cuál Judas es. `[Estudio]`
-- **¿Cuándo se escribió?** El texto **no** da fecha. La tabla editorial de la NTV propone "Judas 60 d. C.", pero es **nota de la edición**, no dato bíblico. `[NTV]`
-- **¿Es canónico?** La patrística recogida localmente **no** discute su canonicidad ni menciona la carta. `[Estudio]`
+- **¿Quién escribió?** El texto solo dice "Judas... hermano de Santiago". El NT no resuelve cuál Judas es.
+- **¿Cuándo se escribió?** El texto **no** da fecha. La tabla editorial de la NTV propone "Judas 60 d. C.", pero es **nota de la edición**, no dato bíblico.
+- **¿Es canónico?** La patrística recogida localmente **no** discute su canonicidad ni menciona la carta.
 
 ## Fuentes
 
 - **Biblia NTV**: Nueva Traducción Viviente (NTV) — Judas 1:1-25 (líneas 82074-82158); notas al pie `[a]`-`[j]` (líneas 97645-97678); tabla editorial de autores (línea 97983)
 - **Patrística**: Biblia Patrística Completa — sin menciones de la carta de Judas
 
-## Conexiones
+## Conexiones y lectura bíblica
 
-- Judas Tadeo — el apóstol a quien se atribuye la carta
-- Pedro — su segunda carta trata un peligro semejante (2 Pedro 2)
-- Pablo — la gracia y el libertinaje en Romanos 6:15
-- Índice de libros bíblicos
+- **[Ficha canónica del libro de Judas](/biblia/libros/judas/)** — autoría, recepción patrística y notas críticas del códice.
+- **[Leer Judas 1 en la Biblia NTV](/biblia/ntv/?libro=judas&cap=1)** — texto bíblico completo con notas al pie.
+- [Judas Tadeo](/estudio/03-personajes--apostoles--12-judas-tadeo/) — examen de su identidad en el Nuevo Testamento.
+- [Pedro](/estudio/03-personajes--apostoles--01-pedro/) — su segunda carta trata un peligro semejante (2 Pedro 2).
+- [Pablo](/estudio/03-personajes--apostoles--02-pablo/) — la gracia y el libertinaje en Romanos 6:15.

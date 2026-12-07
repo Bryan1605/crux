@@ -1,5 +1,6 @@
 ---
 title: "Regeneración (nacer de nuevo)"
+h1Busqueda: "Qué significa nacer de nuevo según la Biblia"
 category: "01-fundamentos"
 subcategory: "Salvación"
 description: "Regeneración es el acto soberano de Dios por el cual imparte vida espiritual a una persona que estaba muerta espiritualmente (Juan 3:3)."

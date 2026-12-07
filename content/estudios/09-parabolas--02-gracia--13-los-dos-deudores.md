@@ -1,13 +1,14 @@
 ---
 title: "Los Dos Deudores"
+h1Busqueda: "Qué significa la parábola de los dos deudores en Lucas 7:41-43"
 category: "09-parabolas"
 subcategory: "Gracia"
-description: "Jesús está en la casa de Simón, un fariseo, cuando una mujer «pecadora» (ἡ ἁμαρτωλός, hē hamartolos) entra, llora, lava los pies de Jesús con sus lágrimas."
+description: "Exégesis de Lucas 7:41-43 en casa de Simón el fariseo: por qué quien reconoce el mayor perdón gratuito de Cristo responde con más amor."
 passage: "Lucas 7:41-43"
 tags: ["parabola", "gracia"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica
@@ -23,13 +24,13 @@ Jesús está en la casa de Simón, un fariseo, cuando una mujer «pecadora» (�
 «Jesús le dijo: 'Simón, tengo algo que decirte.' 'Adelante, Maestro', contestó Simón. 'Había dos hombres que le debían dinero a un prestamista. Uno le debía quinientos denarios y el otro cincuenta. Como ninguno podía pagarle, el prestamista les perdonó las dos deudas. ¿Cuál de los dos lo amará más?' Simón respondió: 'Supongo que aquel a quien más le perdonó.' 'Correcto', dijo Jesús.»
 
 ## 4. Exégesis
-### Los_dos deudores y la deuda común ( searchData:41)
+### Los dos deudores (Lucas 7:41)
 «χρεοφιλέται δύο» (chreophiletai duo) — "dos deudores". Ambos son deudores; ninguno puede pagar. La diferencia no está en quién es más pecador, sino en cuánto le fue perdonado y cuánto reconoció. Quinientos denarios vs. cincuenta — la proporción es 10:1. Ambos reciben el mismo tratamiento: perdón completo.
 
-### El_perdón sin condiciones ( searchData:43)
+### El perdón sin condiciones (Lucas 7:42)
 «ἐχαρίσατο» (echarisato) — del verbo χαρίζομαι (charizomai), "regalar gratuitamente" — la raíz de χάρις (charis, "gracia"). El prestamista no exige nada; perdona porque los deudores no pueden pagar. La gracia es por definición algo que no se puede merecer.
 
-### El_amor como respuesta proporcional ( searchData:43)
+### El amor como respuesta al perdón (Lucas 7:43)
 «τίνα αὐτῶν πλεῖον ἀγαπήσει» (tina autōn pleion agapēsei) — "¿a cuál amará más?" La pregunta presupone que el amor (ἀγάπη, agapē) es proporcional a la conciencia de la deuda perdonada. Quien más reconoce lo que le fue quitado, más ama al que lo liberó.
 
 ## 5. Personajes

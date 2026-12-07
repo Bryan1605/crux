@@ -1,13 +1,14 @@
 ---
 title: "Pentecostalismo Unicitario — «Solo Jesús» (Modalismo)"
+h1Busqueda: "Qué es el pentecostalismo unicitario o modalismo y qué dice la Biblia"
 category: "06-apologetica"
 subcategory: "Origenes Usa"
-description: "El pentecostalismo nació del avivamiento de la calle Azusa (Azusa Street, Los Ángeles, 1906), bajo el liderazgo de William Seymour (Mateo 28:19)."
+description: "Origen histórico del pentecostalismo unicitario (1913–1945) y refutación del modalismo con Mateo 28:19, Juan 14:16 y Tertuliano contra Práxeas."
 passage: "Mateo 28:19"
 tags: ["apologetica/secta", "origen/usa", "unicitarios"]
 aliases: ["Modalismo", "Pentecostalismo unicitario", "UPCI", "Sabelianismo"]
 published: "2026-09-13"
-updated: "2026-09-13"
+updated: "2026-12-06"
 ---
 
 # 4. Pentecostalismo Unicitario — «Solo Jesús» (Modalismo)
@@ -78,12 +79,14 @@ La misma distinción aparece en la promesa del Consolador. Jesús dice que pedir
 
 Jesús mismo afirmó una preexistencia personal junto al Padre. *"Padre, dame la gloria que tenía contigo antes de que el mundo existiera"* (Juan 17:1, 5, NTV). Solo puede quitarse el velo y revelar "modos" si su persona coexistía con el Padre eternamente. Y el prólogo de Juan lo declara sin ambigüedad: *"En el principio se creó todo por medio de él, y nada de lo que existe existe sin él"* (Juan 1:1-3, NTV) — el Verbo estaba con Dios y era Dios.
 
-La historia de la iglesia confirma que esto no es un asunto nuevo: el modalismo (Práxeas, Sabelio, s. II-III) fue declarado herejía. Tertuliano lo refutó en *Adversus Praxean*, obra ya documentada en nuestro estudio patrístico (`Biblia_Patristica_Completa.md`, Parte 4.1). La iglesia primitiva bautizaba con la fórmula trinitaria, como confirman la Didaché 7 y Justino Mártir. La fórmula de Mateo 28:19 está en el texto mismo; Hechos 2:38 usa el nombre de Jesús por autoridad, no como sustituto de la fórmula dada por el Señor resucitado.
+La historia de la iglesia confirma que esto no es un asunto nuevo: el modalismo (Práxeas, Sabelio, s. II-III) fue refutado desde los primeros siglos. Tertuliano respondió directamente en *Adversus Praxean* (§§ 2–4): el Padre, el Hijo y el Espíritu son tres personas distintas en una misma sustancia divina (obra documentada en nuestra [Biblia Patrística](/biblioteca/)). La iglesia primitiva bautizaba con la fórmula trinitaria (*Didaché* 7; *Justino Mártir, Apología I* 61). La fórmula de Mateo 28:19 está en el mandato directo del Señor resucitado; Hechos 2:38 expresa la autoridad del nombre de Jesús sobre el bautismo cristiano, no un reemplazo de la fórmula trinitaria.
+
+*(Véase también el estudio paralelo sobre la deidad trinitaria y el rescate correspondiente: [Trinidad y rescate correspondiente](/estudio/06-apologetica--trinidad-rescate-correspondiente/).)*
 
 ## 8. Cómo detectar y responder
 
 - Detecta el lenguaje de "manifestaciones" o "modos": si afirman que Dios "se manifestó como Padre, luego como Hijo, luego como Espíritu", están negando la distinción eterna de personas.
-- Pregunta por el bautismo: si enseñan que "solo los bautizados en el nombre de Jesús están salvos" y que Mateo 28:19 está "cumplido", señaló el malentendido.
+- Pregunta por el bautismo: si enseñan que «solo los bautizados en el nombre de Jesús están salvos» y que Mateo 28:19 está «cumplido», señala el malentendido.
 - Usa Mateo 28:19 como texto de autoridad entregado por el propio Jesús resucitado.
 - Muestra Lucas 3:22 y Mateo 3:16-17: los tres están presentes a la vez en un mismo evento.
 - Explica Juan 14:16-17 con la distinción *állos*/héteros: "otro de la misma clase", no "otro modo de mí mismo".

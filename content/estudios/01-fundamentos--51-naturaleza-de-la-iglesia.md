@@ -3,7 +3,7 @@ title: "Naturaleza de la Iglesia"
 h1Busqueda: "Qué es la Iglesia verdadera según el Nuevo Testamento"
 category: "01-fundamentos"
 subcategory: "La Iglesia"
-description: "La Iglesia no es un edificio, una organización humana o una denominación (Efesios 1:22-23)."
+description: "Qué es la Iglesia en Efesios 1:22-23 y 1 Pedro 2:9: no un edificio ni corporación humana, sino el cuerpo de Cristo y templo del Espíritu."
 passage: "Efesios 1:22-23"
 tags: ["fundamento", "eclesiologia"]
 aliases: []
@@ -30,7 +30,7 @@ La Iglesia no es un edificio, una organización humana o una denominación. La I
 - **Escatológica**: la novia de Cristo que será presentada sin mancha (Ap 19:7-9)
 
 ### "Cuerpo" — σῶμα (*sōma*)
-Metáfora paulina central: la Iglesia es un **cuerpo orgánico**, no una CORPORATION jurídica. Un cuerpo tiene:
+Metáfora paulina central: la Iglesia es un **cuerpo orgánico**, no una corporación jurídica. Un cuerpo tiene:
 - **Cabeza** (Cristo — Ef 1:22, 4:15)
 - **Miembros** (cada creyente — Ro 12:4-5)
 - **Vida** (el Espíritu — Ro 8:9-11)
@@ -51,6 +51,11 @@ Efesios 1:23 dice que la Iglesia es *"la plenitud de quien lo llena todo en todo
 | Efesios 4:11-16 | Equipamiento de líderes para edificar el cuerpo |
 | Colosenses 1:18 | Cristo es la cabeza de la Iglesia |
 | 1 Pedro 2:5 | Piedras vivas para un templo espiritual |
+
+## Cómo llegamos a esta conclusión y testimonio histórico
+
+- **De la asamblea del pacto a la comunidad local y universal:** El término **ἐκκλησία** (*ekklēsia*) recoge en la Septuaginta la asamblea convocada de Israel y designa en el Nuevo Testamento tanto a cada congregación local reunida en torno a Cristo como a la totalidad de los redimidos unidos espiritualmente a su Cabeza (Ef 1:22-23; 5:25-27).
+- **Testimonio patrístico:** Hacia el cambio del siglo I al II, **Ignacio de Antioquía** (*Carta a los Efesios* caps. 7 y 9, en [la Biblia Patrística](/biblia/)) describe a los creyentes como «piedras del templo del Padre» elevadas hacia Dios mediante la cruz de Cristo y la cuerda del Espíritu Santo; y la **Didajé** (cap. 14) atestigua su reunión semanal cada Día del Señor para partir el pan y dar gracias.
 
 ## 4. Aplicación práctica
 

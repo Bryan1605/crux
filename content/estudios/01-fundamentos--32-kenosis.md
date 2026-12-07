@@ -1,5 +1,6 @@
 ---
 title: "La kenosis — Cristo se despojó a sí mismo (Filipenses 2:5-11)"
+h1Busqueda: "Qué significa que Cristo se despojó a sí mismo"
 seoTitle: "Kenosis de Cristo: Filipenses 2:5-11 | Crux"
 description: "Exégesis de Filipenses 2:5-11 sobre la kenosis: Cristo no abandonó su deidad al encarnarse, sino que tomó forma de siervo hasta obedecer en la cruz por amor."
 category: "01-fundamentos"
@@ -129,6 +130,11 @@ Esto no significa que Jesús "dejara de ser Dios". Significa que **voluntariamen
 | Hebreos 2:9 | *"Vemos a Jesús, quien por un tiempo fue hecho un poco menor que los ángeles"* |
 
 ---
+
+## Cómo llegamos a esta conclusión y testimonio histórico
+
+- **Gramática de Filipenses 2:6-7:** El texto no enseña que el Hijo renunciara a ser «en forma de Dios» (*morphē theou*). El verbo *ekenōsen* («se despojó» o vació a sí mismo) se explica inmediatamente mediante dos participios modales: **tomando** (*labōn*) forma de siervo y **haciéndose** (*genomenos*) semejante a los hombres. Es humillación por **adición** de nuestra condición mortal y servil, jamás pérdida de esencia divina.
+- **Testimonio patrístico y conciliar:** **Ignacio de Antioquía** (*Efesios* cap. 7, en [la Biblia Patrística](/biblia/)) describió al Señor como *«primero pasible y luego impasible»* al asumir voluntariamente nuestro sufrimiento, y el [Concilio de Calcedonia (451 d. C.)](/concilios/#calcedonia) protegió este sentido contra la herejía eutiquiana afirmando que ambas naturalezas conservan sus propiedades íntegras en una sola Persona.
 
 ## 6. Aplicación práctica
 

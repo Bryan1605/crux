@@ -1,5 +1,6 @@
 ---
 title: "La Oración"
+h1Busqueda: "Cómo orar según la enseñanza bíblica"
 category: "01-fundamentos"
 subcategory: "Vida cristiana"
 description: "La oración es la comunicación personal con Dios en la que expresamos adoración, confesión, gratitud (Filipenses 4:6-7)."

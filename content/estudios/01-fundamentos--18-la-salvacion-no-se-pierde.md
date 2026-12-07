@@ -3,8 +3,8 @@ title: "La salvación no se pierde (refutación bíblica)"
 h1Busqueda: "Por qué la salvación no se pierde según la Biblia"
 seoTitle: "Seguridad eterna: la salvación no se pierde | Crux"
 description: "Refutación bíblica con Juan 10:27-29, Romanos 8:38-39 y Efesios 1:13-14 a la idea de perder la salvación: promesa de Cristo, sello del Espíritu y custodia."
-category: "01-fundamentos"
-subcategory: "Salvación"
+category: "06-apologetica"
+subcategory: "Refutaciones bíblicas"
 passage: "Juan 10:27-29"
 tags: ["fundamento"]
 aliases: []
@@ -153,6 +153,13 @@ Si la salvación se pudiera perder, no sería eterna; si dependiera de tu persev
 ---
 
 # PARTE 2: EVIDENCIAS COMPLETAS Y REFUTACIÓN DETALLADA
+
+## Otras lecturas y cómo evaluamos los textos difíciles
+
+Para responder con honestidad exegética a quienes enseñan la pérdida de la salvación (arminianismo clásico, pentecostalismo wesleyano o lecturas legalistas), distinguimos **el argumento más fuerte de esa postura** de nuestra respuesta bíblica:
+
+1. **Su mejor objeción:** Pasajes como *Hebreos 6:4-6*, *Hebreos 10:26-29*, *Juan 15:6* («pámpanos cortados») y *2 Pedro 2:20-22* usan un vocabulario elevado («iluminados», «gustaron el don celestial») seguido de un juicio irreversible. ¿No suena vacío advertir contra algo imposible?
+2. **Evaluación exegética:** No advertimos contra algo imposible porque la apostasía **de la comunidad visible** sí es real y fatal. Quienes participan externamente de la iglesia apostólica (como Judas Iscariote o quienes tropezaron con el pacto mosaico en Israel, Heb 3–4) escuchan la Palabra y disfrutan bendiciones comunitarias sin haber experimentado la unión salvífica (1 Jn 2:19). Además, Dios utiliza precisamente las advertencias severas como el instrumento psicológico y espiritual por el cual sus ovejas escuchan su voz y perseveran (Jn 10:27-29; 1 P 1:5). Por eso no debemos elegir entre las promesas de seguridad y los avisos a la perseverancia: ambos armonizan cuando la perseverancia es fruto de la gracia, no precio previo para ganarla.
 
 ## Sección A: 30 Evidencias Bíblicas de Seguridad Eterna
 

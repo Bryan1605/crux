@@ -1,5 +1,6 @@
 ---
 title: "La ascensión y exaltación de Cristo"
+h1Busqueda: "Qué ocurrió en la ascensión y exaltación de Cristo"
 category: "01-fundamentos"
 subcategory: "Cristo"
 description: "La ascensión es el evento en el que Jesús fue elevado corporalmente al cielo cuarenta días después de Su resurrección, ante los ojos de Sus discípulos."

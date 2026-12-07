@@ -1,5 +1,6 @@
 ---
 title: "La preexistencia de Cristo"
+h1Busqueda: "Qué enseña la Biblia sobre la preexistencia de Cristo"
 category: "01-fundamentos"
 subcategory: "Cristo"
 description: "La preexistencia de Cristo significa que Jesús existía antes de nacer en Belén. Él no comenzó a existir cuando fue concebido en el vientre de María."
@@ -79,6 +80,11 @@ En Su oración al Padre, Jesús habla de la **gloria que compartía con el Padre
 | Apocalipsis 22:13 | *"Yo soy el Alfa y la Omega, el Primero y el Último, el Principio y el Fin"* |
 
 ---
+
+## Cómo llegamos a esta conclusión y testimonio histórico
+
+- **Exégesis de Juan 1:1 y 8:58:** El imperfecto *ēn* («ya existía» en el principio) contrasta con el aoristo *egeneto* («llegaron a existir» aplicado a todas las cosas creadas en Jn 1:3). Cristo no inaugura su ser en Belén ni es la primera criatura: participa de la eternidad misma del Padre.
+- **Testimonio patrístico y conciliar:** **Ireneo de Lyon** (*Contra las herejías* I.22, en [la Biblia Patrística](/biblia/)) cita Jn 1:3 para confesar que el Padre creó todas las cosas visibles e invisibles «por medio de su Palabra», y el [Concilio de Nicea (325 d. C.)](/concilios/#nicea) definió contra Arrio que *«hubo un tiempo en que el Hijo no existía»* es incompatible con la fe apostólica.
 
 ## 4. Aplicación práctica
 

@@ -1,13 +1,14 @@
 ---
 title: "Los Obreros de la Viña"
+h1Busqueda: "Qué enseña la parábola de los obreros de la viña en Mateo 20:1-16"
 category: "09-parabolas"
 subcategory: "Mayordomia"
-description: "Salió a las nueve de la mañana y vio a otros que estaban parados en la plaza sin trabajo, y les dijo: 'Id también vosotros a trabajar en mi viña."
+description: "Exégesis de Mateo 20:1-16 sobre los jornaleros contratados a distintas horas: la soberanía generosa de la gracia frente a la envidia meritocrática."
 passage: "Mateo 20:1-16"
 tags: ["parabola", "mayordomia"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica
@@ -42,11 +43,11 @@ Así los últimos serán los primeros, y los primeros los últimos."
 ### δηνάριον (dēnarion)
 Moneda romana estándar. El denario era el salario **justo** para un día completo. Todos reciben lo mismo — la generosidad del señor no está ligada al mérito humano.
 
-### πράκτωρ (praktōr)
-"Mayordomo, recaudador" — el señor actúa a través de intermediarios, representando cómo Dios gobierna a través de autoridades delegadas.
+### ἐπίτροπος (epítropos)
+«Mayordomo, capataz» (Mt 20:8) — el encargado que ejecuta con fidelidad el pago exactamente dispuesto por el dueño de la viña.
 
-### μέμψισθε (memphisthe)
-"Murmurar, quejarse" — misma palabra usada en el AT cuando Israel murmuró en el desierto (Nm 14:2; 17:5). Conexión directa con la incredulidad del pueblo.
+### ἐγόγγυζον (egóngyzon)
+De **γογγύζω** (*gongýzō*, «murmurar, quejarse por lo bajo», Mt 20:11) — el mismo verbo empleado en la Septuaginta (LXX) cuando Israel murmuró en el desierto (Éx 16:7; Nm 14:2).
 
 ## 5. Personajes
 | Personaje | Símbolo | Significado |

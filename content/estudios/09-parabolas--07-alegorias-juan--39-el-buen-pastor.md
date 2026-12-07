@@ -1,13 +1,14 @@
 ---
 title: "El Buen Pastor"
+h1Busqueda: "Qué significa Yo soy el buen pastor en Juan 10:11-18"
 category: "09-parabolas"
 subcategory: "Alegorias Juan"
-description: "Jesús pronuncia esta alegoría durante la fiesta de la Dedicación del templo en Jerusalén (invierno, Juan 10:22-23) (Juan 10:11)."
+description: "Exégesis de Juan 10:1-18 sobre Jesús como la puerta y el Buen Pastor que entrega su vida voluntariamente por sus ovejas y las guarda hasta el fin."
 passage: "Juan 10:11"
 tags: ["alegoria", "juan", "pastor"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica

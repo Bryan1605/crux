@@ -1,8 +1,9 @@
 ---
 title: "La Comunión de los Santos"
+h1Busqueda: "Qué significa la comunión de los santos en la Iglesia"
 category: "01-fundamentos"
 subcategory: "Vida cristiana"
-description: "La comunión de los santos es la unidad real y profunda que existe entre todos los creyentes en Cristo, que se expresa en amor mutuo, servicio."
+description: "Qué es la comunión de los santos según Hebreos 10:24-25 y Hechos 2:42: unidad real de los creyentes en adoración, servicio y cuidado mutuo."
 passage: "Hebreos 10:24-25"
 tags: ["fundamento", "vida-cristiana"]
 aliases: []
@@ -12,7 +13,7 @@ updated: "2026-08-23"
 
 ## 1. Definición bíblica
 
-La comunión de los santos es la **unidad real y profunda que existe entre todos los creyentes en Cristo**, que se expresa en amor mutuo, servicio, worship compartido,资源共享 y responsabilidad mutua. No es un concepto abstracto, sino una realidad vivida en comunidad.
+La comunión de los santos es la **unidad real y profunda que existe entre todos los creyentes en Cristo**, que se expresa en amor mutuo, servicio, adoración compartida, apoyo en las necesidades y responsabilidad mutua. No es un concepto abstracto, sino una realidad vivida en comunidad.
 
 > **Hebreos 10:24-25** — *"Procuremos motivarnos unos a otros al amor y a las buenas obras, sin dejar de reunirnos, como algunos tienen por costumbre, sino animándonos aún más, y tanto más cuanto que ven acercarse el día."*
 

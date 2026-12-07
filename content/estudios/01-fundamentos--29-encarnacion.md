@@ -121,6 +121,11 @@ Jesús es **una sola Persona** con **dos naturalezas completas**. Esto es un mis
 
 ---
 
+## Cómo llegamos a esta conclusión y testimonio histórico
+
+- **Exégesis cristológica:** «El Verbo se hizo (*egeneto*) carne» (Jn 1:14) significa que el Hijo eterno asumió una naturaleza humana completa sin dejar de ser lo que era eternamente. No se trata de Dios habitando en un hombre ordinario (adopcionismo), ni de una mezcla híbrida que diluya lo divino o lo humano.
+- **Testimonio patrístico y conciliar:** Hacia el año 110, **Ignacio de Antioquía** (*Carta a los Efesios* cap. 7, en [la Biblia Patrística](/biblia/)) resumió este misterio en una fórmula antitética: *«carne y espíritu; engendrado y no engendrado; Dios en carne; nacido de María y de Dios»*. Esta confesión halló su expresión precisa en la definición del [Concilio de Calcedonia (451 d. C.)](/concilios/#calcedonia): un solo Cristo en dos naturalezas, *sin confusión, sin cambio, sin división y sin separación*.
+
 ## 7. Aplicación práctica
 
 **¿Por qué es importante la encarnación para ti?**

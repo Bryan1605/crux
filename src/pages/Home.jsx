@@ -4,8 +4,6 @@ import { Link, useNavigate } from 'react-router-dom';
 import autor from '../../content/autor.json';
 import JsonLd from '../components/JsonLd';
 import LibraryBookshelf from '../components/LibraryBookshelf/LibraryBookshelf';
-import LiquidSwap from '../components/LiquidSwap/LiquidSwap';
-import ScrollReveal from '../components/ScrollReveal/ScrollReveal';
 import StudyCard from '../components/StudyCard/StudyCard';
 import { assetUrl } from '../lib/assets';
 import { pageGraphSchema } from '../lib/schema';
@@ -13,22 +11,16 @@ import { useSite, useSeo } from '../lib/site';
 
 const CrossLanyard = lazy(() => import('../components/CrossLanyard/CrossLanyard'));
 
-import { SLIDES } from '../data/slides';
 import { STUDIES, STUDY_CATEGORIES } from '../data/estudios';
 import { PERSONAJES } from '../data/personajes';
 import { CONCILIOS, CONCILIOS_LIST } from '../data/concilios';
 import { BIBLE_BOOKS, NT_BOOKS, OT_BOOKS } from '../data/exegesis';
 import { TEOLOGIA_TOMOS, TEOLOGIA_TOTALS } from '../data/teologiaResumen';
-import { VIDEOS } from '../data/videos';
 import { APOLOGETICA_EXAMS, APOLOGETICA_QUOTE } from '../data/apologetica';
 
 import './Home.css';
 
-/* -------------------------------------------------------------------------- */
-/* Datos reales del sitio (nada escrito a mano: sale del contenido)           */
-/* -------------------------------------------------------------------------- */
-
-/** Cifras de portada. */
+/** Cifras reales del proyecto integradas al final de la portada. */
 const CIFRAS = [
   { valor: STUDIES.length, label: 'fichas de estudio' },
   { valor: BIBLE_BOOKS.length, label: `libros de la Biblia (${OT_BOOKS.length} AT + ${NT_BOOKS.length} NT)` },
@@ -37,14 +29,10 @@ const CIFRAS = [
   { valor: STUDY_CATEGORIES.length, label: 'categorías de estudio' }
 ];
 
-/** Búsquedas sugeridas bajo el buscador del héroe. */
-const SUGERENCIAS = ['Trinidad', 'El hijo pródigo', 'Arrianismo', 'Juan 1:1'];
-
-/** Ficha marcada con `destacado: true` para el bloque semanal de portada. */
+/** Ficha marcada con `destacado: true` para integrarla en el mapa del estudio. */
 const DESTACADO = STUDIES.find(s => s.destacado) || null;
 
-/** Categorías del mapa: de la que más elementos tiene a la que menos.
- *  «Libros bíblicos» apunta al índice real de los 66 libros (/biblia/libros/). */
+/** Categorías del mapa ordenadas por volumen real; Libros bíblicos enlaza al índice de 66 libros. */
 const CATEGORIAS = STUDY_CATEGORIES.map(cat =>
   cat.id === '02-libros-biblicos'
     ? { ...cat, to: '/biblia/libros/', displayCount: BIBLE_BOOKS.length, unitLabel: 'libros' }
@@ -66,17 +54,13 @@ const CARDINAL_CAP = {
   12: 'Doce'
 };
 
-/**
- * Personajes destacados: primero los que ya tienen la ficha ilustrada (escenas
- * de su vida), y se completa con el resto si algún día faltan. Nunca inventa: si
- * no hay portada, la tarjeta se pinta sin imagen.
- */
+/** Personajes destacados priorizando los ya ilustrados. */
 const DESTACADOS = (() => {
   const ilustrados = PERSONAJES.filter(p => (p.escenas?.length || 0) >= 7);
   return [...ilustrados, ...PERSONAJES.filter(p => !ilustrados.includes(p))].slice(0, 4);
 })();
 
-/** Concilios del escaparate: el primero, Nicea y Calcedonia (con su ancla real). */
+/** Concilios principales en portada. */
 const HITOS = (() => {
   const ids = ['jerusalen', 'nicea', 'calcedonia'];
   const elegidos = ids.map(id => CONCILIOS_LIST.find(c => c.id === id)).filter(Boolean);
@@ -87,10 +71,8 @@ const HITOS = (() => {
   return elegidos.slice(0, 3);
 })();
 
-/** Línea de tiempo: todos los concilios por año, con los del escaparate marcados. */
 const LINEA = [...CONCILIOS_LIST].sort((a, b) => (a.anio || 0) - (b.anio || 0));
 
-/** Recorta un resumen largo sin partir la última palabra. */
 function corto(texto, max = 150) {
   const t = String(texto || '').trim();
   if (t.length <= max) return t;
@@ -98,7 +80,6 @@ function corto(texto, max = 150) {
   return `${recorte.slice(0, recorte.lastIndexOf(' '))}…`;
 }
 
-/** «La fe se estudia, no se improvisa» → la segunda mitad va en cursiva. */
 function Titulo({ texto }) {
   const corte = texto.indexOf(', ');
   if (corte < 0) return texto;
@@ -117,17 +98,12 @@ function Flecha() {
   );
 }
 
-/** Resalta en cursiva los nombres latinos dentro de una descripción plana. */
 function renderApoloDesc(desc) {
   return String(desc)
     .split(/(Codex Sinaiticus|ex cathedra)/)
     .map((part, i) => (part === 'Codex Sinaiticus' || part === 'ex cathedra' ? <em key={i}>{part}</em> : part));
 }
 
-/**
- * Dónde cuelga la cruz (coordenadas −1…1 del héroe). En escritorio, sobre la
- * columna de la derecha; en móvil, a la derecha del titular, por detrás.
- */
 function useCrossAnchor(heroRef, stageRef) {
   const [anchor, setAnchor] = useState({ x: 0.45, restY: 0, z: 16 });
   useEffect(() => {
@@ -138,9 +114,7 @@ function useCrossAnchor(heroRef, stageRef) {
       const s = stageRef.current?.getBoundingClientRect();
       const mobile = window.innerWidth <= 900 || !s || s.width === 0;
       const next = mobile
-        ? // El héroe móvil es más alto (texto incluido): la cámara se aleja para
-          // que la cruz no crezca con él.
-          { x: 0.42, restY: 0.4, z: 24 }
+        ? { x: 0.42, restY: 0.4, z: 24 }
         : { x: Math.round((((s.left + s.width / 2 - h.left) / h.width) * 2 - 1) * 100) / 100, restY: 0, z: 16 };
       setAnchor(a => (a.x === next.x && a.restY === next.restY && a.z === next.z ? a : next));
     };
@@ -156,12 +130,15 @@ export default function Home() {
   const site = useSite();
   const { home } = site;
   const navigate = useNavigate();
-  const [slide, setSlide] = useState(0);
   const [showCross, setShowCross] = useState(false);
+  const [activeCouncilId, setActiveCouncilId] = useState(() => LINEA[0]?.id || 'jerusalen');
+  const activeCouncil = useMemo(
+    () => LINEA.find(c => c.id === activeCouncilId) || LINEA[0] || null,
+    [activeCouncilId]
+  );
   const heroRef = useRef(null);
   const stageRef = useRef(null);
   const cross = useCrossAnchor(heroRef, stageRef);
-  const actual = SLIDES[slide] || SLIDES[0];
 
   useSeo({ title: site.seo.title, description: site.seo.description });
   const jsonLd = useMemo(() => pageGraphSchema({ site, autor }), [site]);
@@ -179,7 +156,6 @@ export default function Home() {
     return () => window.clearTimeout(timer);
   }, []);
 
-  /** El buscador del héroe lleva a la búsqueda global con la consulta. */
   const onBuscar = event => {
     event.preventDefault();
     const q = event.currentTarget.elements.q.value.trim();
@@ -189,15 +165,14 @@ export default function Home() {
   return (
     <main id="main" className="home">
       <JsonLd data={jsonLd} />
-      {/* Hero: texto y buscador a la izquierda, la cruz ortodoxa colgando a la derecha */}
+
+      {/* 1. Hero editorial + Cruz 3D interactiva */}
       <section className="hero" aria-labelledby="hero-title" ref={heroRef}>
         <div
           className="hero__bg"
           aria-hidden="true"
           style={{ backgroundImage: `url(${assetUrl('/img/banners/herobanner4-nicodemo.webp')})` }}
         />
-        {/* La cruz ocupa todo el héroe, entre la imagen y el velo: pasa por detrás
-            del texto y allí se oscurece como la imagen. */}
         <div className="hero__cross" aria-hidden="true">
           {showCross && (
             <Suspense fallback={null}>
@@ -208,18 +183,26 @@ export default function Home() {
         <div className="hero__scrim" aria-hidden="true" />
         <div className="container hero__grid">
           <div className="hero__copy">
-            <p className="eyebrow home-kicker">{home.hero.eyebrow}</p>
             <h1 id="hero-title">
               <Titulo texto={home.hero.title} />
             </h1>
             <p className="lead">{home.hero.lead}</p>
 
             <form className="hero__search" role="search" aria-label="Buscar en el sitio" onSubmit={onBuscar}>
-              <label className="hero__search-label" htmlFor="home-buscar">
-                ¿Qué quieres estudiar hoy?
+              <label className="sr-only" htmlFor="home-buscar">
+                Buscar estudios, concilios o versículos
               </label>
               <div className="hero__search-field">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  aria-hidden="true"
+                >
                   <circle cx="11" cy="11" r="7" />
                   <path d="M20 20l-3.5-3.5" />
                 </svg>
@@ -234,27 +217,15 @@ export default function Home() {
                   Buscar
                 </button>
               </div>
-              <p className="hero__chips">
-                <span>Prueba:</span>
-                {SUGERENCIAS.map(s => (
-                  <Link className="hero__chip" key={s} to={`/buscar?q=${encodeURIComponent(s)}`}>
-                    {s}
-                  </Link>
-                ))}
-              </p>
             </form>
 
             <div className="hero__actions">
-              {/* Una sola acción primaria. Los secundarios son enlaces discretos. */}
               <Link className="btn btn--primary" to={home.hero.ctaPrimary.href}>
                 {home.hero.ctaPrimary.label} <Flecha />
               </Link>
-              <Link className="hero__alt" to="/teologia/">
-                Teología Sistemática
-              </Link>
-              <Link className="hero__alt" to={home.hero.ctaSecondary?.href || '/biblia/ntv/'}>
-                {home.hero.ctaSecondary?.label || 'Leer la Biblia NTV'}
-              </Link>
+              <a className="hero__alt" href="#biblia-title">
+                Explorar la biblioteca
+              </a>
             </div>
           </div>
 
@@ -266,111 +237,12 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Párrafo de origen en primera persona, antes de las cifras */}
-      {home.origen && (
-        <section className="section section--alt home-origen" aria-labelledby="origen-title">
-          <div className="container">
-            <div className="home-origen__inner">
-              <div className="home-origen__head">
-                <p className="eyebrow home-kicker">{home.origen.eyebrow}</p>
-                <h2 id="origen-title">{home.origen.titulo}</h2>
-                <p className="home-origen__byline">
-                  <strong>{autor.nombre}</strong>
-                  <span aria-hidden="true">·</span>
-                  <span>{autor.rol}</span>
-                </p>
-
-                <dl className="home-origen__pillars">
-                  <div>
-                    <dt>Fuentes primarias</dt>
-                    <dd>Texto hebreo y griego, Codex Sinaiticus y escritos patrísticos cotejados.</dd>
-                  </div>
-                  <div>
-                    <dt>Acceso abierto</dt>
-                    <dd>Traducción y compilación al español sin barreras ni muros de pago.</dd>
-                  </div>
-                  <div>
-                    <dt>1 Pedro 3:15</dt>
-                    <dd>Herramientas prácticas para examinar cada doctrina y dar razón de la fe.</dd>
-                  </div>
-                </dl>
-              </div>
-
-              <div className="home-origen__body">
-                {(home.origen.parrafos || []).map((p, i) => (
-                  <p key={i} className={i === 0 ? 'home-origen__lead' : undefined}>
-                    {p}
-                  </p>
-                ))}
-                <div className="home-origen__actions">
-                  <Link className="btn btn--ghost home-origen__cta" to="/autor/">
-                    <span>Sobre el autor y el método</span>
-                    <Flecha />
-                  </Link>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* Lectura destacada de la semana */}
-      {DESTACADO && (
-        <section className="section section--alt home-destacado" aria-labelledby="destacado-title">
-          <div className="container home-destacado__inner">
-            <div className="home-destacado__copy">
-              <p className="eyebrow home-kicker">Lectura destacada de la semana</p>
-              <h2 id="destacado-title">{DESTACADO.h1Busqueda || DESTACADO.title}</h2>
-              <p className="lead">{DESTACADO.description}</p>
-              <div className="home-destacado__meta">
-                <span>{DESTACADO.categoryLabel}</span>
-                {DESTACADO.passage && (
-                  <>
-                    <span aria-hidden="true">·</span>
-                    <span>{DESTACADO.passage}</span>
-                  </>
-                )}
-                {DESTACADO.minutes && (
-                  <>
-                    <span aria-hidden="true">·</span>
-                    <span>{DESTACADO.minutes} min</span>
-                  </>
-                )}
-              </div>
-            </div>
-            <Link className="btn btn--ghost home-destacado__cta" to={`/estudio/${DESTACADO.slug}/`}>
-              Leer la ficha destacada <Flecha />
-            </Link>
-          </div>
-        </section>
-      )}
-
-      {/* Textos que aparecen al bajar */}
-      {site.apariencia?.showManifesto !== false && (
-        <section className="section manifesto">
-          <div className="container manifesto__inner">
-            {home.manifesto.map((line, i) => (
-              <ScrollReveal
-                key={i}
-                containerClassName="manifesto__line"
-                baseOpacity={0.4}
-                baseRotation={i % 2 === 0 ? 4 : -3}
-                blurStrength={8}
-              >
-                {line}
-              </ScrollReveal>
-            ))}
-          </div>
-        </section>
-      )}
-
-      {/* La biblioteca: estantería interactiva 3D con los 7 tomos de Crux */}
+      {/* 2. La biblioteca: estantería interactiva 3D con los 7 tomos */}
       {site.apariencia?.showBridges !== false && (
         <section className="section puertas" aria-labelledby="biblia-title">
           <div className="container">
             <div className="home-head home-head--split">
               <div>
-                <p className="eyebrow home-kicker">{home.bridges.eyebrow}</p>
                 <h2 id="biblia-title">{home.bridges.title}</h2>
               </div>
               <p className="lead">
@@ -384,25 +256,8 @@ export default function Home() {
         </section>
       )}
 
-      {/* El estudio en números, después del propósito y la biblioteca */}
-      <section className="stats" aria-labelledby="cifras-title">
-        <div className="container">
-          <h2 id="cifras-title" className="sr-only">
-            El estudio en números
-          </h2>
-          <dl className="stats__grid">
-            {CIFRAS.map(c => (
-              <div className="stats__item" key={c.label}>
-                <dt className="stats__label">{c.label}</dt>
-                <dd className="stats__value">{c.valor}</dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-      </section>
-
-      {/* Teología Sistemática del Preterismo Parcial (3 tomos, 38 capítulos) */}
-      <section className="section teo-home" aria-labelledby="teologia-home-title">
+      {/* 3. Teología Sistemática del Preterismo Parcial (3 tomos, 38 capítulos) */}
+      <section className="section section--alt teo-home" aria-labelledby="teologia-home-title">
         <div className="container">
           <div className="home-head home-head--split">
             <div>
@@ -444,31 +299,46 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Categorías: el mapa del estudio, como índice */}
-      <section className="section section--alt mapa" aria-labelledby="categorias-title">
+      {/* 4. Mapa del estudio + Lectura destacada en una sola composición asimétrica */}
+      <section className="section mapa" aria-labelledby="categorias-title">
         <div className="container mapa__inner">
           <div className="home-head mapa__head">
-            <p className="eyebrow home-kicker">Mapa del estudio</p>
             <h2 id="categorias-title">
               {CARDINAL_CAP[CATEGORIAS.length] || CATEGORIAS.length}{' '}
               {CATEGORIAS.length === 1 ? 'camino' : 'caminos'} para entrar
             </h2>
             <p className="lead">
-              Cada categoría agrupa fichas con el mismo método: pasaje clave, contexto, exégesis y
-              aplicación.
+              Cada categoría agrupa fichas con el mismo método: pasaje clave, contexto histórico,
+              exégesis y aplicación.
             </p>
             <Link className="home-link" to="/temas">
               Ver todos los temas <Flecha />
             </Link>
+
+            {DESTACADO && (
+              <aside className="home-featured-note" aria-label="Lectura recomendada">
+                <span className="home-featured-note__label">Lectura destacada</span>
+                <h3 className="home-featured-note__title">
+                  {DESTACADO.h1Busqueda || DESTACADO.title}
+                </h3>
+                <p className="home-featured-note__desc">{DESTACADO.description}</p>
+                <div className="home-featured-note__foot">
+                  <span>
+                    {DESTACADO.categoryLabel}
+                    {DESTACADO.minutes ? ` · ${DESTACADO.minutes} min` : ''}
+                  </span>
+                  <Link className="home-link" to={`/estudio/${DESTACADO.slug}/`}>
+                    Leer ficha <Flecha />
+                  </Link>
+                </div>
+              </aside>
+            )}
           </div>
 
           <ol className="mapa__list">
-            {CATEGORIAS.map((cat, i) => (
+            {CATEGORIAS.map(cat => (
               <li key={cat.id}>
                 <Link className="cat-card" to={cat.to}>
-                  <span className="cat-card__num" aria-hidden="true">
-                    {String(i + 1).padStart(2, '0')}
-                  </span>
                   <span className="cat-card__text">
                     <span className="cat-card__title">{cat.label}</span>
                     <span className="cat-card__desc">{cat.short}</span>
@@ -483,58 +353,11 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Hero-banner (LiquidSwap) */}
-      {site.apariencia?.showBanner !== false && (
-        <section className="banner" aria-label="Banner de estudios">
-          <LiquidSwap
-            images={SLIDES.map(s => s.image)}
-            transitionDuration={2.2}
-            autoCycle={SLIDES.length > 1}
-            autoCycleDelay={5000}
-            startAtCursor
-            onChange={setSlide}
-          />
-          <div className="banner__overlay">
-            <div className="container banner__row">
-              <span className="banner__kicker">{home.banner.kicker}</span>
-              {/* El pie y el enlace siguen a la imagen que está en pantalla. */}
-              {actual?.caption && (
-                <span className="banner__caption" aria-live="polite">
-                  {/* La `key` reinicia el fundido en cada diapositiva; la región
-                      viva se queda montada para que el lector la anuncie. */}
-                  <span key={slide} className="banner__caption-text">
-                    {actual.caption}
-                  </span>
-                </span>
-              )}
-              {SLIDES.length > 1 && (
-                <span className="banner__dots" aria-hidden="true">
-                  {SLIDES.map((s, i) => (
-                    <span key={s.image} className={i === slide ? 'is-on' : undefined} />
-                  ))}
-                </span>
-              )}
-              {/* Enlace discreto: la acción primaria sigue siendo una sola (el estudio). */}
-              {actual?.href ? (
-                <Link className="banner__link" to={actual.href} aria-label={`Abrir: ${actual.caption || 'el estudio'}`}>
-                  Abrir <Flecha />
-                </Link>
-              ) : (
-                <Link className="banner__link" to={home.banner.cta.href}>
-                  {home.banner.cta.label} <Flecha />
-                </Link>
-              )}
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* Personajes con la ficha completa */}
-      <section className="section" aria-labelledby="personajes-title">
+      {/* 5. Personajes con historia */}
+      <section className="section section--alt" aria-labelledby="personajes-title">
         <div className="container">
           <div className="home-head home-head--split">
             <div>
-              <p className="eyebrow home-kicker">Vidas</p>
               <h2 id="personajes-title">Personajes con historia</h2>
             </div>
             <Link className="home-link" to="/estudio/?cat=03-personajes">
@@ -555,8 +378,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Concilios y herejías */}
-      <section className="section--alt concilios-home" aria-labelledby="concilios-home-title">
+      {/* 6. Concilios y herejías */}
+      <section className="section concilios-home" aria-labelledby="concilios-home-title">
         <div className="concilios-home__img">
           <img
             src={assetUrl('/img/banners/herobanner2-patristica.webp')}
@@ -567,7 +390,6 @@ export default function Home() {
         <div className="container concilios-home__inner">
           <div className="home-head home-head--split">
             <div>
-              <p className="eyebrow home-kicker">Historia de la fe</p>
               <h2 id="concilios-home-title">La fe, definida en el tiempo</h2>
             </div>
             <p className="lead">
@@ -577,20 +399,74 @@ export default function Home() {
 
           <div className="linea">
             <ol className="linea__list" aria-label="Concilios ecuménicos por año">
-              {LINEA.map(c => (
-                <li key={c.id} className={HITOS.includes(c) ? 'is-hito' : undefined}>
-                  <Link to={`/concilios#${c.id}`}>
-                    <span className="linea__anio">{c.anio}</span>
-                    <span className="linea__nombre">{c.nombre.replace(/^Concilio de /, '')}</span>
-                  </Link>
-                </li>
-              ))}
+              {LINEA.map(c => {
+                const isActive = activeCouncil?.id === c.id;
+                const isHito = HITOS.includes(c);
+                const cls = [isHito ? 'is-hito' : '', isActive ? 'is-active' : ''].filter(Boolean).join(' ') || undefined;
+                return (
+                  <li key={c.id} className={cls}>
+                    <button
+                      type="button"
+                      className="linea__btn"
+                      aria-pressed={isActive}
+                      onClick={() => setActiveCouncilId(c.id)}
+                    >
+                      <span className="linea__anio">{c.anio}</span>
+                      <span className="linea__nombre">{c.nombre.replace(/^Concilio de /, '')}</span>
+                    </button>
+                  </li>
+                );
+              })}
             </ol>
           </div>
 
+          {activeCouncil && (
+            <article className="linea__panel" aria-live="polite" aria-label={activeCouncil.nombre}>
+              <div className="linea__panel-main">
+                <p className="linea__panel-kicker">
+                  <span>{activeCouncil.anio_label}</span>
+                  <span aria-hidden="true">·</span>
+                  <span>
+                    {activeCouncil.ordinal
+                      ? `Concilio ecuménico n.º ${activeCouncil.ordinal}`
+                      : 'Asamblea apostólica'}
+                  </span>
+                </p>
+                <h3 className="linea__panel-title">{activeCouncil.nombre}</h3>
+                <p className="linea__panel-desc">{activeCouncil.resumen}</p>
+                {activeCouncil.convocante && (
+                  <p className="linea__panel-meta">
+                    Convocante: <strong>{activeCouncil.convocante}</strong>
+                  </p>
+                )}
+              </div>
+
+              <div className="linea__panel-side">
+                {Array.isArray(activeCouncil.decisiones) && activeCouncil.decisiones.length > 0 && (
+                  <>
+                    <p className="linea__panel-sub">Resoluciones clave</p>
+                    <ul className="linea__panel-list">
+                      {activeCouncil.decisiones.map(dec => (
+                        <li key={dec}>{dec}</li>
+                      ))}
+                    </ul>
+                  </>
+                )}
+                <div className="linea__panel-actions">
+                  <Link className="btn btn--ghost linea__panel-cta" to={`/concilios/#${activeCouncil.id}`}>
+                    Ver ficha del concilio <Flecha />
+                  </Link>
+                  <Link className="home-link" to="/concilios/">
+                    Todos los concilios <Flecha />
+                  </Link>
+                </div>
+              </div>
+            </article>
+          )}
+
           <div className="grid grid--3">
             {HITOS.map(c => (
-              <Link className="card hito" key={c.id} to={`/concilios#${c.id}`}>
+              <Link className="card hito" key={c.id} to={`/concilios/#${c.id}`}>
                 <p className="hito__anio">{c.anio_label}</p>
                 <h3 className="card__title">{c.nombre}</h3>
                 <p className="card__desc">{corto(c.resumen)}</p>
@@ -603,13 +479,16 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Apologética: exámenes y preguntas con la Biblia frente a distintas corrientes */}
+      {/* 7. Apologética: preguntas con la Biblia (intacta) */}
       {site.apariencia?.showApologetica !== false && (
-        <section id="preguntas-con-la-biblia" className="section apologetica-home" aria-labelledby="apologetica-home-title">
+        <section
+          id="preguntas-con-la-biblia"
+          className="section section--alt apologetica-home"
+          aria-labelledby="apologetica-home-title"
+        >
           <div className="container">
             <div className="apolo-head">
               <div className="apolo-head__copy">
-                <p className="eyebrow apolo-eyebrow">Apologética bíblica</p>
                 <h2 id="apologetica-home-title">Preguntas con la Biblia</h2>
                 <p className="lead">
                   Cuestionarios directos y contraste textual para examinar cada doctrina a la luz de la
@@ -689,7 +568,62 @@ export default function Home() {
         </section>
       )}
 
-      {/* Cierre: la puerta abierta */}
+      {/* 8. Por qué existe Crux + cifras reales + cierre editorial */}
+      {home.origen && (
+        <section className="section home-origen" aria-labelledby="origen-title">
+          <div className="container">
+            <div className="home-origen__inner">
+              <div className="home-origen__head">
+                <h2 id="origen-title">{home.origen.titulo}</h2>
+                <p className="home-origen__byline">
+                  <strong>{autor.nombre}</strong>
+                  <span aria-hidden="true">·</span>
+                  <span>{autor.rol}</span>
+                </p>
+
+                <dl className="home-origen__pillars">
+                  <div>
+                    <dt>Fuentes primarias</dt>
+                    <dd>Texto hebreo y griego, Codex Sinaiticus y escritos patrísticos cotejados.</dd>
+                  </div>
+                  <div>
+                    <dt>Acceso abierto</dt>
+                    <dd>Traducción y compilación al español sin barreras ni muros de pago.</dd>
+                  </div>
+                  <div>
+                    <dt>1 Pedro 3:15</dt>
+                    <dd>Herramientas prácticas para examinar cada doctrina y dar razón de la fe.</dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div className="home-origen__body">
+                {(home.origen.parrafos || []).map((p, i) => (
+                  <p key={i} className={i === 0 ? 'home-origen__lead' : undefined}>
+                    {p}
+                  </p>
+                ))}
+                <div className="home-origen__actions">
+                  <Link className="btn btn--ghost home-origen__cta" to="/autor/">
+                    <span>Sobre el autor y el método</span>
+                    <Flecha />
+                  </Link>
+                </div>
+              </div>
+            </div>
+
+            <dl className="stats__grid home-origen__stats" aria-label="Inventario del archivo">
+              {CIFRAS.map(c => (
+                <div className="stats__item" key={c.label}>
+                  <dt className="stats__label">{c.label}</dt>
+                  <dd className="stats__value">{c.valor}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </section>
+      )}
+
       <section className="closing" aria-labelledby="cierre-title">
         <div
           className="closing__bg"
@@ -697,7 +631,6 @@ export default function Home() {
           style={{ backgroundImage: `url(${assetUrl('/img/banners/herobanner1.webp')})` }}
         />
         <div className="container closing__inner">
-          <p className="eyebrow home-kicker">Empieza por donde quieras</p>
           <h2 id="cierre-title">Un tema, una ficha, diez minutos.</h2>
           <p className="lead">
             {STUDIES.length} fichas te esperan: elige una y sigue el hilo por donde te lleve.
@@ -712,6 +645,10 @@ export default function Home() {
             <span aria-hidden="true">·</span>
             <Link to="/temas">
               <span>Mapa de temas</span>
+            </Link>
+            <span aria-hidden="true">·</span>
+            <Link to="/contacto/">
+              <span>Contacto</span>
             </Link>
           </p>
         </div>

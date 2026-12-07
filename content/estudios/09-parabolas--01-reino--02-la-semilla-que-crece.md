@@ -1,13 +1,14 @@
 ---
 title: "La Semilla que Crece"
+h1Busqueda: "Qué enseña la parábola de la semilla que crece sola en Marcos 4:26-29"
 category: "09-parabolas"
 subcategory: "Reino"
-description: "Jesús la contó el mismo día que la parábola del sembrador, junto al Mar de Galilea (Mc 4:1-2) (Marcos 4:26-29)."
+description: "Exégesis de Marcos 4:26-29 sobre la semilla que crece por obra soberana de Dios día y noche hasta la siega final sin depender de técnicas humanas."
 passage: "Marcos 4:26-29"
 tags: ["parabola", "reino"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica

@@ -1,8 +1,9 @@
 ---
 title: "Embajador de Jesucristo"
+h1Busqueda: "Qué implica ser embajador de Jesucristo"
 category: "01-fundamentos"
 subcategory: "Identidad y servicio"
-description: "Un embajador de Jesucristo es un representante oficial del reino de Dios ante el mundo (2 Corintios 5:18-20)."
+description: "Estudio de 2 Corintios 5:18-20 sobre el creyente como embajador de Cristo: representar al Reino con el mensaje fiel de la reconciliación."
 passage: "2 Corintios 5:18-20"
 tags: ["fundamento", "discipulado", "doctrina/cristologia"]
 aliases: []

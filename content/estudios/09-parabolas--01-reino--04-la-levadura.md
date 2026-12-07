@@ -1,13 +1,14 @@
 ---
 title: "La Levadura"
+h1Busqueda: "Qué significa la parábola de la levadura en Mateo 13:33"
 category: "09-parabolas"
 subcategory: "Reino"
-description: "En esta parábola, el simbolismo es positivo: la levadura transforma toda la masa silenciosamente (Mateo 13:33)."
+description: "Exégesis de Mateo 13:33 y Lucas 13:20-21 sobre la levadura oculta en tres medidas de harina: la obra silenciosa y total del Reino de Dios."
 passage: "Mateo 13:33"
 tags: ["parabola", "reino"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica
@@ -17,7 +18,7 @@ updated: "2026-09-05"
 | Lucas | 13:20-21 | Parábola de la levadura |
 
 ## 2. Contexto histórico
-Jesús la contó inmediatamente después de la parábola de la semilla de mostaza (Mt 13:31-32), como una segunda ilustración sobre el crecimiento del Reino. Las tres medidas de harina (σάτα τρία / sáta tría) equivalían a aproximadamente 36 litros o unos 18 kg de harina, suficiente para alimentar a una familia de 10-12 personas. La levadura (ζύμη / zýmē) era una masa fermentada que se guardaba de un batch anterior y se mezclaba con harina fresca para iniciar la fermentación. En el AT, la levadura tenía connotaciones mixtas: a veces simbolizaba corrupción (1 Co 5:6-8), pero aquí representa la influencia transformadora invisible del Reino.
+Jesús la contó inmediatamente después de la parábola de la semilla de mostaza (Mt 13:31-32), como una segunda ilustración sobre el crecimiento del Reino. Las tres medidas de harina (σάτα τρία / sáta tría) equivalían a aproximadamente 36 litros o unos 18 kg de harina, suficiente para alimentar a una familia de 10-12 personas. La levadura (ζύμη / zýmē) era una masa fermentada que se guardaba de un lote anterior y se mezclaba con harina fresca para iniciar la fermentación. En el AT, la levadura tenía connotaciones mixtas: a veces simbolizaba corrupción (1 Co 5:6-8), pero aquí representa la influencia transformadora invisible del Reino.
 
 ## 3. Texto bíblico (NTV)
 > **Mateo 13:33** — «Jesús también usó la siguiente ilustración: "El reino del cielo es como la levadura que utilizó una mujer para hacer pan. Aunque puso solo una pequeña porción de levadura en tres medidas de harina, la levadura impregnó toda la masa"».
@@ -34,10 +35,10 @@ En griego, ζύμη significa fermento, levadura. En la cultura judía, la levad
 En esta parábola, el simbolismo es positivo: la levadura transforma toda la masa silenciosamente.
 
 ### Las tres medidas (σάτα τρία / sáta tría)
-Un "sátón" (σάτον) era una medida de volumen equivalente a un efa (约36 litros). Tres medidas eran suficientes para hacer pan para toda una comunidad. El número tres puede ser accidental (era la cantidad estándar) o simbólico (plenitud, completitud). La levadura permea toda la masa, sin excepción.
+Un "sátón" (σάτον) era una medida de volumen equivalente a un efa (aproximadamente 36 litros). Tres medidas eran suficientes para hacer pan para toda una comunidad. El número tres puede ser accidental (era la cantidad estándar) o simbólico (plenitud, completitud). La levadura permea toda la masa, sin excepción.
 
 ### La mujer (γυνή / gynḗ)
-En las parábolas de Jesús, las mujeres aparecen como modelos de fe y acción (la viuda de la mala moneda, Lc 15:8-10; la viuda persistente, Lc 18:1-8). Aquí la mujer representa a Dios o al Espíritu Santo que actúa silenciosamente en la historia humana.
+En las parábolas de Jesús, las mujeres aparecen como modelos de fe y acción (la mujer de la moneda perdida, Lc 15:8-10; la viuda persistente, Lc 18:1-8). Aquí la mujer representa a Dios o al Espíritu Santo que actúa silenciosamente en la historia humana.
 
 ### La acción oculta: "escondió" (ἔκρυψεν / ékrypsen)
 Lucas usa el verbo ἔκρυψεν ("escondió, ocultó"), que enfatiza la naturaleza invisible del proceso. La levadura actúa bajo la superficie, sin ser visible, pero transforma todo. Esto contrasta con la semilla de mostaza (visible, externa) y ofrece una perspectiva complementaria.

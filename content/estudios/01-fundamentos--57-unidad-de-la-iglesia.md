@@ -1,5 +1,6 @@
 ---
 title: "Unidad de la Iglesia"
+h1Busqueda: "En qué se fundamenta la unidad cristiana según Jesús"
 category: "01-fundamentos"
 subcategory: "La Iglesia"
 description: "La unidad de la Iglesia no es una organización humana que se crea por negociación, sino una realidad espiritual que se basa en la unidad del Dios trino."
@@ -76,7 +77,7 @@ Juan 17:21 — *"Así como tú estás en mí y yo en ti"* — La unidad de la Ig
 **¿Cuándo NO mantener la unidad?**
 - Cuando hay herejía que niega la deidad de Cristo o la salvación por gracia
 - Cuando hay pecado escandaloso que mancilla el nombre de Cristo
-- Cuando un líder o grupo rechaza la corrección y la accountability
+- Cuando un líder o grupo rechaza la corrección y la rendición de cuentas
 
 ## 5. Conclusión en una frase
 

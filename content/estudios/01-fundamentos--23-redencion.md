@@ -1,8 +1,9 @@
 ---
 title: "Redención"
+h1Busqueda: "Qué significa que Cristo nos redimió en la cruz"
 category: "01-fundamentos"
 subcategory: "Salvación"
-description: "Redención significa ser comprado de vuelta o ser liberado mediante el pago de un rescate (Efesios 1:7)."
+description: "Qué significa redención en Efesios 1:7 y Marcos 10:45: el rescate pagado con la sangre de Cristo para liberar al pecador de culpa y esclavitud."
 passage: "Efesios 1:7"
 tags: ["fundamento"]
 aliases: []

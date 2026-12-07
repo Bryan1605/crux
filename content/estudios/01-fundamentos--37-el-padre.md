@@ -1,5 +1,6 @@
 ---
 title: "El Padre"
+h1Busqueda: "Quién es Dios Padre y cuál es su obra redentora"
 category: "01-fundamentos"
 subcategory: "Dios y la Trinidad"
 description: "El Padre es la primera Persona de la Trinidad: la fuente y origen de todas las cosas, el soberano que planifica y ejecuta la redención (Efesios 1:3-6)."
@@ -14,7 +15,7 @@ updated: "2026-08-23"
 
 El Padre es la **primera Persona de la Trinidad**: la fuente y origen de todas las cosas, el soberano que planifica y ejecuta la redención. El Padre no es "el único Dios" en detrimento del Hijo y del Espíritu; es Dios en relación paternal con el Hijo y en iniciativa de amor hacia la creación. Su obra principal en la salvación es **elegir, enviar y recibir**.
 
-> **Efesios 1:3-6** — *"¡Bendito sea Dios, Padre de nuestro Señor Jesucristo, que nos bendijo con toda clase de bendiciones espirituales estando我们在 los cielos en Cristo! Pues nos escogió en él antes de crear el mundo, para que fuéramos santos e irreprochables ante él por su amor. Él nos predestinó para que fuéramos sus hijos adoptivos por medio de Jesucristo, según el puro y libre designio de su voluntad, para alabanza y gloria de su maravillosa gracia."*
+> **Efesios 1:3-6** — *"Toda la alabanza sea para Dios, el Padre de nuestro Señor Jesucristo, quien nos ha bendecido con toda clase de bendiciones espirituales en los lugares celestiales, porque estamos unidos a Cristo. Incluso antes de haber hecho el mundo, Dios nos amó y nos eligió en Cristo para que seamos santos e intachables a sus ojos. Dios decidió de antemano adoptarnos como miembros de su familia al acercarnos a sí mismo por medio de Jesucristo. Eso es precisamente lo que él quería hacer, y le dio gran gusto hacerlo. De manera que alabamos a Dios por la abundante gracia que derramó sobre nosotros, los que pertenecemos a su Hijo amado."*
 
 > **Juan 3:16** — *"De tal manera amó Dios al mundo que dio a su Hijo unigénito, para que todo el que cree en él no se pierda sino que tenga vida eterna."*
 

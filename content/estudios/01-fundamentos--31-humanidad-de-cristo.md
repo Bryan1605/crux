@@ -1,5 +1,6 @@
 ---
 title: "La humanidad de Cristo (tentaciones, emociones, limitaciones voluntarias)"
+h1Busqueda: "Por qué Jesús fue verdaderamente humano"
 category: "01-fundamentos"
 subcategory: "Cristo"
 description: "La humanidad de Cristo significa que Jesús fue completamente humano, como nosotros en todo menos en el pecado (Hebreos 4:15)."
@@ -146,6 +147,11 @@ La muerte de Jesús fue real. No fue un desmayo ni una apariencia. Murió verdad
 | 1 Corintios 15:21-22 | Por un hombre vino la muerte, por un hombre la resurrección |
 
 ---
+
+## Cómo llegamos a esta conclusión y testimonio histórico
+
+- **Contra todo docetismo:** El Nuevo Testamento subraya fatiga, hambre, lágrimas, angustia en Getsemaní y muerte física real (Jn 19:33-34; He 2:14-17), porque «lo que no es asumido no es redimido»: solo un Mediador auténticamente humano podía representar a la humanidad caída.
+- **Testimonio patrístico y conciliar:** Al inicio del siglo II, **Ignacio de Antioquía** (*Carta a los Tralianos* caps. 9–10, en [la Biblia Patrística](/biblia/)) refutó a los docetas que negaban la carne real de Cristo: *«verdaderamente nació, comió y bebió... verdaderamente fue crucificado, y murió»*. El [Concilio de Calcedonia (451 d. C.)](/concilios/#calcedonia) consagró esta verdad al afirmar que Cristo es «verdaderamente hombre, de alma racional y cuerpo», igual a nosotros en todo excepto en el pecado.
 
 ## 5. Aplicación práctica
 

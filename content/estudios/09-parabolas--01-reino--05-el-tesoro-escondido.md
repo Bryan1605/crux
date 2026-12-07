@@ -1,13 +1,14 @@
 ---
 title: "El Tesoro Escondido"
+h1Busqueda: "Qué enseña la parábola del tesoro escondido en Mateo 13:44"
 category: "09-parabolas"
 subcategory: "Reino"
-description: "Jesús la contó en el mismo discurso de parábolas, probablemente dentro de la casa (cf. Mt 13:1, 36) con sus discípulos (Mateo 13:44)."
+description: "Exégesis de Mateo 13:44 sobre el tesoro escondido en el campo: el gozo que lleva a renunciar a todo por la prioridad absoluta del Reino."
 passage: "Mateo 13:44"
 tags: ["parabola", "reino"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica
@@ -18,7 +19,7 @@ updated: "2026-09-05"
 > **Nota**: Esta parábola es exclusiva de Mateo; no aparece en Marcos ni en Lucas.
 
 ## 2. Contexto histórico
-Jesús la contó en el mismo discurso de parábolas, probablemente dentro de la casa (cf. Mt 13:1, 36) con sus discípulos. En la Palestina del siglo I, no existían bancos seguros. Era práctica común enterrar tesoros en campos para protegerlos de ladrones y ejércitos invasores (cf. Jer 41:8). Cuando el dueño moría sin revelar la ubicación del tesoro, este quedaba permanently oculto. Trabajar en el campo de otro era legal y común. Si un jornalero encontraba un tesoro enterrado, según la ley judía (Mishná Bava Metzia 2:5), podía quedárselo si no había testigos, pero en la parábola el hombre decide comprar el campo para actuar con integridad.
+Jesús la contó en el mismo discurso de parábolas, probablemente dentro de la casa (cf. Mt 13:1, 36) con sus discípulos. En la Palestina del siglo I, no existían bancos seguros. Era práctica común enterrar tesoros en campos para protegerlos de ladrones y ejércitos invasores (cf. Jer 41:8). Cuando el dueño moría sin revelar la ubicación del tesoro, este quedaba permanentemente oculto. Trabajar en el campo de otro era legal y común. Si un jornalero encontraba un tesoro enterrado, según la ley judía (Mishná Bava Metzia 2:5), podía quedárselo si no había testigos, pero en la parábola el hombre decide comprar el campo para actuar con integridad.
 
 ## 3. Texto bíblico (NTV)
 > **Mateo 13:44** — «"El reino del cielo es como un tesoro escondido que un hombre descubrió en un campo. En medio de su entusiasmo, lo escondió nuevamente y vendió todas sus posesiones a fin de juntar el dinero suficiente para comprar el campo"».
@@ -31,7 +32,7 @@ El griego θησαυρόν significa tesoro, reserva de valor. En el AT, el teso
 ### El campo (ἀγρόν / agrón)
 El campo representa el mundo donde el tesoro está escondido (Mt 13:38: "el campo es el mundo"). El tesoro no es visible a simple vista; está "escondido" (κεκρυμμένον / kekrumménon), lo que implica que el valor del Reino no es obvio para todos.
 
-### Encontrar y escondere (εὑρών... ἔκρυψεν / heurón... ékrypsen)
+### Encontrar y esconder (εὑρών... ἔκρυψεν / heurón... ékrypsen)
 El verbo εὑρών ("habiendo encontrado") indica un hallazgo inesperado, no una búsqueda deliberada. El hombre no buscaba el tesoro; lo encontró por casualidad (o por providencia divina). Después lo "esconde" nuevamente: κρύπτω no implica egoísmo, sino protección hasta que pueda hacer la compra legítimamente.
 
 ### El gozo como motivación (ἀπὸ τῆς χαρᾶς / apò tês charâs)
@@ -65,8 +66,8 @@ El punto de comparación es el **valor incomparable del Reino de Dios** que just
 ## 7. Errores comunes de interpretación
 | Error | Verdad bíblica |
 |-------|---------------|
-| "El tesoro es la salvación que 'compramos' con buenas obras" | La salvación es gratis (Is 55:1); el "precio" es la entrega de ourselves, no un pago a Dios |
-| "El hombre compró el tesoro para sí solo, no para compartirlo" | El gozo del Reino es inclusivo; el hombre代表a a todo creyente que encuentra el Reino |
+| "El tesoro es la salvación que 'compramos' con buenas obras" | La salvación es gratis (Is 55:1); el "precio" es la entrega de uno mismo, no un pago a Dios |
+| "El hombre compró el tesoro para sí solo, no para compartirlo" | El gozo del Reino es inclusivo; el hombre representa a todo creyente que encuentra el Reino |
 | "Vender todo significa pobreza literal obligatoria" | No es una instrucción literal para todos; es una hipérbole sobre la prioridad del Reino (cf. Lc 14:33) |
 | "El tesoro era robado; Jesús aprueba la deshonestidad" | El campo era de venta legal; el hombre actúa con integridad al comprarlo |
 | "Si no encuentras el tesoro, no eres elegido" | La parábola describe la respuesta al hallazgo, no la selección divina |

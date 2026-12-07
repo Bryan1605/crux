@@ -1,13 +1,14 @@
 ---
 title: "Los dos hijos"
+h1Busqueda: "Qué significa la parábola de los dos hijos en Mateo 21:28-32"
 category: "09-parabolas"
 subcategory: "Vida Cristiana"
-description: "Jesús pronuncia esta parábola en el templo, después de su entrada triunfal en Jerusalén (Mt 21 (Mateo 21:28-32)."
+description: "Exégesis de Mateo 21:28-32 en los atrios del Templo: por qué el arrepentimiento obediente de los pecadores vence a las promesas religiosas."
 passage: "Mateo 21:28-32"
 tags: ["parabola", "vida-cristiana"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica

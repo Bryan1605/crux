@@ -1,13 +1,14 @@
 ---
-title: "Teología de la Prosperidad — La \"Palabra de Fe\""
+title: "Teología de la Prosperidad — La «Palabra de Fe»"
+h1Busqueda: "De dónde salió la teología de la prosperidad y por qué contradice el evangelio"
 category: "06-apologetica"
 subcategory: "Origenes Usa"
-description: "La teología de la prosperidad es una fusión estadounidense entre mentalismo y cristianismo (Filipenses 4:11-12)."
+description: "Raíces de la Palabra de Fe en el Nuevo Pensamiento (Quimby, Kenyon, Hagin) refutadas con Filipenses 4:11-12, 1 Timoteo 6:5-10 y 2 Corintios 11."
 passage: "Filipenses 4:11-12"
 tags: ["apologetica/movimiento", "origen/usa", "prosperidad"]
 aliases: ["Teología de la Prosperidad", "Palabra de Fe", "Word of Faith", "Prosperidad"]
 published: "2026-09-13"
-updated: "2026-09-13"
+updated: "2026-12-06"
 ---
 
 # 6. Teología de la Prosperidad — La "Palabra de Fe"
@@ -71,7 +72,7 @@ La prosperidad llegó a Latinoamérica en los años 1980-90 a través de misione
 
 ## 7. Refutación bíblica en detalle (NTV)
 
-La Biblia no promete que el creyente viva sin enfermedad ni carencias. Job, *"hombre intachable y de absoluta integridad"* (Job 1:8, NTV), sufrió la pérdida de sus bienes, sus hijos y su salud en Job 1-2, sin haber pecado. Pablo perdió y padeció: *"he trabajado hasta el agotamiento; a menudo pasé noches sin dormir, tuve hambre y sed y pasé muchos días sin comer; he soportado el frío y la falta de ropa"* (2 Corintios 11:27, NTV), y aun así declaró: *"he aprendido a estar contento cualquiera sea mi circunstancia"* (Filipenses 4:11, NTV). La contentura, no la riqueza, es el fruto espiritual de la suficiencia en Cristo.
+La Biblia no promete que el creyente viva sin enfermedad ni carencias. Pablo advirtió sin rodeos contra maestros corruptos que *"piensan que la piedad es simplemente un medio para enriquecerse"*, y recordó: *"porque el amor al dinero es la raíz de toda clase de males"* (1 Timoteo 6:5-10, NTV). Job, *"hombre intachable y de absoluta integridad"* (Job 1:8, NTV), sufrió la pérdida de sus bienes, sus hijos y su salud en Job 1-2, sin haber pecado. Pablo perdió y padeció: *"he trabajado hasta el agotamiento; a menudo pasé noches sin dormir, tuve hambre y sed y pasé muchos días sin comer; he soportado el frío y la falta de ropa"* (2 Corintios 11:27, NTV), y aun así declaró: *"he aprendido a estar contento cualquiera sea mi circunstancia"* (Filipenses 4:11-13, NTV). El contentamiento en Cristo, no la riqueza, es el fruto espiritual de la suficiencia del evangelio.
 
 Cristo mismo fue pobre y sufriente: *"Las zorras tienen madrigueras y las aves tienen nidos, pero el Hijo del Hombre no tiene dónde recostar su cabeza"* (Lucas 9:58, NTV), y al joven rico le ordenó: *"vende todos tus bienes y da el dinero a los pobres"* (Mateo 19:21, NTV). El seguimiento exige *"renunciar a sí mismo, tomar su cruz cada día"* (Lucas 9:23, NTV), no acumular tesoros. Toda la Escritura advierte del amor al dinero: *"el amor al dinero es la raíz de toda clase de males"* (1 Timoteo 6:10, NTV) y la piedad con contentamiento es *"una gran ganancia"* (1 Timoteo 6:6, NTV).
 

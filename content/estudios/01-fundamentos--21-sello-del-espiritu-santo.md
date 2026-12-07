@@ -68,6 +68,8 @@ El **sello del Espíritu Santo** es la marca de propiedad y seguridad que Dios p
 2. ¿Vives con la seguridad de que eres posesión de Dios?
 3. ¿Hay algo en tu vida que entristece al Espíritu que te selló?
 
+> **Lectura complementaria:** Este estudio aborda la pneumatología del sello (*sphragizō*) y las arras (*arrabōn*). Para la defensa amplia de la seguridad eterna, consulta [La salvación no se pierde (refutación bíblica)](/estudio/01-fundamentos--18-la-salvacion-no-se-pierde/).
+
 ## 5. Conclusión en una frase
 
 El Espíritu Santo es el sello de propiedad de Dios en tu vida y la garantía de que recibirás todo lo que Él prometió.

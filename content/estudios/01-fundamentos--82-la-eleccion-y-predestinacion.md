@@ -62,7 +62,7 @@ La elección o predestinación es la **doctrina de que Dios, antes de la fundaci
 | **Arminianismo** | Elección condicional (basada en la presciencia) | ¿Cómo es "elección" si Dios solo "mira hacia el futuro"? |
 | **Molinismo** | Dios conoce todos los mundos posibles y elige el mejor | ¿Es Dios realmente soberano si depende de las decisiones humanas? |
 
-**La posición más bíblica**: la elección es **incondicional** (no basada en méritos), pero la **responsabilidad humana** es real. La Biblia enseña ambos sin resolver la tensión完全mente.
+**La posición más bíblica**: la elección es **incondicional** (no basada en méritos), pero la **responsabilidad humana** es real. La Biblia enseña ambos sin resolver completamente la tensión.
 
 ## 3. Pasajes de apoyo
 
@@ -76,6 +76,11 @@ La elección o predestinación es la **doctrina de que Dios, antes de la fundaci
 | 1 Pedro 1:1-2 | Elegidos según el conocimiento previo de Dios |
 | Juan 15:16 | "No me eligieron ustedes, sino yo los elegí a ustedes" |
 | Apocalipsis 17:8 | Los que no están escritos en el libro de la vida |
+
+## Otras lecturas y síntesis exegética
+
+- **Lectura arminiana / condicional:** Destaca textos donde Dios desea la salvación universal y llama genuinamente a todos a escoger (1 Ti 2:4; 2 P 3:9; Dt 30:19), entendiendo la elección como el decreto por el cual Dios escoge a los que sabe de antemano que creerán libremente en Cristo.
+- **Respuesta exegética desde nuestra tradición:** La teología agustiniana y reformada observa que en Romanos 8:29 «conocer de antemano» (**προγινώσκω** — *proginōskō*) tiene como objeto directo **personas**, no sus méritos o decisiones previstas («a los que conoció de antemano... a esos también predestinó»). Igualmente, Romanos 9:11 subraya que la elección se pronunció «antes que nacieran y hicieran bien o mal» para que el propósito dependa «no de obras, sino del que llama». Sin reducir jamás al ser humano a un autómata —pues somos plenamente responsables cuando rechazamos o creemos—, la Escritura atribuye toda la iniciativa salvadora a la gracia soberana de Dios.
 
 ## 4. Aplicación práctica
 

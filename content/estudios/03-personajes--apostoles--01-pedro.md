@@ -1,51 +1,54 @@
 ---
 title: "Pedro — El apóstol de la roca"
+h1Busqueda: "Quién fue el apóstol Pedro en la Biblia: historia, negación y ministerio"
 category: "03-personajes"
 subcategory: "Apostoles"
-description: "Pedro tenía dos nombres: Simón, su nombre de nacimiento, y Pedro, que significa \"roca\" y que Jesús le puso (Mateo 16:18). [NTV]"
+description: "Historia bíblica de Simón Pedro: pescador de Galilea, confesión de Cesarea de Filipo, negación, restauración, Pentecostés y sus cartas (Mt 16:18)."
 passage: "Mateo 16:16-19"
 tags: ["personaje/apostol", "estudio"]
 aliases: ["Simón Pedro", "Apóstol Pedro"]
 published: "2026-09-26"
-updated: "2026-09-26"
+updated: "2026-12-06"
 ---
 
 # 01. Pedro — El apóstol de la roca
 
+> **Ficha biográfica interactiva:** explora la cronología histórica, citas patrísticas y escenas ilustradas de **Simón Pedro** en [su perfil completo](/estudio/personajes/apostol-pedro/).
+
 ## 1. Identificación
 
-Pedro tenía dos nombres: **Simón**, su nombre de nacimiento, y **Pedro**, que significa "roca" y que Jesús le puso (Mateo 16:18). `[NTV]`
+Pedro tenía dos nombres: **Simón**, su nombre de nacimiento, y **Pedro**, que significa "roca" y que Jesús le puso (Mateo 16:18).
 
-Era **hijo de Jonás** (Juan 1:42) y hermano de **Andrés** (Juan 1:40). `[NTV]` Antes de seguir a Jesús era pescador en el mar de Galilea (Mateo 4:18). `[NTV]` La NTV no dice de quién era hijo Simón el curtidor: solo registra que Pedro "se quedó mucho tiempo en Jope, viviendo con Simón, un curtidor" (Hechos 9:43). `[NTV]`
+Era **hijo de Jonás** (Juan 1:42) y hermano de **Andrés** (Juan 1:40). Antes de seguir a Jesús era pescador en el mar de Galilea (Mateo 4:18). La NTV no dice de quién era hijo Simón el curtidor: solo registra que Pedro "se quedó mucho tiempo en Jope, viviendo con Simón, un curtidor" (Hechos 9:43).
 
-La Biblia **no** informa su origen étnico, su edad exacta ni su formación religiosa. `[NTV]` Lo que sigue es tradición, no texto bíblico:
+La Biblia **no** informa su origen étnico, su edad exacta ni su formación religiosa. Lo que sigue es tradición, no texto bíblico:
 
 - `[Tradición]` Trabajaba en una barca propia junto a su padre y Andrés.
 - `[Tradición]` Murió **martirizado en Roma** en la década 60-64 d.C., probablemente **crucificado boca abajo**. Ningún texto bíblico dice esto; se deduce de Juan 21:18 ("extenderás los brazos") leído como metáfora de esa postura, y de una tradición antigua conservada en el arte y los escritos de los siglos II-III.
 
 ## 2. Historia — el camino hasta ser apóstol
 
-### 2.1 El primer encuentro (Juan 1:35-42) `[NTV]`
+### 2.1 El primer encuentro (Juan 1:35-42)
 
-En Juan 1:29 es el **propio Juan el Bautista** quien señala a Jesús. Después, Natanael lo encuentra y pregunta a Felipe: "¿Puede ser algo bueno salir de Nazaret?" (Juan 1:46). Felipe se lo dice a Andrés, y Andrés se lo dice a Simón Pedro (Juan 1:40-41). Pedro fue directo: "¿Dónde vives?" y se quedó con él (Juan 1:37-38). `[NTV]` La NTV narra así su primer contacto: **impulso primero, preguntas después**.
+En Juan 1:29 es el **propio Juan el Bautista** quien señala a Jesús. Después, Natanael lo encuentra y pregunta a Felipe: "¿Puede ser algo bueno salir de Nazaret?" (Juan 1:46). Felipe se lo dice a Andrés, y Andrés se lo dice a Simón Pedro (Juan 1:40-41). Pedro fue directo: "¿Dónde vives?" y se quedó con él (Juan 1:37-38). La NTV narra así su primer contacto: **impulso primero, preguntas después**.
 
-### 2.2 El llamado en el mar (Lucas 5:1-11; Mateo 4:18-20) `[NTV]`
+### 2.2 El llamado en el mar (Lucas 5:1-11; Mateo 4:18-20)
 
 Después de una noche sin pescar nada, Jesús le dijo que echara las redes al otro lado. Pescaron **153 peces** y la red se rompió (Juan 21:1-14). Entonces Jesús le dijo lo que lo definiría: **"De ahora en adelante, pescarás personas"** (Lucas 5:10). Y "dejaron todo y siguieron a Jesús" (Lucas 5:11).
 
-Dato textual: la sección de Lucas 5 abre con los pescadores "vacíos de peces" y cierra con ellos dejando el oficio y siguiendo a Jesús (Lucas 5:4-11). `[NTV]` Marcos 1:16-18 lo narran igual: los deja todo y lo sigue. `[NTV]`
+Dato textual: la sección de Lucas 5 abre con los pescadores "vacíos de peces" y cierra con ellos dejando el oficio y siguiendo a Jesús (Lucas 5:4-11). Marcos 1:16-18 lo narran igual: los deja todo y lo sigue.
 
-### 2.3 El liderazgo y el reemplazo de Judas (Mateo 10; Hechos 1:16-26) `[NTV]`
+### 2.3 El liderazgo y el reemplazo de Judas (Mateo 10; Hechos 1:16-26)
 
 Pedro fue el portavoz de los Doce: cuando Jesús pregunta "¿quién dicen que soy?", es Pedro quien contesta (Mateo 16:15-16).
 
 Después de la resurrección fue el elegido para liderar a sus hermanos, y presidió la elección del sustituto de Judas: "era necesario que se cumpliera esta Escritura... Su obispado tome otro" (Hechos 1:16-20). Luego, en Pentecostés, su primer sermón termina con: **"Cada uno de ustedes debe arrepenterse de sus pecados y volver a Dios, y ser bautizado en el nombre de Jesucristo para el perdón de sus pecados"** (Hechos 2:38). Pedro siempre fue el que **convoca al arrepentimiento**.
 
-### 2.4 La caída y la restauración (Mateo 26:33-35, 69-75; Juan 21) `[NTV]`
+### 2.4 La caída y la restauración (Mateo 26:33-35, 69-75; Juan 21)
 
 Pedro juró que jamás lo negaría. Horas después lo negó **tres veces** y "salió fuera y lloró amargamente".
 
-Jesús resucitado lo busca **personalmente**. Pregunta tres veces "¿me amás?" —tres, para restaurar **tres** negaciones. Y cada respuesta trae una orden concreta: **alimenta mis corderos / cuida mis ovejas / alimenta mis ovejas**. No le predica una teología: le asígna un **deber de amor**. La restauración de Pedro no es una abstracción, es un trabajo. Y le anticipó el final: "cuando seas viejo, extenderás los brazos, y otros te vestirán y te llevarán adonde no quieras ir" (Juan 21:18) — "para darle a conocer el tipo de muerte con la que glorificaría a Dios". `[NTV]`
+Jesús resucitado lo busca **personalmente**. Pregunta tres veces "¿me amás?" —tres, para restaurar **tres** negaciones. Y cada respuesta trae una orden concreta: **alimenta mis corderos / cuida mis ovejas / alimenta mis ovejas**. No le predica una teología: le asígna un **deber de amor**. La restauración de Pedro no es una abstracción, es un trabajo. Y le anticipó el final: "cuando seas viejo, extenderás los brazos, y otros te vestirán y te llevarán adonde no quieras ir" (Juan 21:18) — "para darle a conocer el tipo de muerte con la que glorificaría a Dios".
 
 ### 2.5 Ireneo sobre Pedro `[Ireneo III.12]`
 
@@ -73,12 +76,12 @@ Ireneo también señala el **Antiguo Testamento leído en Cristo**: Pedro en Hec
 ### 3.2 ¿Dónde predicó después? `[Ireneo / Tradición]`
 
 - `[Tradición]` **Roma.** Ningún texto bíblico registra un viaje de Pedro a Roma, y la asociación es por tradición, no por texto. 1 Clemente (c. 96 d.C., capítulo 5) lo incluye entre "los más grandes y justos pilares" que "por injusta envidia soportó no una ni dos, sino muchas fatigas, y así, después de dar su testimonio, partió a la morada de gloria que le correspondía". `[1 Clemente]` Clemente **no** dice "martirio", **no** dice "crucifixión" y **no** menciona Roma: solo "morada de gloria". La afirmación de la crucifixión invertida viene de la tradición iconográfica posterior. `[Tradición]`
-- `[NTV]` **Babilonia** (1 Pedro 5:13): "Saluda a los que están con nosotros en Babilonia, elegido como yo." La mayoría de los comentaristas leen "Babilonia" como el **nombre cifrado de Roma**, por razones de seguridad y porque era el nombre tradicional de la ciudad imperial (1 Pedro 5:1 habla de "Babilonia" — ver también el uso del mismo cifrado en Apocalipsis 17:18).
-- `[NTV]` **Juan Marcos** estaba con él (1 Pedro 5:13: "Marcos, mi hijo"). `[Tradición]` La tradición lo une a Pedro como evangelista y como autor de las Epístolas, y le atribuye el relato del encuentro de Juan 21.
+- **Babilonia** (1 Pedro 5:13): "Saluda a los que están con nosotros en Babilonia, elegido como yo." La mayoría de los comentaristas leen "Babilonia" como el **nombre cifrado de Roma**, por razones de seguridad y porque era el nombre tradicional de la ciudad imperial (1 Pedro 5:1 habla de "Babilonia" — ver también el uso del mismo cifrado en Apocalipsis 17:18).
+- **Juan Marcos** estaba con él (1 Pedro 5:13: "Marcos, mi hijo"). `[Tradición]` La tradición lo une a Pedro como evangelista y como autor de las Epístolas, y le atribuye el relato del encuentro de Juan 21.
 
 ## 4. Su enseñanza sobre Cristo
 
-### 4.1 Lo único que este hombre enseñó sobre Cristo `[NTV]`
+### 4.1 Lo único que este hombre enseñó sobre Cristo
 
 Pedro tiene una cristología **central** que puede resumirse en cinco afirmaciones, todas de los primeros capítulos de Hechos y de sus epístolas:
 
@@ -99,7 +102,7 @@ Pedro se apoya en la semejanza con el Cristo santo ("Sean santos, porque yo soy 
 
 ### 4.2 Su epístola: el mensaje donde se ve
 
-Pedro escribió **dos epístolas**, ambas con la identidad del autor: "Yo, Pedro, apóstol de Jesucristo" (1 Pedro 1:1). `[NTV]`
+Pedro escribió **dos epístolas**, ambas con la identidad del autor: "Yo, Pedro, apóstol de Jesucristo" (1 Pedro 1:1).
 
 El mensaje de **1 Pedro** se resume en una palabra: **consuelo para los que sufren**, reinterpretado como "exiliados" (1 Pedro 1:1) de cinco provincias romanas.
 
@@ -152,8 +155,8 @@ Su cristología se reduce a cinco imágenes: **Mesías**, **crucificado**, **res
 
 ### 6.3 Dudas abiertas
 
-- El nombre "Babilonia" (1 Pe 5:13) se lee casi siempre como Roma, pero el texto no lo dice. `[Estudio]`
-- Pedro es el único apóstol que los sinópticos identifican por su nombre propio, y la tradición lo convierte en la figura central de las tres listas de los Doce. `[Estudio]`
+- El nombre "Babilonia" (1 Pe 5:13) se lee casi siempre como Roma, pero el texto no lo dice.
+- Pedro es el único apóstol que los sinópticos identifican por su nombre propio, y la tradición lo convierte en la figura central de las tres listas de los Doce.
 - 1 Clemente 5 (96 d.C.) es el testigo más antiguo disponible sobre el final de Pedro. No menciona la crucifixión ni Roma: solo dice que "partió a la morada de gloria que le correspondía". `[1 Clemente]`
 
 ## Fuentes

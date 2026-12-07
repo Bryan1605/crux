@@ -1,8 +1,9 @@
 ---
 title: "Propiciación"
+h1Busqueda: "Qué es la propiciación en la cruz de Cristo"
 category: "01-fundamentos"
 subcategory: "Salvación"
-description: "Propiciación significa apartar la ira de Dios mediante un sacrificio (Romanos 3:25)."
+description: "Significado bíblico de propiciación (hilastērion) en Romanos 3:25 y 1 Juan 2:2: Cristo satisface la justicia divina y aparta la ira contra el pecado."
 passage: "Romanos 3:25"
 tags: ["fundamento"]
 aliases: []
@@ -42,6 +43,21 @@ Propiciación significa **apartar la ira de Dios mediante un sacrificio**. La sa
 | 1 Juan 4:10 | Dios envió a Su Hijo como sacrificio para apartar Su ira |
 | Hebreos 2:17 | Jesús apartó la ira de Dios contra el pecado |
 | Levítico 16:15-16 | Tipo del AT: el propiciatorio y la sangre |
+
+## Cómo llegamos a esta conclusión y distinción léxica
+
+En la teología bíblica del Nuevo Testamento, la obra de la cruz nunca se reduce a una sola metáfora. El griego distingue cuatro aspectos complementarios en la misma muerte de Cristo:
+
+| Término griego | Noción principal | Pasajes clave | Pregunta que responde |
+|---|---|---|---|
+| **ἱλαστήριον / ἱλασμός** (*hilastērion / hilasmos*) | **Propiciación** (satisfacción justa que aparta la ira) | Ro 3:25; He 2:17; 1 Jn 2:2; 4:10 | ¿Cómo queda satisfecha la santa justicia de Dios sin destruir al pecador? |
+| **כָּפַר / καθαρισμός** (*kāpar* / purificación) | **Expiación** (cubrimiento y eliminación de la culpa) | Lv 16:30; He 1:3; 9:12-14 | ¿Cómo es borrada y limpiada la mancha real del pecado en el hombre? |
+| **καταλλαγή** (*katallagē*) | **Reconciliación** (fin de la enemistad relacional) | Ro 5:10-11; 2 Co 5:18-19 | ¿Cómo pasan el Dios santo y el pecador rebelde de enemigos a paz? |
+| **λύτρον / ἀπολύτρωσις** (*lytron / apolytrōsis*) | **Redención** (pago de rescate que libera de esclavitud) | Mc 10:45; Ef 1:7; 1 P 1:18-19 | ¿Qué precio liberó al hombre del dominio del pecado y la condenación? |
+
+**Matiz crucial:** A diferencia de los cultos paganos —donde el hombre intenta sobornar a una deidad caprichosa—, en el evangelio **es Dios mismo quien provee al Cordero por amor** (Jn 3:16; 1 Jn 4:10). Padre e Hijo obran en plena unidad: la propiciación satisface el carácter santo de Dios y la expiación limpia definitivamente al creyente.
+
+*(Ver también el estudio hermano sobre [Expiación](/estudio/01-fundamentos--25-expiacion/) y [Reconciliación](/estudio/01-fundamentos--03-reconciliacion/).)*
 
 ## 4. Aplicación práctica
 

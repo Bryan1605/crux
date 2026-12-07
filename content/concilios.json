@@ -4,7 +4,7 @@
     "tipo": "concilio",
     "nombre": "Concilio de Jerusalén",
     "anio": 49,
-    "anio_label": "49 d. C.",
+    "anio_label": "c. 48–50 d. C.",
     "convocante": "Apóstoles y ancianos",
     "resumen": "Los apóstoles y ancianos se reúnen para decidir si los creyentes gentiles deben circuncidarse (Hechos 15). Resuelven que la salvación no exige la Ley de Moisés y redactan una carta con cuatro abstenciones.",
     "decisiones": [
@@ -39,13 +39,13 @@
     "anio_label": "381 d. C.",
     "ordinal": 2,
     "convocante": "Teodosio I",
-    "resumen": "Reafirma la fe de Nicea y responde a las dudas sobre el Espíritu Santo, completando la confesión trinitaria.",
+    "resumen": "Reafirma el Credo de Nicea, confiesa la divinidad plena del Espíritu Santo y condena el macedonianismo (pneumatómacos) y el apolinarismo.",
     "decisiones": [
       "Credo niceno-constantinopolitano",
       "Afirmación de la divinidad del Espíritu Santo",
-      "Reafirmación de la condena del arrianismo"
+      "Condena del arrianismo tardío, del macedonianismo y del apolinarismo"
     ],
-    "herejias": [],
+    "herejias": ["macedonianismo", "apolinarismo"],
     "estudio": null
   },
   {
@@ -120,11 +120,11 @@
     "anio": 787,
     "anio_label": "787 d. C.",
     "ordinal": 7,
-    "convocante": "Irene (emperatriz bizantina)",
-    "resumen": "Último concilio ecuménico reconocido por las grandes tradiciones. Distingue la veneración de las imágenes de la adoración y condena la iconoclasia.",
+    "convocante": "Emperatriz Irene (regente) y Constantino VI",
+    "resumen": "Último concilio ecuménico reconocido por Oriente y Roma. Distingue la veneración de los íconos (proskynesis) de la adoración debida solo a Dios (latría) y condena la iconoclasia, aunque su recepción en Occidente suscitó décadas de debate.",
     "decisiones": [
-      "La veneración de imágenes es legítima; la adoración solo a Dios",
-      "Condena de la iconoclasia"
+      "Distingue la veneración de honor (proskynesis) de la adoración debida solo a Dios (latría)",
+      "Condena de la iconoclasia (su recepción occidental vivió controversias posteriores)"
     ],
     "herejias": ["iconoclasia"],
     "estudio": null
@@ -154,6 +154,24 @@
     "contexto": "siglo IV",
     "resumen": "Negaba la divinidad plena del Hijo y lo presentaba como la primera criatura de Dios, subordinada al Padre.",
     "condenada_en": "nicea",
+    "estudio": null
+  },
+  {
+    "id": "macedonianismo",
+    "tipo": "herejia",
+    "nombre": "Macedonianismo (pneumatómacos)",
+    "contexto": "siglo IV",
+    "resumen": "Aceptaba la divinidad del Hijo pero negaba la deidad plena del Espíritu Santo, reduciéndolo a un ser creado o fuerza ministerial; condenado en Constantinopla I.",
+    "condenada_en": "constantinopla-i",
+    "estudio": null
+  },
+  {
+    "id": "apolinarismo",
+    "tipo": "herejia",
+    "nombre": "Apolinarismo",
+    "contexto": "siglo IV",
+    "resumen": "Enseñaba que en Cristo el Verbo divino sustituyó el alma o mente racional humana, dejando incompleta su humanidad; condenado en Constantinopla I.",
+    "condenada_en": "constantinopla-i",
     "estudio": null
   },
   {

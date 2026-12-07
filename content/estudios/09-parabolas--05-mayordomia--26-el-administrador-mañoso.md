@@ -1,13 +1,14 @@
 ---
 title: "El Administrador Mañoso"
+h1Busqueda: "Qué significa la parábola del administrador astuto en Lucas 16:1-13"
 category: "09-parabolas"
 subcategory: "Mayordomia"
-description: "El administrador se puso a pensar: '¿Qué voy a hacer ahora que mi señor me quita la administración? Cavar no tengo fuerzas, y mendigar me da vergüenza."
+description: "Exégesis de Lucas 16:1-13 sobre el administrador sagaz: no elogia su fraude, sino la previsión urgente para invertir los bienes con miras eternas."
 passage: "Lucas 16:1-13"
 tags: ["parabola", "mayordomia"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica

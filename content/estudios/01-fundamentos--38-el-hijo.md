@@ -1,5 +1,6 @@
 ---
 title: "El Hijo"
+h1Busqueda: "Quién es Dios Hijo como segunda persona de la Trinidad"
 category: "01-fundamentos"
 subcategory: "Dios y la Trinidad"
 description: "El Hijo es la segunda Persona de la Trinidad: el Verbo eterno de Dios que se encarnó en Jesús de Nazaret (Filipenses 2:5-11)."

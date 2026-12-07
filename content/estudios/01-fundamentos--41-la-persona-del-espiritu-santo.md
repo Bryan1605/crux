@@ -3,7 +3,7 @@ title: "La persona del Espíritu Santo"
 h1Busqueda: "Por qué el Espíritu Santo es una Persona y no una fuerza"
 category: "01-fundamentos"
 subcategory: "Espíritu Santo"
-description: "El Espíritu Santo no es una fuerza, una energía, una influencia o un \"poder\" impersonal (Hechos 13:2)."
+description: "Por qué el Espíritu Santo es Persona divina en Hechos 13:2 y Efesios 4:30: piensa, siente, habla y decide dentro de la unidad de la Trinidad."
 passage: "Hechos 13:2"
 tags: ["fundamento", "doctrina/neumatologia"]
 aliases: []
@@ -80,6 +80,11 @@ El Espíritu Santo no es una fuerza, una energía, una influencia o un "poder" i
 | Hechos 10:19-20 | El Espíritu habla directamente a Pedro |
 | 1 Corintios 12:11 | El Espíritu distribuye dones según Su voluntad |
 | Gálatas 4:6 | El Espíritu llama a Dios "Abba, Padre" — tiene relación filial |
+
+## Cómo llegamos a esta conclusión y testimonio histórico
+
+- **Argumento bíblico integrado:** Las Escrituras no solo asignan al Espíritu actos personales —escudriñar, querer, hablar, entristecerse (1 Co 2:10-11; 12:11; Hch 13:2; Ef 4:30)—, sino atributos exclusivos de Dios como omnisciencia, eternidad (He 9:14) y presencia bautismal coordinada con el Padre y el Hijo (Mt 28:19; Hch 5:3-4).
+- **Testimonio patrístico y conciliar:** **Tertuliano** (*Contra Práxeas* cap. 2–4, en [la Biblia Patrística](/biblia/)) confesó al Espíritu Santo como la tercera Persona de la economía divina enviada desde el Padre por el Hijo; y el [Concilio de Constantinopla I (381 d. C.)](/concilios/#constantinopla-i) lo proclamó frente al macedonianismo «Señor y dador de vida», digno de la misma adoración y gloria que el Padre y el Hijo.
 
 ## 4. Aplicación práctica
 

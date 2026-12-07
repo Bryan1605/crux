@@ -10,6 +10,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { BIBLE_BOOKS } from '../src/data/exegesis.js';
+import { buildWebSearch } from './build-web-search.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT_DIR = path.join(ROOT, 'public', 'textos', 'web');
@@ -169,6 +170,7 @@ async function run() {
   );
 
   console.log(`✓ World English Bible: ${indexBooks.length} libros, ${totalVerses} versículos escritos en public/textos/web/`);
+  buildWebSearch();
 }
 
 run().catch(err => {

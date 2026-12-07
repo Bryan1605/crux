@@ -1,5 +1,6 @@
 ---
 title: "La conciencia"
+h1Busqueda: "Qué es la conciencia moral ante Dios según Romanos 2"
 category: "01-fundamentos"
 subcategory: "El ser humano"
 description: "La conciencia es la capacidad interna de distinguir el bien del mal que Dios ha puesto en todo ser humano (Romanos 2:14-15)."

@@ -2,7 +2,7 @@ import { Suspense, lazy, useEffect } from 'react';
 import { BrowserRouter, Routes, Route, Link, useLocation } from 'react-router-dom';
 
 import ClickSpark from './components/ClickSpark/ClickSpark';
-import CardNav from './components/CardNav/CardNav';
+import SiteNav from './components/SiteNav/SiteNav';
 import MobileNav from './components/MobileNav/MobileNav';
 import MarqueeBar from './components/MarqueeBar/MarqueeBar';
 import { useSite } from './lib/site';
@@ -149,20 +149,15 @@ function AppShell({ site }) {
       <a className="skip-link" href="#main">
         {isEn ? 'Skip to content' : 'Saltar al contenido'}
       </a>
-      <CardNav
+      <SiteNav
         logo={marca.logo}
         logoAlt={marca.nombre}
         items={isEn ? EN_NAV : nav}
-        baseColor="#101014"
-        menuColor="#f4f4f5"
-        buttonBgColor="#f4f4f5"
-        buttonTextColor="#0a0a0b"
         ctaLabel={isEn ? 'Read WEB Bible' : home.hero.ctaPrimary.label}
         ctaHref={isEn ? '/en/bible/' : home.hero.ctaPrimary.href}
         homeHref={isEn ? '/en/apologetics/shincheonji/' : '/'}
         homeAria={isEn ? 'Crux — English Study' : 'Crux — inicio'}
-        openLabel={isEn ? 'Open menu' : 'Abrir menú'}
-        closeLabel={isEn ? 'Close menu' : 'Cerrar menú'}
+        isEn={isEn}
       />
       <MobileNav
         logo={marca.logo}

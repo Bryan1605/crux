@@ -1,8 +1,9 @@
 ---
 title: "Pablo no contradice la Escritura"
-category: "01-fundamentos"
-subcategory: "La Escritura"
-description: "Las acusaciones contra Pablo vienen de varios frentes:."
+h1Busqueda: "Por qué las enseñanzas de Pablo concuerdan con Jesús y el Antiguo Testamento"
+category: "06-apologetica"
+subcategory: "Refutaciones bíblicas"
+description: "Defensa exegética en diez puntos de que las cartas de Pablo coinciden plenamente con Jesús, Santiago y la Ley en el cumplimiento del evangelio."
 tags: ["apologetica", "hermeneutica"]
 aliases: []
 published: "2026-09-26"
@@ -22,7 +23,7 @@ updated: "2026-09-26"
 - [Sección A — Contexto necesario](#sección-a--contexto-necesario)
 - [Sección B — Acusación 1: Pablo contradice la Ley de Moisés](#sección-b--acusación-1-pablo-contradice-la-ley-de-moisés)
 - [Sección C — Acusación 2: Pablo vs. Santiago (fe vs. obras)](#sección-c--acusación-2-pablo-vs-santiago-fe-vs-obras)
-- [Sección D — Acusación 3: Pablo predicó un evangelio diferente al de Jesús](#sección-d--acusación-3-pablo-predictó-un-evangelio-diferente-al-de-jesús)
+- [Sección D — Acusación 3: Pablo predicó un evangelio diferente al de Jesús](#sección-d--acusación-3-pablo-predicó-un-evangelio-diferente-al-de-jesús)
 - [Sección E — Acusación 4: Pablo no era un verdadero apóstol](#sección-e--acusación-4-pablo-no-era-un-verdadero-apóstol)
 - [Sección F — Acusación 5: Pablo promueve el libertinaje (gracia barata)](#sección-f--acusación-5-pablo-promueve-el-libertinaje-gracia-barata)
 - [Sección G — Acusación 6: Pablo malinterpreta el Antiguo Testamento](#sección-g--acusación-6-pablo-malinterpreta-el-antiguo-testamento)

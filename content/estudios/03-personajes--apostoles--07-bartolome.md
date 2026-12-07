@@ -1,24 +1,27 @@
 ---
 title: "Bartolomé (Natanael) — El israelita sin engaño"
+h1Busqueda: "Quién fue Bartolomé o Natanael en la Biblia: el israelita sin engaño"
 category: "03-personajes"
 subcategory: "Apostoles"
-description: "El nombre \"Bartolomé\" es un patronímico arameo: bar-Talmai = \"hijo de Talmai\". El NT no menciona a Talmai. [Estudio] (Juan 1:45-51)."
+description: "Estudio bíblico sobre Bartolomé y Natanael de Caná: el encuentro bajo la higuera, el asombro mesiánico de Juan 1:45-51 y las apariciones en Galilea."
 passage: "Juan 1:45-51"
 tags: ["personaje/apostol", "estudio"]
 aliases: ["Bartolomé", "Natanael", "Bartolomé (Natanael)"]
 published: "2026-09-26"
-updated: "2026-09-26"
+updated: "2026-12-06"
 ---
 
 # 07. Bartolomé (Natanael) — El israelita sin engaño
 
+> **Ficha biográfica interactiva:** explora la cronología histórica, citas patrísticas y escenas ilustradas de **Bartolomé (Natanael)** en [su perfil completo](/estudio/personajes/bartolome/).
+
 ## 1. Identificación
 
-**Bartolomé** aparece en las cuatro listas de los Doce: Mateo 10:3, Marcos 3:18, Lucas 6:14-15 y Hechos 1:13. `[NTV]` En las tres listas sinópticas aparece **inmediatamente después de Felipe**: "Felipe, Bartolomé, Tomás..." (Mateo 10:3). `[NTV]` En Hechos 1:13, en cambio, el orden es "Andrés, Felipe, Tomás, Bartolomé, Mateo...". `[NTV]`
+**Bartolomé** aparece en las cuatro listas de los Doce: Mateo 10:3, Marcos 3:18, Lucas 6:14-15 y Hechos 1:13. En las tres listas sinópticas aparece **inmediatamente después de Felipe**: "Felipe, Bartolomé, Tomás..." (Mateo 10:3). En Hechos 1:13, en cambio, el orden es "Andrés, Felipe, Tomás, Bartolomé, Mateo...".
 
-**Natanael** aparece solo en el cuarto evangelio: Juan 1:45-51 (su llamado) y Juan 21:2 (entre los siete junto al mar de Tiberias). `[NTV]`
+**Natanael** aparece solo en el cuarto evangelio: Juan 1:45-51 (su llamado) y Juan 21:2 (entre los siete junto al mar de Tiberias).
 
-**La identificación Bartolomé = Natanael es tradicional, no textual.** El NT **nunca** dice que sean la misma persona. `[Tradición]` El argumento habitual es indirecto: `[Estudio]`
+**La identificación Bartolomé = Natanael es tradicional, no textual.** El NT **nunca** dice que sean la misma persona. `[Tradición]` El argumento habitual es indirecto:
 
 | Dato | Observación |
 |:---|:---|
@@ -27,38 +30,38 @@ updated: "2026-09-26"
 | En las listas sinópticas, **Felipe y Bartolomé** van juntos | En Juan 1:45-46, **Felipe y Natanael** van juntos |
 | Ambos pares son "Felipe + el tercero de la lista" | De ahí la inferencia tradicional |
 
-El nombre "Bartolomé" es un patronímico arameo: **bar-Talmai** = "hijo de Talmai". El NT **no** menciona a Talmai. `[Estudio]`
+El nombre "Bartolomé" es un patronímico arameo: **bar-Talmai** = "hijo de Talmai". El NT **no** menciona a Talmai.
 
 Sobre su muerte, la Biblia **no** informa. La patrística recogida localmente (`Biblia_Patristica_Completa.md`) **no menciona a Bartolomé en ninguna página**. `[Tradición]`
 
 ## 2. Historia — el llamado de Natanael (Juan 1:45-51)
 
-Felipe acaba de ser llamado (Juan 1:43, "Ven, sígueme"). Lo primero que hace es **ir a buscar a Natanael**: "¡Hemos encontrado a aquel de quien Moisés y los profetas escribieron! Se llama Jesús, el hijo de José, de Nazaret" (v. 45). `[NTV]`
+Felipe acaba de ser llamado (Juan 1:43, "Ven, sígueme"). Lo primero que hace es **ir a buscar a Natanael**: "¡Hemos encontrado a aquel de quien Moisés y los profetas escribieron! Se llama Jesús, el hijo de José, de Nazaret" (v. 45).
 
-Natanael responde con desdén: "¿Nazaret? ¿Acaso puede salir algo bueno de Nazaret?" (v. 46). `[NTV]` Felipe no discute: "**Ven y compruébalo tú mismo**" (v. 46). `[NTV]`
+Natanael responde con desdén: "¿Nazaret? ¿Acaso puede salir algo bueno de Nazaret?" (v. 46). Felipe no discute: "**Ven y compruébalo tú mismo**" (v. 46).
 
-Cuando Natanael se acerca, Jesús lo define antes de que diga nada: "Aquí viene un **verdadero hijo de Israel, un hombre totalmente íntegro**" (v. 47). `[NTV]`
+Cuando Natanael se acerca, Jesús lo define antes de que diga nada: "Aquí viene un **verdadero hijo de Israel, un hombre totalmente íntegro**" (v. 47).
 
-Natanael queda desconcertado: "¿Cómo es que me conoces?" (v. 48). `[NTV]` Jesús responde con un detalle privado: "Pude verte debajo de la higuera antes de que Felipe te encontrara" (v. 48). `[NTV]`
+Natanael queda desconcertado: "¿Cómo es que me conoces?" (v. 48). Jesús responde con un detalle privado: "Pude verte debajo de la higuera antes de que Felipe te encontrara" (v. 48).
 
-La confesión es inmediata: "**Rabí, ¡tú eres el Hijo de Dios, el Rey de Israel!**" (v. 49). `[NTV]`
+La confesión es inmediata: "**Rabí, ¡tú eres el Hijo de Dios, el Rey de Israel!**" (v. 49).
 
-Jesús le dice que eso es solo el comienzo: "¿Crees eso sólo porque te dije que te había visto debajo de la higuera? **Verás cosas más grandes que ésta**... todos ustedes verán el cielo abierto y a los ángeles de Dios subiendo y bajando sobre el Hijo del Hombre, **quien es la escalera entre el cielo y la tierra**" (vv. 50-51). `[NTV]`
+Jesús le dice que eso es solo el comienzo: "¿Crees eso sólo porque te dije que te había visto debajo de la higuera? **Verás cosas más grandes que ésta**... todos ustedes verán el cielo abierto y a los ángeles de Dios subiendo y bajando sobre el Hijo del Hombre, **quien es la escalera entre el cielo y la tierra**" (vv. 50-51).
 
 ## 3. Misión
 
-La misión de Bartolomé/Natanael según el NT se limita a **dos escenas**: `[Estudio]`
+La misión de Bartolomé/Natanael según el NT se limita a **dos escenas**:
 
 1. **El llamado y la confesión** (Juan 1:45-51) — llega por la invitación de Felipe y confiesa a Jesús como Hijo de Dios y Rey de Israel.
 2. **Junto al mar de Tiberias** (Juan 21:2) — está entre los siete discípulos presentes en la tercera aparición del resucitado.
 
-Además, pertenece al grupo de los Doce (Mateo 10:3; Marcos 3:18; Lucas 6:15; Hechos 1:13) y, según Lucas 6:13, fue **designado apóstol** por Jesús. `[NTV]`
+Además, pertenece al grupo de los Doce (Mateo 10:3; Marcos 3:18; Lucas 6:15; Hechos 1:13) y, según Lucas 6:13, fue **designado apóstol** por Jesús.
 
 **No hay viajes, discursos ni cartas atribuidas a él en el NT.**
 
 ## 4. Su enseñanza sobre Cristo
 
-Natanael aporta una de las **cristologías más altas de los evangelios**, y la pronuncia en su primera conversación con Jesús: `[Estudio]`
+Natanael aporta una de las **cristologías más altas de los evangelios**, y la pronuncia en su primera conversación con Jesús:
 
 | Título | Texto | Alcance |
 |:---|:---|:---|
@@ -67,7 +70,7 @@ Natanael aporta una de las **cristologías más altas de los evangelios**, y la 
 | **Hijo del Hombre** | "sobre el Hijo del Hombre" (Jn 1:51) | El título que Jesús usa de sí mismo |
 | **Escalera cielo-tierra** | "quien es la escalera entre el cielo y la tierra" (Jn 1:51) | Eco de la visión de Jacob (Génesis 28:12) |
 
-Jesús mismo **acepta y amplía** la confesión: no la corrige, la profundiza con la imagen de los ángeles subiendo y bajando. `[NTV]`
+Jesús mismo **acepta y amplía** la confesión: no la corrige, la profundiza con la imagen de los ángeles subiendo y bajando.
 
 ## 5. Citas textuales
 
@@ -87,7 +90,7 @@ Jesús mismo **acepta y amplía** la confesión: no la corrige, la profundiza co
 
 ### 6.1 Síntesis
 
-Bartolomé/Natanael es el **apóstol de la confesión rápida**: llega con prejuicio ("¿puede salir algo bueno de Nazaret?"), es invitado a verificar, y en minutos pasa de la duda al título más alto. `[Estudio]`
+Bartolomé/Natanael es el **apóstol de la confesión rápida**: llega con prejuicio ("¿puede salir algo bueno de Nazaret?"), es invitado a verificar, y en minutos pasa de la duda al título más alto.
 
 Su caso contiene un patrón que reaparecerá: **el prejuicio no se responde con argumentos, sino con "ven y compruébalo"**.
 
@@ -104,7 +107,7 @@ Su caso contiene un patrón que reaparecerá: **el prejuicio no se responde con 
 
 - **¿Son la misma persona?** El NT no lo dice; la patrística local **no menciona a Bartolomé** ni la identifica. Argumento meramente inferencial. `[Tradición]`
 - **Su muerte**. La Biblia no informa. La tradición lo hace morir en Armenia, desollado; pero esto **no aparece** en la patrística recogida localmente. `[Tradición]`
-- **Su papel en la iglesia primaria**. Fuera de las listas y de Hechos 1:13, no hay rastro en el NT. `[Estudio]`
+- **Su papel en la iglesia primaria**. Fuera de las listas y de Hechos 1:13, no hay rastro en el NT.
 
 ## Fuentes
 

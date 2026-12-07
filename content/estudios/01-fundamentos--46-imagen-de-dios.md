@@ -1,5 +1,6 @@
 ---
 title: "Imagen de Dios"
+h1Busqueda: "Qué significa ser creado a imagen y semejanza de Dios"
 category: "01-fundamentos"
 subcategory: "El ser humano"
 description: "La imagen de Dios (Imago Dei) es lo que distingue al ser humano de todos los demás seres creados: cada persona fue creada a imagen y semejanza de Dios."
@@ -40,7 +41,7 @@ Incluso después de la caída, la imagen de Dios permanece. Nadie puede matar a 
 
 > *"El hombre no debe cubrirse la cabeza, porque él es la imagen y la gloria de Dios."*
 
-Pablo asume que ser imagen de Dios es un hecho创世论 y no un estado que se alcanza.
+Pablo asume que ser imagen de Dios es un hecho creacional y no un estado que se alcanza.
 
 ### Colosenses 3:10 — Renovarse en la imagen
 

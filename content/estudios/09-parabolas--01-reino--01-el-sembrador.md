@@ -1,13 +1,14 @@
 ---
 title: "El Sembrador"
+h1Busqueda: "Qué significa la parábola del sembrador en Mateo 13"
 category: "09-parabolas"
 subcategory: "Reino"
-description: "Jesús contó esta parábola junto al Mar de Galilea, sentado en una barca mientras la multitud estaba en la ribera (Mt 13:1-2) (Mateo 13:3-9)."
+description: "Exégesis de Mateo 13:3-9 y 18-23 sobre el sembrador y los cuatro terrenos: por qué solo la buena tierra produce fruto perseverante del Reino."
 passage: "Mateo 13:3-9"
 tags: ["parabola", "reino"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica

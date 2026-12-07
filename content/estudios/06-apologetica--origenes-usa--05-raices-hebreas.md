@@ -1,13 +1,14 @@
 ---
 title: "Raíces Hebreas — El regreso a la Ley de Moisés"
+h1Busqueda: "Qué enseña el movimiento Raíces Hebreas y cómo responder con la Biblia"
 category: "06-apologetica"
 subcategory: "Origenes Usa"
-description: "El restauracionismo estadounidense del siglo XIX buscaba \"restaurar\" una iglesia que supuestamente lo había perdido todo: la forma, el gobierno."
+description: "Origen moderno del movimiento Raíces Hebreas (Dodd, Armstrong, años 90) examinado con Hechos 15, Gálatas 5 y Colosenses 2:16-17 frente al legalismo."
 passage: "Colosenses 2:16-17"
 tags: ["apologetica/movimiento", "origen/usa", "raices-hebreas"]
 aliases: ["Raíces Hebreas", "Hebrew Roots", "Movimiento del Nombre Sagrado", "Mesianismo"]
 published: "2026-09-13"
-updated: "2026-09-13"
+updated: "2026-12-06"
 ---
 
 # 5. Raíces Hebreas — El regreso a la Ley de Moisés
@@ -50,7 +51,7 @@ Tras la muerte de Armstrong, muchos seguidores se reagruparon en iglesias que ma
 | La Ley para los gentiles | Los creyentes gentiles deben guardar la Torah (sábado, kosher, fiestas, circuncisión) para ser plenamente aceptados | *"Que no les impongan otras cargas"* (Hechos 15:28, NTV) |
 | Sábado y calendario | Guardar el sábado del 7º día como requisito de fidelidad | *"La realidad es Cristo"* (Colosenses 2:16-17, NTV) |
 | Nombre sagrado | "Jesús" y "Jehová" son nombres griegos corrompidos; hay que usar solo Yeshúa/Yahshua y Yahweh | La salvación está en el Señor Jesucristo que predicó la iglesia (Hechos 4:12, NTV) |
-| Fiestas judías | Pésaj, Tabernáculos y demás deben observarse como fiestas de Dios | Cristos es *"nuestra Pascua"* (1 Corintios 5:7, NTV) |
+| Fiestas judías | Pésaj, Tabernáculos y demás deben observarse como fiestas de Dios | Cristo es *"nuestra Pascua"* (1 Corintios 5:7, NTV) |
 | Identidad israelita | Las naciones cristianas/gente fiel étnicamente se convierten en Israel | *"los que tienen fe son hijos de Abraham"* (Gálatas 3:7, NTV) |
 | La iglesia como impostora | La iglesia cristiana es una invención pagana que debe desaparecer | La iglesia es *"el cuerpo de Cristo"* edificado por Jesús (Mateo 16:18; Efesios 1:22-23, NTV) |
 | Dos rostros: mesiánico vs. raíces hebreas | Los mesiánicos se ven a sí mismos como "judíos en religión" que observan la Torá; las raíces hebreas son mayormente *gentiles* que adoptan prácticas judías y rechazan el judaísmo rabínico y el Talmud | El Concilio de Jerusalén trató a los gentiles como gentiles, sin judaizarlos (Hechos 15:9, 28-29, NTV) |
@@ -69,7 +70,9 @@ Además: el sábado y el nombre sagrado vienen del adventismo (03-adventismo), y
 
 ## 6. Llegada a Latinoamérica
 
-El movimiento llegó a Latinoamérica por tres rutas: organizaciones de raíz armstrongiana (Iglesia de Dios Universal en español), misioneros mesiánicos y recursos en redes sociales desde EE. UU. e Israel. Hoy es especialmente fuerte en Brasil, con un mesianismo de identidad propia y congregaciones sábados; hay comunidades en México, Argentina (mesiánicos liderados por judíos conversos y no conversos), Colombia y Chile. Se reúnen el sábado, usan kipá y tallit, celebran las fiestas judías y se mezclan con un "cristianismo hebreo" de moda en redes sociales, que disfraza la teología de práctica cultural. Un puente hispano directo es el contenido de **Wisdom in Torah (Rico Cortés)**, grabado en español e inglés desde Florida, que alimenta congregaciones sabáticas sin estructura denominacional en toda la región.
+El movimiento llegó a Latinoamérica por tres rutas: organizaciones de raíz armstrongiana (Iglesia de Dios Universal en español), misioneros mesiánicos y recursos en redes sociales desde EE. UU. e Israel. Hoy es especialmente fuerte en Brasil, con un mesianismo de identidad propia y congregaciones sabáticas; hay comunidades en México, Argentina (mesiánicos liderados por judíos conversos y no conversos), Colombia y Chile. Se reúnen el sábado, usan kipá y talit, celebran las fiestas judías y se mezclan con un «cristianismo hebreo» de moda en redes sociales, que disfraza la teología de práctica cultural. Un puente hispano directo es el contenido de **Wisdom in Torah (Rico Cortés)**, grabado en español e inglés desde Florida, que alimenta congregaciones sabáticas sin estructura denominacional en toda la región.
+
+*(Para un análisis exegético de largo alcance sobre las categorías de la Ley, véase [Refutación a Judaizantes](/estudio/06-apologetica--judaizantes/).)*
 
 ## 7. Refutación bíblica en detalle (NTV)
 

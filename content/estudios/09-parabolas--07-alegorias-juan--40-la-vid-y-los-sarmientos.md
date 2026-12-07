@@ -1,13 +1,14 @@
 ---
 title: "La Vid y los Sarmientos"
+h1Busqueda: "Qué significa Yo soy la vid verdadera en Juan 15:1-17"
 category: "09-parabolas"
 subcategory: "Alegorias Juan"
-description: "Jesús pronuncia esta alegoría durante la Última Cena, después de la institución de la cena y antes de ir al huerto de Getsemaní (Juan 14-16 es el."
+description: "Exégesis de Juan 15:1-17 en la Última Cena sobre permanecer en Cristo la Vid verdadera, la poda amorosa del Padre y el fruto fiel del amor."
 passage: "Juan 15:5"
 tags: ["alegoria", "juan", "vid", "fruto"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica
@@ -25,11 +26,11 @@ Jesús pronuncia esta alegoría durante la Última Cena, después de la instituc
 >
 > Yo soy la vid; ustedes son las ramas. El que permanece en mí y yo en él, ese produce mucho fruto; porque separados de mí no pueden hacer nada. Si alguien no permanece en mí, es como una rama que es cortada y tirada al fuego. Si permanecen en mí y mis palabras permanecen en ustedes, pidan lo que deseen, y les será concedido. Cuando dan mucho fruto, mi Padre recibe gloria, y así demuestran que son mis discípulos.
 >
-> Yo los he amado a ustedes así como el Padre me ha amado a mí. Permanezcan en mi amor. Si ob遵deciendo mis mandamientos, permanecerán en mi amor, del mismo modo que yo he ob遵deciendo los mandamientos de mi Padre y permanezco en su amor. Les he dicho todo esto para que mi alegría esté en ustedes, y su alegría sea completa. Este es mi mandamiento: que se amen unos a otros como yo los he amado a ustedes. No hay amor más grande que este: que uno ponga su vida por sus amigos. Ustedes son mis amigos si hacen lo que yo les mando. Ya no los llamo siervos, porque un siervo no sabe lo que hace su señor. Los he llamado amigos porque les he dado a conocer todo lo que mi Padre me ha dicho. No me escogieron ustedes a mí, sino que yo los escogí a ustedes y los designé para que vayan y den fruto, y un fruto que permanezca; de modo que todo lo que le pidan al Padre en mi nombre, él se lo conceda. Les mando esto: que se amen unos a otros". (Juan 15:1-17 NTV)
+> Yo los he amado a ustedes así como el Padre me ha amado a mí. Permanezcan en mi amor. Cuando obedecen mis mandamientos, permanecen en mi amor, así como yo obedezco los mandamientos de mi Padre y permanezco en su amor. Les he dicho todo esto para que mi alegría esté en ustedes, y su alegría sea completa. Este es mi mandamiento: que se amen unos a otros como yo los he amado a ustedes. No hay amor más grande que este: que uno ponga su vida por sus amigos. Ustedes son mis amigos si hacen lo que yo les mando. Ya no los llamo siervos, porque un siervo no sabe lo que hace su señor. Los he llamado amigos porque les he dado a conocer todo lo que mi Padre me ha dicho. No me escogieron ustedes a mí, sino que yo los escogí a ustedes y los designé para que vayan y den fruto, y un fruto que permanezca; de modo que todo lo que le pidan al Padre en mi nombre, él se lo conceda. Les mando esto: que se amen unos a otros". (Juan 15:1-17 NTV)
 
 ## 4. Exégesis
-### La vid verdadera (ἀμπελος ἀληθινή / ampelos alēthinē)
-ἀμπελος ἀληθινή (Juan 15:1) — "Vid verdadera" no solo significa "auténtica" sino "la que cumple el ideal". Israel era la vid de Yahvé (Isaías 5:1-7; Jeremías 2:21) pero resultó estéril. Jesús es la vid que sí produce lo que Dios esperaba. ElPadre (ὁ πατήρ μου, ὁ γεωργός) es el viticultor que poda para maximizar el fruto.
+### La vid verdadera (ἄμπελος ἀληθινή / ámpelos alēthinē)
+**ἄμπελος ἀληθινή** (Juan 15:1) — "Vid verdadera" no solo significa "auténtica" sino "la que cumple el ideal". Israel era la vid de Yahvé (Isaías 5:1-7; Jeremías 2:21) pero resultó estéril. Jesús es la vid que sí produce lo que Dios esperaba. El Padre (ὁ πατήρ μου, ὁ γεωργός) es el viticultor que poda para maximizar el fruto.
 
 ### Permanecer (μένω / menō)
 μένω (Juan 15:4-5, 7, 9-10) — El verbo se repite 11 veces en la alegoría. No es "creer en" sino "habitar en, residir en, estar conectado vitalmente". Es una relación continuada y dependiente. El sarmiento no puede dar fruto por sí mismo; recibe savia del tronco. La conexión con Cristo es tan íntima como la savia con la rama.
@@ -37,8 +38,8 @@ Jesús pronuncia esta alegoría durante la Última Cena, después de la instituc
 ### El fruto (καρπός / karpos)
 καρπός (Juan 15:2, 4-5, 8, 16) — El fruto no es actividad religiosa sino el resultado natural de la vida en Cristo: amor, obediencia, gozo, carácter transformado, almas ganadas. El fruto es el resultado de la vida, no del esfuerzo. El Padre recibe gloria cuando hay fruto (Juan 15:8).
 
-### La poda (καθαίρει / kathairei)
-καθαίρει (Juan 15:2) — "Toda rama que en mí no da fruto la poda" (αἴρει). El Padre remueve lo que estorba el crecimiento: pecado, dependencias, ambiciones, incluso circunstancias dolorosas. La poda no es castigo sino preparación para mayor fruto.
+### La limpieza y poda (αἴρει y καθαίρει / aírei y kathaírei)
+En Juan 15:2 aparecen dos verbos complementarios: el Padre **quita/corta** (αἴρει) toda rama sin fruto y **poda/limpia** (καθαίρει) las que sí dan fruto para que den más. El Padre remueve lo que estorba el crecimiento: pecado, dependencias, ambiciones, incluso circunstancias dolorosas. La poda no es castigo sino preparación para mayor fruto.
 
 ### El mandamiento del amor (ἐντολή / entolē)
 ἐντολή (Juan 15:10, 12, 14-15) — El amor fraterno es mandamiento, no sentimiento opcional. ἀγαπᾶτε ἀλλήλους (Juan 15:12, 17) se repite como cierre de la alegoría. El fruto supremo de la vid es el amor sacrificial: τίθησι τὴν ψυχὴν αὐτοῦ (Juan 15:13), "pone su vida por sus amigos".

@@ -1,77 +1,45 @@
 ---
 title: "Babilonia la Grande"
+h1Busqueda: "Quién es Babilonia la Grande en Apocalipsis 17 y 18"
 category: "10-apocalipsis"
-description: "Apocalipsis 17:1-18; 18:1-24"
+subcategory: "Acto III · Juicio y Bestias"
+description: "Identidad de Babilonia la Grande en Apocalipsis 17-18: análisis pactual sobre Jerusalén apóstata aliada con Roma en el 70 d. C. y diálogo con Turrettini."
 passage: "Apocalipsis 17-18"
 tags: ["apocalipsis", "babilonia", "sistema-mundial", "idolatria"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
-## 1. Referencia bíblica
+## 1. Planteamiento del contraste en Apocalipsis 17–18 y 21
 
-**Apocalipsis 17:1-18; 18:1-24**
+Apocalipsis 17–18 presenta a **Babilonia la Grande, la Gran Ramera** como contrapartida estructural exacta de la **Nueva Jerusalén, Esposa del Cordero** (Ap 21:9). Ambas visiones son introducidas por el mismo ángel de las copas con idéntica fórmula («Ven acá, y te mostraré...», Ap 17:1 ↔ 21:9), porque la trama bíblica enfrenta a **la ciudad del antiguo pacto prostituida** con la **ciudad esponsal del Nuevo Pacto** ([Teología Sistemática, Tomo II Caps. 17–18](/teologia/)).
 
-El juicio sobre Babilonia la Grande ocupa dos capítulos completos (17 y 18). El capítulo 17 presenta a la **mujer prostituta** montada sobre la bestia; el capítulo 18 describe la **caída** de la gran ciudad comercial. Ambos capítulos forman una unidad que satiriza y juzga al poder imperial romano y, por extensión, a todo sistema mundial idolátrico.
+> **Apocalipsis 17:16** — *"Tanto la bestia escarlata como sus diez cuernos odian a la prostituta. La desnudarán, comerán su carne y quemarán con fuego lo que quede de ella."*
 
-## 2. Contexto histórico
+> **Apocalipsis 18:24** — *"La sangre de los profetas y del pueblo santo de Dios corrió en tus calles, junto con la sangre de gente masacrada por todo el mundo."*
 
-"Babilonia" era un nombre en clave para Roma en la literatura judía del Segundo Templo (1 Enoc 89-90; 4 Ezra; 2 Baruc). La destrucción de Babilonia por Persia en 539 a.C. había sido un modelo de juicio divino contra los imperios opresores. Juan retoma este patrón: así como Babilonia cayó, Roma caerá. La "prostituta" representa la alianza perversa entre el poder imperial y la idolatría — Roma exigiendo incienso al emperador como condición para la paz y la prosperidad.
+---
 
-## 3. Texto bíblico (NTV)
+## 2. Cuatro evidencias bíblicas sobre la Ramera en Apocalipsis 17–18
 
-> **Apocalipsis 17:3-5 (NTV):** "Entonces el ángel me llevó en el espíritu a un yermo. Allí vi a una mujer sentada sobre una bestia de color escarlata que estaba cubierta de nombres blasfemos y tenía siete cabezas y diez cuernos. La mujer estaba vestida de púrpura y escarlata, y estaba adornada con oro, joyas preciosas y perlas. Sostenía en su mano una copa de oro llena de abominaciones e inmundicias. En la frente llevaba escrito un nombre misterioso: **¡BABILONIA LA GRANDE! ¡LA MADRE DE LAS PROSTITUTAS Y DE LAS ABOMINACIONES DE LA TIERRA!**"
+1. **«Ramera» (*pórnē*) como adulterio de pacto:** En los profetas (Is 1:21; Jer 2–3; Ez 16 y 23), el título de prostituta adúltera recae por excelencia sobre la esposa infiel que tenía pacto con Yahvé —**Jerusalén**—, quemada con fuego por sus propios amantes políticos extranjeros (Ez 16:37-41; cf. Lv 21:9: pena de fuego para la hija de sacerdote que se prostituye).
+2. **Vestiduras sumo-sacerdotales (Ap 17:4-5 ↔ Éx 28):** Púrpura, escarlata, oro, piedras preciosas y perlas junto al título en la frente parodian la vestimenta y lámina frontal del Sumo Sacerdote en Jerusalén.
+3. **Culpa por «la sangre de los profetas» (Ap 18:24 ↔ Mt 23:35-37):** Jesús mismo pronunció exactamente ese veredicto contra Jerusalén: *«No puede ser que un profeta muera fuera de Jerusalén»* (Lc 13:33) y *«sobre ustedes vendrá toda la sangre justa derramada sobre la tierra»* (Mt 23:35). Además, Ap 11:8 ya definió a *«la gran ciudad»* como aquella *«donde también su Señor fue crucificado»*.
+4. **La paradoja decisiva de Apocalipsis 17:16:** **La Bestia (Roma) y sus aliados se vuelven contra la Ramera que los montaba y la queman con fuego.** La Ramera y la Bestia no son idénticas (la mujer cabalga sobre la bestia, Ap 17:3). En los años 66–70 d. C., los mismos ejércitos romanos sobre cuya espalda política la élite saduceo-sacerdotal había sostenido su poder (*«No tenemos más rey que César»*, Jn 19:15) se volvieron contra Jerusalén y quemaron el templo y la ciudad, mientras el sexto rey («uno es», Nerón, v. 10) gobernaba cuando se escribió la visión.
 
-> **Apocalipsis 18:2-4 (NTV):** "Y clamó con voz fuerte: 'Ha caído, ha caído la gran Babilonia. Se ha convertido en guarida de demonios, en refugio de todo espíritu inmundo, en refugio de todo ave inmunda y aborrecible.' Porque todas las naciones han bebido del vino de la furia de su prostitución... ¡Salgan de ella, pueblo mío, para que no compartan sus pecados ni reciban parte de sus plagas!"
+---
 
-## 4. Exégesis
+## 3. Diálogo abierto: Roma en Turrettini vs. Jerusalén en el 70 d. C., y refutación sectaria
 
-### πόλις μεγάλη (polis megale) — la gran ciudad
+Con probidad académica, Crux expone cómo se relacionan las dos grandes lecturas históricas ortodoxas dentro de nuestras propias obras:
 
-La expresión **πόρνη μεγάλη** (porne megale — "gran prostituta") y **πόλις μεγάλη** ("gran ciudad") se usan alternadamente. "Prostituta" es metáfora de idolatría y alianzas políticas corruptas (cf. Ezequiel 16; Oseas 1-3).
+- **En *Teología Sistemática* (Tomo II Cap. 17):** Reconociendo el eco indudable de Roma en las «siete colinas» (Ap 17:9) y la metrópoli comercial mundial (cf. 1 P 5:13; Schreiner, Bauckham), el comentario adopta como núcleo primario la lectura preterista parcial de **Jerusalén apóstata en alianza con la Roma imperial del siglo I**, porque solo ella explica simultáneamente Ap 11:8, las vestiduras de Éxodo 28, Ezequiel 16 y el incendio ejecutado *por* la Bestia en Ap 17:16.
+- **En la *Disputación Séptima* de Turrettini (§ VIII–§ IX):** **Francisco Turrettini** aplicó Apocalipsis 17:9 y 18 directamente a la **Roma papal apostática**, respondiendo explícitamente al argumento de Belarmino sobre Ap 11:8 (recordando que Cristo fue crucificado bajo jurisdicción romana y espiritualmente es ultrajado por todo sistema de méritos y sacrificio de la misa, § IX) y enseñando que Roma dejó de ser iglesia fiel para hacerse sede del error (§ VIII).
+- **Refutación apologética unida ([Shincheonji](/apologetica/shincheonji/), [Adventismo](/apologetica/adventismo/), [Dispensacionalismo](/apologetica/dispensacionalismo/)):** Ni la **Babilonia** bíblica es una ciudad iraquí reconstruida a orillas del Éufrates (dispensacionalismo literalista extremo), ni designa a «todas las iglesias cristianas trinitarias fuera de Corea» para justificar el éxodo hacia **Shincheonji** (Ap 18:4 llama a apartarse de la idolatría y el juicio inminente, jamás de la Iglesia histórica de Cristo hacia un nuevo mesías coreano), ni equivale a la confusión doctrinal inventada tras 1844 (adventismo).
 
-### πορφυροῦς y χρυσίον — púrpura y oro
+---
 
-**Πορφυροῦς** (porphyrous — púrpura) era el color imperial por excelencia, reservado para emperadores y senadores. **Χρυσίον** (chrysion — oro) representa la riqueza excesiva. Juan usa estos términos para describir la ostentación de Roma, pero también el atractivo seductor del sistema comercial mundial.
+## 4. Conclusión en una frase
 
-### μυστήριον (mysterion) — el misterio
-
-La palabra **μυστήριον** aparece en 17:5 ("misterio, Babilonia la Grande"). No se trata de un enigma futuro sino de una revelación: el verdadero trasfondo del poder imperial es satánico. El "misterio" se revela cuando se entiende que detrás de todo imperio opresor hay una espiritualidad idolátrica.
-
-### La conexión con Daniel 2
-
-La bestia de siete cabezas y diez cuernos alude directamente a las **cuatro bestias** de Daniel 7 y a la **estatua** de Daniel 2 (Babilonia, Persia, Grecia, Roma). Babilonia es el arquetipo de todo imperio que se exalta contra Dios.
-
-## 5. Lecciones teológicas
-
-- **El sistema tiene un precio**: Babilonia ofrece prosperidad material, pero su costo es la lealtad absoluta — "comprar y vender" (18:11-13) solo es posible dentro del sistema.
-- **Separación necesaria**: "Salgan de ella, pueblo mío" (18:4) es una llamada a la separación holística — no solo geográfica, sino ética y espiritual.
-- **Juicio inevitable**: A diferencia de Babilonia histórica, esta cae de una vez para siempre (18:21 — la piedra que no vuelve a levantarse).
-
-## 6. Errores comunes
-
-| Error | Verdad |
-|-------|--------|
-| Babilonia es una organización futura específica (ONU, UE, etc.) | Babilonia es el sistema mundial de idolatría y poder en cada era |
-| La "prostituta" es una persona literal (una papa o líder religioso) | La prostituta es una imagen del sistema religioso-político opresor |
-| Babilonia solo se refiere a la religión falsa | Babilonia incluye el comercio, la política y la cultura idolátrica en su totalidad |
-| Se puede reformar el sistema desde dentro | El llamado es "salir" (18:4), no reformar |
-
-## 7. Aplicación práctica
-
-En cada época, la iglesia enfrenta su propia "Babilonia": un sistema que ofrece prosperidad material a cambio de lealtad espiritual. En el primer siglo era Roma y su culto imperial; hoy puede ser cualquier estructura de poder, dinero o influencia que exija conformidad con sus valores. La exhortación sigue vigente: **"Salgan de ella, pueblo mío"** — no se trata de aislarse del mundo, sino de no ser absorbidos por sus ídolos.
-
-## 8. Conclusión en una frase
-
-Babilonia la Grande no es una ciudad futura sino el eterno sistema mundial que promete libertad y entrega esclavitud.
-
-## 9. Para memorizar
-
-> **Apocalipsis 18:4 (NTV):** "Y clamó con voz fuerte: '¡Salgan de ella, pueblo mío, para que no compartan sus pecados ni reciban parte de sus plagas!'"
-
-**Vocabulario clave:**
-- πόρνη μεγάλη (*porne megale*) = gran prostituta
-- πορφυροῦς (*porphyrous*) = púrpura (color imperial)
-- χρυσίον (*chrysion*) = oro (riqueza/aviddez)
-- μυστήριον (*mysterion*) = misterio (revelación del trasfondo satánico)
+Babilonia la Grande retrata a la ciudad apóstata del pacto que se prostituyó con el poder imperial de la Bestia y fue juzgada a fuego en el 70 d. C., quedando para siempre como advertencia contra toda iglesia o metrópoli que cambie la cruz por el lujo y la idolatría.

@@ -1,13 +1,14 @@
 ---
 title: "Evangelicalismo Estadounidense — El Evangelio y su empaque cultural-político"
+h1Busqueda: "Cómo influyó la cultura estadounidense en el evangelicalismo y el dispensacionalismo"
 category: "06-apologetica"
 subcategory: "Origenes Usa"
-description: "Los Grandes Avivamientos crearon el molde religioso del país: predicación masiva, conversión emotiva y un cristianismo orientado a la experiencia individual."
+description: "Origen histórico del evangelicalismo estadounidense, la Biblia Scofield y el dispensacionalismo (Darby), discernidos desde Juan 18:36 y Filipenses 3:20."
 passage: "Juan 18:36"
 tags: ["apologetica/movimiento", "origen/usa", "evangelicalismo"]
 aliases: ["Evangelicalismo", "Neoevangelicalismo", "Fundamentalismo", "Nacionalismo cristiano"]
 published: "2026-09-13"
-updated: "2026-09-13"
+updated: "2026-12-06"
 ---
 
 # 7. Evangelicalismo Estadounidense — El Evangelio y su empaque cultural-político
@@ -38,6 +39,7 @@ Finalmente, la libertad religiosa y la cultura de masas permitieron un "mercado"
 |---|---|
 | 1730-1740 | Primer Gran Avivamiento (Jonathan Edwards, George Whitefield) |
 | 1801 | Cane Ridge; Segundo Gran Avivamiento con "camp meetings" (Charles Finney lo desarrolla en las décadas siguientes) |
+| 1830s–1909 | **Dispensacionalismo popularizado en EE. UU.:** John Nelson Darby exporta su sistema futurista desde Inglaterra; en **1909** la *Biblia de Referencia Scofield* (C. I. Scofield) lo convierte en la escatología dominante de seminarios e iglesias evangélicas norteamericanas (ver [refutación completa del Dispensacionalismo](/apologetica/dispensacionalismo/)) |
 | 1910-1915 | Publicación de The Fundamentals, base del fundamentalismo (Princeton: B. B. Warfield, A. A. Hodge) |
 | 1925 | Juicio de Scopes ("juicio del mono"); William Jennings Bryan protagoniza la defensa del creacionismo |
 | 1930 | Retirada del fundamentalismo de la cultura pública |
@@ -79,7 +81,7 @@ La participación política no es pecado: "Toda persona debe someterse a las aut
 ## 8. Cómo discernir y responder
 
 - ¿El evangelio depende de un partido? Si salvarse o ser "buen cristiano" parece exigir votar a una fuerza específica, el empaque ha sustituido al mensaje.
-- ¿Se confunde la orla con la fe? Bandera, himno y símbolos patrios en el altar no son fe; son religión civil. Amense al país como ciudadanos, pero adórese solo a Dios.
+- ¿Se confunde la orla con la fe? Bandera, himno y símbolos patrios en el altar no son fe; son religión civil. Ámese al país como ciudadano, pero adórese solo a Dios.
 - ¿Se promete éxito terrenal? Prosperidad, poder político o "toma de la cultura" como señal de bendición contradicen la cruz: el Siervo no prometió tronos sino servicio.
 - ¿Se anuncian "profecías" de victoria electoral? Verifíquense con la Escritura; el Dios bíblico no respalda campañas.
 - Practique la doble ciudadanía bíblica: viva Romanos 13 (respeto a la autoridad) sin perder Hechos 5 (lealtad suprema a Cristo).

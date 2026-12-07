@@ -1,10 +1,10 @@
 {
   "v": 1,
   "tipos": {
-    "estudio": 185,
+    "estudio": 186,
     "personaje": 17,
     "concilio": 8,
-    "herejia": 9,
+    "herejia": 11,
     "video": 1,
     "libro": 73,
     "apologetica": 3
@@ -104,12 +104,12 @@
       "href": "/estudio/01-fundamentos--09-mejorar-la-filiacion-con-conducta",
       "title": "¿Puede un hijo de Dios mejorar por su conducta el regalo de ser hijo de Dios?",
       "sub": "Fundamentos · 1 Juan 3:1",
-      "desc": "No puedes ser más hijo de lo que ya eres, la filiación se recibe completa al creer en Cristo (1 Juan 3:1).",
+      "desc": "Qué enseña Gálatas 4:4-7 y Romanos 8:15-17 sobre la adopción filial: eres hijo desde el nuevo nacimiento y ninguna conducta te hace más adoptado.",
       "tags": [
         "fundamento",
         "doctrina/soteriologia"
       ],
-      "fold": "¿puede un hijo de dios mejorar por su conducta el regalo de ser hijo de dios? fundamentos salvacion 1 juan 3:1 no puedes ser mas hijo de lo que ya eres, la filiacion se recibe completa al creer en cristo (1 juan 3:1). fundamento doctrina/soteriologia"
+      "fold": "¿puede un hijo de dios mejorar por su conducta el regalo de ser hijo de dios? fundamentos salvacion 1 juan 3:1 que ensena galatas 4:4-7 y romanos 8:15-17 sobre la adopcion filial: eres hijo desde el nuevo nacimiento y ninguna conducta te hace mas adoptado. fundamento doctrina/soteriologia"
     },
     {
       "tipo": "estudio",
@@ -117,12 +117,12 @@
       "href": "/estudio/01-fundamentos--10-mejorar-la-vida-eterna-con-conducta",
       "title": "¿Puede mejorar un hijo de Dios por su conducta el regalo de la Vida Eterna?",
       "sub": "Fundamentos · Juan 10:28",
-      "desc": "La vida eterna no se mejora, no se aumenta, no se pierde, se recibe completa por fe en Cristo y punto (Juan 10:28).",
+      "desc": "Según Juan 5:24 y 10:28, la vida eterna comienza hoy por la fe en Cristo como don presente e irrevocable que no aumenta ni disminuye con méritos.",
       "tags": [
         "fundamento",
         "doctrina/soteriologia"
       ],
-      "fold": "¿puede mejorar un hijo de dios por su conducta el regalo de la vida eterna? fundamentos salvacion juan 10:28 la vida eterna no se mejora, no se aumenta, no se pierde, se recibe completa por fe en cristo y punto (juan 10:28). fundamento doctrina/soteriologia"
+      "fold": "¿puede mejorar un hijo de dios por su conducta el regalo de la vida eterna? fundamentos salvacion juan 10:28 segun juan 5:24 y 10:28, la vida eterna comienza hoy por la fe en cristo como don presente e irrevocable que no aumenta ni disminuye con meritos. fundamento doctrina/soteriologia"
     },
     {
       "tipo": "estudio",
@@ -142,11 +142,11 @@
       "href": "/estudio/01-fundamentos--12-purificacion",
       "title": "Purificación",
       "sub": "Fundamentos · 1 Juan 1:7-9",
-      "desc": "Purificación es el proceso por el cual Dios limpia al creyente del pecado que daña la comunión diaria (1 Juan 1:7-9).",
+      "desc": "Qué significa la purificación continua en 1 Juan 1:7-9 y Juan 13:10: restauración de la comunión diaria del creyente cuando confiesa su pecado.",
       "tags": [
         "fundamento"
       ],
-      "fold": "purificacion fundamentos santificacion 1 juan 1:7-9 purificacion es el proceso por el cual dios limpia al creyente del pecado que dana la comunion diaria (1 juan 1:7-9). fundamento"
+      "fold": "purificacion fundamentos santificacion 1 juan 1:7-9 que significa la purificacion continua en 1 juan 1:7-9 y juan 13:10: restauracion de la comunion diaria del creyente cuando confiesa su pecado. fundamento"
     },
     {
       "tipo": "estudio",
@@ -154,11 +154,11 @@
       "href": "/estudio/01-fundamentos--13-consagracion",
       "title": "Consagración",
       "sub": "Fundamentos · Romanos 12:1",
-      "desc": "Consagración es el acto de dedicar toda la vida a Dios como respuesta a Su misericordia (Romanos 12:1).",
+      "desc": "Cómo se vive la consagración cristiana según Romanos 12:1-2: ofrecer toda la vida a Dios como respuesta voluntaria a su misericordia en Cristo.",
       "tags": [
         "fundamento"
       ],
-      "fold": "consagracion fundamentos santificacion romanos 12:1 consagracion es el acto de dedicar toda la vida a dios como respuesta a su misericordia (romanos 12:1). fundamento"
+      "fold": "consagracion fundamentos santificacion romanos 12:1 como se vive la consagracion cristiana segun romanos 12:1-2: ofrecer toda la vida a dios como respuesta voluntaria a su misericordia en cristo. fundamento"
     },
     {
       "tipo": "estudio",
@@ -166,12 +166,12 @@
       "href": "/estudio/01-fundamentos--14-madurez-espiritual",
       "title": "Madurez espiritual",
       "sub": "Fundamentos · Hebreos 5:12-14",
-      "desc": "Madurez espiritual es el crecimiento en el conocimiento y la obediencia a Dios que lleva al creyente a discernir el bien del mal y a vivir de acuerdo a la.",
+      "desc": "Qué enseña Hebreos 5:12-14 sobre la madurez espiritual: crecer en el conocimiento de la Palabra para discernir el bien y el mal en la práctica.",
       "tags": [
         "fundamento",
         "doctrina/santificacion"
       ],
-      "fold": "madurez espiritual fundamentos santificacion hebreos 5:12-14 madurez espiritual es el crecimiento en el conocimiento y la obediencia a dios que lleva al creyente a discernir el bien del mal y a vivir de acuerdo a la. fundamento doctrina/santificacion"
+      "fold": "madurez espiritual fundamentos santificacion hebreos 5:12-14 que ensena hebreos 5:12-14 sobre la madurez espiritual: crecer en el conocimiento de la palabra para discernir el bien y el mal en la practica. fundamento doctrina/santificacion"
     },
     {
       "tipo": "estudio",
@@ -179,12 +179,12 @@
       "href": "/estudio/01-fundamentos--15-testigo-de-jesus",
       "title": "Testigo de Jesús",
       "sub": "Fundamentos · Hechos 1:8",
-      "desc": "Un testigo de Jesús es alguien que habla de Cristo por experiencia personal (Hechos 1:8).",
+      "desc": "Qué significa ser testigo de Jesús en Hechos 1:8: anunciar con fidelidad lo que Cristo ha hecho y dar testimonio en el poder del Espíritu Santo.",
       "tags": [
         "fundamento",
         "discipulado"
       ],
-      "fold": "testigo de jesus fundamentos identidad y servicio hechos 1:8 un testigo de jesus es alguien que habla de cristo por experiencia personal (hechos 1:8). fundamento discipulado"
+      "fold": "testigo de jesus fundamentos identidad y servicio hechos 1:8 que significa ser testigo de jesus en hechos 1:8: anunciar con fidelidad lo que cristo ha hecho y dar testimonio en el poder del espiritu santo. fundamento discipulado"
     },
     {
       "tipo": "estudio",
@@ -214,29 +214,17 @@
     },
     {
       "tipo": "estudio",
-      "id": "01-fundamentos--18-la-salvacion-no-se-pierde",
-      "href": "/estudio/01-fundamentos--18-la-salvacion-no-se-pierde",
-      "title": "La salvación no se pierde (refutación bíblica)",
-      "sub": "Fundamentos · Juan 10:27-29",
-      "desc": "Refutación bíblica con Juan 10:27-29, Romanos 8:38-39 y Efesios 1:13-14 a la idea de perder la salvación: promesa de Cristo, sello del Espíritu y custodia.",
-      "tags": [
-        "fundamento"
-      ],
-      "fold": "la salvacion no se pierde (refutacion biblica) fundamentos salvacion juan 10:27-29 refutacion biblica con juan 10:27-29, romanos 8:38-39 y efesios 1:13-14 a la idea de perder la salvacion: promesa de cristo, sello del espiritu y custodia. fundamento"
-    },
-    {
-      "tipo": "estudio",
       "id": "01-fundamentos--19-embajador-de-jesucristo",
       "href": "/estudio/01-fundamentos--19-embajador-de-jesucristo",
       "title": "Embajador de Jesucristo",
       "sub": "Fundamentos · 2 Corintios 5:18-20",
-      "desc": "Un embajador de Jesucristo es un representante oficial del reino de Dios ante el mundo (2 Corintios 5:18-20).",
+      "desc": "Estudio de 2 Corintios 5:18-20 sobre el creyente como embajador de Cristo: representar al Reino con el mensaje fiel de la reconciliación.",
       "tags": [
         "fundamento",
         "discipulado",
         "doctrina/cristologia"
       ],
-      "fold": "embajador de jesucristo fundamentos identidad y servicio 2 corintios 5:18-20 un embajador de jesucristo es un representante oficial del reino de dios ante el mundo (2 corintios 5:18-20). fundamento discipulado doctrina/cristologia"
+      "fold": "embajador de jesucristo fundamentos identidad y servicio 2 corintios 5:18-20 estudio de 2 corintios 5:18-20 sobre el creyente como embajador de cristo: representar al reino con el mensaje fiel de la reconciliacion. fundamento discipulado doctrina/cristologia"
     },
     {
       "tipo": "estudio",
@@ -244,11 +232,11 @@
       "href": "/estudio/01-fundamentos--20-discipulo",
       "title": "Discípulo",
       "sub": "Fundamentos · Mateo 28:19-20",
-      "desc": "Un discípulo es un seguidor de Jesús que aprende de Él para vivir como Él (Mateo 28:19-20).",
+      "desc": "Qué implica ser discípulo de Jesús en Mateo 28:19-20 y Lucas 9:23: aprender del Maestro, obedecer su Palabra y formar a otros en el camino.",
       "tags": [
         "fundamento"
       ],
-      "fold": "discipulo fundamentos identidad y servicio mateo 28:19-20 un discipulo es un seguidor de jesus que aprende de el para vivir como el (mateo 28:19-20). fundamento"
+      "fold": "discipulo fundamentos identidad y servicio mateo 28:19-20 que implica ser discipulo de jesus en mateo 28:19-20 y lucas 9:23: aprender del maestro, obedecer su palabra y formar a otros en el camino. fundamento"
     },
     {
       "tipo": "estudio",
@@ -282,11 +270,11 @@
       "href": "/estudio/01-fundamentos--23-redencion",
       "title": "Redención",
       "sub": "Fundamentos · Efesios 1:7",
-      "desc": "Redención significa ser comprado de vuelta o ser liberado mediante el pago de un rescate (Efesios 1:7).",
+      "desc": "Qué significa redención en Efesios 1:7 y Marcos 10:45: el rescate pagado con la sangre de Cristo para liberar al pecador de culpa y esclavitud.",
       "tags": [
         "fundamento"
       ],
-      "fold": "redencion fundamentos salvacion efesios 1:7 redencion significa ser comprado de vuelta o ser liberado mediante el pago de un rescate (efesios 1:7). fundamento"
+      "fold": "redencion fundamentos salvacion efesios 1:7 que significa redencion en efesios 1:7 y marcos 10:45: el rescate pagado con la sangre de cristo para liberar al pecador de culpa y esclavitud. fundamento"
     },
     {
       "tipo": "estudio",
@@ -294,11 +282,11 @@
       "href": "/estudio/01-fundamentos--24-propiciacion",
       "title": "Propiciación",
       "sub": "Fundamentos · Romanos 3:25",
-      "desc": "Propiciación significa apartar la ira de Dios mediante un sacrificio (Romanos 3:25).",
+      "desc": "Significado bíblico de propiciación (hilastērion) en Romanos 3:25 y 1 Juan 2:2: Cristo satisface la justicia divina y aparta la ira contra el pecado.",
       "tags": [
         "fundamento"
       ],
-      "fold": "propiciacion fundamentos salvacion romanos 3:25 propiciacion significa apartar la ira de dios mediante un sacrificio (romanos 3:25). fundamento"
+      "fold": "propiciacion fundamentos salvacion romanos 3:25 significado biblico de propiciacion (hilastērion) en romanos 3:25 y 1 juan 2:2: cristo satisface la justicia divina y aparta la ira contra el pecado. fundamento"
     },
     {
       "tipo": "estudio",
@@ -306,11 +294,11 @@
       "href": "/estudio/01-fundamentos--25-expiacion",
       "title": "Expiación",
       "sub": "Fundamentos · Romanos 3:25",
-      "desc": "Expiación significa cubrir o eliminar el pecado mediante un sacrificio (Romanos 3:25).",
+      "desc": "Diferencia entre expiación y propiciación según Romanos 3:25, Hebreos 9:12-14 y Levítico 16: cómo la cruz cubre y quita la culpa ante Dios.",
       "tags": [
         "fundamento"
       ],
-      "fold": "expiacion fundamentos salvacion romanos 3:25 expiacion significa cubrir o eliminar el pecado mediante un sacrificio (romanos 3:25). fundamento"
+      "fold": "expiacion fundamentos salvacion romanos 3:25 diferencia entre expiacion y propiciacion segun romanos 3:25, hebreos 9:12-14 y levitico 16: como la cruz cubre y quita la culpa ante dios. fundamento"
     },
     {
       "tipo": "estudio",
@@ -354,14 +342,14 @@
       "tipo": "estudio",
       "id": "01-fundamentos--30-virginidad-de-jesus",
       "href": "/estudio/01-fundamentos--30-virginidad-de-jesus",
-      "title": "La virginidad de Jesús",
+      "title": "El nacimiento virginal de Jesús",
       "sub": "Fundamentos · Mateo 1:18-25",
-      "desc": "La virginidad de Jesús significa que Jesús fue concebido en el vientre de María sin intervención de un padre humano, por el poder milagroso del Espíritu Santo.",
+      "desc": "El nacimiento virginal de Jesús en Mateo 1:18-25 y Lucas 1:35: concebido por el Espíritu Santo sin padre humano, verdadero Dios y hombre sin pecado.",
       "tags": [
         "fundamento",
         "doctrina/cristologia"
       ],
-      "fold": "la virginidad de jesus fundamentos cristo mateo 1:18-25 la virginidad de jesus significa que jesus fue concebido en el vientre de maria sin intervencion de un padre humano, por el poder milagroso del espiritu santo. fundamento doctrina/cristologia"
+      "fold": "el nacimiento virginal de jesus fundamentos cristo mateo 1:18-25 el nacimiento virginal de jesus en mateo 1:18-25 y lucas 1:35: concebido por el espiritu santo sin padre humano, verdadero dios y hombre sin pecado. fundamento doctrina/cristologia"
     },
     {
       "tipo": "estudio",
@@ -408,12 +396,12 @@
       "href": "/estudio/01-fundamentos--35-cristo-mediador-y-sumo-sacerdote",
       "title": "Cristo como Mediador y Sumo Sacerdote",
       "sub": "Fundamentos · 1 Timoteo 2:5-6",
-      "desc": "Cristo es nuestro Mediador porque es el único puente entre Dios y los hombres (1 Timoteo 2:5-6).",
+      "desc": "Por qué Cristo es el único Mediador y Sumo Sacerdote según 1 Timoteo 2:5-6 y Hebreos 4:14-16: acceso directo al Padre por su sacrificio perfecto.",
       "tags": [
         "fundamento",
         "doctrina/cristologia"
       ],
-      "fold": "cristo como mediador y sumo sacerdote fundamentos cristo 1 timoteo 2:5-6 cristo es nuestro mediador porque es el unico puente entre dios y los hombres (1 timoteo 2:5-6). fundamento doctrina/cristologia"
+      "fold": "cristo como mediador y sumo sacerdote fundamentos cristo 1 timoteo 2:5-6 por que cristo es el unico mediador y sumo sacerdote segun 1 timoteo 2:5-6 y hebreos 4:14-16: acceso directo al padre por su sacrificio perfecto. fundamento doctrina/cristologia"
     },
     {
       "tipo": "estudio",
@@ -473,12 +461,12 @@
       "href": "/estudio/01-fundamentos--41-la-persona-del-espiritu-santo",
       "title": "La persona del Espíritu Santo",
       "sub": "Fundamentos · Hechos 13:2",
-      "desc": "El Espíritu Santo no es una fuerza, una energía, una influencia o un \"poder\" impersonal (Hechos 13:2).",
+      "desc": "Por qué el Espíritu Santo es Persona divina en Hechos 13:2 y Efesios 4:30: piensa, siente, habla y decide dentro de la unidad de la Trinidad.",
       "tags": [
         "fundamento",
         "doctrina/neumatologia"
       ],
-      "fold": "la persona del espiritu santo fundamentos espiritu santo hechos 13:2 el espiritu santo no es una fuerza, una energia, una influencia o un \"poder\" impersonal (hechos 13:2). fundamento doctrina/neumatologia"
+      "fold": "la persona del espiritu santo fundamentos espiritu santo hechos 13:2 por que el espiritu santo es persona divina en hechos 13:2 y efesios 4:30: piensa, siente, habla y decide dentro de la unidad de la trinidad. fundamento doctrina/neumatologia"
     },
     {
       "tipo": "estudio",
@@ -512,12 +500,12 @@
       "href": "/estudio/01-fundamentos--44-fruto-del-espiritu-santo",
       "title": "El fruto del Espíritu Santo",
       "sub": "Fundamentos · Gálatas 5:22-23",
-      "desc": "El fruto del Espíritu Santo es la evidencia externa de una vida transformada por Cristo (Gálatas 5:22-23).",
+      "desc": "Qué enseña Gálatas 5:22-23 sobre el fruto del Espíritu: nueve rasgos del carácter de Cristo formados en quien camina en su gracia.",
       "tags": [
         "fundamento",
         "doctrina/neumatologia"
       ],
-      "fold": "el fruto del espiritu santo fundamentos espiritu santo galatas 5:22-23 el fruto del espiritu santo es la evidencia externa de una vida transformada por cristo (galatas 5:22-23). fundamento doctrina/neumatologia"
+      "fold": "el fruto del espiritu santo fundamentos espiritu santo galatas 5:22-23 que ensena galatas 5:22-23 sobre el fruto del espiritu: nueve rasgos del caracter de cristo formados en quien camina en su gracia. fundamento doctrina/neumatologia"
     },
     {
       "tipo": "estudio",
@@ -603,12 +591,12 @@
       "href": "/estudio/01-fundamentos--51-naturaleza-de-la-iglesia",
       "title": "Naturaleza de la Iglesia",
       "sub": "Fundamentos · Efesios 1:22-23",
-      "desc": "La Iglesia no es un edificio, una organización humana o una denominación (Efesios 1:22-23).",
+      "desc": "Qué es la Iglesia en Efesios 1:22-23 y 1 Pedro 2:9: no un edificio ni corporación humana, sino el cuerpo de Cristo y templo del Espíritu.",
       "tags": [
         "fundamento",
         "eclesiologia"
       ],
-      "fold": "naturaleza de la iglesia fundamentos la iglesia efesios 1:22-23 la iglesia no es un edificio, una organizacion humana o una denominacion (efesios 1:22-23). fundamento eclesiologia"
+      "fold": "naturaleza de la iglesia fundamentos la iglesia efesios 1:22-23 que es la iglesia en efesios 1:22-23 y 1 pedro 2:9: no un edificio ni corporacion humana, sino el cuerpo de cristo y templo del espiritu. fundamento eclesiologia"
     },
     {
       "tipo": "estudio",
@@ -629,12 +617,12 @@
       "href": "/estudio/01-fundamentos--53-cena-del-senor",
       "title": "Cena del Señor",
       "sub": "Fundamentos · 1 Corintios 11:23-26",
-      "desc": "La Cena del Señor (también llamada Comunión, Fracción del Pan o Eucaristía) es el acto de obediencia memorial mediante el cual los creyentes comen el pan.",
+      "desc": "Significado bíblico de la Cena del Señor en 1 Corintios 11:23-26: memorial del sacrificio de Cristo, comunión espiritual y anuncio de su venida.",
       "tags": [
         "fundamento",
         "eclesiologia"
       ],
-      "fold": "cena del senor fundamentos la iglesia 1 corintios 11:23-26 la cena del senor (tambien llamada comunion, fraccion del pan o eucaristia) es el acto de obediencia memorial mediante el cual los creyentes comen el pan. fundamento eclesiologia"
+      "fold": "cena del senor fundamentos la iglesia 1 corintios 11:23-26 significado biblico de la cena del senor en 1 corintios 11:23-26: memorial del sacrificio de cristo, comunion espiritual y anuncio de su venida. fundamento eclesiologia"
     },
     {
       "tipo": "estudio",
@@ -642,12 +630,12 @@
       "href": "/estudio/01-fundamentos--54-gobierno-de-la-iglesia",
       "title": "Gobierno de la Iglesia",
       "sub": "Fundamentos · 1 Timoteo 3:1-7",
-      "desc": "El gobierno de la Iglesia no es democrático, ni papal, ni episcopal (1 Timoteo 3:1-7).",
+      "desc": "Cómo organiza el Nuevo Testamento la iglesia local en 1 Timoteo 3 y Tito 1: pluralidad de ancianos, diáconos y el señorío único de Cristo.",
       "tags": [
         "fundamento",
         "eclesiologia"
       ],
-      "fold": "gobierno de la iglesia fundamentos la iglesia 1 timoteo 3:1-7 el gobierno de la iglesia no es democratico, ni papal, ni episcopal (1 timoteo 3:1-7). fundamento eclesiologia"
+      "fold": "gobierno de la iglesia fundamentos la iglesia 1 timoteo 3:1-7 como organiza el nuevo testamento la iglesia local en 1 timoteo 3 y tito 1: pluralidad de ancianos, diaconos y el senorio unico de cristo. fundamento eclesiologia"
     },
     {
       "tipo": "estudio",
@@ -694,12 +682,12 @@
       "href": "/estudio/01-fundamentos--58-segunda-venida-de-cristo",
       "title": "Segunda Venida de Cristo",
       "sub": "Fundamentos · Hechos 1:11",
-      "desc": "La segunda venida de Cristo es el regreso personal, visible y corporal de Jesús para juzgar al mundo y resucitar a los muertos según Hechos 1:11.",
+      "desc": "Distinción bíblica entre la venida judicial de Cristo sobre Jerusalén en el 70 d. C. y su única Parousia corporal futura en Hechos 1:11 y 1 Tesalonicenses 4:16.",
       "tags": [
         "fundamento",
         "escatologia"
       ],
-      "fold": "segunda venida de cristo fundamentos ultimos tiempos hechos 1:11 la segunda venida de cristo es el regreso personal, visible y corporal de jesus para juzgar al mundo y resucitar a los muertos segun hechos 1:11. fundamento escatologia"
+      "fold": "segunda venida de cristo fundamentos ultimos tiempos hechos 1:11 distincion biblica entre la venida judicial de cristo sobre jerusalen en el 70 d. c. y su unica parousia corporal futura en hechos 1:11 y 1 tesalonicenses 4:16. fundamento escatologia"
     },
     {
       "tipo": "estudio",
@@ -707,12 +695,12 @@
       "href": "/estudio/01-fundamentos--59-resurreccion-de-los-muertos",
       "title": "Resurrección de los Muertos",
       "sub": "Fundamentos · 1 Corintios 15:42-44",
-      "desc": "Qué dice 1 Corintios 15:42-44 sobre la resurrección corporal de justos e injustos, el cuerpo glorificado y la esperanza cristiana final.",
+      "desc": "Doctrina bíblica de la resurrección corporal general en Juan 5:28-29 y 1 Corintios 15: única hora futura frente al sueño del alma y resurrecciones múltiples.",
       "tags": [
         "fundamento",
         "escatologia"
       ],
-      "fold": "resurreccion de los muertos fundamentos ultimos tiempos 1 corintios 15:42-44 que dice 1 corintios 15:42-44 sobre la resurreccion corporal de justos e injustos, el cuerpo glorificado y la esperanza cristiana final. fundamento escatologia"
+      "fold": "resurreccion de los muertos fundamentos ultimos tiempos 1 corintios 15:42-44 doctrina biblica de la resurreccion corporal general en juan 5:28-29 y 1 corintios 15: unica hora futura frente al sueno del alma y resurrecciones multiples. fundamento escatologia"
     },
     {
       "tipo": "estudio",
@@ -720,12 +708,12 @@
       "href": "/estudio/01-fundamentos--60-el-cielo",
       "title": "El Cielo",
       "sub": "Fundamentos · Juan 14:2-3",
-      "desc": "El cielo no es una nube vaporosa donde flotan ángeles con arpas (Juan 14:2-3).",
+      "desc": "Qué enseña Hebreos 12:22-24 y Apocalipsis 4-5 sobre el cielo: el santuario donde reina el Cordero hoy y su consumación final en la Tierra Nueva.",
       "tags": [
         "fundamento",
         "escatologia"
       ],
-      "fold": "el cielo fundamentos ultimos tiempos juan 14:2-3 el cielo no es una nube vaporosa donde flotan angeles con arpas (juan 14:2-3). fundamento escatologia"
+      "fold": "el cielo fundamentos ultimos tiempos juan 14:2-3 que ensena hebreos 12:22-24 y apocalipsis 4-5 sobre el cielo: el santuario donde reina el cordero hoy y su consumacion final en la tierra nueva. fundamento escatologia"
     },
     {
       "tipo": "estudio",
@@ -733,12 +721,12 @@
       "href": "/estudio/01-fundamentos--61-el-infierno-juicio-eterno",
       "title": "El Infierno / Juicio Eterno",
       "sub": "Fundamentos · Apocalipsis 20:10",
-      "desc": "El infierno no es una invención medieval para asustar gente. Es la consecuencia real y eterna de rechazar a Dios (Apocalipsis 20:10).",
+      "desc": "Qué enseñan Apocalipsis 20:11-15 y Mateo 25:46 sobre el Juicio Final y el infierno: distinción entre Hades y Gehenna y refutación del aniquilacionismo.",
       "tags": [
         "fundamento",
         "escatologia"
       ],
-      "fold": "el infierno / juicio eterno fundamentos ultimos tiempos apocalipsis 20:10 el infierno no es una invencion medieval para asustar gente. es la consecuencia real y eterna de rechazar a dios (apocalipsis 20:10). fundamento escatologia"
+      "fold": "el infierno / juicio eterno fundamentos ultimos tiempos apocalipsis 20:10 que ensenan apocalipsis 20:11-15 y mateo 25:46 sobre el juicio final y el infierno: distincion entre hades y gehenna y refutacion del aniquilacionismo. fundamento escatologia"
     },
     {
       "tipo": "estudio",
@@ -746,12 +734,12 @@
       "href": "/estudio/01-fundamentos--62-nuevos-cielos-y-nueva-tierra",
       "title": "Nuevos Cielos y Nueva Tierra",
       "sub": "Fundamentos · Apocalipsis 21:1",
-      "desc": "Los nuevos cielos y la nueva tierra no son una creación completamente nueva desde cero, sino una renovación radical de la creación actual.",
+      "desc": "Exégesis de Apocalipsis 21:1 y 2 Pedro 3:13 sobre la renovación física (kainós) del cosmos y la Nueva Jerusalén como único pueblo unido de Dios.",
       "tags": [
         "fundamento",
         "escatologia"
       ],
-      "fold": "nuevos cielos y nueva tierra fundamentos ultimos tiempos apocalipsis 21:1 los nuevos cielos y la nueva tierra no son una creacion completamente nueva desde cero, sino una renovacion radical de la creacion actual. fundamento escatologia"
+      "fold": "nuevos cielos y nueva tierra fundamentos ultimos tiempos apocalipsis 21:1 exegesis de apocalipsis 21:1 y 2 pedro 3:13 sobre la renovacion fisica (kainos) del cosmos y la nueva jerusalen como unico pueblo unido de dios. fundamento escatologia"
     },
     {
       "tipo": "estudio",
@@ -759,38 +747,38 @@
       "href": "/estudio/01-fundamentos--63-el-estado-intermedio",
       "title": "El Estado Intermedio",
       "sub": "Fundamentos · 2 Corintios 5:6-8",
-      "desc": "El estado intermedio es la condición del creyente entre la muerte física y la resurrección final (2 Corintios 5:6-8).",
+      "desc": "Qué enseñan 2 Corintios 5:6-8, Filipenses 1:23 y Lucas 23:43 sobre el estado intermedio consciente del creyente con Cristo y por qué refuta el sueño del alma.",
       "tags": [
         "fundamento",
         "escatologia"
       ],
-      "fold": "el estado intermedio fundamentos ultimos tiempos 2 corintios 5:6-8 el estado intermedio es la condicion del creyente entre la muerte fisica y la resurreccion final (2 corintios 5:6-8). fundamento escatologia"
+      "fold": "el estado intermedio fundamentos ultimos tiempos 2 corintios 5:6-8 que ensenan 2 corintios 5:6-8, filipenses 1:23 y lucas 23:43 sobre el estado intermedio consciente del creyente con cristo y por que refuta el sueno del alma. fundamento escatologia"
     },
     {
       "tipo": "estudio",
       "id": "01-fundamentos--64-senales-de-los-tiempos",
       "href": "/estudio/01-fundamentos--64-senales-de-los-tiempos",
       "title": "Señales de los Tiempos",
-      "sub": "Fundamentos · Mateo 24:6-8",
-      "desc": "Las señales de los tiempos son eventos y condiciones que Jesús y los apóstoles identificaron como indicadores de la cercanía de la segunda venida de Cristo.",
+      "sub": "Fundamentos · Mateo 24:34-36",
+      "desc": "Exégesis de Mateo 24 desde los Dos Siglos: señales cumplidas dentro de «esta generación» en el 70 d. C. vs. la bisagra de Mateo 24:36 sin señales previas.",
       "tags": [
         "fundamento",
         "escatologia"
       ],
-      "fold": "senales de los tiempos fundamentos ultimos tiempos mateo 24:6-8 las senales de los tiempos son eventos y condiciones que jesus y los apostoles identificaron como indicadores de la cercania de la segunda venida de cristo. fundamento escatologia"
+      "fold": "senales de los tiempos fundamentos ultimos tiempos mateo 24:34-36 exegesis de mateo 24 desde los dos siglos: senales cumplidas dentro de «esta generacion» en el 70 d. c. vs. la bisagra de mateo 24:36 sin senales previas. fundamento escatologia"
     },
     {
       "tipo": "estudio",
       "id": "01-fundamentos--65-eventos-futuros-orden-escatologico",
       "href": "/estudio/01-fundamentos--65-eventos-futuros-orden-escatologico",
       "title": "Eventos Futuros (Orden Escatológico)",
-      "sub": "Fundamentos · 1 Tesalonicenses 4:13-18",
-      "desc": "El orden escatológico es la secuencia de eventos que la Biblia describe como ocurrirán antes, durante y después de la segunda venida de Cristo.",
+      "sub": "Fundamentos · 1 Corintios 15:23-26",
+      "desc": "Arquitectura escatológica de los Dos Siglos en Crux: juicio del 70 d. C., reinado presente de Cristo, única Parousia, resurrección general y Nueva Creación.",
       "tags": [
         "fundamento",
         "escatologia"
       ],
-      "fold": "eventos futuros (orden escatologico) fundamentos ultimos tiempos 1 tesalonicenses 4:13-18 el orden escatologico es la secuencia de eventos que la biblia describe como ocurriran antes, durante y despues de la segunda venida de cristo. fundamento escatologia"
+      "fold": "eventos futuros (orden escatologico) fundamentos ultimos tiempos 1 corintios 15:23-26 arquitectura escatologica de los dos siglos en crux: juicio del 70 d. c., reinado presente de cristo, unica parousia, resurreccion general y nueva creacion. fundamento escatologia"
     },
     {
       "tipo": "estudio",
@@ -811,12 +799,12 @@
       "href": "/estudio/01-fundamentos--67-la-fe",
       "title": "La Fe",
       "sub": "Fundamentos · Hebreos 11:1",
-      "desc": "La fe no es \"creer sin pruebas\" ni \"desear algo intensamente\" (Hebreos 11:1).",
+      "desc": "Qué es la fe bíblica según Hebreos 11:1 y Romanos 10:17: no optimismo ciego, sino confianza firme en las promesas verificables de Dios en Cristo.",
       "tags": [
         "fundamento",
         "vida-cristiana"
       ],
-      "fold": "la fe fundamentos vida cristiana hebreos 11:1 la fe no es \"creer sin pruebas\" ni \"desear algo intensamente\" (hebreos 11:1). fundamento vida-cristiana"
+      "fold": "la fe fundamentos vida cristiana hebreos 11:1 que es la fe biblica segun hebreos 11:1 y romanos 10:17: no optimismo ciego, sino confianza firme en las promesas verificables de dios en cristo. fundamento vida-cristiana"
     },
     {
       "tipo": "estudio",
@@ -824,12 +812,12 @@
       "href": "/estudio/01-fundamentos--68-el-amor-de-dios",
       "title": "El Amor de Dios",
       "sub": "Fundamentos · 1 Juan 4:8-10",
-      "desc": "El amor de Dios no es un sentimiento tierno ni una emoción pasajera (1 Juan 4:8-10).",
+      "desc": "Qué revela 1 Juan 4:8-10 sobre el amor de Dios (agapē): amor sacrificial de pacto demostrado históricamente en la entrega de su Hijo.",
       "tags": [
         "fundamento",
         "vida-cristiana"
       ],
-      "fold": "el amor de dios fundamentos vida cristiana 1 juan 4:8-10 el amor de dios no es un sentimiento tierno ni una emocion pasajera (1 juan 4:8-10). fundamento vida-cristiana"
+      "fold": "el amor de dios fundamentos vida cristiana 1 juan 4:8-10 que revela 1 juan 4:8-10 sobre el amor de dios (agapē): amor sacrificial de pacto demostrado historicamente en la entrega de su hijo. fundamento vida-cristiana"
     },
     {
       "tipo": "estudio",
@@ -837,12 +825,12 @@
       "href": "/estudio/01-fundamentos--69-sufrimiento-proposito-del-dolor",
       "title": "Sufrimiento / Propósito del Dolor",
       "sub": "Fundamentos · Romanos 5:3-5",
-      "desc": "El sufrimiento no es un accidente sin propósito ni un castigo de Dios (Romanos 5:3-5).",
+      "desc": "Cómo interpreta Romanos 5:3-5 y 8:28 el sufrimiento cristiano: prueba disciplinada por la soberanía de Dios para formar carácter y esperanza.",
       "tags": [
         "fundamento",
         "vida-cristiana"
       ],
-      "fold": "sufrimiento / proposito del dolor fundamentos vida cristiana romanos 5:3-5 el sufrimiento no es un accidente sin proposito ni un castigo de dios (romanos 5:3-5). fundamento vida-cristiana"
+      "fold": "sufrimiento / proposito del dolor fundamentos vida cristiana romanos 5:3-5 como interpreta romanos 5:3-5 y 8:28 el sufrimiento cristiano: prueba disciplinada por la soberania de dios para formar caracter y esperanza. fundamento vida-cristiana"
     },
     {
       "tipo": "estudio",
@@ -863,12 +851,12 @@
       "href": "/estudio/01-fundamentos--71-mayordomia-cristiana",
       "title": "Mayordomía Cristiana",
       "sub": "Fundamentos · 1 Pedro 4:10",
-      "desc": "La mayordomía cristiana es el principio de que todo lo que tenemos pertenece a Dios y nosotros somos administradores responsables: nuestro tiempo.",
+      "desc": "Qué enseña 1 Pedro 4:10 sobre la mayordomía cristiana: administrar tiempo, dones y bienes como fideicomiso recibido de Dios para su gloria.",
       "tags": [
         "fundamento",
         "vida-cristiana"
       ],
-      "fold": "mayordomia cristiana fundamentos vida cristiana 1 pedro 4:10 la mayordomia cristiana es el principio de que todo lo que tenemos pertenece a dios y nosotros somos administradores responsables: nuestro tiempo. fundamento vida-cristiana"
+      "fold": "mayordomia cristiana fundamentos vida cristiana 1 pedro 4:10 que ensena 1 pedro 4:10 sobre la mayordomia cristiana: administrar tiempo, dones y bienes como fideicomiso recibido de dios para su gloria. fundamento vida-cristiana"
     },
     {
       "tipo": "estudio",
@@ -902,12 +890,12 @@
       "href": "/estudio/01-fundamentos--74-comunion-de-los-santos",
       "title": "La Comunión de los Santos",
       "sub": "Fundamentos · Hebreos 10:24-25",
-      "desc": "La comunión de los santos es la unidad real y profunda que existe entre todos los creyentes en Cristo, que se expresa en amor mutuo, servicio.",
+      "desc": "Qué es la comunión de los santos según Hebreos 10:24-25 y Hechos 2:42: unidad real de los creyentes en adoración, servicio y cuidado mutuo.",
       "tags": [
         "fundamento",
         "vida-cristiana"
       ],
-      "fold": "la comunion de los santos fundamentos vida cristiana hebreos 10:24-25 la comunion de los santos es la unidad real y profunda que existe entre todos los creyentes en cristo, que se expresa en amor mutuo, servicio. fundamento vida-cristiana"
+      "fold": "la comunion de los santos fundamentos vida cristiana hebreos 10:24-25 que es la comunion de los santos segun hebreos 10:24-25 y hechos 2:42: unidad real de los creyentes en adoracion, servicio y cuidado mutuo. fundamento vida-cristiana"
     },
     {
       "tipo": "estudio",
@@ -915,12 +903,12 @@
       "href": "/estudio/01-fundamentos--75-matrimonio-y-familia",
       "title": "Matrimonio y Familia",
       "sub": "Fundamentos · Efesios 5:22-33",
-      "desc": "El matrimonio no es una invención cultural ni un contrato humano (Efesios 5:22-33).",
+      "desc": "Qué enseña Efesios 5:22-33 sobre el matrimonio: pacto creacional entre hombre y mujer que refleja el amor sacrificial de Cristo y la Iglesia.",
       "tags": [
         "fundamento",
         "vida-cristiana"
       ],
-      "fold": "matrimonio y familia fundamentos vida cristiana efesios 5:22-33 el matrimonio no es una invencion cultural ni un contrato humano (efesios 5:22-33). fundamento vida-cristiana"
+      "fold": "matrimonio y familia fundamentos vida cristiana efesios 5:22-33 que ensena efesios 5:22-33 sobre el matrimonio: pacto creacional entre hombre y mujer que refleja el amor sacrificial de cristo y la iglesia. fundamento vida-cristiana"
     },
     {
       "tipo": "estudio",
@@ -954,12 +942,12 @@
       "href": "/estudio/01-fundamentos--78-satanas-y-demonios",
       "title": "Satanás y Demonios",
       "sub": "Fundamentos · 1 Pedro 5:8",
-      "desc": "Satanás es un ángel caído, la cabeza de una rebelión contra Dios, que junto con un tercio de los ángeles que cayeron con él, busca engañar (1 Pedro 5:8).",
+      "desc": "Qué enseña 1 Pedro 5:8 y Colosenses 2:15 sobre Satanás y los demonios: ángeles caídos activos bajo el límite soberano del Cristo victorioso.",
       "tags": [
         "fundamento",
         "angelologia"
       ],
-      "fold": "satanas y demonios fundamentos mundo espiritual 1 pedro 5:8 satanas es un angel caido, la cabeza de una rebelion contra dios, que junto con un tercio de los angeles que cayeron con el, busca enganar (1 pedro 5:8). fundamento angelologia"
+      "fold": "satanas y demonios fundamentos mundo espiritual 1 pedro 5:8 que ensena 1 pedro 5:8 y colosenses 2:15 sobre satanas y los demonios: angeles caidos activos bajo el limite soberano del cristo victorioso. fundamento angelologia"
     },
     {
       "tipo": "estudio",
@@ -993,12 +981,12 @@
       "href": "/estudio/01-fundamentos--81-la-providencia-de-dios",
       "title": "La Providencia de Dios",
       "sub": "Fundamentos · Romanos 8:28",
-      "desc": "La providencia de Dios es el gobierno soberano de Dios sobre todas las cosas para que cumplan Su propósito. No es una fuerza impersonal ni \"suerte\".",
+      "desc": "Qué es la providencia de Dios según Romanos 8:28 y Génesis 50:20: gobierno soberano y continuo del Creador sobre toda la historia y creación.",
       "tags": [
         "fundamento",
         "otros"
       ],
-      "fold": "la providencia de dios fundamentos soberania y mision romanos 8:28 la providencia de dios es el gobierno soberano de dios sobre todas las cosas para que cumplan su proposito. no es una fuerza impersonal ni \"suerte\". fundamento otros"
+      "fold": "la providencia de dios fundamentos soberania y mision romanos 8:28 que es la providencia de dios segun romanos 8:28 y genesis 50:20: gobierno soberano y continuo del creador sobre toda la historia y creacion. fundamento otros"
     },
     {
       "tipo": "estudio",
@@ -1107,43 +1095,17 @@
     },
     {
       "tipo": "estudio",
-      "id": "01-fundamentos--legalismofranciscoisrael",
-      "href": "/estudio/01-fundamentos--legalismofranciscoisrael",
-      "title": "Legalismo de Francisco Israel",
-      "sub": "Fundamentos",
-      "desc": "A continuación se presenta el resumen, los puntos principales fundamentados en los versículos compartidos y la postura del autor Francisco Israel en su.",
-      "tags": [
-        "estudio",
-        "doctrina/soteriologia"
-      ],
-      "fold": "legalismo de francisco israel fundamentos salvacion a continuacion se presenta el resumen, los puntos principales fundamentados en los versiculos compartidos y la postura del autor francisco israel en su. estudio doctrina/soteriologia"
-    },
-    {
-      "tipo": "estudio",
-      "id": "01-fundamentos--pablo-no-contradice-la-escritura",
-      "href": "/estudio/01-fundamentos--pablo-no-contradice-la-escritura",
-      "title": "Pablo no contradice la Escritura",
-      "sub": "Fundamentos",
-      "desc": "Las acusaciones contra Pablo vienen de varios frentes:.",
-      "tags": [
-        "apologetica",
-        "hermeneutica"
-      ],
-      "fold": "pablo no contradice la escritura fundamentos la escritura las acusaciones contra pablo vienen de varios frentes:. apologetica hermeneutica"
-    },
-    {
-      "tipo": "estudio",
       "id": "02-libros-biblicos--carta-de-judas",
       "href": "/estudio/02-libros-biblicos--carta-de-judas",
       "title": "La carta de Judas — Estudio completo",
-      "sub": "Libros bíblicos",
-      "desc": "La carta de Judas es un escrito breve de 25 versículos, ubicado en el NT entre las cartas de Juan y el Apocalipsis.",
+      "sub": "Libros bíblicos · Judas 1:3-4",
+      "desc": "Estudio completo de la Carta de Judas (25 versículos): estructura, defensa de la fe apostólica, retratos de falsos maestros y citas de Enoc.",
       "tags": [
         "estudio",
         "carta",
         "judas"
       ],
-      "fold": "la carta de judas — estudio completo libros biblicos la carta de judas es un escrito breve de 25 versiculos, ubicado en el nt entre las cartas de juan y el apocalipsis. estudio carta judas carta de judas epistola de judas judas 1"
+      "fold": "la carta de judas — estudio completo libros biblicos judas 1:3-4 estudio completo de la carta de judas (25 versiculos): estructura, defensa de la fe apostolica, retratos de falsos maestros y citas de enoc. estudio carta judas carta de judas epistola de judas judas 1"
     },
     {
       "tipo": "estudio",
@@ -1151,12 +1113,12 @@
       "href": "/estudio/03-personajes--apostoles--01-pedro",
       "title": "Pedro — El apóstol de la roca",
       "sub": "Personajes · Mateo 16:16-19",
-      "desc": "Pedro tenía dos nombres: Simón, su nombre de nacimiento, y Pedro, que significa \"roca\" y que Jesús le puso (Mateo 16:18). [NTV]",
+      "desc": "Historia bíblica de Simón Pedro: pescador de Galilea, confesión de Cesarea de Filipo, negación, restauración, Pentecostés y sus cartas (Mt 16:18).",
       "tags": [
         "personaje/apostol",
         "estudio"
       ],
-      "fold": "pedro — el apostol de la roca personajes apostoles mateo 16:16-19 pedro tenia dos nombres: simon, su nombre de nacimiento, y pedro, que significa \"roca\" y que jesus le puso (mateo 16:18). [ntv] personaje/apostol estudio simon pedro apostol pedro"
+      "fold": "pedro — el apostol de la roca personajes apostoles mateo 16:16-19 historia biblica de simon pedro: pescador de galilea, confesion de cesarea de filipo, negacion, restauracion, pentecostes y sus cartas (mt 16:18). personaje/apostol estudio simon pedro apostol pedro"
     },
     {
       "tipo": "estudio",
@@ -1164,12 +1126,12 @@
       "href": "/estudio/03-personajes--apostoles--02-pablo",
       "title": "Pablo — El apóstol de las naciones",
       "sub": "Personajes · Filipenses 2:6-11",
-      "desc": "Pablo es el único apóstol cuyo nombre aparece en las listas de los Doce y que no fue uno de los doce originales (Filipenses 2:6-11).",
+      "desc": "Historia bíblica de Pablo de Tarso: perseguidor convertido camino a Damasco, apóstol a los gentiles, tres viajes misioneros y su llegada a Roma (Fil 2).",
       "tags": [
         "personaje/apostol",
         "estudio"
       ],
-      "fold": "pablo — el apostol de las naciones personajes apostoles filipenses 2:6-11 pablo es el unico apostol cuyo nombre aparece en las listas de los doce y que no fue uno de los doce originales (filipenses 2:6-11). personaje/apostol estudio saulo apostol pablo"
+      "fold": "pablo — el apostol de las naciones personajes apostoles filipenses 2:6-11 historia biblica de pablo de tarso: perseguidor convertido camino a damasco, apostol a los gentiles, tres viajes misioneros y su llegada a roma (fil 2). personaje/apostol estudio saulo apostol pablo"
     },
     {
       "tipo": "estudio",
@@ -1177,12 +1139,12 @@
       "href": "/estudio/03-personajes--apostoles--03-santiago-el-mayor",
       "title": "Santiago el Mayor — El primer apóstol mártir",
       "sub": "Personajes · Hechos 12:1-2",
-      "desc": "Santiago es uno de los doce, hijo de Zebedeo y hermano de Juan (Mateo 4:21) (Hechos 12:1-2).",
+      "desc": "Historia bíblica de Santiago el Mayor, hijo de Zebedeo: parte del círculo íntimo de Jesús, testigo de la Transfiguración y primer apóstol mártir (Hch 12:1-2).",
       "tags": [
         "personaje/apostol",
         "estudio"
       ],
-      "fold": "santiago el mayor — el primer apostol martir personajes apostoles hechos 12:1-2 santiago es uno de los doce, hijo de zebedeo y hermano de juan (mateo 4:21) (hechos 12:1-2). personaje/apostol estudio santiago el mayor santiago hijo de zebedeo"
+      "fold": "santiago el mayor — el primer apostol martir personajes apostoles hechos 12:1-2 historia biblica de santiago el mayor, hijo de zebedeo: parte del circulo intimo de jesus, testigo de la transfiguracion y primer apostol martir (hch 12:1-2). personaje/apostol estudio santiago el mayor santiago hijo de zebedeo"
     },
     {
       "tipo": "estudio",
@@ -1190,12 +1152,12 @@
       "href": "/estudio/03-personajes--apostoles--04-juan-el-apostol",
       "title": "Juan el apóstol — El discípulo a quien Jesús amaba",
       "sub": "Personajes · Juan 21:20-24",
-      "desc": "Juan es uno de los doce, hijo de Zebedeo y hermano de Santiago (Mateo 4:21; Marcos 1:19) (Juan 21:20-24).",
+      "desc": "Historia bíblica del apóstol Juan, «el discípulo amado»: hijo de Zebedeo, testigo al pie de la cruz, columna en Jerusalén y exilio en Patmos (Jn 21).",
       "tags": [
         "personaje/apostol",
         "estudio"
       ],
-      "fold": "juan el apostol — el discipulo a quien jesus amaba personajes apostoles juan 21:20-24 juan es uno de los doce, hijo de zebedeo y hermano de santiago (mateo 4:21; marcos 1:19) (juan 21:20-24). personaje/apostol estudio juan juan el apostol juan hijo de zebedeo el discipulo a quien jesus amaba"
+      "fold": "juan el apostol — el discipulo a quien jesus amaba personajes apostoles juan 21:20-24 historia biblica del apostol juan, «el discipulo amado»: hijo de zebedeo, testigo al pie de la cruz, columna en jerusalen y exilio en patmos (jn 21). personaje/apostol estudio juan juan el apostol juan hijo de zebedeo el discipulo a quien jesus amaba"
     },
     {
       "tipo": "estudio",
@@ -1203,12 +1165,12 @@
       "href": "/estudio/03-personajes--apostoles--05-andres",
       "title": "Andrés — El primero en seguir, el que lleva a otros",
       "sub": "Personajes · Juan 1:40-42",
-      "desc": "Andrés es uno de los doce, hermano de Simón Pedro (Juan 1:40) (Juan 1:40-42).",
+      "desc": "Historia bíblica del apóstol Andrés, hermano de Simón Pedro: exdiscípulo de Juan el Bautista que llevó a Pedro, al muchacho de los panes y a los griegos.",
       "tags": [
         "personaje/apostol",
         "estudio"
       ],
-      "fold": "andres — el primero en seguir, el que lleva a otros personajes apostoles juan 1:40-42 andres es uno de los doce, hermano de simon pedro (juan 1:40) (juan 1:40-42). personaje/apostol estudio andres andres hermano de pedro"
+      "fold": "andres — el primero en seguir, el que lleva a otros personajes apostoles juan 1:40-42 historia biblica del apostol andres, hermano de simon pedro: exdiscipulo de juan el bautista que llevo a pedro, al muchacho de los panes y a los griegos. personaje/apostol estudio andres andres hermano de pedro"
     },
     {
       "tipo": "estudio",
@@ -1216,12 +1178,12 @@
       "href": "/estudio/03-personajes--apostoles--06-felipe",
       "title": "Felipe — El de Betsaida, el que trae a Natanael",
       "sub": "Personajes · Juan 1:43-46",
-      "desc": "Felipe es uno de los doce, de Betsaida, \"el pueblo natal de Andrés y Pedro\" (Juan 1:44). [NTV] La NTV lo presenta cuando Jesús lo encuentra y le dice: \"Ven, sígueme\" (Juan 1:43). [NTV]",
+      "desc": "Historia bíblica del apóstol Felipe de Betsaida: llamó a Natanael («ven y ve»), dialogó en la multiplicación de panes y preguntó al Padre (Jn 14:8).",
       "tags": [
         "personaje/apostol",
         "estudio"
       ],
-      "fold": "felipe — el de betsaida, el que trae a natanael personajes apostoles juan 1:43-46 felipe es uno de los doce, de betsaida, \"el pueblo natal de andres y pedro\" (juan 1:44). [ntv] la ntv lo presenta cuando jesus lo encuentra y le dice: \"ven, sigueme\" (juan 1:43). [ntv] personaje/apostol estudio felipe felipe de betsaida"
+      "fold": "felipe — el de betsaida, el que trae a natanael personajes apostoles juan 1:43-46 historia biblica del apostol felipe de betsaida: llamo a natanael («ven y ve»), dialogo en la multiplicacion de panes y pregunto al padre (jn 14:8). personaje/apostol estudio felipe felipe de betsaida"
     },
     {
       "tipo": "estudio",
@@ -1229,12 +1191,12 @@
       "href": "/estudio/03-personajes--apostoles--07-bartolome",
       "title": "Bartolomé (Natanael) — El israelita sin engaño",
       "sub": "Personajes · Juan 1:45-51",
-      "desc": "El nombre \"Bartolomé\" es un patronímico arameo: bar-Talmai = \"hijo de Talmai\". El NT no menciona a Talmai. [Estudio] (Juan 1:45-51).",
+      "desc": "Estudio bíblico sobre Bartolomé y Natanael de Caná: el encuentro bajo la higuera, el asombro mesiánico de Juan 1:45-51 y las apariciones en Galilea.",
       "tags": [
         "personaje/apostol",
         "estudio"
       ],
-      "fold": "bartolome (natanael) — el israelita sin engano personajes apostoles juan 1:45-51 el nombre \"bartolome\" es un patronimico arameo: bar-talmai = \"hijo de talmai\". el nt no menciona a talmai. [estudio] (juan 1:45-51). personaje/apostol estudio bartolome natanael bartolome (natanael)"
+      "fold": "bartolome (natanael) — el israelita sin engano personajes apostoles juan 1:45-51 estudio biblico sobre bartolome y natanael de cana: el encuentro bajo la higuera, el asombro mesianico de juan 1:45-51 y las apariciones en galilea. personaje/apostol estudio bartolome natanael bartolome (natanael)"
     },
     {
       "tipo": "estudio",
@@ -1242,12 +1204,12 @@
       "href": "/estudio/03-personajes--apostoles--08-mateo",
       "title": "Mateo — El cobrador de impuestos que dejó todo",
       "sub": "Personajes · Mateo 9:9-13",
-      "desc": "En los otros dos sinópticos, el llamado del mismo hombre lleva otro nombre: \"Leví\" (Marcos 2:14; Lucas 5:27). [NTV] (Mateo 9:9-13).",
+      "desc": "Historia bíblica del apóstol Mateo (Leví): recaudador de impuestos llamado en Capernaum que organizó un banquete para Jesús y redactó el primer Evangelio.",
       "tags": [
         "personaje/apostol",
         "estudio"
       ],
-      "fold": "mateo — el cobrador de impuestos que dejo todo personajes apostoles mateo 9:9-13 en los otros dos sinopticos, el llamado del mismo hombre lleva otro nombre: \"levi\" (marcos 2:14; lucas 5:27). [ntv] (mateo 9:9-13). personaje/apostol estudio mateo mateo el cobrador de impuestos levi"
+      "fold": "mateo — el cobrador de impuestos que dejo todo personajes apostoles mateo 9:9-13 historia biblica del apostol mateo (levi): recaudador de impuestos llamado en capernaum que organizo un banquete para jesus y redacto el primer evangelio. personaje/apostol estudio mateo mateo el cobrador de impuestos levi"
     },
     {
       "tipo": "estudio",
@@ -1255,12 +1217,12 @@
       "href": "/estudio/03-personajes--apostoles--09-tomas",
       "title": "Tomás — De la incredulidad a \"Mi Señor y mi Dios\"",
       "sub": "Personajes · Juan 20:24-29",
-      "desc": "Tomás aparece en las cuatro listas de los Doce (Mateo 10:3; Marcos 3:18; Lucas 6:15; Hechos 1:13). [NTV]",
+      "desc": "Historia bíblica del apóstol Tomás (Dídimo): lealtad valiente en Juan 11:16, duda honesta y la confesión cristológica cumbre de Juan 20:28.",
       "tags": [
         "personaje/apostol",
         "estudio"
       ],
-      "fold": "tomas — de la incredulidad a \"mi senor y mi dios\" personajes apostoles juan 20:24-29 tomas aparece en las cuatro listas de los doce (mateo 10:3; marcos 3:18; lucas 6:15; hechos 1:13). [ntv] personaje/apostol estudio tomas tomas el gemelo didimo"
+      "fold": "tomas — de la incredulidad a \"mi senor y mi dios\" personajes apostoles juan 20:24-29 historia biblica del apostol tomas (didimo): lealtad valiente en juan 11:16, duda honesta y la confesion cristologica cumbre de juan 20:28. personaje/apostol estudio tomas tomas el gemelo didimo"
     },
     {
       "tipo": "estudio",
@@ -1268,12 +1230,12 @@
       "href": "/estudio/03-personajes--apostoles--10-santiago-el-menor",
       "title": "Santiago el Menor — El hijo de Alfeo",
       "sub": "Personajes · Marcos 15:40",
-      "desc": "Santiago aparece en las cuatro listas de los Doce con el mismo calificativo: \"Santiago (hijo de Alfeo)\" — Mateo 10:3, Marcos 3:18, Lucas 6:15 y Hechos 1:13. [NTV]",
+      "desc": "Estudio bíblico sobre Santiago hijo de Alfeo: qué afirma con certeza el Nuevo Testamento, por qué no debe confundirse sin prueba con otros Santiagos.",
       "tags": [
         "personaje/apostol",
         "estudio"
       ],
-      "fold": "santiago el menor — el hijo de alfeo personajes apostoles marcos 15:40 santiago aparece en las cuatro listas de los doce con el mismo calificativo: \"santiago (hijo de alfeo)\" — mateo 10:3, marcos 3:18, lucas 6:15 y hechos 1:13. [ntv] personaje/apostol estudio santiago el menor santiago hijo de alfeo"
+      "fold": "santiago el menor — el hijo de alfeo personajes apostoles marcos 15:40 estudio biblico sobre santiago hijo de alfeo: que afirma con certeza el nuevo testamento, por que no debe confundirse sin prueba con otros santiagos. personaje/apostol estudio santiago el menor santiago hijo de alfeo"
     },
     {
       "tipo": "estudio",
@@ -1281,12 +1243,12 @@
       "href": "/estudio/03-personajes--apostoles--11-simon-zelote",
       "title": "Simón el Zelote — El nacionalista entre los Doce",
       "sub": "Personajes · Lucas 6:15",
-      "desc": "Simón aparece en las cuatro listas de los Doce, y en las cuatro lleva el mismo apelativo: \"el zelote\" — Mateo 10:4, Marcos 3:18, Lucas 6:15 y Hechos 1:13. [NTV]",
+      "desc": "Estudio bíblico sobre Simón el Zelote (Cananeo): significado del apelativo «zelote», convivencia junto al publicano Mateo y silencio del texto tras Hechos 1.",
       "tags": [
         "personaje/apostol",
         "estudio"
       ],
-      "fold": "simon el zelote — el nacionalista entre los doce personajes apostoles lucas 6:15 simon aparece en las cuatro listas de los doce, y en las cuatro lleva el mismo apelativo: \"el zelote\" — mateo 10:4, marcos 3:18, lucas 6:15 y hechos 1:13. [ntv] personaje/apostol estudio simon el zelote simon el cananeo"
+      "fold": "simon el zelote — el nacionalista entre los doce personajes apostoles lucas 6:15 estudio biblico sobre simon el zelote (cananeo): significado del apelativo «zelote», convivencia junto al publicano mateo y silencio del texto tras hechos 1. personaje/apostol estudio simon el zelote simon el cananeo"
     },
     {
       "tipo": "estudio",
@@ -1294,12 +1256,12 @@
       "href": "/estudio/03-personajes--apostoles--12-judas-tadeo",
       "title": "Judas Tadeo — El apóstol de los tres nombres",
       "sub": "Personajes · Juan 14:22-24",
-      "desc": "Pocos apóstoles plantean un problema de identidad tan enredado. En el NT este hombre recibe tres designaciones distintas, y la relación entre ellas no está dicha en el texto: [Estudio]",
+      "desc": "Estudio bíblico de Judas Tadeo: examen textual de sus tres nombres en Mateo, Marcos, Lucas y Hechos, y su única pregunta registrada en Juan 14:22.",
       "tags": [
         "personaje/apostol",
         "estudio"
       ],
-      "fold": "judas tadeo — el apostol de los tres nombres personajes apostoles juan 14:22-24 pocos apostoles plantean un problema de identidad tan enredado. en el nt este hombre recibe tres designaciones distintas, y la relacion entre ellas no esta dicha en el texto: [estudio] personaje/apostol estudio judas tadeo tadeo judas hijo de santiago lebeo"
+      "fold": "judas tadeo — el apostol de los tres nombres personajes apostoles juan 14:22-24 estudio biblico de judas tadeo: examen textual de sus tres nombres en mateo, marcos, lucas y hechos, y su unica pregunta registrada en juan 14:22. personaje/apostol estudio judas tadeo tadeo judas hijo de santiago lebeo"
     },
     {
       "tipo": "estudio",
@@ -1307,12 +1269,12 @@
       "href": "/estudio/03-personajes--apostoles--13-matias",
       "title": "Matías — El apóstol elegido por sorteo",
       "sub": "Personajes · Hechos 1:23-26",
-      "desc": "Matías no aparece ni una sola vez en los evangelios. Tampoco en las cartas ni en el Apocalipsis. Todas sus menciones en el NT están concentradas en un solo pasaje: Hechos 1:15-26. [NTV]",
+      "desc": "Estudio bíblico sobre Matías en Hechos 1:15-26: requisitos apostólicos desde el bautismo de Juan hasta la resurrección y su elección frente a Barsabás.",
       "tags": [
         "personaje/apostol",
         "estudio"
       ],
-      "fold": "matias — el apostol elegido por sorteo personajes apostoles hechos 1:23-26 matias no aparece ni una sola vez en los evangelios. tampoco en las cartas ni en el apocalipsis. todas sus menciones en el nt estan concentradas en un solo pasaje: hechos 1:15-26. [ntv] personaje/apostol estudio matias el apostol elegido por sorteo"
+      "fold": "matias — el apostol elegido por sorteo personajes apostoles hechos 1:23-26 estudio biblico sobre matias en hechos 1:15-26: requisitos apostolicos desde el bautismo de juan hasta la resurreccion y su eleccion frente a barsabas. personaje/apostol estudio matias el apostol elegido por sorteo"
     },
     {
       "tipo": "estudio",
@@ -1320,12 +1282,12 @@
       "href": "/estudio/03-personajes--apostoles--14-judas-iscariote",
       "title": "Judas Iscariote — El apóstol que traicionó",
       "sub": "Personajes · Mateo 26:14-16",
-      "desc": "Es el único apóstol al que el NT identifica por su traición más que por cualquier otra cosa. Aparece en las cuatro listas de los Doce, siempre al final: [NTV]",
+      "desc": "Estudio bíblico sobre Judas Iscariote: manejo de la bolsa común, entrega por treinta piezas de plata, arrepentimiento tardío sin fe y muerte trágica.",
       "tags": [
         "personaje/apostol",
         "estudio"
       ],
-      "fold": "judas iscariote — el apostol que traiciono personajes apostoles mateo 26:14-16 es el unico apostol al que el nt identifica por su traicion mas que por cualquier otra cosa. aparece en las cuatro listas de los doce, siempre al final: [ntv] personaje/apostol estudio judas iscariote el traidor"
+      "fold": "judas iscariote — el apostol que traiciono personajes apostoles mateo 26:14-16 estudio biblico sobre judas iscariote: manejo de la bolsa comun, entrega por treinta piezas de plata, arrepentimiento tardio sin fe y muerte tragica. personaje/apostol estudio judas iscariote el traidor"
     },
     {
       "tipo": "estudio",
@@ -1333,14 +1295,14 @@
       "href": "/estudio/03-personajes--juan-el-bautista",
       "title": "Juan el Bautista",
       "sub": "Personajes · Mateo 11:2-11",
-      "desc": "Juan el Bautista es el profeta que preparó el camino para el Mesías, bautizó a Jesús y fue ejecutado por Herodes Antipas (Mateo 11:2-11).",
+      "desc": "Historia bíblica y defensa apologética de Juan el Bautista: testigo del Cordero, bautismo, prisión en Maqueronte, elogio de Cristo y testimonio de Josefo.",
       "tags": [
         "personaje/profeta",
         "personaje/nuevo-testamento",
         "apologetica/sectas",
         "patristica/ireneo"
       ],
-      "fold": "juan el bautista personajes mateo 11:2-11 juan el bautista es el profeta que preparo el camino para el mesias, bautizo a jesus y fue ejecutado por herodes antipas (mateo 11:2-11). personaje/profeta personaje/nuevo-testamento apologetica/sectas patristica/ireneo juan el bautista juan el bautizador juan precursor"
+      "fold": "juan el bautista personajes mateo 11:2-11 historia biblica y defensa apologetica de juan el bautista: testigo del cordero, bautismo, prision en maqueronte, elogio de cristo y testimonio de josefo. personaje/profeta personaje/nuevo-testamento apologetica/sectas patristica/ireneo juan el bautista juan el bautizador juan precursor"
     },
     {
       "tipo": "estudio",
@@ -1411,13 +1373,13 @@
       "href": "/estudio/04-doctrinas--la-muerte-que-produce-el-pecado",
       "title": "La muerte que produce el pecado (Santiago 1:14-16)",
       "sub": "Doctrinas · Santiago 1:14-16",
-      "desc": "Qué muerte da a luz el pecado según Santiago 1:14-16, la distinción entre tentación, muerte espiritual y muerte física en el creyente.",
+      "desc": "Qué muerte produce el pecado según Santiago 1:14-16: distinción entre deseo, muerte espiritual, disciplina física y muerte eterna.",
       "tags": [
         "doctrina/hamartiologia",
         "doctrina/soteriologia",
         "estudio"
       ],
-      "fold": "la muerte que produce el pecado (santiago 1:14-16) doctrinas santiago 1:14-16 que muerte da a luz el pecado segun santiago 1:14-16, la distincion entre tentacion, muerte espiritual y muerte fisica en el creyente. doctrina/hamartiologia doctrina/soteriologia estudio"
+      "fold": "la muerte que produce el pecado (santiago 1:14-16) doctrinas santiago 1:14-16 que muerte produce el pecado segun santiago 1:14-16: distincion entre deseo, muerte espiritual, disciplina fisica y muerte eterna. doctrina/hamartiologia doctrina/soteriologia estudio"
     },
     {
       "tipo": "estudio",
@@ -1489,6 +1451,44 @@
     },
     {
       "tipo": "estudio",
+      "id": "01-fundamentos--18-la-salvacion-no-se-pierde",
+      "href": "/estudio/01-fundamentos--18-la-salvacion-no-se-pierde",
+      "title": "La salvación no se pierde (refutación bíblica)",
+      "sub": "Apologética · Juan 10:27-29",
+      "desc": "Refutación bíblica con Juan 10:27-29, Romanos 8:38-39 y Efesios 1:13-14 a la idea de perder la salvación: promesa de Cristo, sello del Espíritu y custodia.",
+      "tags": [
+        "fundamento"
+      ],
+      "fold": "la salvacion no se pierde (refutacion biblica) apologetica refutaciones biblicas juan 10:27-29 refutacion biblica con juan 10:27-29, romanos 8:38-39 y efesios 1:13-14 a la idea de perder la salvacion: promesa de cristo, sello del espiritu y custodia. fundamento"
+    },
+    {
+      "tipo": "estudio",
+      "id": "01-fundamentos--legalismofranciscoisrael",
+      "href": "/estudio/01-fundamentos--legalismofranciscoisrael",
+      "title": "Legalismo de Francisco Israel",
+      "sub": "Apologética",
+      "desc": "Respuesta bíblica a los argumentos de Francisco Israel contra la seguridad eterna: análisis de Gálatas, Santiago y la justificación por gracia.",
+      "tags": [
+        "estudio",
+        "doctrina/soteriologia"
+      ],
+      "fold": "legalismo de francisco israel apologetica refutaciones biblicas respuesta biblica a los argumentos de francisco israel contra la seguridad eterna: analisis de galatas, santiago y la justificacion por gracia. estudio doctrina/soteriologia"
+    },
+    {
+      "tipo": "estudio",
+      "id": "01-fundamentos--pablo-no-contradice-la-escritura",
+      "href": "/estudio/01-fundamentos--pablo-no-contradice-la-escritura",
+      "title": "Pablo no contradice la Escritura",
+      "sub": "Apologética",
+      "desc": "Defensa exegética en diez puntos de que las cartas de Pablo coinciden plenamente con Jesús, Santiago y la Ley en el cumplimiento del evangelio.",
+      "tags": [
+        "apologetica",
+        "hermeneutica"
+      ],
+      "fold": "pablo no contradice la escritura apologetica refutaciones biblicas defensa exegetica en diez puntos de que las cartas de pablo coinciden plenamente con jesus, santiago y la ley en el cumplimiento del evangelio. apologetica hermeneutica"
+    },
+    {
+      "tipo": "estudio",
       "id": "06-apologetica--comparativa-ley-calvinismo-luteranismo",
       "href": "/estudio/06-apologetica--comparativa-ley-calvinismo-luteranismo",
       "title": "Complemento: Judaizantes vs. Calvinismo vs. Luteranismo",
@@ -1527,13 +1527,13 @@
       "href": "/estudio/06-apologetica--origenes-usa--01-testigos-de-jehova",
       "title": "Testigos de Jehová — Charles Taze Russell",
       "sub": "Apologética · Juan 1:1-3",
-      "desc": "Análisis histórico de Charles Taze Russell y la Watchtower junto a Juan 1:1-3 y Colosenses 1:16-17: por qué la Escritura afirma la deidad eterna de Cristo.",
+      "desc": "Análisis histórico de Charles Taze Russell y la Watchtower junto a Juan 1:1-3 y Colosenses 1:15-17: por qué la Escritura afirma la deidad eterna de Cristo.",
       "tags": [
         "apologetica/secta",
         "origen/usa",
         "testigos-de-jehova"
       ],
-      "fold": "testigos de jehova — charles taze russell apologetica origenes usa juan 1:1-3 analisis historico de charles taze russell y la watchtower junto a juan 1:1-3 y colosenses 1:16-17: por que la escritura afirma la deidad eterna de cristo. apologetica/secta origen/usa testigos-de-jehova testigos de jehova watchtower atalaya charles taze russell"
+      "fold": "testigos de jehova — charles taze russell apologetica origenes usa juan 1:1-3 analisis historico de charles taze russell y la watchtower junto a juan 1:1-3 y colosenses 1:15-17: por que la escritura afirma la deidad eterna de cristo. apologetica/secta origen/usa testigos-de-jehova testigos de jehova watchtower atalaya charles taze russell"
     },
     {
       "tipo": "estudio",
@@ -1569,13 +1569,13 @@
       "href": "/estudio/06-apologetica--origenes-usa--04-unicitarios",
       "title": "Pentecostalismo Unicitario — «Solo Jesús» (Modalismo)",
       "sub": "Apologética · Mateo 28:19",
-      "desc": "El pentecostalismo nació del avivamiento de la calle Azusa (Azusa Street, Los Ángeles, 1906), bajo el liderazgo de William Seymour (Mateo 28:19).",
+      "desc": "Origen histórico del pentecostalismo unicitario (1913–1945) y refutación del modalismo con Mateo 28:19, Juan 14:16 y Tertuliano contra Práxeas.",
       "tags": [
         "apologetica/secta",
         "origen/usa",
         "unicitarios"
       ],
-      "fold": "pentecostalismo unicitario — «solo jesus» (modalismo) apologetica origenes usa mateo 28:19 el pentecostalismo nacio del avivamiento de la calle azusa (azusa street, los angeles, 1906), bajo el liderazgo de william seymour (mateo 28:19). apologetica/secta origen/usa unicitarios modalismo pentecostalismo unicitario upci sabelianismo"
+      "fold": "pentecostalismo unicitario — «solo jesus» (modalismo) apologetica origenes usa mateo 28:19 origen historico del pentecostalismo unicitario (1913–1945) y refutacion del modalismo con mateo 28:19, juan 14:16 y tertuliano contra praxeas. apologetica/secta origen/usa unicitarios modalismo pentecostalismo unicitario upci sabelianismo"
     },
     {
       "tipo": "estudio",
@@ -1583,27 +1583,27 @@
       "href": "/estudio/06-apologetica--origenes-usa--05-raices-hebreas",
       "title": "Raíces Hebreas — El regreso a la Ley de Moisés",
       "sub": "Apologética · Colosenses 2:16-17",
-      "desc": "El restauracionismo estadounidense del siglo XIX buscaba \"restaurar\" una iglesia que supuestamente lo había perdido todo: la forma, el gobierno.",
+      "desc": "Origen moderno del movimiento Raíces Hebreas (Dodd, Armstrong, años 90) examinado con Hechos 15, Gálatas 5 y Colosenses 2:16-17 frente al legalismo.",
       "tags": [
         "apologetica/movimiento",
         "origen/usa",
         "raices-hebreas"
       ],
-      "fold": "raices hebreas — el regreso a la ley de moises apologetica origenes usa colosenses 2:16-17 el restauracionismo estadounidense del siglo xix buscaba \"restaurar\" una iglesia que supuestamente lo habia perdido todo: la forma, el gobierno. apologetica/movimiento origen/usa raices-hebreas raices hebreas hebrew roots movimiento del nombre sagrado mesianismo"
+      "fold": "raices hebreas — el regreso a la ley de moises apologetica origenes usa colosenses 2:16-17 origen moderno del movimiento raices hebreas (dodd, armstrong, anos 90) examinado con hechos 15, galatas 5 y colosenses 2:16-17 frente al legalismo. apologetica/movimiento origen/usa raices-hebreas raices hebreas hebrew roots movimiento del nombre sagrado mesianismo"
     },
     {
       "tipo": "estudio",
       "id": "06-apologetica--origenes-usa--06-teologia-prosperidad",
       "href": "/estudio/06-apologetica--origenes-usa--06-teologia-prosperidad",
-      "title": "Teología de la Prosperidad — La \"Palabra de Fe\"",
+      "title": "Teología de la Prosperidad — La «Palabra de Fe»",
       "sub": "Apologética · Filipenses 4:11-12",
-      "desc": "La teología de la prosperidad es una fusión estadounidense entre mentalismo y cristianismo (Filipenses 4:11-12).",
+      "desc": "Raíces de la Palabra de Fe en el Nuevo Pensamiento (Quimby, Kenyon, Hagin) refutadas con Filipenses 4:11-12, 1 Timoteo 6:5-10 y 2 Corintios 11.",
       "tags": [
         "apologetica/movimiento",
         "origen/usa",
         "prosperidad"
       ],
-      "fold": "teologia de la prosperidad — la \"palabra de fe\" apologetica origenes usa filipenses 4:11-12 la teologia de la prosperidad es una fusion estadounidense entre mentalismo y cristianismo (filipenses 4:11-12). apologetica/movimiento origen/usa prosperidad teologia de la prosperidad palabra de fe word of faith prosperidad"
+      "fold": "teologia de la prosperidad — la «palabra de fe» apologetica origenes usa filipenses 4:11-12 raices de la palabra de fe en el nuevo pensamiento (quimby, kenyon, hagin) refutadas con filipenses 4:11-12, 1 timoteo 6:5-10 y 2 corintios 11. apologetica/movimiento origen/usa prosperidad teologia de la prosperidad palabra de fe word of faith prosperidad"
     },
     {
       "tipo": "estudio",
@@ -1611,13 +1611,13 @@
       "href": "/estudio/06-apologetica--origenes-usa--07-evangelicalismo-usa",
       "title": "Evangelicalismo Estadounidense — El Evangelio y su empaque cultural-político",
       "sub": "Apologética · Juan 18:36",
-      "desc": "Los Grandes Avivamientos crearon el molde religioso del país: predicación masiva, conversión emotiva y un cristianismo orientado a la experiencia individual.",
+      "desc": "Origen histórico del evangelicalismo estadounidense, la Biblia Scofield y el dispensacionalismo (Darby), discernidos desde Juan 18:36 y Filipenses 3:20.",
       "tags": [
         "apologetica/movimiento",
         "origen/usa",
         "evangelicalismo"
       ],
-      "fold": "evangelicalismo estadounidense — el evangelio y su empaque cultural-politico apologetica origenes usa juan 18:36 los grandes avivamientos crearon el molde religioso del pais: predicacion masiva, conversion emotiva y un cristianismo orientado a la experiencia individual. apologetica/movimiento origen/usa evangelicalismo evangelicalismo neoevangelicalismo fundamentalismo nacionalismo cristiano"
+      "fold": "evangelicalismo estadounidense — el evangelio y su empaque cultural-politico apologetica origenes usa juan 18:36 origen historico del evangelicalismo estadounidense, la biblia scofield y el dispensacionalismo (darby), discernidos desde juan 18:36 y filipenses 3:20. apologetica/movimiento origen/usa evangelicalismo evangelicalismo neoevangelicalismo fundamentalismo nacionalismo cristiano"
     },
     {
       "tipo": "estudio",
@@ -1625,39 +1625,54 @@
       "href": "/estudio/06-apologetica--origenes-usa--08-sintesis",
       "title": "Síntesis — Los 7 patrones comunes",
       "sub": "Apologética · Hebreos 13:9",
-      "desc": "La Primera Enmienda (1791) eliminó la religión establecida, creando el primer \"libre mercado\" religioso del mundo (Hebreos 13:9).",
+      "desc": "Síntesis de 7 patrones sectarios tras la Primera Enmienda (1791): revelación nueva, profecías fallidas e instrumentos bíblicos en Hebreos 13:9.",
       "tags": [
         "apologetica/sintesis",
         "origen/usa"
       ],
-      "fold": "sintesis — los 7 patrones comunes apologetica origenes usa hebreos 13:9 la primera enmienda (1791) elimino la religion establecida, creando el primer \"libre mercado\" religioso del mundo (hebreos 13:9). apologetica/sintesis origen/usa sintesis de origenes estadounidenses 7 patrones de sectas"
+      "fold": "sintesis — los 7 patrones comunes apologetica origenes usa hebreos 13:9 sintesis de 7 patrones sectarios tras la primera enmienda (1791): revelacion nueva, profecias fallidas e instrumentos biblicos en hebreos 13:9. apologetica/sintesis origen/usa sintesis de origenes estadounidenses 7 patrones de sectas"
+    },
+    {
+      "tipo": "estudio",
+      "id": "06-apologetica--resumen-disputacion-septima-turrettini",
+      "href": "/estudio/06-apologetica--resumen-disputacion-septima-turrettini",
+      "title": "Resumen y guía de la Disputación Séptima de Turrettini",
+      "sub": "Apologética · 2 Tesalonicenses 2:3-8",
+      "desc": "Guía explicativa y mapa de las 50 secciones de Anticristo Demostrado de Francisco Turrettini, sus 5 claves exegéticas y su valor apologético en Crux.",
+      "tags": [
+        "apologetica",
+        "reforma",
+        "escatologia"
+      ],
+      "fold": "resumen y guia de la disputacion septima de turrettini apologetica refutaciones biblicas 2 tesalonicenses 2:3-8 guia explicativa y mapa de las 50 secciones de anticristo demostrado de francisco turrettini, sus 5 claves exegeticas y su valor apologetico en crux. apologetica reforma escatologia antichristi demonstratio disputatio septima"
     },
     {
       "tipo": "estudio",
       "id": "06-apologetica--secta-moon",
       "href": "/estudio/06-apologetica--secta-moon",
       "title": "Secta Moon (Iglesia de la Unificación)",
-      "sub": "Apologética",
-      "desc": "La Iglesia de la Unificación, conocida como la Secta Moon, fue fundada en 1954 por Sun Myung Moon (1920-2012).",
+      "sub": "Apologética · 1 Corintios 15:3-4",
+      "desc": "Historia de Sun Myung Moon (1954) y refutación bíblica del Principio Divino: la cruz como supuesto fracaso, Juan el Bautista y el falso Tercer Adán.",
       "tags": [
         "apologetica/secta",
-        "doctrina/herejia"
+        "doctrina/herejia",
+        "secta-moon"
       ],
-      "fold": "secta moon (iglesia de la unificacion) apologetica la iglesia de la unificacion, conocida como la secta moon, fue fundada en 1954 por sun myung moon (1920-2012). apologetica/secta doctrina/herejia secta moon iglesia de la unificacion sun myung moon federacion de familias por la paz"
+      "fold": "secta moon (iglesia de la unificacion) apologetica 1 corintios 15:3-4 historia de sun myung moon (1954) y refutacion biblica del principio divino: la cruz como supuesto fracaso, juan el bautista y el falso tercer adan. apologetica/secta doctrina/herejia secta-moon secta moon iglesia de la unificacion sun myung moon federacion de familias por la paz"
     },
     {
       "tipo": "estudio",
       "id": "06-apologetica--shincheonji",
       "href": "/estudio/06-apologetica--shincheonji",
-      "title": "Shincheonji",
-      "sub": "Apologética",
-      "desc": "Shincheonji (Iglesia de Jesús el Templo del Tabernáculo del Testimonio) es un movimiento religioso surcoreano fundado por Lee Man-hee en 1984.",
+      "title": "Shincheonji — Historia, Herencia Doctrinal y Guía de Estudio",
+      "sub": "Apologética · Mateo 24:23-27",
+      "desc": "Qué es Shincheonji, quién es Lee Man-hee, su origen coreano de 1984 y guía completa hacia las 100 preguntas bíblicas y análisis doctrinales.",
       "tags": [
         "apologetica/secta",
         "doctrina/herejia",
         "shincheonji/indice"
       ],
-      "fold": "shincheonji apologetica shincheonji (iglesia de jesus el templo del tabernaculo del testimonio) es un movimiento religioso surcoreano fundado por lee man-hee en 1984. apologetica/secta doctrina/herejia shincheonji/indice shincheonji iglesia de jesus el templo del tabernaculo del testimonio lee man-hee nuevo cielo y nueva tierra"
+      "fold": "shincheonji — historia, herencia doctrinal y guia de estudio apologetica mateo 24:23-27 que es shincheonji, quien es lee man-hee, su origen coreano de 1984 y guia completa hacia las 100 preguntas biblicas y analisis doctrinales. apologetica/secta doctrina/herejia shincheonji/indice shincheonji iglesia de jesus el templo del tabernaculo del testimonio lee man-hee nuevo cielo y nueva tierra"
     },
     {
       "tipo": "estudio",
@@ -1665,13 +1680,13 @@
       "href": "/estudio/06-apologetica--shincheonji--la-parabola-del-fuego",
       "title": "La Parábola del Fuego — Clase Shincheonji",
       "sub": "Apologética · Lucas 12:49",
-      "desc": "Clase del nivel introductorio (Lección 21) que explica Lucas 12:49 (\"Fuego vine a echar en la tierra\").",
+      "desc": "Análisis de la lección de Shincheonji sobre Lucas 12:49 y Apocalipsis 10: cómo reinterpretan el fuego como palabra exclusiva de Lee Man-hee.",
       "tags": [
         "shincheonji/clase",
         "hermeneutica/alegorica",
         "doctrina/herejia"
       ],
-      "fold": "la parabola del fuego — clase shincheonji apologetica shincheonji lucas 12:49 clase del nivel introductorio (leccion 21) que explica lucas 12:49 (\"fuego vine a echar en la tierra\"). shincheonji/clase hermeneutica/alegorica doctrina/herejia parabola del fuego fuego como palabra de juicio"
+      "fold": "la parabola del fuego — clase shincheonji apologetica shincheonji lucas 12:49 analisis de la leccion de shincheonji sobre lucas 12:49 y apocalipsis 10: como reinterpretan el fuego como palabra exclusiva de lee man-hee. shincheonji/clase hermeneutica/alegorica doctrina/herejia parabola del fuego fuego como palabra de juicio"
     },
     {
       "tipo": "estudio",
@@ -1679,13 +1694,13 @@
       "href": "/estudio/06-apologetica--shincheonji--los-cuatro-campos",
       "title": "Los Cuatro Campos del Corazón — Clase Shincheonji",
       "sub": "Apologética · Mateo 13:3-23",
-      "desc": "Clase del nivel introductorio de Shincheonji sobre la Parábola del Sembrador (Mateo 13, Marcos 4, Lucas 8) (Mateo 13:3-23).",
+      "desc": "Análisis de la clase de Shincheonji sobre Mateo 13 y Lucas 8: cómo convierten la Parábola del Sembrador en un sistema de obras y control sectario.",
       "tags": [
         "shincheonji/clase",
         "hermeneutica/alegorica",
         "doctrina/herejia"
       ],
-      "fold": "los cuatro campos del corazon — clase shincheonji apologetica shincheonji mateo 13:3-23 clase del nivel introductorio de shincheonji sobre la parabola del sembrador (mateo 13, marcos 4, lucas 8) (mateo 13:3-23). shincheonji/clase hermeneutica/alegorica doctrina/herejia cuatro campos del corazon parabola del sembrador"
+      "fold": "los cuatro campos del corazon — clase shincheonji apologetica shincheonji mateo 13:3-23 analisis de la clase de shincheonji sobre mateo 13 y lucas 8: como convierten la parabola del sembrador en un sistema de obras y control sectario. shincheonji/clase hermeneutica/alegorica doctrina/herejia cuatro campos del corazon parabola del sembrador"
     },
     {
       "tipo": "estudio",
@@ -1693,13 +1708,13 @@
       "href": "/estudio/06-apologetica--shincheonji--refutacion-doctrinal",
       "title": "Refutación Doctrinal — Shincheonji vs. La Biblia",
       "sub": "Apologética · Efesios 2:8-9",
-      "desc": "Contraste punto por punto entre la doctrina de Shincheonji (extraída del Curso Virtual de Teología) y las Escrituras (basado en la NTV). 12 puntos de refutación con análisis exegético.",
+      "desc": "Contraste punto por punto en 12 tesis clave entre el Curso Virtual de Shincheonji y la Biblia (NTV): gracia, mediación única de Cristo y Apocalipsis.",
       "tags": [
         "shincheonji/refutacion",
         "apologetica/contraste",
         "doctrina/biblica"
       ],
-      "fold": "refutacion doctrinal — shincheonji vs. la biblia apologetica shincheonji efesios 2:8-9 contraste punto por punto entre la doctrina de shincheonji (extraida del curso virtual de teologia) y las escrituras (basado en la ntv). 12 puntos de refutacion con analisis exegetico. shincheonji/refutacion apologetica/contraste doctrina/biblica refutacion doctrinal shincheonji contraste biblico shincheonji"
+      "fold": "refutacion doctrinal — shincheonji vs. la biblia apologetica shincheonji efesios 2:8-9 contraste punto por punto en 12 tesis clave entre el curso virtual de shincheonji y la biblia (ntv): gracia, mediacion unica de cristo y apocalipsis. shincheonji/refutacion apologetica/contraste doctrina/biblica refutacion doctrinal shincheonji contraste biblico shincheonji"
     },
     {
       "tipo": "estudio",
@@ -1753,13 +1768,13 @@
       "id": "07-herramientas--slides-hermeneutica",
       "href": "/estudio/07-herramientas--slides-hermeneutica",
       "title": "Introducción a la Hermenéutica Bíblica",
-      "sub": "Herramientas",
-      "desc": "Principios esenciales de hermenéutica bíblica: qué significa interpretar con método, el sentido histórico-gramatical y los errores más comunes.",
+      "sub": "Herramientas · 2 Timoteo 2:15",
+      "desc": "Guía práctica de hermenéutica bíblica: principios histórico-gramaticales, los cuatro sentidos clásicos, regla del contexto y errores más frecuentes.",
       "tags": [
-        "slides/enseñanza",
-        "estudio/hermeneutica"
+        "estudio/hermeneutica",
+        "metodo/interpretacion"
       ],
-      "fold": "introduccion a la hermeneutica biblica herramientas principios esenciales de hermeneutica biblica: que significa interpretar con metodo, el sentido historico-gramatical y los errores mas comunes. slides/ensenanza estudio/hermeneutica"
+      "fold": "introduccion a la hermeneutica biblica herramientas 2 timoteo 2:15 guia practica de hermeneutica biblica: principios historico-gramaticales, los cuatro sentidos clasicos, regla del contexto y errores mas frecuentes. estudio/hermeneutica metodo/interpretacion hermeneutica biblica basica reglas de interpretacion biblica"
     },
     {
       "tipo": "estudio",
@@ -1767,12 +1782,12 @@
       "href": "/estudio/09-parabolas--01-reino--01-el-sembrador",
       "title": "El Sembrador",
       "sub": "Parábolas · Mateo 13:3-9",
-      "desc": "Jesús contó esta parábola junto al Mar de Galilea, sentado en una barca mientras la multitud estaba en la ribera (Mt 13:1-2) (Mateo 13:3-9).",
+      "desc": "Exégesis de Mateo 13:3-9 y 18-23 sobre el sembrador y los cuatro terrenos: por qué solo la buena tierra produce fruto perseverante del Reino.",
       "tags": [
         "parabola",
         "reino"
       ],
-      "fold": "el sembrador parabolas reino mateo 13:3-9 jesus conto esta parabola junto al mar de galilea, sentado en una barca mientras la multitud estaba en la ribera (mt 13:1-2) (mateo 13:3-9). parabola reino"
+      "fold": "el sembrador parabolas reino mateo 13:3-9 exegesis de mateo 13:3-9 y 18-23 sobre el sembrador y los cuatro terrenos: por que solo la buena tierra produce fruto perseverante del reino. parabola reino"
     },
     {
       "tipo": "estudio",
@@ -1780,12 +1795,12 @@
       "href": "/estudio/09-parabolas--01-reino--02-la-semilla-que-crece",
       "title": "La Semilla que Crece",
       "sub": "Parábolas · Marcos 4:26-29",
-      "desc": "Jesús la contó el mismo día que la parábola del sembrador, junto al Mar de Galilea (Mc 4:1-2) (Marcos 4:26-29).",
+      "desc": "Exégesis de Marcos 4:26-29 sobre la semilla que crece por obra soberana de Dios día y noche hasta la siega final sin depender de técnicas humanas.",
       "tags": [
         "parabola",
         "reino"
       ],
-      "fold": "la semilla que crece parabolas reino marcos 4:26-29 jesus la conto el mismo dia que la parabola del sembrador, junto al mar de galilea (mc 4:1-2) (marcos 4:26-29). parabola reino"
+      "fold": "la semilla que crece parabolas reino marcos 4:26-29 exegesis de marcos 4:26-29 sobre la semilla que crece por obra soberana de dios dia y noche hasta la siega final sin depender de tecnicas humanas. parabola reino"
     },
     {
       "tipo": "estudio",
@@ -1793,12 +1808,12 @@
       "href": "/estudio/09-parabolas--01-reino--03-la-semilla-de-mostaza",
       "title": "La Semilla de Mostaza",
       "sub": "Parábolas · Mateo 13:31-32",
-      "desc": "Jesús la contó después de la parábola de la cizaña (Mt 13:24-30), en el mismo discurso de parábolas junto al Mar de Galilea (Mateo 13:31-32).",
+      "desc": "Exégesis de Mateo 13:31-32 sobre la semilla de mostaza: cómo el Reino iniciado humildemente en Galilea se extiende hasta abrazar a las naciones.",
       "tags": [
         "parabola",
         "reino"
       ],
-      "fold": "la semilla de mostaza parabolas reino mateo 13:31-32 jesus la conto despues de la parabola de la cizana (mt 13:24-30), en el mismo discurso de parabolas junto al mar de galilea (mateo 13:31-32). parabola reino"
+      "fold": "la semilla de mostaza parabolas reino mateo 13:31-32 exegesis de mateo 13:31-32 sobre la semilla de mostaza: como el reino iniciado humildemente en galilea se extiende hasta abrazar a las naciones. parabola reino"
     },
     {
       "tipo": "estudio",
@@ -1806,12 +1821,12 @@
       "href": "/estudio/09-parabolas--01-reino--04-la-levadura",
       "title": "La Levadura",
       "sub": "Parábolas · Mateo 13:33",
-      "desc": "En esta parábola, el simbolismo es positivo: la levadura transforma toda la masa silenciosamente (Mateo 13:33).",
+      "desc": "Exégesis de Mateo 13:33 y Lucas 13:20-21 sobre la levadura oculta en tres medidas de harina: la obra silenciosa y total del Reino de Dios.",
       "tags": [
         "parabola",
         "reino"
       ],
-      "fold": "la levadura parabolas reino mateo 13:33 en esta parabola, el simbolismo es positivo: la levadura transforma toda la masa silenciosamente (mateo 13:33). parabola reino"
+      "fold": "la levadura parabolas reino mateo 13:33 exegesis de mateo 13:33 y lucas 13:20-21 sobre la levadura oculta en tres medidas de harina: la obra silenciosa y total del reino de dios. parabola reino"
     },
     {
       "tipo": "estudio",
@@ -1819,12 +1834,12 @@
       "href": "/estudio/09-parabolas--01-reino--05-el-tesoro-escondido",
       "title": "El Tesoro Escondido",
       "sub": "Parábolas · Mateo 13:44",
-      "desc": "Jesús la contó en el mismo discurso de parábolas, probablemente dentro de la casa (cf. Mt 13:1, 36) con sus discípulos (Mateo 13:44).",
+      "desc": "Exégesis de Mateo 13:44 sobre el tesoro escondido en el campo: el gozo que lleva a renunciar a todo por la prioridad absoluta del Reino.",
       "tags": [
         "parabola",
         "reino"
       ],
-      "fold": "el tesoro escondido parabolas reino mateo 13:44 jesus la conto en el mismo discurso de parabolas, probablemente dentro de la casa (cf. mt 13:1, 36) con sus discipulos (mateo 13:44). parabola reino"
+      "fold": "el tesoro escondido parabolas reino mateo 13:44 exegesis de mateo 13:44 sobre el tesoro escondido en el campo: el gozo que lleva a renunciar a todo por la prioridad absoluta del reino. parabola reino"
     },
     {
       "tipo": "estudio",
@@ -1832,12 +1847,12 @@
       "href": "/estudio/09-parabolas--01-reino--06-la-perla-de-gran-precio",
       "title": "La Perla de Gran Precio",
       "sub": "Parábolas · Mateo 13:45-46",
-      "desc": "Jesús la contó inmediatamente después de la parábola del tesoro escondido (Mt 13:44), como una segunda ilustración sobre el valor supremo del Reino.",
+      "desc": "Exégesis de Mateo 13:45-46 sobre el mercader que vende todas sus posesiones por la perla incomparable: recibir a Cristo como tesoro supremo.",
       "tags": [
         "parabola",
         "reino"
       ],
-      "fold": "la perla de gran precio parabolas reino mateo 13:45-46 jesus la conto inmediatamente despues de la parabola del tesoro escondido (mt 13:44), como una segunda ilustracion sobre el valor supremo del reino. parabola reino"
+      "fold": "la perla de gran precio parabolas reino mateo 13:45-46 exegesis de mateo 13:45-46 sobre el mercader que vende todas sus posesiones por la perla incomparable: recibir a cristo como tesoro supremo. parabola reino"
     },
     {
       "tipo": "estudio",
@@ -1845,12 +1860,13 @@
       "href": "/estudio/09-parabolas--01-reino--07-la-cizana",
       "title": "La Cizaña",
       "sub": "Parábolas · Mateo 13:24-30",
-      "desc": "Jesús la contó el mismo día que la parábola del sembrador, pero esta vez dentro de la casa con sus discípulos (Mt 13:36) (Mateo 13:24-30).",
+      "desc": "Exégesis de Mateo 13:24-30 y 36-43 sobre el trigo y la cizaña: por qué coexisten bien y mal en la edad presente hasta la cosecha del juicio final.",
       "tags": [
         "parabola",
-        "reino"
+        "reino",
+        "juicio"
       ],
-      "fold": "la cizana parabolas reino mateo 13:24-30 jesus la conto el mismo dia que la parabola del sembrador, pero esta vez dentro de la casa con sus discipulos (mt 13:36) (mateo 13:24-30). parabola reino"
+      "fold": "la cizana parabolas reino mateo 13:24-30 exegesis de mateo 13:24-30 y 36-43 sobre el trigo y la cizana: por que coexisten bien y mal en la edad presente hasta la cosecha del juicio final. parabola reino juicio el trigo y la cizana mateo 13:24-30"
     },
     {
       "tipo": "estudio",
@@ -1858,12 +1874,13 @@
       "href": "/estudio/09-parabolas--01-reino--08-la-red-en-el-mar",
       "title": "La Red en el Mar",
       "sub": "Parábolas · Mateo 13:47-50",
-      "desc": "Jesús la contó en el discurso de parábolas, probablemente dentro de la casa con sus discípulos (cf. Mt 13:36) (Mateo 13:47-50).",
+      "desc": "Exégesis de Mateo 13:47-50 sobre la red barredera: extensión universal del evangelio en la edad presente y separación angelical en el Juicio Final.",
       "tags": [
         "parabola",
-        "reino"
+        "reino",
+        "juicio"
       ],
-      "fold": "la red en el mar parabolas reino mateo 13:47-50 jesus la conto en el discurso de parabolas, probablemente dentro de la casa con sus discipulos (cf. mt 13:36) (mateo 13:47-50). parabola reino"
+      "fold": "la red en el mar parabolas reino mateo 13:47-50 exegesis de mateo 13:47-50 sobre la red barredera: extension universal del evangelio en la edad presente y separacion angelical en el juicio final. parabola reino juicio parabola de la red mateo 13:47-50"
     },
     {
       "tipo": "estudio",
@@ -1871,12 +1888,12 @@
       "href": "/estudio/09-parabolas--02-gracia--09-la-oveja-perdida",
       "title": "La Oveja Perdida",
       "sub": "Parábolas · Mateo 18:10-14",
-      "desc": "Jesús relata esta parábola en dos ocasiones distintas. En Mateo, responde a la pregunta de los discípulos sobre quién es el mayor en el Reino.",
+      "desc": "Exégesis de Mateo 18:10-14 y Lucas 15:4-7 sobre el pastor que deja noventa y nueve ovejas en el campo: el gozo de Dios al rescatar al perdido.",
       "tags": [
         "parabola",
         "gracia"
       ],
-      "fold": "la oveja perdida parabolas gracia mateo 18:10-14 jesus relata esta parabola en dos ocasiones distintas. en mateo, responde a la pregunta de los discipulos sobre quien es el mayor en el reino. parabola gracia"
+      "fold": "la oveja perdida parabolas gracia mateo 18:10-14 exegesis de mateo 18:10-14 y lucas 15:4-7 sobre el pastor que deja noventa y nueve ovejas en el campo: el gozo de dios al rescatar al perdido. parabola gracia"
     },
     {
       "tipo": "estudio",
@@ -1884,12 +1901,12 @@
       "href": "/estudio/09-parabolas--02-gracia--10-la-dracma-perdida",
       "title": "La Dracma Perdida",
       "sub": "Parábolas · Lucas 15:8-10",
-      "desc": "Jesús narra esta parábola inmediatamente después de la de la oveja perdida (Lucas 15:1-10). Los fariseos y escribas criticaban su trato con publicanos y pecadores.",
+      "desc": "Exégesis de Lucas 15:8-10 sobre la dracma perdida: la búsqueda incansable de Dios y la alegría celestial por un pecador que se arrepiente.",
       "tags": [
         "parabola",
         "gracia"
       ],
-      "fold": "la dracma perdida parabolas gracia lucas 15:8-10 jesus narra esta parabola inmediatamente despues de la de la oveja perdida (lucas 15:1-10). los fariseos y escribas criticaban su trato con publicanos y pecadores. parabola gracia"
+      "fold": "la dracma perdida parabolas gracia lucas 15:8-10 exegesis de lucas 15:8-10 sobre la dracma perdida: la busqueda incansable de dios y la alegria celestial por un pecador que se arrepiente. parabola gracia"
     },
     {
       "tipo": "estudio",
@@ -1897,25 +1914,25 @@
       "href": "/estudio/09-parabolas--02-gracia--11-el-hijo-prodigo",
       "title": "El Hijo Pródigo",
       "sub": "Parábolas · Lucas 15:11-32",
-      "desc": "Estudio de Lucas 15:11-32 sobre los dos hijos perdidos y el padre compasivo: qué enseña Jesús a los fariseos sobre el arrepentimiento y el orgullo religioso.",
+      "desc": "Exégesis de Lucas 15:11-32 sobre los dos hijos perdidos y el padre compasivo: qué enseña Jesús a los fariseos sobre el arrepentimiento.",
       "tags": [
         "parabola",
         "gracia"
       ],
-      "fold": "el hijo prodigo parabolas gracia lucas 15:11-32 estudio de lucas 15:11-32 sobre los dos hijos perdidos y el padre compasivo: que ensena jesus a los fariseos sobre el arrepentimiento y el orgullo religioso. parabola gracia"
+      "fold": "el hijo prodigo parabolas gracia lucas 15:11-32 exegesis de lucas 15:11-32 sobre los dos hijos perdidos y el padre compasivo: que ensena jesus a los fariseos sobre el arrepentimiento. parabola gracia"
     },
     {
       "tipo": "estudio",
       "id": "09-parabolas--02-gracia--12-el-siervo-impacordial",
       "href": "/estudio/09-parabolas--02-gracia--12-el-siervo-impacordial",
-      "title": "El siervo implacable",
+      "title": "El siervo despiadado",
       "sub": "Parábolas · Mateo 18:23-35",
-      "desc": "Pero al salir, aquel siervo encontró a uno de sus compañeros que le debía cien denarios (Mateo 18:23-35).",
+      "desc": "Exégesis de Mateo 18:23-35 sobre el siervo perdonado de diez mil talentos que no perdonó cien denarios: gracia recibida y perdón genuino.",
       "tags": [
         "parabola",
         "gracia"
       ],
-      "fold": "el siervo implacable parabolas gracia mateo 18:23-35 pero al salir, aquel siervo encontro a uno de sus companeros que le debia cien denarios (mateo 18:23-35). parabola gracia"
+      "fold": "el siervo despiadado parabolas gracia mateo 18:23-35 exegesis de mateo 18:23-35 sobre el siervo perdonado de diez mil talentos que no perdono cien denarios: gracia recibida y perdon genuino. parabola gracia"
     },
     {
       "tipo": "estudio",
@@ -1923,12 +1940,12 @@
       "href": "/estudio/09-parabolas--02-gracia--13-los-dos-deudores",
       "title": "Los Dos Deudores",
       "sub": "Parábolas · Lucas 7:41-43",
-      "desc": "Jesús está en la casa de Simón, un fariseo, cuando una mujer «pecadora» (ἡ ἁμαρτωλός, hē hamartolos) entra, llora, lava los pies de Jesús con sus lágrimas.",
+      "desc": "Exégesis de Lucas 7:41-43 en casa de Simón el fariseo: por qué quien reconoce el mayor perdón gratuito de Cristo responde con más amor.",
       "tags": [
         "parabola",
         "gracia"
       ],
-      "fold": "los dos deudores parabolas gracia lucas 7:41-43 jesus esta en la casa de simon, un fariseo, cuando una mujer «pecadora» (ἡ ἁμαρτωλός, hē hamartolos) entra, llora, lava los pies de jesus con sus lagrimas. parabola gracia"
+      "fold": "los dos deudores parabolas gracia lucas 7:41-43 exegesis de lucas 7:41-43 en casa de simon el fariseo: por que quien reconoce el mayor perdon gratuito de cristo responde con mas amor. parabola gracia"
     },
     {
       "tipo": "estudio",
@@ -1936,12 +1953,12 @@
       "href": "/estudio/09-parabolas--02-gracia--14-el-buen-samaritano",
       "title": "El Buen Samaritano",
       "sub": "Parábolas · Lucas 10:25-37",
-      "desc": "Pero un samaritano que iba de camino llegó junto al hombre, y al verlo, le tuvo compasión (Lucas 10:25-37).",
+      "desc": "Exégesis de Lucas 10:25-37 sobre el buen samaritano en el camino de Jericó: quién es mi prójimo y cómo actúa la misericordia sin fronteras.",
       "tags": [
         "parabola",
         "gracia"
       ],
-      "fold": "el buen samaritano parabolas gracia lucas 10:25-37 pero un samaritano que iba de camino llego junto al hombre, y al verlo, le tuvo compasion (lucas 10:25-37). parabola gracia"
+      "fold": "el buen samaritano parabolas gracia lucas 10:25-37 exegesis de lucas 10:25-37 sobre el buen samaritano en el camino de jerico: quien es mi projimo y como actua la misericordia sin fronteras. parabola gracia"
     },
     {
       "tipo": "estudio",
@@ -1949,12 +1966,12 @@
       "href": "/estudio/09-parabolas--02-gracia--15-el-fariseo-y-el-recaudador",
       "title": "El Fariseo y el Publicano",
       "sub": "Parábolas · Lucas 18:9-14",
-      "desc": "El fariseo, de pie, oraba así consigo mismo: \"¡Dios, te doy gracias porque no soy como los demás, que son codiciosos, deshonestos, adúlteros.",
+      "desc": "Exégesis de Lucas 18:9-14 sobre el fariseo orgulloso y el recaudador arrepentido: justificación por gracia frente a la falsa justicia propia.",
       "tags": [
         "parabola",
         "gracia"
       ],
-      "fold": "el fariseo y el publicano parabolas gracia lucas 18:9-14 el fariseo, de pie, oraba asi consigo mismo: \"¡dios, te doy gracias porque no soy como los demas, que son codiciosos, deshonestos, adulteros. parabola gracia"
+      "fold": "el fariseo y el publicano parabolas gracia lucas 18:9-14 exegesis de lucas 18:9-14 sobre el fariseo orgulloso y el recaudador arrepentido: justificacion por gracia frente a la falsa justicia propia. parabola gracia"
     },
     {
       "tipo": "estudio",
@@ -1962,12 +1979,13 @@
       "href": "/estudio/09-parabolas--03-juicio--16-el-hombre-rico-y-lazaro",
       "title": "El Hombre Rico y Lázaro",
       "sub": "Parábolas · Lucas 16:19-31",
-      "desc": "Esta es la única parábola de Jesús en la que el personaje recibe un nombre propio: Lázaro (Lazaros, griego derivado del hebreo Eliezer, \"Dios es mi ayuda\").",
+      "desc": "Exégesis de Lucas 16:19-31 sobre el rico y Lázaro: juicio inmediato tras la muerte, suficiencia de las Escrituras y responsabilidad ante el prójimo.",
       "tags": [
         "parabola",
-        "juicio"
+        "juicio",
+        "eternidad"
       ],
-      "fold": "el hombre rico y lazaro parabolas juicio lucas 16:19-31 esta es la unica parabola de jesus en la que el personaje recibe un nombre propio: lazaro (lazaros, griego derivado del hebreo eliezer, \"dios es mi ayuda\"). parabola juicio"
+      "fold": "el hombre rico y lazaro parabolas juicio lucas 16:19-31 exegesis de lucas 16:19-31 sobre el rico y lazaro: juicio inmediato tras la muerte, suficiencia de las escrituras y responsabilidad ante el projimo. parabola juicio eternidad el rico y lazaro seno de abraham"
     },
     {
       "tipo": "estudio",
@@ -1975,12 +1993,13 @@
       "href": "/estudio/09-parabolas--03-juicio--17-el-necio-rico",
       "title": "El Necio Rico",
       "sub": "Parábolas · Lucas 12:16-21",
-      "desc": "Jesús pronuncia esta parábola en el contexto de un hombre que le pide que intervenga en una disputa familiar sobre la herencia (Lc 12:13-14).",
+      "desc": "Exégesis de Lucas 12:16-21 sobre el necio rico: codicia (pleonexia), falsa seguridad material y qué significa ser rico para con Dios antes del juicio.",
       "tags": [
         "parabola",
-        "juicio"
+        "juicio",
+        "codicia"
       ],
-      "fold": "el necio rico parabolas juicio lucas 12:16-21 jesus pronuncia esta parabola en el contexto de un hombre que le pide que intervenga en una disputa familiar sobre la herencia (lc 12:13-14). parabola juicio"
+      "fold": "el necio rico parabolas juicio lucas 12:16-21 exegesis de lucas 12:16-21 sobre el necio rico: codicia (pleonexia), falsa seguridad material y que significa ser rico para con dios antes del juicio. parabola juicio codicia el rico insensato lucas 12:16-21"
     },
     {
       "tipo": "estudio",
@@ -1988,12 +2007,13 @@
       "href": "/estudio/09-parabolas--03-juicio--18-la-higuera-esteril",
       "title": "La Higuera Estéril",
       "sub": "Parábolas · Lucas 13:6-9",
-      "desc": "Jesús pronuncia esta parábola en respuesta a una pregunta sobre la masacre de galileos por Poncio Pilato (Lc 13:1-5) (Lucas 13:6-9).",
+      "desc": "Exégesis de Lucas 13:6-9 sobre la higuera sin fruto y la paciencia limitada de Dios antes del juicio sobre Jerusalén y ante toda religiosidad estéril.",
       "tags": [
         "parabola",
-        "juicio"
+        "juicio",
+        "arrepentimiento"
       ],
-      "fold": "la higuera esteril parabolas juicio lucas 13:6-9 jesus pronuncia esta parabola en respuesta a una pregunta sobre la masacre de galileos por poncio pilato (lc 13:1-5) (lucas 13:6-9). parabola juicio"
+      "fold": "la higuera esteril parabolas juicio lucas 13:6-9 exegesis de lucas 13:6-9 sobre la higuera sin fruto y la paciencia limitada de dios antes del juicio sobre jerusalen y ante toda religiosidad esteril. parabola juicio arrepentimiento la higuera sin fruto lucas 13:6-9"
     },
     {
       "tipo": "estudio",
@@ -2001,12 +2021,13 @@
       "href": "/estudio/09-parabolas--03-juicio--19-las-ovejas-y-los-cabritos",
       "title": "Las Ovejas y los Cabritos",
       "sub": "Parábolas · Mateo 25:31-46",
-      "desc": "Esta es la última parábola del Discurso Escatológico (Mt 24-25), el sermón más extenso sobre el fin de los tiempos (Mateo 25:31-46).",
+      "desc": "Exégesis de Mateo 25:31-46 sobre el Juicio Final: Cristo el Rey separa a las naciones por la fe viva expresada en misericordia hacia sus hermanos.",
       "tags": [
         "parabola",
-        "juicio"
+        "juicio",
+        "escatologia"
       ],
-      "fold": "las ovejas y los cabritos parabolas juicio mateo 25:31-46 esta es la ultima parabola del discurso escatologico (mt 24-25), el sermon mas extenso sobre el fin de los tiempos (mateo 25:31-46). parabola juicio"
+      "fold": "las ovejas y los cabritos parabolas juicio mateo 25:31-46 exegesis de mateo 25:31-46 sobre el juicio final: cristo el rey separa a las naciones por la fe viva expresada en misericordia hacia sus hermanos. parabola juicio escatologia juicio de las naciones ovejas y cabritos"
     },
     {
       "tipo": "estudio",
@@ -2014,38 +2035,42 @@
       "href": "/estudio/09-parabolas--03-juicio--20-las-diez-virgenes",
       "title": "Las Diez Vírgenes",
       "sub": "Parábolas · Mateo 25:1-13",
-      "desc": "1. El aceite NO es el Espíritu directamente: Representa la preparación espiritual personal, fe genuina, arrepentimiento, vida de oración (Mateo 25:1-13).",
+      "desc": "Exégesis de Mateo 25:1-13 sobre las diez vírgenes, la demora del Novio y la preparación personal: la fe genuina no puede prestarse en la venida de Cristo.",
       "tags": [
         "parabola",
-        "juicio"
+        "juicio",
+        "vigilancia",
+        "escatologia"
       ],
-      "fold": "las diez virgenes parabolas juicio mateo 25:1-13 1. el aceite no es el espiritu directamente: representa la preparacion espiritual personal, fe genuina, arrepentimiento, vida de oracion (mateo 25:1-13). parabola juicio"
+      "fold": "las diez virgenes parabolas juicio mateo 25:1-13 exegesis de mateo 25:1-13 sobre las diez virgenes, la demora del novio y la preparacion personal: la fe genuina no puede prestarse en la venida de cristo. parabola juicio vigilancia escatologia virgenes prudentes e insensatas mateo 25:1-13"
     },
     {
       "tipo": "estudio",
       "id": "09-parabolas--03-juicio--21-los-villanos-acaparadores",
       "href": "/estudio/09-parabolas--03-juicio--21-los-villanos-acaparadores",
-      "title": "Los labradores malvados",
-      "sub": "Parábolas · Mateo 21:33-41",
-      "desc": "Esta parábola se pronuncia en la última semana de Jesús, en el Templo de Jerusalén (Mateo 21:33-41).",
+      "title": "Los Labradores Malvados",
+      "sub": "Parábolas · Mateo 21:33-44",
+      "desc": "Exégesis de Mateo 21:33-44 sobre los viñadores homicidas, la piedra angular rechazada y el traslado histórico del Reino en 70 d. C. (Preterismo Parcial).",
       "tags": [
         "parabola",
-        "juicio"
+        "juicio",
+        "reino"
       ],
-      "fold": "los labradores malvados parabolas juicio mateo 21:33-41 esta parabola se pronuncia en la ultima semana de jesus, en el templo de jerusalen (mateo 21:33-41). parabola juicio"
+      "fold": "los labradores malvados parabolas juicio mateo 21:33-44 exegesis de mateo 21:33-44 sobre los vinadores homicidas, la piedra angular rechazada y el traslado historico del reino en 70 d. c. (preterismo parcial). parabola juicio reino los villanos acaparadores los vinadores malvados"
     },
     {
       "tipo": "estudio",
       "id": "09-parabolas--03-juicio--22-la-higuera-hojareciente",
       "href": "/estudio/09-parabolas--03-juicio--22-la-higuera-hojareciente",
-      "title": "La Higuera Hojareciente",
+      "title": "La Higuera que Echa Hojas",
       "sub": "Parábolas · Mateo 24:32-35",
-      "desc": "Jesús pronuncia esta parábola en el Discurso Escatológico (Mt 24; Mc 13; Lc 21), justo después de describir las señales previas a la destrucción del.",
+      "desc": "Exégesis de Mateo 24:32-35 sobre la higuera y «esta generación» en el Preterismo Parcial: las señales previas a 70 d. C. y la bisagra de Mateo 24:36.",
       "tags": [
         "parabola",
-        "juicio"
+        "juicio",
+        "escatologia"
       ],
-      "fold": "la higuera hojareciente parabolas juicio mateo 24:32-35 jesus pronuncia esta parabola en el discurso escatologico (mt 24; mc 13; lc 21), justo despues de describir las senales previas a la destruccion del. parabola juicio"
+      "fold": "la higuera que echa hojas parabolas juicio mateo 24:32-35 exegesis de mateo 24:32-35 sobre la higuera y «esta generacion» en el preterismo parcial: las senales previas a 70 d. c. y la bisagra de mateo 24:36. parabola juicio escatologia la higuera hojareciente esta generacion mateo 24:34"
     },
     {
       "tipo": "estudio",
@@ -2053,14 +2078,14 @@
       "href": "/estudio/09-parabolas--04-oracion--23-el-amigo-de-medianoche",
       "title": "El Amigo de Medianoche",
       "sub": "Parábolas · Lucas 11:5-8",
-      "desc": "En la cultura del antiguo Medio Oriente, la hospitalidad era un deber sagrado (Lucas 11:5-8).",
+      "desc": "Exégesis de Lucas 11:5-8 sobre la hospitalidad en Oriente y la persistencia en la oración: confianza filial ante la generosidad del Padre.",
       "tags": [
         "parabola",
         "oracion",
         "perseverancia",
         "luke"
       ],
-      "fold": "el amigo de medianoche parabolas oracion lucas 11:5-8 en la cultura del antiguo medio oriente, la hospitalidad era un deber sagrado (lucas 11:5-8). parabola oracion perseverancia luke"
+      "fold": "el amigo de medianoche parabolas oracion lucas 11:5-8 exegesis de lucas 11:5-8 sobre la hospitalidad en oriente y la persistencia en la oracion: confianza filial ante la generosidad del padre. parabola oracion perseverancia luke"
     },
     {
       "tipo": "estudio",
@@ -2068,7 +2093,7 @@
       "href": "/estudio/09-parabolas--04-oracion--24-el-juez-inicuo",
       "title": "El Juez Inicuo",
       "sub": "Parábolas · Lucas 18:1-8",
-      "desc": "En el sistema judicial del primer siglo, los jueces (gr. κριτής, krites) eran autoridades civiles, no sacerdotales. La viuda (gr (Lucas 18:1-8).",
+      "desc": "Exégesis de Lucas 18:1-8 sobre la viuda persistente y el juez injusto: por qué los elegidos deben orar siempre y no desanimarse en la espera.",
       "tags": [
         "parabola",
         "oracion",
@@ -2076,7 +2101,7 @@
         "justicia",
         "luke"
       ],
-      "fold": "el juez inicuo parabolas oracion lucas 18:1-8 en el sistema judicial del primer siglo, los jueces (gr. κριτής, krites) eran autoridades civiles, no sacerdotales. la viuda (gr (lucas 18:1-8). parabola oracion perseverancia justicia luke"
+      "fold": "el juez inicuo parabolas oracion lucas 18:1-8 exegesis de lucas 18:1-8 sobre la viuda persistente y el juez injusto: por que los elegidos deben orar siempre y no desanimarse en la espera. parabola oracion perseverancia justicia luke"
     },
     {
       "tipo": "estudio",
@@ -2084,7 +2109,7 @@
       "href": "/estudio/09-parabolas--04-oracion--25-el-fariseo-y-el-recaudador-oracion",
       "title": "El Fariseo y el Recaudador de Impuestos",
       "sub": "Parábolas · Lucas 18:9-14",
-      "desc": "Los fariseos (gr. Φαρισαῖος, Pharisaios) eran un grupo religioso judío dedicado a la observancia estricta de la Ley, incluyendo la oración tres veces al día.",
+      "desc": "Análisis de Lucas 18:9-14 centrado en la oración: humildad genuina, confesión del pecado y súplica de propiciación frente al exhibicionismo.",
       "tags": [
         "parabola",
         "oracion",
@@ -2093,7 +2118,7 @@
         "publicanos",
         "luke"
       ],
-      "fold": "el fariseo y el recaudador de impuestos parabolas oracion lucas 18:9-14 los fariseos (gr. φαρισαῖος, pharisaios) eran un grupo religioso judio dedicado a la observancia estricta de la ley, incluyendo la oracion tres veces al dia. parabola oracion humildad fariseos publicanos luke"
+      "fold": "el fariseo y el recaudador de impuestos parabolas oracion lucas 18:9-14 analisis de lucas 18:9-14 centrado en la oracion: humildad genuina, confesion del pecado y suplica de propiciacion frente al exhibicionismo. parabola oracion humildad fariseos publicanos luke"
     },
     {
       "tipo": "estudio",
@@ -2101,12 +2126,12 @@
       "href": "/estudio/09-parabolas--05-mayordomia--26-el-administrador-mañoso",
       "title": "El Administrador Mañoso",
       "sub": "Parábolas · Lucas 16:1-13",
-      "desc": "El administrador se puso a pensar: '¿Qué voy a hacer ahora que mi señor me quita la administración? Cavar no tengo fuerzas, y mendigar me da vergüenza.",
+      "desc": "Exégesis de Lucas 16:1-13 sobre el administrador sagaz: no elogia su fraude, sino la previsión urgente para invertir los bienes con miras eternas.",
       "tags": [
         "parabola",
         "mayordomia"
       ],
-      "fold": "el administrador manoso parabolas mayordomia lucas 16:1-13 el administrador se puso a pensar: '¿que voy a hacer ahora que mi senor me quita la administracion? cavar no tengo fuerzas, y mendigar me da verguenza. parabola mayordomia"
+      "fold": "el administrador manoso parabolas mayordomia lucas 16:1-13 exegesis de lucas 16:1-13 sobre el administrador sagaz: no elogia su fraude, sino la prevision urgente para invertir los bienes con miras eternas. parabola mayordomia"
     },
     {
       "tipo": "estudio",
@@ -2114,12 +2139,13 @@
       "href": "/estudio/09-parabolas--05-mayordomia--27-los-talentos",
       "title": "Los Talentos",
       "sub": "Parábolas · Mateo 25:14-30",
-      "desc": "El que recibió cinco talentos fue inmediatamente a trabajar con ellos y ganó otros cinco. De la misma manera, el que recibió dos ganó otros dos.",
+      "desc": "Exégesis de Mateo 25:14-30 sobre los talentos: fidelidad durante la ausencia prolongada del Amo y rendición de cuentas en la Segunda Venida de Cristo.",
       "tags": [
         "parabola",
-        "mayordomia"
+        "mayordomia",
+        "escatologia"
       ],
-      "fold": "los talentos parabolas mayordomia mateo 25:14-30 el que recibio cinco talentos fue inmediatamente a trabajar con ellos y gano otros cinco. de la misma manera, el que recibio dos gano otros dos. parabola mayordomia"
+      "fold": "los talentos parabolas mayordomia mateo 25:14-30 exegesis de mateo 25:14-30 sobre los talentos: fidelidad durante la ausencia prolongada del amo y rendicion de cuentas en la segunda venida de cristo. parabola mayordomia escatologia parabola de los talentos mateo 25:14-30"
     },
     {
       "tipo": "estudio",
@@ -2127,12 +2153,12 @@
       "href": "/estudio/09-parabolas--05-mayordomia--28-las-monas",
       "title": "Las Minas",
       "sub": "Parábolas · Lucas 19:12-27",
-      "desc": "Pero los ciudadanos de su país lo odiaron y enviaron una embajada detrás de él diciendo: \"No queremos que este hombre reine sobre nosotros.\".",
+      "desc": "Exégesis de Lucas 19:12-27 sobre las diez minas y el rey rechazado: fidelidad laboriosa de los siervos en el Reino mientras aguardan el juicio.",
       "tags": [
         "parabola",
         "mayordomia"
       ],
-      "fold": "las minas parabolas mayordomia lucas 19:12-27 pero los ciudadanos de su pais lo odiaron y enviaron una embajada detras de el diciendo: \"no queremos que este hombre reine sobre nosotros.\". parabola mayordomia"
+      "fold": "las minas parabolas mayordomia lucas 19:12-27 exegesis de lucas 19:12-27 sobre las diez minas y el rey rechazado: fidelidad laboriosa de los siervos en el reino mientras aguardan el juicio. parabola mayordomia"
     },
     {
       "tipo": "estudio",
@@ -2140,12 +2166,12 @@
       "href": "/estudio/09-parabolas--05-mayordomia--29-los-obreros-de-la-viña",
       "title": "Los Obreros de la Viña",
       "sub": "Parábolas · Mateo 20:1-16",
-      "desc": "Salió a las nueve de la mañana y vio a otros que estaban parados en la plaza sin trabajo, y les dijo: 'Id también vosotros a trabajar en mi viña.",
+      "desc": "Exégesis de Mateo 20:1-16 sobre los jornaleros contratados a distintas horas: la soberanía generosa de la gracia frente a la envidia meritocrática.",
       "tags": [
         "parabola",
         "mayordomia"
       ],
-      "fold": "los obreros de la vina parabolas mayordomia mateo 20:1-16 salio a las nueve de la manana y vio a otros que estaban parados en la plaza sin trabajo, y les dijo: 'id tambien vosotros a trabajar en mi vina. parabola mayordomia"
+      "fold": "los obreros de la vina parabolas mayordomia mateo 20:1-16 exegesis de mateo 20:1-16 sobre los jornaleros contratados a distintas horas: la soberania generosa de la gracia frente a la envidia meritocratica. parabola mayordomia"
     },
     {
       "tipo": "estudio",
@@ -2153,25 +2179,26 @@
       "href": "/estudio/09-parabolas--05-mayordomia--30-el-hombre-rico-necio-mayordomia",
       "title": "El Hombre Rico Necio",
       "sub": "Parábolas · Lucas 12:16-21",
-      "desc": "Pero Dios le dijo: '¡Necio! (Lucas 12:16-21).",
+      "desc": "Lectura de Lucas 12:16-21 centrada en la mayordomía cristiana: administrar los bienes recibidos sin idolatría, con generosidad y temor de Dios.",
       "tags": [
         "parabola",
         "mayordomia"
       ],
-      "fold": "el hombre rico necio parabolas mayordomia lucas 12:16-21 pero dios le dijo: '¡necio! (lucas 12:16-21). parabola mayordomia"
+      "fold": "el hombre rico necio parabolas mayordomia lucas 12:16-21 lectura de lucas 12:16-21 centrada en la mayordomia cristiana: administrar los bienes recibidos sin idolatria, con generosidad y temor de dios. parabola mayordomia"
     },
     {
       "tipo": "estudio",
       "id": "09-parabolas--06-vida-cristiana--31-los-dos-edificadores",
       "href": "/estudio/09-parabolas--06-vida-cristiana--31-los-dos-edificadores",
-      "title": "Los dos edificadores",
+      "title": "Los Dos Edificadores",
       "sub": "Parábolas · Mateo 7:24-27",
-      "desc": "Esta parábola cierra el Sermón del Monte (Mateo) y el Sermón de la Llanura (Lucas) (Mateo 7:24-27).",
+      "desc": "Exégesis de Mateo 7:24-27 sobre edificar sobre roca o arena: obediencia perseverante a la palabra de Cristo ante las pruebas y el juicio final.",
       "tags": [
         "parabola",
-        "vida-cristiana"
+        "vida-cristiana",
+        "juicio"
       ],
-      "fold": "los dos edificadores parabolas vida cristiana mateo 7:24-27 esta parabola cierra el sermon del monte (mateo) y el sermon de la llanura (lucas) (mateo 7:24-27). parabola vida-cristiana"
+      "fold": "los dos edificadores parabolas vida cristiana mateo 7:24-27 exegesis de mateo 7:24-27 sobre edificar sobre roca o arena: obediencia perseverante a la palabra de cristo ante las pruebas y el juicio final. parabola vida-cristiana juicio casa sobre la roca mateo 7:24-27"
     },
     {
       "tipo": "estudio",
@@ -2179,12 +2206,12 @@
       "href": "/estudio/09-parabolas--06-vida-cristiana--32-el-siervo-fiel",
       "title": "El siervo fiel",
       "sub": "Parábolas · Mateo 24:42-51",
-      "desc": "Mateo sitúa esta parábola en el Monte de los Olivos, durante el discurso escatológico (Mt 24-25) (Mateo 24:42-51).",
+      "desc": "Exégesis de Mateo 24:42-51 y Lucas 12:35-48 sobre el siervo fiel: vigilancia activa y cuidado del rebaño ante la hora desconocida del regreso.",
       "tags": [
         "parabola",
         "vida-cristiana"
       ],
-      "fold": "el siervo fiel parabolas vida cristiana mateo 24:42-51 mateo situa esta parabola en el monte de los olivos, durante el discurso escatologico (mt 24-25) (mateo 24:42-51). parabola vida-cristiana"
+      "fold": "el siervo fiel parabolas vida cristiana mateo 24:42-51 exegesis de mateo 24:42-51 y lucas 12:35-48 sobre el siervo fiel: vigilancia activa y cuidado del rebano ante la hora desconocida del regreso. parabola vida-cristiana"
     },
     {
       "tipo": "estudio",
@@ -2192,12 +2219,12 @@
       "href": "/estudio/09-parabolas--06-vida-cristiana--33-la-lampara-debajo-del-modidor",
       "title": "La lámpara debajo del almud",
       "sub": "Parábolas · Mateo 5:14-15",
-      "desc": "Mateo sitúa la parábola en el Sermón del Monte, como continuación de la imagen de la sal y la luz (Mateo 5:14-15).",
+      "desc": "Exégesis de Mateo 5:14-16 y Marcos 4:21 sobre la lámpara bajo el almud: testimonio público de la fe y buenas obras para gloria del Padre.",
       "tags": [
         "parabola",
         "vida-cristiana"
       ],
-      "fold": "la lampara debajo del almud parabolas vida cristiana mateo 5:14-15 mateo situa la parabola en el sermon del monte, como continuacion de la imagen de la sal y la luz (mateo 5:14-15). parabola vida-cristiana"
+      "fold": "la lampara debajo del almud parabolas vida cristiana mateo 5:14-15 exegesis de mateo 5:14-16 y marcos 4:21 sobre la lampara bajo el almud: testimonio publico de la fe y buenas obras para gloria del padre. parabola vida-cristiana"
     },
     {
       "tipo": "estudio",
@@ -2205,12 +2232,12 @@
       "href": "/estudio/09-parabolas--06-vida-cristiana--34-vino-nuevo-en-odres-nuevos",
       "title": "Vino nuevo en odres nuevos",
       "sub": "Parábolas · Mateo 9:16-17",
-      "desc": "Los tres sinópticos sitúan esta parábola en el contexto de la llamada de Leví (Mateo) y el debate sobre el ayuno (Mateo 9:16-17).",
+      "desc": "Exégesis de Mateo 9:16-17 sobre el remiendo y el vino nuevo: por qué el Nuevo Pacto de Cristo no cabe dentro de los moldes del legalismo fariseo.",
       "tags": [
         "parabola",
         "vida-cristiana"
       ],
-      "fold": "vino nuevo en odres nuevos parabolas vida cristiana mateo 9:16-17 los tres sinopticos situan esta parabola en el contexto de la llamada de levi (mateo) y el debate sobre el ayuno (mateo 9:16-17). parabola vida-cristiana"
+      "fold": "vino nuevo en odres nuevos parabolas vida cristiana mateo 9:16-17 exegesis de mateo 9:16-17 sobre el remiendo y el vino nuevo: por que el nuevo pacto de cristo no cabe dentro de los moldes del legalismo fariseo. parabola vida-cristiana"
     },
     {
       "tipo": "estudio",
@@ -2218,12 +2245,12 @@
       "href": "/estudio/09-parabolas--06-vida-cristiana--35-el-siervo-inutil",
       "title": "El siervo inútil",
       "sub": "Parábolas · Lucas 17:7-10",
-      "desc": "Esta parábola es exclusiva de Lucas. El contexto inmediato (Lc 17:1-6) trata el escándalo, el perdón ilimitado y la fe como grano de mostaza.",
+      "desc": "Exégesis de Lucas 17:7-10 sobre el siervo que solo cumple su deber: humildad ante Dios que descarta cualquier pretensión de acumular méritos.",
       "tags": [
         "parabola",
         "vida-cristiana"
       ],
-      "fold": "el siervo inutil parabolas vida cristiana lucas 17:7-10 esta parabola es exclusiva de lucas. el contexto inmediato (lc 17:1-6) trata el escandalo, el perdon ilimitado y la fe como grano de mostaza. parabola vida-cristiana"
+      "fold": "el siervo inutil parabolas vida cristiana lucas 17:7-10 exegesis de lucas 17:7-10 sobre el siervo que solo cumple su deber: humildad ante dios que descarta cualquier pretension de acumular meritos. parabola vida-cristiana"
     },
     {
       "tipo": "estudio",
@@ -2231,12 +2258,12 @@
       "href": "/estudio/09-parabolas--06-vida-cristiana--36-contar-el-costo",
       "title": "Contar el costo",
       "sub": "Parábolas · Lucas 14:28-33",
-      "desc": "Jesús habla en casa de un fariseo (Lc 14:1) durante un banquete (Lucas 14:28-33).",
+      "desc": "Exégesis de Lucas 14:28-33 sobre el constructor de la torre y el rey en campaña: el costo real, consciente y total de seguir a Jesucristo.",
       "tags": [
         "parabola",
         "vida-cristiana"
       ],
-      "fold": "contar el costo parabolas vida cristiana lucas 14:28-33 jesus habla en casa de un fariseo (lc 14:1) durante un banquete (lucas 14:28-33). parabola vida-cristiana"
+      "fold": "contar el costo parabolas vida cristiana lucas 14:28-33 exegesis de lucas 14:28-33 sobre el constructor de la torre y el rey en campana: el costo real, consciente y total de seguir a jesucristo. parabola vida-cristiana"
     },
     {
       "tipo": "estudio",
@@ -2244,12 +2271,12 @@
       "href": "/estudio/09-parabolas--06-vida-cristiana--37-el-escriba-instruido",
       "title": "El escriba instruido",
       "sub": "Parábolas · Mateo 13:51-52",
-      "desc": "Mateo sitúa esta parábola al final del discurso en parábolas (cap. 13) (Mateo 13:51-52).",
+      "desc": "Exégesis de Mateo 13:51-52 sobre el escriba discipulado en el Reino que saca tesoros nuevos y viejos: unidad del Antiguo y Nuevo Testamento.",
       "tags": [
         "parabola",
         "vida-cristiana"
       ],
-      "fold": "el escriba instruido parabolas vida cristiana mateo 13:51-52 mateo situa esta parabola al final del discurso en parabolas (cap. 13) (mateo 13:51-52). parabola vida-cristiana"
+      "fold": "el escriba instruido parabolas vida cristiana mateo 13:51-52 exegesis de mateo 13:51-52 sobre el escriba discipulado en el reino que saca tesoros nuevos y viejos: unidad del antiguo y nuevo testamento. parabola vida-cristiana"
     },
     {
       "tipo": "estudio",
@@ -2257,12 +2284,12 @@
       "href": "/estudio/09-parabolas--06-vida-cristiana--38-los-dos-hijos",
       "title": "Los dos hijos",
       "sub": "Parábolas · Mateo 21:28-32",
-      "desc": "Jesús pronuncia esta parábola en el templo, después de su entrada triunfal en Jerusalén (Mt 21 (Mateo 21:28-32).",
+      "desc": "Exégesis de Mateo 21:28-32 en los atrios del Templo: por qué el arrepentimiento obediente de los pecadores vence a las promesas religiosas.",
       "tags": [
         "parabola",
         "vida-cristiana"
       ],
-      "fold": "los dos hijos parabolas vida cristiana mateo 21:28-32 jesus pronuncia esta parabola en el templo, despues de su entrada triunfal en jerusalen (mt 21 (mateo 21:28-32). parabola vida-cristiana"
+      "fold": "los dos hijos parabolas vida cristiana mateo 21:28-32 exegesis de mateo 21:28-32 en los atrios del templo: por que el arrepentimiento obediente de los pecadores vence a las promesas religiosas. parabola vida-cristiana"
     },
     {
       "tipo": "estudio",
@@ -2270,13 +2297,13 @@
       "href": "/estudio/09-parabolas--07-alegorias-juan--39-el-buen-pastor",
       "title": "El Buen Pastor",
       "sub": "Parábolas · Juan 10:11",
-      "desc": "Jesús pronuncia esta alegoría durante la fiesta de la Dedicación del templo en Jerusalén (invierno, Juan 10:22-23) (Juan 10:11).",
+      "desc": "Exégesis de Juan 10:1-18 sobre Jesús como la puerta y el Buen Pastor que entrega su vida voluntariamente por sus ovejas y las guarda hasta el fin.",
       "tags": [
         "alegoria",
         "juan",
         "pastor"
       ],
-      "fold": "el buen pastor parabolas alegorias juan juan 10:11 jesus pronuncia esta alegoria durante la fiesta de la dedicacion del templo en jerusalen (invierno, juan 10:22-23) (juan 10:11). alegoria juan pastor"
+      "fold": "el buen pastor parabolas alegorias juan juan 10:11 exegesis de juan 10:1-18 sobre jesus como la puerta y el buen pastor que entrega su vida voluntariamente por sus ovejas y las guarda hasta el fin. alegoria juan pastor"
     },
     {
       "tipo": "estudio",
@@ -2284,14 +2311,14 @@
       "href": "/estudio/09-parabolas--07-alegorias-juan--40-la-vid-y-los-sarmientos",
       "title": "La Vid y los Sarmientos",
       "sub": "Parábolas · Juan 15:5",
-      "desc": "Jesús pronuncia esta alegoría durante la Última Cena, después de la institución de la cena y antes de ir al huerto de Getsemaní (Juan 14-16 es el.",
+      "desc": "Exégesis de Juan 15:1-17 en la Última Cena sobre permanecer en Cristo la Vid verdadera, la poda amorosa del Padre y el fruto fiel del amor.",
       "tags": [
         "alegoria",
         "juan",
         "vid",
         "fruto"
       ],
-      "fold": "la vid y los sarmientos parabolas alegorias juan juan 15:5 jesus pronuncia esta alegoria durante la ultima cena, despues de la institucion de la cena y antes de ir al huerto de getsemani (juan 14-16 es el. alegoria juan vid fruto"
+      "fold": "la vid y los sarmientos parabolas alegorias juan juan 15:5 exegesis de juan 15:1-17 en la ultima cena sobre permanecer en cristo la vid verdadera, la poda amorosa del padre y el fruto fiel del amor. alegoria juan vid fruto"
     },
     {
       "tipo": "estudio",
@@ -2299,28 +2326,28 @@
       "href": "/estudio/10-apocalipsis--01-introduccion",
       "title": "Introducción al Apocalipsis",
       "sub": "Apocalipsis · Apocalipsis 1:1-8",
-      "desc": "La palabra griega ἀποκάλυψις no significa \"el fin del mundo\" sino \"desvelamiento\", \"revelación\", \"disclosure\" (Apocalipsis 1:1-8).",
+      "desc": "Marco temporal y literario de Apocalipsis 1:1-8: por qué «suceder pronto» y «el tiempo está cerca» exigen leer primero a sus receptores del siglo I.",
       "tags": [
         "apocalipsis",
         "introduccion",
         "juan",
         "patmos"
       ],
-      "fold": "introduccion al apocalipsis apocalipsis apocalipsis 1:1-8 la palabra griega ἀποκάλυψις no significa \"el fin del mundo\" sino \"desvelamiento\", \"revelacion\", \"disclosure\" (apocalipsis 1:1-8). apocalipsis introduccion juan patmos"
+      "fold": "introduccion al apocalipsis apocalipsis acto i · claves apocalipsis 1:1-8 marco temporal y literario de apocalipsis 1:1-8: por que «suceder pronto» y «el tiempo esta cerca» exigen leer primero a sus receptores del siglo i. apocalipsis introduccion juan patmos"
     },
     {
       "tipo": "estudio",
       "id": "10-apocalipsis--02-interpretacion",
       "href": "/estudio/10-apocalipsis--02-interpretacion",
-      "title": "Los 4 Metodos de Interpretacion del Apocalipsis",
+      "title": "Los 4 métodos de interpretación del Apocalipsis",
       "sub": "Apocalipsis · Apocalipsis 4:1-2",
-      "desc": "El problema hermeneutico del Apocalipsis es antiguo. Desde los primeros siglos, la iglesia ha debatido como leer el libro mas simbolico del Nuevo Testamento.",
+      "desc": "Comparación de los 4 métodos de interpretación del Apocalipsis: por qué Crux adopta el Preterismo Parcial junto al testigo reformado de Francisco Turrettini.",
       "tags": [
         "apocalipsis",
         "interpretacion",
         "hermeneutica"
       ],
-      "fold": "los 4 metodos de interpretacion del apocalipsis apocalipsis apocalipsis 4:1-2 el problema hermeneutico del apocalipsis es antiguo. desde los primeros siglos, la iglesia ha debatido como leer el libro mas simbolico del nuevo testamento. apocalipsis interpretacion hermeneutica"
+      "fold": "los 4 metodos de interpretacion del apocalipsis apocalipsis acto i · claves apocalipsis 4:1-2 comparacion de los 4 metodos de interpretacion del apocalipsis: por que crux adopta el preterismo parcial junto al testigo reformado de francisco turrettini. apocalipsis interpretacion hermeneutica"
     },
     {
       "tipo": "estudio",
@@ -2328,7 +2355,7 @@
       "href": "/estudio/10-apocalipsis--03-las-7-iglesias",
       "title": "Las 7 Iglesias del Apocalipsis",
       "sub": "Apocalipsis · Apocalipsis 2:1-3:22",
-      "desc": "Juan escribio a siete comunidades reales en la provincia romana de Asia (actual Turquia occidental). Cada ciudad tenia un templo dedicado al culto imperial romano.",
+      "desc": "Exégesis de Apocalipsis 2-3: siete iglesias reales de Asia Menor bajo la inspección del Cristo glorificado, refutando a Shincheonji y las siete eras.",
       "tags": [
         "apocalipsis",
         "iglesias",
@@ -2337,7 +2364,7 @@
         "pergamo",
         "tiatira"
       ],
-      "fold": "las 7 iglesias del apocalipsis apocalipsis apocalipsis 2:1-3:22 juan escribio a siete comunidades reales en la provincia romana de asia (actual turquia occidental). cada ciudad tenia un templo dedicado al culto imperial romano. apocalipsis iglesias efeso esmirna pergamo tiatira"
+      "fold": "las 7 iglesias del apocalipsis apocalipsis acto ii · iglesia y trono apocalipsis 2:1-3:22 exegesis de apocalipsis 2-3: siete iglesias reales de asia menor bajo la inspeccion del cristo glorificado, refutando a shincheonji y las siete eras. apocalipsis iglesias efeso esmirna pergamo tiatira"
     },
     {
       "tipo": "estudio",
@@ -2345,7 +2372,7 @@
       "href": "/estudio/10-apocalipsis--04-el-cielo-y-el-trono",
       "title": "El Cielo y el Trono: La Visión de la Adoración Suprema",
       "sub": "Apocalipsis · Apocalipsis 4-5",
-      "desc": "Apocalipsis 4:1 — 5:14 (lectura completa recomendada)",
+      "desc": "Exégesis de Apocalipsis 4-5: la entronización actual del Cordero inmolado que abre los sellos de la historia, refutando el rapto de 4:1 y el dogma de 1844.",
       "tags": [
         "apocalipsis",
         "cielo",
@@ -2353,7 +2380,7 @@
         "adoracion",
         "rollos"
       ],
-      "fold": "el cielo y el trono: la vision de la adoracion suprema apocalipsis apocalipsis 4-5 apocalipsis 4:1 — 5:14 (lectura completa recomendada) apocalipsis cielo trono adoracion rollos"
+      "fold": "el cielo y el trono: la vision de la adoracion suprema apocalipsis acto ii · iglesia y trono apocalipsis 4-5 exegesis de apocalipsis 4-5: la entronizacion actual del cordero inmolado que abre los sellos de la historia, refutando el rapto de 4:1 y el dogma de 1844. apocalipsis cielo trono adoracion rollos"
     },
     {
       "tipo": "estudio",
@@ -2361,7 +2388,7 @@
       "href": "/estudio/10-apocalipsis--05-sellos-trompetas-copas",
       "title": "Sellos, Trompetas y Copas: Los Tres Ciclos de Juicio",
       "sub": "Apocalipsis · Apocalipsis 6-16",
-      "desc": "Apocalipsis 6:1 — 16:21 (lectura panorámica recomendada)",
+      "desc": "Estructura recapitulativa de los tres septenarios de Apocalipsis 6-16 como maldiciones pactuales del 70 d. C. y la protección del remanente de los 144 000.",
       "tags": [
         "apocalipsis",
         "sellos",
@@ -2370,7 +2397,7 @@
         "juicio",
         "ciclos"
       ],
-      "fold": "sellos, trompetas y copas: los tres ciclos de juicio apocalipsis apocalipsis 6-16 apocalipsis 6:1 — 16:21 (lectura panoramica recomendada) apocalipsis sellos trompetas copas juicio ciclos"
+      "fold": "sellos, trompetas y copas: los tres ciclos de juicio apocalipsis acto iii · juicio y bestias apocalipsis 6-16 estructura recapitulativa de los tres septenarios de apocalipsis 6-16 como maldiciones pactuales del 70 d. c. y la proteccion del remanente de los 144 000. apocalipsis sellos trompetas copas juicio ciclos"
     },
     {
       "tipo": "estudio",
@@ -2378,7 +2405,7 @@
       "href": "/estudio/10-apocalipsis--06-las-bestias",
       "title": "Las Bestias: El Dragón, la Bestia del Mar y la Bestia de la Tierra",
       "sub": "Apocalipsis · Apocalipsis 12-13",
-      "desc": "Apocalipsis 12:1 — 13:18 (lectura completa recomendada)",
+      "desc": "Exégesis de Apocalipsis 12-13 sobre Satanás, la Bestia imperial romana y el Falso Profeta, integrada con el análisis de Turrettini contra la falsificación.",
       "tags": [
         "apocalipsis",
         "bestias",
@@ -2387,7 +2414,7 @@
         "daniel",
         "persecucion"
       ],
-      "fold": "las bestias: el dragon, la bestia del mar y la bestia de la tierra apocalipsis apocalipsis 12-13 apocalipsis 12:1 — 13:18 (lectura completa recomendada) apocalipsis bestias dragon falso-profeta daniel persecucion"
+      "fold": "las bestias: el dragon, la bestia del mar y la bestia de la tierra apocalipsis acto iii · juicio y bestias apocalipsis 12-13 exegesis de apocalipsis 12-13 sobre satanas, la bestia imperial romana y el falso profeta, integrada con el analisis de turrettini contra la falsificacion. apocalipsis bestias dragon falso-profeta daniel persecucion"
     },
     {
       "tipo": "estudio",
@@ -2395,14 +2422,14 @@
       "href": "/estudio/10-apocalipsis--07-la-marca-y-el-666",
       "title": "La Marca y el 666",
       "sub": "Apocalipsis · Apocalipsis 13:16-18",
-      "desc": "Apocalipsis 13:16-18; 14:9-12; 7:3-4",
+      "desc": "Significado bíblico de la marca (cháragma) frente al sello de Dios y cálculo gemátrico 666/616 de Nerón César (Mur 18, P115), junto al testigo de Turrettini.",
       "tags": [
         "apocalipsis",
         "marca-del-666",
         "lealtad",
         "identificacion"
       ],
-      "fold": "la marca y el 666 apocalipsis apocalipsis 13:16-18 apocalipsis 13:16-18; 14:9-12; 7:3-4 apocalipsis marca-del-666 lealtad identificacion"
+      "fold": "la marca y el 666 apocalipsis acto iii · juicio y bestias apocalipsis 13:16-18 significado biblico de la marca (charagma) frente al sello de dios y calculo gematrico 666/616 de neron cesar (mur 18, p115), junto al testigo de turrettini. apocalipsis marca-del-666 lealtad identificacion"
     },
     {
       "tipo": "estudio",
@@ -2410,14 +2437,14 @@
       "href": "/estudio/10-apocalipsis--08-babilonia-la-grande",
       "title": "Babilonia la Grande",
       "sub": "Apocalipsis · Apocalipsis 17-18",
-      "desc": "Apocalipsis 17:1-18; 18:1-24",
+      "desc": "Identidad de Babilonia la Grande en Apocalipsis 17-18: análisis pactual sobre Jerusalén apóstata aliada con Roma en el 70 d. C. y diálogo con Turrettini.",
       "tags": [
         "apocalipsis",
         "babilonia",
         "sistema-mundial",
         "idolatria"
       ],
-      "fold": "babilonia la grande apocalipsis apocalipsis 17-18 apocalipsis 17:1-18; 18:1-24 apocalipsis babilonia sistema-mundial idolatria"
+      "fold": "babilonia la grande apocalipsis acto iii · juicio y bestias apocalipsis 17-18 identidad de babilonia la grande en apocalipsis 17-18: analisis pactual sobre jerusalen apostata aliada con roma en el 70 d. c. y dialogo con turrettini. apocalipsis babilonia sistema-mundial idolatria"
     },
     {
       "tipo": "estudio",
@@ -2425,14 +2452,14 @@
       "href": "/estudio/10-apocalipsis--09-el-milenio",
       "title": "El Milenio",
       "sub": "Apocalipsis · Apocalipsis 20:1-6",
-      "desc": "Exégesis de Apocalipsis 20:1-6 en su lenguaje simbólico: los mil años, la atadura de Satanás, la primera resurrección y comparación de las posturas históricas.",
+      "desc": "Exégesis amilenial de Apocalipsis 20:1-6 desde Teología Sistemática: Satanás atado desde la cruz (Mt 12:29) y reinado celestial presente de los santos.",
       "tags": [
         "apocalipsis",
         "milenio",
         "escatologia",
         "reinado-de-cristo"
       ],
-      "fold": "el milenio apocalipsis apocalipsis 20:1-6 exegesis de apocalipsis 20:1-6 en su lenguaje simbolico: los mil anos, la atadura de satanas, la primera resurreccion y comparacion de las posturas historicas. apocalipsis milenio escatologia reinado-de-cristo"
+      "fold": "el milenio apocalipsis acto iv · consumacion apocalipsis 20:1-6 exegesis amilenial de apocalipsis 20:1-6 desde teologia sistematica: satanas atado desde la cruz (mt 12:29) y reinado celestial presente de los santos. apocalipsis milenio escatologia reinado-de-cristo"
     },
     {
       "tipo": "estudio",
@@ -2440,7 +2467,7 @@
       "href": "/estudio/10-apocalipsis--10-el-juicio-final",
       "title": "El Juicio Final",
       "sub": "Apocalipsis · Apocalipsis 20:11-15",
-      "desc": "Apocalipsis 20:11-15; 2 Corintios 5:10; Romanos 14:10-12; Mateo 25:31-46",
+      "desc": "Exégesis de Apocalipsis 20:11-15 y Mateo 25:31-46: un único Juicio del Gran Trono Blanco para todos los hombres, fin de la muerte y abolición del Hades.",
       "tags": [
         "apocalipsis",
         "juicio-final",
@@ -2448,7 +2475,7 @@
         "tribunal-de-dios",
         "juicio-de-obras"
       ],
-      "fold": "el juicio final apocalipsis apocalipsis 20:11-15 apocalipsis 20:11-15; 2 corintios 5:10; romanos 14:10-12; mateo 25:31-46 apocalipsis juicio-final escatologia tribunal-de-dios juicio-de-obras"
+      "fold": "el juicio final apocalipsis acto iv · consumacion apocalipsis 20:11-15 exegesis de apocalipsis 20:11-15 y mateo 25:31-46: un unico juicio del gran trono blanco para todos los hombres, fin de la muerte y abolicion del hades. apocalipsis juicio-final escatologia tribunal-de-dios juicio-de-obras"
     },
     {
       "tipo": "estudio",
@@ -2456,7 +2483,7 @@
       "href": "/estudio/10-apocalipsis--11-nuevos-cielos-nueva-tierra",
       "title": "Nuevos Cielos y Nueva Tierra",
       "sub": "Apocalipsis · Apocalipsis 21-22",
-      "desc": "Apocalipsis 21-22; Isaías 65:17; 2 Pedro 3:10-13; Romanos 8:19-22",
+      "desc": "Exégesis de Apocalipsis 21-22: el descenso de la Nueva Jerusalén cúbica (1 R 6:20), un solo pueblo unido sin templo físico y la refutación a Shincheonji.",
       "tags": [
         "apocalipsis",
         "nuevos-cielos",
@@ -2465,7 +2492,7 @@
         "nueva-jerusalen",
         "consumacion"
       ],
-      "fold": "nuevos cielos y nueva tierra apocalipsis apocalipsis 21-22 apocalipsis 21-22; isaias 65:17; 2 pedro 3:10-13; romanos 8:19-22 apocalipsis nuevos-cielos nueva-tierra escatologia nueva-jerusalen consumacion"
+      "fold": "nuevos cielos y nueva tierra apocalipsis acto iv · consumacion apocalipsis 21-22 exegesis de apocalipsis 21-22: el descenso de la nueva jerusalen cubica (1 r 6:20), un solo pueblo unido sin templo fisico y la refutacion a shincheonji. apocalipsis nuevos-cielos nueva-tierra escatologia nueva-jerusalen consumacion"
     },
     {
       "tipo": "estudio",
@@ -2473,7 +2500,7 @@
       "href": "/estudio/10-apocalipsis--12-errores-comunes",
       "title": "Errores Comunes en la Interpretación del Apocalipsis",
       "sub": "Apocalipsis · Apocalipsis 1:3",
-      "desc": "Apocalipsis 1:3; 22:18-19; 2 Timoteo 2:15; 2 Pedro 1:20-21",
+      "desc": "Diez errores graves al interpretar el Apocalipsis refutados con Teología Sistemática, Francisco Turrettini y los fascículos apologéticos de Crux.",
       "tags": [
         "apocalipsis",
         "errores-interpretativos",
@@ -2482,7 +2509,7 @@
         "escatologia",
         "refutacion"
       ],
-      "fold": "errores comunes en la interpretacion del apocalipsis apocalipsis apocalipsis 1:3 apocalipsis 1:3; 22:18-19; 2 timoteo 2:15; 2 pedro 1:20-21 apocalipsis errores-interpretativos apologetica dispensacionalismo escatologia refutacion"
+      "fold": "errores comunes en la interpretacion del apocalipsis apocalipsis acto iv · consumacion apocalipsis 1:3 diez errores graves al interpretar el apocalipsis refutados con teologia sistematica, francisco turrettini y los fasciculos apologeticos de crux. apocalipsis errores-interpretativos apologetica dispensacionalismo escatologia refutacion"
     },
     {
       "tipo": "personaje",
@@ -2741,13 +2768,13 @@
       "id": "jerusalen",
       "href": "/concilios#jerusalen",
       "title": "Concilio de Jerusalén",
-      "sub": "49 d. C.",
+      "sub": "c. 48–50 d. C.",
       "desc": "Los apóstoles y ancianos se reúnen para decidir si los creyentes gentiles deben circuncidarse (Hechos 15). Resuelven que la salvación no exige la Ley de Moisés y redactan una carta con cuatro abstenciones.",
       "tags": [
         "Los gentiles no deben circuncidarse para salvarse (Hechos 15, 19-20)",
         "Carta a los gentiles: abstenerse de lo sacrificado a ídolos, de sangre, de lo ahogado y de la fornicación (Hechos 15, 28-29)"
       ],
-      "fold": "concilio de jerusalen 49 d. c. apostoles y ancianos los apostoles y ancianos se reunen para decidir si los creyentes gentiles deben circuncidarse (hechos 15). resuelven que la salvacion no exige la ley de moises y redactan una carta con cuatro abstenciones. los gentiles no deben circuncidarse para salvarse (hechos 15, 19-20) carta a los gentiles: abstenerse de lo sacrificado a idolos, de sangre, de lo ahogado y de la fornicacion (hechos 15, 28-29)"
+      "fold": "concilio de jerusalen c. 48–50 d. c. apostoles y ancianos los apostoles y ancianos se reunen para decidir si los creyentes gentiles deben circuncidarse (hechos 15). resuelven que la salvacion no exige la ley de moises y redactan una carta con cuatro abstenciones. los gentiles no deben circuncidarse para salvarse (hechos 15, 19-20) carta a los gentiles: abstenerse de lo sacrificado a idolos, de sangre, de lo ahogado y de la fornicacion (hechos 15, 28-29)"
     },
     {
       "tipo": "concilio",
@@ -2769,13 +2796,13 @@
       "href": "/concilios#constantinopla-i",
       "title": "Concilio de Constantinopla I",
       "sub": "381 d. C.",
-      "desc": "Reafirma la fe de Nicea y responde a las dudas sobre el Espíritu Santo, completando la confesión trinitaria.",
+      "desc": "Reafirma el Credo de Nicea, confiesa la divinidad plena del Espíritu Santo y condena el macedonianismo (pneumatómacos) y el apolinarismo.",
       "tags": [
         "Credo niceno-constantinopolitano",
         "Afirmación de la divinidad del Espíritu Santo",
-        "Reafirmación de la condena del arrianismo"
+        "Condena del arrianismo tardío, del macedonianismo y del apolinarismo"
       ],
-      "fold": "concilio de constantinopla i 381 d. c. teodosio i reafirma la fe de nicea y responde a las dudas sobre el espiritu santo, completando la confesion trinitaria. credo niceno-constantinopolitano afirmacion de la divinidad del espiritu santo reafirmacion de la condena del arrianismo"
+      "fold": "concilio de constantinopla i 381 d. c. teodosio i reafirma el credo de nicea, confiesa la divinidad plena del espiritu santo y condena el macedonianismo (pneumatomacos) y el apolinarismo. credo niceno-constantinopolitano afirmacion de la divinidad del espiritu santo condena del arrianismo tardio, del macedonianismo y del apolinarismo"
     },
     {
       "tipo": "concilio",
@@ -2836,12 +2863,12 @@
       "href": "/concilios#nicea-ii",
       "title": "Concilio de Nicea II",
       "sub": "787 d. C.",
-      "desc": "Último concilio ecuménico reconocido por las grandes tradiciones. Distingue la veneración de las imágenes de la adoración y condena la iconoclasia.",
+      "desc": "Último concilio ecuménico reconocido por Oriente y Roma. Distingue la veneración de los íconos (proskynesis) de la adoración debida solo a Dios (latría) y condena la iconoclasia, aunque su recepción en Occidente suscitó décadas de debate.",
       "tags": [
-        "La veneración de imágenes es legítima; la adoración solo a Dios",
-        "Condena de la iconoclasia"
+        "Distingue la veneración de honor (proskynesis) de la adoración debida solo a Dios (latría)",
+        "Condena de la iconoclasia (su recepción occidental vivió controversias posteriores)"
       ],
-      "fold": "concilio de nicea ii 787 d. c. irene (emperatriz bizantina) ultimo concilio ecumenico reconocido por las grandes tradiciones. distingue la veneracion de las imagenes de la adoracion y condena la iconoclasia. la veneracion de imagenes es legitima; la adoracion solo a dios condena de la iconoclasia"
+      "fold": "concilio de nicea ii 787 d. c. emperatriz irene (regente) y constantino vi ultimo concilio ecumenico reconocido por oriente y roma. distingue la veneracion de los iconos (proskynesis) de la adoracion debida solo a dios (latria) y condena la iconoclasia, aunque su recepcion en occidente suscito decadas de debate. distingue la veneracion de honor (proskynesis) de la adoracion debida solo a dios (latria) condena de la iconoclasia (su recepcion occidental vivio controversias posteriores)"
     },
     {
       "tipo": "herejia",
@@ -2872,6 +2899,26 @@
       "desc": "Negaba la divinidad plena del Hijo y lo presentaba como la primera criatura de Dios, subordinada al Padre.",
       "tags": [],
       "fold": "arrianismo siglo iv negaba la divinidad plena del hijo y lo presentaba como la primera criatura de dios, subordinada al padre."
+    },
+    {
+      "tipo": "herejia",
+      "id": "macedonianismo",
+      "href": "/concilios#macedonianismo",
+      "title": "Macedonianismo (pneumatómacos)",
+      "sub": "siglo IV",
+      "desc": "Aceptaba la divinidad del Hijo pero negaba la deidad plena del Espíritu Santo, reduciéndolo a un ser creado o fuerza ministerial; condenado en Constantinopla I.",
+      "tags": [],
+      "fold": "macedonianismo (pneumatomacos) siglo iv aceptaba la divinidad del hijo pero negaba la deidad plena del espiritu santo, reduciendolo a un ser creado o fuerza ministerial; condenado en constantinopla i."
+    },
+    {
+      "tipo": "herejia",
+      "id": "apolinarismo",
+      "href": "/concilios#apolinarismo",
+      "title": "Apolinarismo",
+      "sub": "siglo IV",
+      "desc": "Enseñaba que en Cristo el Verbo divino sustituyó el alma o mente racional humana, dejando incompleta su humanidad; condenado en Constantinopla I.",
+      "tags": [],
+      "fold": "apolinarismo siglo iv ensenaba que en cristo el verbo divino sustituyo el alma o mente racional humana, dejando incompleta su humanidad; condenado en constantinopla i."
     },
     {
       "tipo": "herejia",

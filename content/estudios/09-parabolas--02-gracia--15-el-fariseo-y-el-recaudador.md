@@ -1,13 +1,14 @@
 ---
 title: "El Fariseo y el Publicano"
+h1Busqueda: "Qué enseña la parábola del fariseo y el publicano en Lucas 18:9-14"
 category: "09-parabolas"
 subcategory: "Gracia"
-description: "El fariseo, de pie, oraba así consigo mismo: \"¡Dios, te doy gracias porque no soy como los demás, que son codiciosos, deshonestos, adúlteros."
+description: "Exégesis de Lucas 18:9-14 sobre el fariseo orgulloso y el recaudador arrepentido: justificación por gracia frente a la falsa justicia propia."
 passage: "Lucas 18:9-14"
 tags: ["parabola", "gracia"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica
@@ -29,13 +30,13 @@ Pero el recaudador de impuestos, que se quedó a cierta distancia, ni siquiera s
 Yo les digo que este recaudador de impuestos volvió a su casa justificado ante Dios y no el fariseo. Porque el que se enaltece será humillado, y el que se humilla será enaltecido.'"
 
 ## 4. Exégesis
-### El_fariseo se queda de pie ( searchData:11)
+### El fariseo se queda de pie (Lucas 18:11)
 «ὁ φαρισαῖος σταθεὶς» (ho pharisaios statheis) — "el fariseo, poniéndose de pie". El verbo ἵστημι (histēmi) implica posición firme, estable. No hay movilidad, no hay arrodillamiento. Se queda de pie porque se considera estable en su justicia. Oraba «πρὸς ἑαυτόν» (pros heautón) — "hacia sí mismo", no hacia Dios. Su oración era monólogo narcisista.
 
-### El_publicano se golpea el pecho ( searchData:13)
+### El recaudador se golpea el pecho (Lucas 18:13)
 «τύπτων τὸ στῆθος αὑτοῦ» (typtōn to stēthos hautou) — "golpeándose el pecho". El gesto deδίκαιος arrepentimiento profundo (cf. Lc 23:48, cuando el pueblo golpea sus pechos al ver a Jesús crucificado). «Ⴝτῆθος» (stēthos) es el pecho — el centro de las emociones en la antropología hebrea. No tiene palabras elaboradas; solo tiene una frase: «ἱλάσθητί μοι τῷ ἁμαρτωλῷ» (hilasthēti moi tō hamartōlō) — "sé propicio para mí, el pecador".
 
-### La_justificación gratuita ( searchData:14)
+### La justificación gratuita (Lucas 18:14)
 «ἐδικαιώθη» (edikaiōthē) — del verbo δικαιόω (dikaioō), "declarar justo". El mismo verbo de Romanos 3:24-26: somos "declarados justos" gratuitamente por la gracia. El publicano no se justifica por sus obras; es justificado porque reconoce que no tiene nada que ofrecer. La humildad no es una obra; es la posición desde la cual la gracia puede actuar.
 
 ## 5. Personajes

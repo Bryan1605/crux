@@ -1,13 +1,14 @@
 ---
 title: "La Red en el Mar"
+h1Busqueda: "Qué significa la parábola de la red en el mar en Mateo 13:47-50"
 category: "09-parabolas"
 subcategory: "Reino"
-description: "Jesús la contó en el discurso de parábolas, probablemente dentro de la casa con sus discípulos (cf. Mt 13:36) (Mateo 13:47-50)."
+description: "Exégesis de Mateo 13:47-50 sobre la red barredera: extensión universal del evangelio en la edad presente y separación angelical en el Juicio Final."
 passage: "Mateo 13:47-50"
-tags: ["parabola", "reino"]
-aliases: []
+tags: ["parabola", "reino", "juicio"]
+aliases: ["Parábola de la red", "Mateo 13:47-50"]
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica
@@ -28,11 +29,11 @@ Jesús la contó en el discurso de parábolas, probablemente dentro de la casa c
 ### La red (σαγήνην / sagḗnēn)
 El griego σαγήνη se refiere a una red de arrastre (jábega), no a una red de mano (βάλλω). Esta red atrapaba peces indiscriminadamente, sin seleccionar. El paralelismo con la parábola de la cizaña es claro: el Reino atrapará a todos, buenos y malos, en una misma red. La diferencia está en la separación posterior.
 
-### "Toda clase de peces" (παντογενῆ / pantogeenê)
-El adjetivo παντογενῆ ("de toda especie, de toda clase") enfatiza la universalidad: la red recoge todo tipo de personas, sin distinción de nacionalidad, cultura o apariencia externa. No hay selección previa; la separación es posterior.
+### «Toda clase de peces» (ἐκ παντὸς γένους / ek pantòs génous)
+El sintagma **ἐκ παντὸς γένους** («de toda especie, de toda clase», Mt 13:47) enfatiza la universalidad de la predicación: la red recoge a toda clase de personas, sin distinción de etnia, estatus social ni apariencia externa. No hay criba previa; la separación viene al final.
 
-### La separación en la orilla (ἀρίζουσιν / arízousin)
-Los pescadores se sientan (kathízousin) y separan (diakrínousin). El verbo διακρίνω significa "discernir, separar, juzgar". Este es el mismo verbo usado en Mt 25:32 ("separará los unos de los otros como el pastor separa las ovejas de los cabritos"). La separación es un acto de juicio, no de classification taxonómica.
+### La separación en la orilla (συνέλεξαν... ἔξω ἔβαλον / ἀφοριοῦσιν)
+En Mt 13:48 los pescadores se sientan (**καθίσαντες**, *kathísantes*) y recogen (**συνέλεξαν**) los peces buenos en recipientes, echando fuera (**ἔξω ἔβαλον**) los inservibles (*σαπρά*, *saprá*). Al interpretarla en el v. 49, Jesús usa el verbo **ἀφορίζω** (*aphorízō*, futuro *ἀφοριοῦσιν*, «separar, apartar definitivamente»): el mismo verbo empleado en Mt 25:32 («separará a unos de otros como un pastor separa a las ovejas de los cabritos»). La separación es un acto judicial definitivo, no una clasificación taxonómica humana.
 
 ### El horno ardiente (κάμινον τοῦ πυρός / káminon toû pyrós)
 El "horno de fuego" (Mt 13:42, 50) representa el juicio eterno. En el AT, el horno es símbolo de juicio divino (Is 48:10; Mal 3:2). "Llanto y rechinar de dientes" (κλαυθμὸς καὶ βρυγμὸς τῶν ὀδόντων / klauthmòs kai brygmòs tôn odónton) es una expresión idiomática de angustia extrema y desesperación, que aparece siete veces en Mateo y solo una vez en Lucas.

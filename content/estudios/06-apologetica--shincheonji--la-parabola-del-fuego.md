@@ -1,13 +1,14 @@
 ---
 title: "La Parábola del Fuego — Clase Shincheonji"
+h1Busqueda: "Cómo manipula Shincheonji la parábola del fuego en Lucas 12:49"
 category: "06-apologetica"
 subcategory: "Shincheonji"
-description: "Clase del nivel introductorio (Lección 21) que explica Lucas 12:49 (\"Fuego vine a echar en la tierra\")."
+description: "Análisis de la lección de Shincheonji sobre Lucas 12:49 y Apocalipsis 10: cómo reinterpretan el fuego como palabra exclusiva de Lee Man-hee."
 passage: "Lucas 12:49"
 tags: ["shincheonji/clase", "hermeneutica/alegorica", "doctrina/herejia"]
 aliases: ["Parábola del Fuego", "Fuego como palabra de juicio"]
 published: "2026-09-26"
-updated: "2026-09-26"
+updated: "2026-12-06"
 ---
 
 # La Parábola del Fuego — Clase Shincheonji
@@ -68,10 +69,10 @@ Clase del nivel introductorio (Lección 21) que explica Lucas 12:49 ("Fuego vine
 
 ## Conexiones
 
-- Los Cuatro Campos — clase que retoma el mismo sistema de auto-examen
-- Análisis Doctrinal — hermenéutica de Marcos 4:10-12 y el código cerrado
-- Refutación Doctrinal — punto 4 (Apocalipsis 10) y punto 10 (nuevo cielo y nueva tierra)
-- Juan el Bautista — Shincheonji usa el mismo patrón de "apóstata" para Juan
+- [Dossier principal: 100 preguntas sobre Shincheonji](/apologetica/shincheonji/) — verificación textual y griega completa.
+- [Los Cuatro Campos](/estudio/06-apologetica--shincheonji--los-cuatro-campos/) — clase que retoma el mismo sistema de autoexamen.
+- [Refutación Doctrinal](/estudio/06-apologetica--shincheonji--refutacion-doctrinal/) — punto 4 (Apocalipsis 10) y punto 10 (nuevo cielo y nueva tierra).
+- [Juan el Bautista](/estudio/03-personajes--juan-el-bautista/) — Shincheonji usa el mismo patrón de «apóstata» empleado por la [Secta Moon](/estudio/06-apologetica--secta-moon/).
 
 ---
 

@@ -1,13 +1,14 @@
 ---
 title: "La Perla de Gran Precio"
+h1Busqueda: "Qué significa la parábola de la perla de gran precio en Mateo 13:45-46"
 category: "09-parabolas"
 subcategory: "Reino"
-description: "Jesús la contó inmediatamente después de la parábola del tesoro escondido (Mt 13:44), como una segunda ilustración sobre el valor supremo del Reino."
+description: "Exégesis de Mateo 13:45-46 sobre el mercader que vende todas sus posesiones por la perla incomparable: recibir a Cristo como tesoro supremo."
 passage: "Mateo 13:45-46"
 tags: ["parabola", "reino"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica

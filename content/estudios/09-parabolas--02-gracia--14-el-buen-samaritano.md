@@ -1,13 +1,14 @@
 ---
 title: "El Buen Samaritano"
+h1Busqueda: "Qué enseña la parábola del buen samaritano en Lucas 10:25-37"
 category: "09-parabolas"
 subcategory: "Gracia"
-description: "Pero un samaritano que iba de camino llegó junto al hombre, y al verlo, le tuvo compasión (Lucas 10:25-37)."
+description: "Exégesis de Lucas 10:25-37 sobre el buen samaritano en el camino de Jericó: quién es mi prójimo y cómo actúa la misericordia sin fronteras."
 passage: "Lucas 10:25-37"
 tags: ["parabola", "gracia"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica
@@ -28,16 +29,16 @@ Pero un samaritano que iba de camino llegó junto al hombre, y al verlo, le tuvo
 ¿Cuál de estos tres te parece que fue prójimo del que cayó en manos de los salteadores?' El experto en la ley contestó: 'El que tuvo compasión de él.' Jesús le dijo: 'V tú y haz lo mismo.'"
 
 ## 4. Exégesis
-### El camino de Jerusalén a Jericó ( searchData:30)
+### El camino de Jerusalén a Jericó (Lucas 10:30)
 «ὁδόν καταβαίνων» (hodon katabainōn) — bajando. La ruta tenía 27 km con 34 curvas y múltiples cuevas donde se escondían ladrones. Era conocido como "el camino de la sangre". El «cayó entre salteadores» (λῃστῶν περιέπεσεν, lēistōn periepesen) — el verbo πίπτω (piptō) implica caída inesperada, no negligencia.
 
-### Los_pasan de largo ( searchData:33-34)
+### Sacerdote y levita pasan de largo (Lucas 10:31-32)
 El sacerdote y el levita «παρελθόν κατά τόπον» (parelthon kata tonpon) — "pasaron por el mismo lugar". No es que no lo vieran; estuvieron en el mismo espacio. La razón probable era la impureza ceremonial: si el hombre estaba muerto o moribundo, tocarlo los habría contaminado ritualmente (Lev 21:1-3). Elige la pureza legal sobre la compasión.
 
-### El_samaritano se detiene ( searchData:35)
+### El samaritano se detiene (Lucas 10:33-34)
 «ἐλθὼν ἐπέλθεν ἐπ' αὐτόν» (elthōn epelethén ep' auton) — "vino, vino sobre él", casi literalmente "se movió hacia él". El verbo ἐλεέω (eleeō, "tener compasión") tiene raíz en ἔλεος (eleos) — la misericordia activa. No solo siente; actúa: vende heridas, echa aceite y vino, lo carga en su caballería.
 
-### El_denario y la promesa ( searchData:36)
+### Los dos denarios y la promesa (Lucas 10:35)
 «δύο δηναρίων» (duo denariōn) — dos denarios = dos días de hospedaje. La promesa «ὅ τι ἂν προσδαπανήσῃς ἐπανελθών ἀποδώσω σοι» ("lo que gastes de más, al regresar te lo pagaré") implica que el samaritano volverá. Es un compromiso a largo plazo, no un acto puntual.
 
 ## 5. Personajes

@@ -1,8 +1,9 @@
 ---
 title: "El fruto del Espíritu Santo"
+h1Busqueda: "Cuál es el fruto del Espíritu Santo en el creyente"
 category: "01-fundamentos"
 subcategory: "Espíritu Santo"
-description: "El fruto del Espíritu Santo es la evidencia externa de una vida transformada por Cristo (Gálatas 5:22-23)."
+description: "Qué enseña Gálatas 5:22-23 sobre el fruto del Espíritu: nueve rasgos del carácter de Cristo formados en quien camina en su gracia."
 passage: "Gálatas 5:22-23"
 tags: ["fundamento", "doctrina/neumatologia"]
 aliases: []

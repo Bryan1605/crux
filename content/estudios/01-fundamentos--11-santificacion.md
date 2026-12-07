@@ -1,5 +1,6 @@
 ---
 title: "Santificación"
+h1Busqueda: "Qué es la santificación en la vida cristiana"
 seoTitle: "Santificación bíblica: tres tiempos claros | Crux"
 description: "Qué enseña la Biblia sobre la santificación posicional, progresiva y definitiva desde 1 Corintios 1:2, 1 Tesalonicenses 4:3 y el crecimiento diario en Cristo."
 category: "01-fundamentos"

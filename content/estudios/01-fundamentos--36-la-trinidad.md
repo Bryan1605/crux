@@ -26,7 +26,7 @@ Pablo saluda con una fórmula trinitaria: tres Personas, una comunión. Jesús m
 
 ### Mateo 28:19 — "En el nombre del Padre y del Hijo y del Espíritu Santo"
 
-**"En el nombre"** — en griego es **εἰς τὸ ὄνομα** (*eis to onoma*), singular. No dice "en los nombres" (plural). Un solo nombre para tres Personas. Esto es unitarismo funcional: un Dios, tres personas. Si fueran tres dioses, diría "en los nombres". Si el Padre fuera el único Dios y el Hijo y el Espíritu fueran seres inferiores, no se los pondría al mismo nivel en una misma fórmula.
+**"En el nombre"** — en griego es **εἰς τὸ ὄνομα** (*eis to onoma*), singular. No dice "en los nombres" (plural). Un solo nombre para tres Personas. Esto expresa **monoteísmo trinitario**: un solo Dios en esencia que subsiste eternamente en tres Personas distintas (no tres dioses ni una sola persona con tres máscaras). Si fueran tres dioses, diría "en los nombres". Si el Padre fuera el único Dios y el Hijo y el Espíritu fueran seres inferiores, no se los pondría al mismo nivel en una misma fórmula.
 
 **"Del Padre y del Hijo y del Espíritu Santo"** — tres Personas en la misma fórmula, sin jerarquía de dignidad. El Padre no es "más Dios" que el Hijo. El Espíritu no es "menos Dios" que el Padre. Las tres personas reciben el mismo nombre (naturaleza divina) y se presentan juntas.
 
@@ -48,7 +48,7 @@ Tres Personas, cada una con una obra distinta, pero todas involucradas en la vid
 
 ### Deuteronomio 6:4 — "El Señor nuestro Dios es el Señor único"
 
-**"Único"** ( Hebrew: **אֶחָד** — *echad*) — esta palabra puede significar "uno absoluto" (como *yachid*, que solo se usa en Génesis 22:2) o "uno compuesto" (como una unidad de partes). *Echad* se usa para designar una unidad que tiene múltiples componentes: la carne y el hueso son "una carne" (Génesis 2:24), el pueblo de Israel es "un pueblo" (Números 13:26). *Yachid* (uno absoluto, indivisible) nunca se usa de Dios en el AT. *Echad* deja abierta la posibilidad de distinciones internas.
+**"Único"** (en hebreo: **אֶחָד** — *ejad*) — esta palabra puede significar "uno absoluto" (como *yachid*, que solo se usa en Génesis 22:2) o "uno compuesto" (como una unidad de partes). *Echad* se usa para designar una unidad que tiene múltiples componentes: la carne y el hueso son "una carne" (Génesis 2:24), el pueblo de Israel es "un pueblo" (Números 13:26). *Yachid* (uno absoluto, indivisible) nunca se usa de Dios en el AT. *Echad* deja abierta la posibilidad de distinciones internas.
 
 **Matiz importante**: *Echad* no "prueba" la Trinidad por sí solo — el AT presenta a Dios como uno. Pero prepara el terreno perfectamente: la palabra elegida para describir la unidad de Dios permite distinciones internas, algo que se revela plenamente en el Nuevo Testamento con la venida de Cristo y el Espíritu Santo.
 
@@ -75,6 +75,11 @@ Esto descarta tanto el modalismo (una Persona que cambia de máscara) como el ar
 | Isaías 48:16 | "El Señor Dios me envió con su Espíritu" — tres Personas en un solo versículo del AT |
 | Apocalipsis 1:4-5 | "De parte del que es, el que era, y el que ha de venir... de Jesucristo... de los siete espíritus" |
 | 1 Pedro 1:2 | "Escogidos según la presciencia de Dios Padre, mediante la obra santificadora del Espíritu, para obedecer a Jesucristo" |
+
+## Cómo llegamos a esta conclusión y testimonio histórico
+
+- **Método bíblico (revelación progresiva):** El Antiguo Testamento confiesa sin concesiones la unicidad absoluta del Creador (Dt 6:4; Is 45:5), pero deja huellas de pluralidad relacional interna (*ejad*, Gn 1:26, Sal 110:1). El Nuevo Testamento no rompe ese monoteísmo, sino que revela al Hijo preexistente y al Espíritu personal dentro de la única esencia divina (Jn 1:1-3; Mt 28:19; 2 Co 13:14).
+- **Testimonio patrístico y conciliar:** Hacia el año 213, **Tertuliano** (*Contra Práxeas* caps. 2–3, en [la Biblia Patrística](/biblia/)) defendió frente al modalismo que creemos en un solo Dios con su *oikonomía* o dispensación interna: Padre, Hijo y Espíritu Santo distintos en persona pero de *una sola sustancia*. Posteriormente, el [Concilio de Nicea (325 d. C.)](/concilios/#nicea) afirmó contra el arrianismo que el Hijo es de la misma esencia (*homoousios*) que el Padre, y el [Concilio de Constantinopla I (381 d. C.)](/concilios/#constantinopla-i) confesó la deidad plena del Espíritu Santo.
 
 ## 4. Aplicación práctica
 

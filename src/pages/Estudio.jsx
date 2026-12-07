@@ -4,6 +4,7 @@ import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import ConcaveCarousel from '../components/ConcaveCarousel/ConcaveCarousel';
 import SkewedCarousel from '../components/SkewedCarousel/SkewedCarousel';
 import StudyCard from '../components/StudyCard/StudyCard';
+import { CategoryRouteMap, TwoAgesMap } from '../components/StudyVisualMaps/StudyVisualMaps';
 import Timeline from '../components/Timeline/Timeline';
 import ViewToggle from '../components/ViewToggle/ViewToggle';
 import { STUDIES, STUDY_CATEGORIES } from '../data/estudios';
@@ -500,6 +501,16 @@ export default function Estudio() {
               <h2 className="sr-only">
                 {isPersonajesCat ? 'Índice de personajes y estudios' : 'Índice de estudios'}
               </h2>
+
+              {activeCat === '10-apocalipsis' && view !== 'carousel' && <TwoAgesMap />}
+              {view !== 'carousel' && groups && groups.length >= 2 && (
+                <CategoryRouteMap
+                  groups={groups}
+                  categoryLabel={activeLabel}
+                  activeTema={activeTema}
+                  onJump={goToTema}
+                />
+              )}
 
               {view === 'carousel' ? (
                 <>

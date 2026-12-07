@@ -1,13 +1,14 @@
 ---
 title: "El siervo fiel"
+h1Busqueda: "Qué significa la parábola del siervo fiel y prudente en Mateo 24:42-51"
 category: "09-parabolas"
 subcategory: "Vida Cristiana"
-description: "Mateo sitúa esta parábola en el Monte de los Olivos, durante el discurso escatológico (Mt 24-25) (Mateo 24:42-51)."
+description: "Exégesis de Mateo 24:42-51 y Lucas 12:35-48 sobre el siervo fiel: vigilancia activa y cuidado del rebaño ante la hora desconocida del regreso."
 passage: "Mateo 24:42-51"
 tags: ["parabola", "vida-cristiana"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica
@@ -17,14 +18,14 @@ updated: "2026-09-05"
 | Lucas | 12:35-48 |
 
 ## 2. Contexto histórico
-Mateo sitúa esta parábola en el Monte de los Olivos, durante el discurso escatológico (Mt 24-25). En una casa palestina, el siervo encargado (μαθητευθείς, Lucas 12:44) tenía autoridad sobre los demás siervos y la administración del hogar en ausencia del amo. La costumbre era que el amo viajara por negocios durante meses; si regresaba de noche, el siervo debía mantener la lámpara encendida y abrirle la puerta.
+Mateo sitúa esta parábola en el Monte de los Olivos, durante el discurso escatológico (Mt 24-25). En una casa palestina, el mayordomo encargado (*οἰκονόμος*, Lucas 12:42; *δοῦλος*, Mateo 24:45) tenía autoridad sobre los demás siervos y la administración del hogar en ausencia del amo. La costumbre era que el amo viajara por negocios durante meses; si regresaba de noche, el siervo debía mantener la lámpara encendida y abrirle la puerta.
 
 ## 3. Texto bíblico (NTV)
 > «Manténganse listos, porque el Hijo del hombre vendrá en una hora que ustedes no esperan. ¿Quién es el siervo fiel y prudente a quien su amo puso a cargo de sus demás siervos para que les diera su comida a tiempo? ¡Feliz ese siervo a quien su amo encuentre haciéndolo cuando regrese! En verdad les digo que lo pondrá a cargo de todas sus posesiones. Pero si ese siervo malo piensa: "Mi amo tarda mucho en volver", y se pone a golpear a los demás siervos, y come y bebe con los borrachos, el amo de ese siervo llegará en un día que no espera y en una hora que no conoce, y lo castigará cruelmente y lo pondrá con los hipócritas. Allí llorarán y apretarán los dientes.» (Mt 24:44-51 NTV).
 
 ## 4. Exégesis
-### Vigilar (γρηγορεῖτε / gēgoreite)
-El imperativo γρηγορεῖte (Mt 24:42, gēgoreite) implica vigilia activa, no pasiva. No es simplemente no dormir, sino estar alerta y preparado para actuar. Lucas 12:35 añade «cintos ceñidos» (ἀνεζωσμέναι, anezōsmenai), imagen de quien trabaja y no está relajado. El siervo malo (πονηρός / ponēros) no es ateo sino incrédulo en la venida del amo, lo que produce negligencia.
+### Vigilar (γρηγορεῖτε / grēgoreîte)
+El imperativo **γρηγορεῖτε** (Mt 24:42, *grēgoreîte*) implica vigilia activa, no pasiva. No es simplemente no dormir, sino estar alerta y preparado para actuar. Lucas 12:35 añade «cintos ceñidos» (ἀνεζωσμέναι, anezōsmenai), imagen de quien trabaja y no está relajado. El siervo malo (πονηρός / ponēros) no es ateo sino incrédulo en la venida del amo, lo que produce negligencia.
 
 ## 5. Personajes
 | Personaje | Símbolo | Significado |

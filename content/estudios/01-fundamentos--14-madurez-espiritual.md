@@ -1,8 +1,9 @@
 ---
 title: "Madurez espiritual"
+h1Busqueda: "Cómo se alcanza la madurez espiritual cristiana"
 category: "01-fundamentos"
 subcategory: "Santificación"
-description: "Madurez espiritual es el crecimiento en el conocimiento y la obediencia a Dios que lleva al creyente a discernir el bien del mal y a vivir de acuerdo a la."
+description: "Qué enseña Hebreos 5:12-14 sobre la madurez espiritual: crecer en el conocimiento de la Palabra para discernir el bien y el mal en la práctica."
 passage: "Hebreos 5:12-14"
 tags: ["fundamento", "doctrina/santificacion"]
 aliases: []

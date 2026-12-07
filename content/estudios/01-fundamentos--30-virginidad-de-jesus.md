@@ -1,8 +1,9 @@
 ---
-title: "La virginidad de Jesús"
+title: "El nacimiento virginal de Jesús"
+h1Busqueda: "Por qué Jesús nació de una virgen según los Evangelios"
 category: "01-fundamentos"
 subcategory: "Cristo"
-description: "La virginidad de Jesús significa que Jesús fue concebido en el vientre de María sin intervención de un padre humano, por el poder milagroso del Espíritu Santo."
+description: "El nacimiento virginal de Jesús en Mateo 1:18-25 y Lucas 1:35: concebido por el Espíritu Santo sin padre humano, verdadero Dios y hombre sin pecado."
 passage: "Mateo 1:18-25"
 tags: ["fundamento", "doctrina/cristologia"]
 aliases: []
@@ -12,7 +13,7 @@ updated: "2026-09-26"
 
 ## 1. Definición bíblica
 
-La virginidad de Jesús significa que **Jesús fue concebido en el vientre de María sin intervención de un padre humano**, por el poder milagroso del Espíritu Santo. María era virgen cuando concibió, y José no tuvo relación sexual con ella hasta después del nacimiento de Jesús. Esta enseñanza es fundamental porque garantiza que Jesús nació sin pecado y cumplió las profecías del Mesías.
+El nacimiento virginal de Jesús enseña que **Jesús fue concebido en el vientre de María sin intervención de un padre humano**, por el poder milagroso del Espíritu Santo. María era virgen cuando concibió, y José no tuvo relación sexual con ella hasta después del nacimiento de Jesús. Esta enseñanza es fundamental porque garantiza que Jesús nació sin pecado y cumplió las profecías del Mesías.
 
 > **Mateo 1:18-25** — *"El nacimiento de Jesucristo fue así: Su madre, María, estaba comprometida para casarse con José. Pero antes de la boda, mientras todavía era virgen, quedó embarazada por el poder del Espíritu Santo... —Todo esto sucedió para que se cumpliera el mensaje del Señor por medio del profeta, quien había dicho: 'Miren, la virgen quedará embarazada y dará a luz un hijo, y lo llamarán Emanuel', que significa 'Dios está con nosotros'."*
 
@@ -88,6 +89,11 @@ Si Jesús hubiera tenido un padre humano, no habría sido plenamente Dios (habr�
 | Gálatas 4:4 | *"Dios envió a su Hijo, nacido de una mujer"* |
 
 ---
+
+## Cómo llegamos a esta conclusión y testimonio histórico
+
+- **Del texto hebreo al cumplimiento evangélico:** En Isaías 7:14, el término **עַלְמָה** (*almah*) designa a una joven doncella en edad casadera —cuya señal tuvo eco inmediato en tiempos de Acaz—, mientras que la Septuaginta griega vertió **παρθένος** (*parthenos*, virgen). Mateo 1:22-23 discierne bajo inspiración apostólica el cumplimiento pleno en la concepción sobrenatural de María por obra del Espíritu Santo (Lc 1:35).
+- **Testimonio patrístico:** Ya hacia el año 150, **Justino Mártir** (*Primera Apología* cap. 33, en [la Biblia Patrística](/biblia/)) distinguió expresamente el nacimiento virginal de las fábulas mitológicas paganas, subrayando que no hubo unión carnal alguna, sino el poder creador del Altísimo cubriendo con su sombra a María.
 
 ## 5. Aplicación práctica
 

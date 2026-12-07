@@ -1,5 +1,6 @@
 ---
 title: "Ángeles"
+h1Busqueda: "Quiénes son los ángeles y qué función cumplen"
 category: "01-fundamentos"
 subcategory: "Mundo espiritual"
 description: "Los ángeles son seres espirituales creados por Dios que sirven como mensajeros, guerreros y servidores de Su voluntad (Hebreos 1:14)."

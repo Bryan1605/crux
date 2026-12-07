@@ -1,8 +1,9 @@
 ---
 title: "Matrimonio y Familia"
+h1Busqueda: "Qué enseña la Biblia sobre el matrimonio y la familia"
 category: "01-fundamentos"
 subcategory: "Vida cristiana"
-description: "El matrimonio no es una invención cultural ni un contrato humano (Efesios 5:22-33)."
+description: "Qué enseña Efesios 5:22-33 sobre el matrimonio: pacto creacional entre hombre y mujer que refleja el amor sacrificial de Cristo y la Iglesia."
 passage: "Efesios 5:22-33"
 tags: ["fundamento", "vida-cristiana"]
 aliases: []

@@ -3,88 +3,69 @@ title: "Segunda Venida de Cristo"
 h1Busqueda: "Cómo será la segunda venida de Cristo según la Biblia"
 category: "01-fundamentos"
 subcategory: "Últimos tiempos"
-description: "La segunda venida de Cristo es el regreso personal, visible y corporal de Jesús para juzgar al mundo y resucitar a los muertos según Hechos 1:11."
+description: "Distinción bíblica entre la venida judicial de Cristo sobre Jerusalén en el 70 d. C. y su única Parousia corporal futura en Hechos 1:11 y 1 Tesalonicenses 4:16."
 passage: "Hechos 1:11"
 tags: ["fundamento", "escatologia"]
 aliases: []
 published: "2026-08-23"
-updated: "2026-08-23"
+updated: "2026-12-06"
 ---
 
 ## 1. Definición bíblica
 
-La segunda venida de Cristo es el **regreso personal, visible y bodily** de Jesús a la tierra para juzgar al mundo, resucitar a los muertos, establecer Su reino milenario y consumar todas las cosas. Es la esperanza más gloriosa del creyente.
+La Segunda Venida (**Parousia**) de Jesucristo es el **regreso personal, visible y corporal** del Señor glorificado al cierre de la era presente para resucitar a todos los muertos, ejecutar el Juicio Final y consumar los Cielos Nuevos y la Tierra Nueva ([Teología Sistemática, Bloque VIII](/teologia/)).
 
 > **Hechos 1:11** — *"Hombres de Galilea, ¿por qué se quedan ahí mirando al cielo? Este mismo Jesús, que fue tomado de ustedes al cielo, volverá de la misma manera en que lo vieron partir."*
 
-> **Tito 2:13** — *"Mientras esperamos la bendita esperanza y la manifestación gloriosa de nuestro gran Dios y Salvador, Jesucristo."*
+> **1 Tesalonicenses 4:16** — *"Pues el Señor mismo descenderá del cielo con un grito de mando, con voz de arcángel y con el llamado de trompeta de Dios. Primero, los creyentes que hayan muerto se levantarán de sus tumbas."*
 
-## 2. Exégesis
+---
 
-### "Parusía" — παρουσία (*parousia*)
-**Significado literal**: "presencia", "venida", "llegada". En el mundo griego se usaba para:
-- La visita de un rey a una ciudad
-- La llegada de un emperador
-- El regreso de alguien que había partido
+## 2. Exégesis y marco de los Dos Siglos
 
-**Implicaciones**:
-- **Personal**: no es una fuerza impersonal, es Jesús mismo
-- **Visible**: "lo vieron partir" y volverán a verlo (Ap 1:7)
-- **Bodily**: el mismo cuerpo que ascendió volverá (Lc 24:39)
-- **Inesperado**: "a la hora que menos esperan" (Mt 24:44)
+### ¿Qué significa «venir en las nubes»? Distinción clave en el Evangelio
 
-### ¿Cuándo volverá?
-**Hechos 1:7** — *"No les toca a ustedes conocer los tiempos o las fechas que el Padre ha fijado con su propia autoridad."*
-**Mateo 24:36** — *"Ni aun el Hijo lo sabe, solo el Padre."*
+En la Escritura no toda frase sobre una «venida» de Cristo apunta al fin del cosmos:
 
-- Nadie sabe el día ni la hora
-- Hay **señales** (Mt 24:6-14), pero no fecha
-- El énfasis bíblico no es "cuándo" sino **"estén listos"**
+1. **Venidas teofánicas de juicio dentro de la historia (30–70 d. C.):** En el Antiguo Testamento, Yahvé «cabalgaba sobre una nube ligera» cuando juzgaba históricamente a Egipto o a naciones apóstatas mediante ejércitos extranjeros (Is 19:1; Sal 104:3; Nah 1:3). Cuando Jesús respondió al sumo sacerdote: *«verán al Hijo del Hombre sentado en el lugar de poder, a la derecha de Dios, y viniendo en las nubes del cielo»* (Mt 26:64; cf. Dn 7:13; Mt 24:30, 34), anunció su **entronización celestial y su juicio pactual** contra Jerusalén y el templo herodiano en el año **70 d. C.**, no una tercera venida física.
+2. **La única Parousia corporal al final del siglo presente (Mt 24:36; Hch 1:11):** A partir de la bisagra sintáctica de Mateo 24:36 (*perì dè tēs hēméras ekeínēs*), la Iglesia aguarda **un solo regreso físico, público y simultáneo** —visible para justos e injustos— tras el cual la muerte física será abolida para siempre (1 Co 15:23-26; 2 Ts 1:7-10).
 
-### ¿Cómo volverá?
-**1 Tesalonicenses 4:16-17** — *"El Señor mismo descenderá del cielo con un grito de mando, con la voz del arcángel, y con la trompeta de Dios. Primero resucitarán los que murieron creyendo en Cristo. Luego, juntamente con ellos, seremos llevados en las nubes para ir al encuentro del Señor en el aire. Y así estaremos siempre con el Señor."*
+### Análisis léxico de 1 Tesalonicenses 4:16-17
 
-**Apocalipsis 1:7** — *"Mirará hasta el que lo traspasaron... y todas las naciones de la tierra se lamentarán."*
+- **«Descenderá del cielo con un grito de mando... y trompeta»:** Lejos de un rapto silencioso y secreto, Pablo describe el acontecimiento más ruidoso y público de la historia humana (1 Co 15:52).
+- **«Recibir al Señor en el aire» (*eis apántēsin*):** En el griego del siglo I (cf. Mt 25:6; Hch 28:15), *apántēsis* designaba la comitiva oficial de ciudadanos que salía extramuros al encuentro de un rey victorioso para **escoltarlo en su entrada triunfal a la ciudad**, jamás para dar media vuelta y evacuarla por siete años.
 
-## 3. Pasajes de apoyo
+---
 
-| Pasaje | Afirmación |
-|--------|------------|
-| Hechos 1:11 | Volverá de la misma manera que fue visto partir |
-| 1 Tesalonicenses 4:16-17 | Resurrección de los muertos y arrebatamiento |
-| Mateo 24:30-31 | Cristo viene con poder y gloria, reúne a los escogidos |
-| Mateo 25:31-33 | Juicio de las naciones |
-| 1 Corintios 15:51-52 | Todos seremos transformados en un instante |
-| 2 Corintios 5:10 | Compareceremos ante el tribunal de Cristo |
-| Apocalipsis 19:11-16 | Cristo en caballo blanco para juzgar y reinar |
-| 2 Pedro 3:10 | El día del Señor vendrá como ladrón |
-| 1 Juan 3:2-3 | Seremos como él porque lo veremos cara a cara |
+## 3. Refutación apologética desde nuestras fuentes
 
-## 4. Aplicación práctica
+| Postura examinada | Afirmación principal | Respuesta bíblica e histórica en Crux |
+|---|---|---|
+| **Dispensacionalismo** ([ver fascículo](/apologetica/dispensacionalismo/)) | Divide la venida futura en un «rapto secreto» antes de 7 años de tribulación y una venida gloriosa posterior. | Enseña **una sola Parousia futura** en el último día (Jn 6:39-40; 1 Ts 4:16-5:2; Mt 24:36-44). La expresión «uno tomado y otro dejado» (Mt 24:40-41) compara a los tomados con los impíos barridos por el diluvio (v. 39; Lc 17:37). |
+| **Adventismo** ([ver fascículo](/apologetica/adventismo/)) | Sostiene que Cristo inició en 1844 un paso al Lugar Santísimo celestial previo a su venida ejecutiva, tras calcular los 2300 días de Dn 8:14. | Cristo entró una sola vez para siempre al Lugar Santísimo celestial al ascender (He 9:12, 24). Como advertía **Francisco Turrettini** ([Disputación Séptima, § L](/biblioteca/turrettini/)), la hora exacta de la Parousia pertenece a Dios (Hch 1:7) y las fechas calculadas a posteriori contradicen Mt 24:36. |
+| **Shincheonji** ([ver fascículo](/apologetica/shincheonji/)) | Afirma que el espíritu de Cristo regresa de forma invisible sobre un «vencedor» humano en Corea del Sur (Lee Man-hee). | Hechos 1:11 afirma que **este mismo Jesús** regresará corporal y visiblemente (Ap 1:7). Además, Turrettini demostró filológicamente ([§ III](/biblioteca/turrettini/)) que nadie puede usurpar el oficio único de Cristo arrogándose su lugar en la tierra. |
 
-**¿Qué significa esperar la segunda venida?**
-- **Purificación**: "el que espera esta esperanza se purifica" (1 Jn 3:3)
-- **Evangelismo**: la urgencia de predicar antes de que sea tarde (Mt 24:14)
-- **Paciencia**: el sufrimiento es temporal; la gloria es eterna (Ro 8:18)
-- **Sobriedad**: no distraernos con cosas mundanas (Lc 21:34-36)
-- **Esperanza**: la mejor aún está por venir (1 Co 2:9)
+---
 
-**Error del "premilenarismo histórico"** (anticuación): Jesús viene, reina 1000 años literalmente en Jerusalén. Problemas:
-- Interpreta Apocalipsis 20 de forma literal pero el resto del libro de forma alegórica
-- No hay mención del reino en los evangelios como "reino político"
-- Jesús rechazó un reino político (Jn 6:15)
+## 4. Cómo llegamos a esta conclusión y testimonio histórico
 
-**La posición más bíblica**: Cristo viene, resucita a los muertos, juzga, establece los nuevos cielos y la nueva tierra. El "reino" es **la totalidad del gobierno de Cristo sobre todas las cosas**, no un reino político temporal.
+- **Ortodoxia común frente a extremos:** Distinguir los juicios históricos en nubes (70 d. C.) del retorno físico final blinda el evangelio tanto frente al **hiperpreterismo** (que niega un retorno futuro corporal en Hch 1:11) como frente al **futurismo de dos etapas** (que ignora «esta generación» en Mt 24:34).
+- **Testimonio conciliar e histórico:** El [Concilio de Nicea (325 d. C.)](/concilios/#nicea) y el [Concilio de Constantinopla I (381 d. C.)](/concilios/#constantinopla-i) confesaron unánimemente que Cristo *«vendrá otra vez con gloria para juzgar a los vivos y a los muertos»*. Ya **Justino Mártir** (*Primera Apología* cap. 52, en [la Biblia Patrística](/biblia/)) distinguía los dos advenimientos de Cristo: el primero en humildad y cruz, y el segundo desde el cielo con gloria para resucitar los cuerpos de todos los hombres. Aunque **Francisco Turrettini** ([Disputación Séptima, § X, § L](/biblioteca/turrettini/)) defendió en el siglo XVII una lectura historicista de 2 Tesalonicenses 2 sobre el papado —a diferencia del preterismo parcial aplicado en Crux al 70 d. C.—, coincidió plenamente en rechazar las especulaciones futuristas de un retorno dividido y confesó con toda la Reforma la única Parousia gloriosa del Señor al fin del mundo.
 
-**Preguntas para reflexión:**
-1. ¿Vives como si Cristo pudiera venir hoy?
-2. ¿Hay algo que dirías o harías diferente si supieras que Cristo viene mañana?
-3. ¿Tu esperanza está en las cosas de este mundo o en la venida de Cristo?
+---
 
-## 5. Conclusión en una frase
+## 5. Aplicación práctica
 
-La segunda venida no es una amenaza para el creyente, sino la más gloriosa de las esperanzas: Cristo viene para completar todo lo que comenzó.
+1. **Vigilancia sin sensacionalismo:** Como siervos del amo que vuelve cuando no se espera (Mt 24:45-51; Lc 21:34), trabajamos con constancia diaria sin dejarnos arrastrar por alarmismos ni calendarios proféticos.
+2. **Consuelo en el duelo cristiano:** Pablo enseñó la Segunda Venida para que los creyentes no se entristezcan como los que no tienen esperanza (1 Ts 4:13, 18): nuestros hermanos en Cristo volverán con Él.
+3. **Pureza y misión urgente:** La certeza de comparecer ante el Juez vivo impulsa la santidad (1 Jn 3:2-3) y la predicación fiel hasta los confines de la tierra.
 
-## 6. Para memorizar
+---
 
-> **Tito 2:13** — *"Mientras esperamos la bendita esperanza y la manifestación gloriosa de nuestro gran Dios y Salvador, Jesucristo."*
+## 6. Conclusión en una frase
+
+Tras haber vencido y juzgado pactualmente el orden antiguo en el 70 d. C., el mismo Jesucristo resucitado volverá una sola vez corporalmente en gloria para resucitar a los muertos y hacer nuevas todas las cosas.
+
+## 7. Para memorizar
+
+> **Hechos 1:11** — *"Este mismo Jesús, que fue tomado de ustedes al cielo, volverá de la misma manera en que lo vieron partir."*

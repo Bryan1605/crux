@@ -1,5 +1,6 @@
 ---
 title: "Llamado Eficaz vs Llamado General"
+h1Busqueda: "Cuál es la diferencia entre llamado general y llamado eficaz"
 category: "01-fundamentos"
 subcategory: "Soberanía y misión"
 description: "El llamado general es la invitación de Dios a todos los hombres a arrepentirse y creer en el evangelio (Mateo 22:14)."
@@ -73,7 +74,7 @@ El NT usa varias formas de "llamar":
 
 ## 4. Aplicación práctica
 
-**¿Cómo predicar con这两种 realidades?**
+**¿Cómo predicar sosteniendo estas dos realidades?**
 1. **Predica el llamado general a todos**: "¡Arrepiéntanse y crean!" (Hch 2:38)
 2. **Ora por el llamado eficaz**: "que Dios abra sus corazones" (Hch 16:14)
 3. **Confía en la soberanía**: "el que viene a mí, yo no lo echaré fuera" (Jn 6:37)

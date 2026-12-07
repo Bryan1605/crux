@@ -1,13 +1,14 @@
 ---
 title: "El Hombre Rico Necio"
+h1Busqueda: "Qué enseña Lucas 12:16-21 sobre la mayordomía de los bienes"
 category: "09-parabolas"
 subcategory: "Mayordomia"
-description: "Pero Dios le dijo: '¡Necio! (Lucas 12:16-21)."
+description: "Lectura de Lucas 12:16-21 centrada en la mayordomía cristiana: administrar los bienes recibidos sin idolatría, con generosidad y temor de Dios."
 passage: "Lucas 12:16-21"
 tags: ["parabola", "mayordomia"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica

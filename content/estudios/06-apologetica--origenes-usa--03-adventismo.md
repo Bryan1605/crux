@@ -1,5 +1,6 @@
 ---
 title: "Adventismo — Miller, 1844 y Ellen G. White"
+h1Busqueda: "Origen del adventismo, el sábado y el juicio investigador de 1844"
 seoTitle: "Adventismo: 1844, sábado y Ellen G. White | Crux"
 description: "Origen del adventismo tras William Miller y 1844 examinado con Colosenses 2:16-17 y Hebreos 9: el juicio investigador y la autoridad de Ellen G. White."
 category: "06-apologetica"
@@ -8,10 +9,10 @@ passage: "Colosenses 2:16-17"
 tags: ["apologetica/secta", "origen/usa", "adventismo"]
 aliases: ["Adventistas", "Adventistas del Séptimo Día", "ASD", "William Miller"]
 published: "2026-09-13"
-updated: "2026-09-13"
+updated: "2026-12-06"
 ---
 
-> El adventismo del séptimo día nació del fracaso profético de William Miller en 1844 y se consolidó al erigir a Ellen G. White como autoridad ("Espíritu de Profecía") con derecho a interpretar la Biblia y dirigir la vida de la iglesia. Es una denominación con doctrinas centrales ortodoxas (Trinidad, deidad de Cristo, justificación por fe) mezcladas con errores graves: observancia del sábado como señal, el "juicio investigador", el "santuario celestial" y la autoridad de una profetisa mega.")
+> El adventismo del séptimo día nació del fracaso profético de William Miller en 1844 y se consolidó al erigir a Ellen G. White como autoridad («Espíritu de Profecía») con derecho a interpretar la Biblia y dirigir la vida de la iglesia. Aunque confiesa verdades cristianas centrales (Trinidad, deidad de Cristo, justificación por fe), las mezcla con errores graves: observancia del sábado como señal, el «juicio investigador», el «santuario celestial» y la autoridad extrabíblica de una profetisa moderna. *(Para el tratado completo con aparato crítico, consulta nuestro fascículo dedicado: [Apologética contra el Adventismo del Séptimo Día](/apologetica/adventismo/)).*
 
 ## 1. Ficha de origen
 
@@ -108,7 +109,7 @@ La historia del "vestido de reforma" es la contradicción mejor documentada en *
 | **1881** | Responde a "¿por qué se dejó este vestido?": *"la reforma del vestido fue de las cosas menores... y nunca debió haberse impulsado como verdad probatoria necesaria para la salvación"*; "no la hice pregunta de prueba; no era mi deber urgirla" | **La abandona sin nueva visión ni explicación de por qué Dios cambió de parecer** |
 | **1897** | Carta 19: *"Sigan la costumbre del vestido en la reforma de salud, pero no introduzcan de nuevo el vestido corto y pantalones a menos que tengan la palabra del Señor para ello"* | Admite que sin nueva "palabra" no se retoma |
 
-**Punto clave**: una fuente de "revelación incorpora continua" que primero prohíbe una reforma (1863), luego la impone por visión (1863-67), permite que se convierta en prueba de salvación y finalmente la retira **sin nueva revelación** (1881, 1897), no es una autoridad profética confiable: es una líder humana que cambió de opinión. El problema no es solo el cambio de vestimenta, sino que miles de mujeres fueron presionadas con su salvación y luego abandonadas por un "ajuste" sin explicación divina.
+**Punto clave**: una fuente de «revelación continua» que primero prohíbe una reforma (1863), luego la impone por visión (1863-67), permite que se convierta en prueba de salvación y finalmente la retira **sin nueva revelación** (1881, 1897), no es una autoridad profética confiable: es una líder humana que cambió de opinión. El problema no es solo el cambio de vestimenta, sino que miles de mujeres fueron presionadas con su salvación y luego abandonadas por un «ajuste» sin explicación divina.
 
 ### 8.3 Contradicciones sobre la salvación
 
@@ -131,7 +132,7 @@ La reforma de vestimenta no fue el único consejo "profético" que chocó con el
 | **Consejos de segregación** | El PDF del White Estate "Ellen G. White and Church Race Relations" (EGWCRR.pdf) reúne sus consejos de separación racial: **iglesias y escuelas separadas** para blancos y negros, y la teoría del "expediente" (que la segregación era lo "prudente" dada la época). Contexto: pleno Jim Crow (C. Vann Woodward, *The Strange Career of Jim Crow*) |
 | **El contraste de 1891** | En 1891 escribió declaraciones contra el racismo ("estamos creando y fomentando prejuicios... los hombres son hechos iguales ante Dios"). No obstante, **nunca se retractó formalmente** de los consejos de separación de instituciones |
 
-**Punto clave**: los consejos "revelados" sobre raza siguen el péndulo de la sociedad estadounidense de su tiempo y, cuando incomodan, se corrije el texto original añadiendo corchetes. Una revelación genuina de Dios (2 Timoteo 3:16) no necesita que le editen las palabras.
+**Punto clave**: los consejos «revelados» sobre raza siguen el péndulo de la sociedad estadounidense de su tiempo y, cuando incomodan, se corrige el texto original añadiendo corchetes. Una revelación genuina de Dios (2 Timoteo 3:16) no necesita que le editen las palabras.
 
 ### 8.5 Profecía fallida concreta: la visión de Manchester (1856)
 

@@ -1,5 +1,6 @@
 ---
 title: "Libre albedrío"
+h1Busqueda: "Qué enseña la Biblia sobre el libre albedrío humano"
 category: "01-fundamentos"
 subcategory: "El ser humano"
 description: "El libre albedrío es la capacidad del ser humano para hacer elecciones genuinas entre alternativas morales (Deuteronomio 30:19)."

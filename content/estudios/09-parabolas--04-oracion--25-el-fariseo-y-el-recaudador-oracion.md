@@ -1,13 +1,14 @@
 ---
 title: "El Fariseo y el Recaudador de Impuestos"
+h1Busqueda: "Cómo enseña a orar la parábola del fariseo y el recaudador en Lucas 18"
 category: "09-parabolas"
 subcategory: "Oracion"
-description: "Los fariseos (gr. Φαρισαῖος, Pharisaios) eran un grupo religioso judío dedicado a la observancia estricta de la Ley, incluyendo la oración tres veces al día."
+description: "Análisis de Lucas 18:9-14 centrado en la oración: humildad genuina, confesión del pecado y súplica de propiciación frente al exhibicionismo."
 passage: "Lucas 18:9-14"
 tags: ["parabola", "oracion", "humildad", "fariseos", "publicanos", "luke"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica

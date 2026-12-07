@@ -1,22 +1,25 @@
 ---
 title: "Simón el Zelote — El nacionalista entre los Doce"
+h1Busqueda: "Quién fue Simón el Zelote y por qué estuvo junto a Mateo en los Doce"
 category: "03-personajes"
 subcategory: "Apostoles"
-description: "Simón aparece en las cuatro listas de los Doce, y en las cuatro lleva el mismo apelativo: \"el zelote\" — Mateo 10:4, Marcos 3:18, Lucas 6:15 y Hechos 1:13. [NTV]"
+description: "Estudio bíblico sobre Simón el Zelote (Cananeo): significado del apelativo «zelote», convivencia junto al publicano Mateo y silencio del texto tras Hechos 1."
 passage: "Lucas 6:15"
 tags: ["personaje/apostol", "estudio"]
 aliases: ["Simón el Zelote", "Simón el Cananeo"]
 published: "2026-09-26"
-updated: "2026-09-26"
+updated: "2026-12-06"
 ---
 
 # 11. Simón el Zelote — El nacionalista entre los Doce
 
+> **Ficha biográfica interactiva:** explora la cronología histórica, citas patrísticas y escenas ilustradas de **Simón el Zelote** en [su perfil completo](/estudio/personajes/simon-zelote/).
+
 ## 1. Identificación
 
-**Simón** aparece en las cuatro listas de los Doce, y en las cuatro lleva el mismo apelativo: **"el zelote"** — Mateo 10:4, Marcos 3:18, Lucas 6:15 y Hechos 1:13. `[NTV]`
+**Simón** aparece en las cuatro listas de los Doce, y en las cuatro lleva el mismo apelativo: **"el zelote"** — Mateo 10:4, Marcos 3:18, Lucas 6:15 y Hechos 1:13.
 
-El apelativo es necesario porque **había otro Simón** en el grupo: Simón Pedro. Las listas distinguen al uno del otro así: `[NTV]`
+El apelativo es necesario porque **había otro Simón** en el grupo: Simón Pedro. Las listas distinguen al uno del otro así:
 
 | Lista | Simón Pedro | Este Simón |
 |:---|:---|:---|
@@ -27,35 +30,35 @@ El apelativo es necesario porque **había otro Simón** en el grupo: Simón Pedr
 
 ### 1.1 Qué significa "zelote"
 
-La NTV traduce el griego y lo aclara en una nota al pie. En Mateo 10:4 la marca `[bx]` dice: "En griego **el cananeo**, término arameo para designar a los **judíos nacionalistas**". `[NTV]` La nota `[q]` de Marcos 3:18 repite lo mismo. `[NTV]`
+La NTV traduce el griego y lo aclara en una nota al pie. En Mateo 10:4 la marca `[bx]` dice: "En griego **el cananeo**, término arameo para designar a los **judíos nacionalistas**". La nota `[q]` de Marcos 3:18 repite lo mismo.
 
-Es decir: el texto griego **no** dice "zelote" (zelotes), sino **kananaios** ("cananeo"). La NTV traduce por el sentido, no por la letra. `[NTV]`
+Es decir: el texto griego **no** dice "zelote" (zelotes), sino **kananaios** ("cananeo"). La NTV traduce por el sentido, no por la letra.
 
-**Precisión importante**: a pesar del parecido, "cananeo" aquí **no** significa "nacido en Caná" ni "de Canaán". La propia nota de la NTV lo explica: es un término arameo para el nacionalismo judío. `[NTV]`
+**Precisión importante**: a pesar del parecido, "cananeo" aquí **no** significa "nacido en Caná" ni "de Canaán". La propia nota de la NTV lo explica: es un término arameo para el nacionalismo judío.
 
-El NT **no** explica ni la historia ni la militancia concreta de este Simón. `[Estudio]`
+El NT **no** explica ni la historia ni la militancia concreta de este Simón.
 
 Sobre su muerte, la Biblia **no informa**. La patrística recogida localmente **no menciona** ni "zelote" ni "cananeo" ni a este Simón. `[Tradición]`
 
 ## 2. Historia
 
-Simón el Zelote **no dice ni una palabra** en el NT y no se registra ninguna acción suya. `[Estudio]` Aparece únicamente:
+Simón el Zelote **no dice ni una palabra** en el NT y no se registra ninguna acción suya. Aparece únicamente:
 
 1. **En las listas de los Doce** (Mateo 10:4; Marcos 3:18; Lucas 6:15; Hechos 1:13)
 2. **En Hechos 1:13**, entre los once reunidos en oración antes de Pentecostés
 
 ## 3. Misión
 
-La misión de Simón según el NT: `[Estudio]`
+La misión de Simón según el NT:
 
-1. **Ser uno de los Doce** — Lucas 6:13 registra la elección; su nombre está en la lista `[NTV]`
-2. **Formar parte del grupo de Pentecostés** — Hechos 1:13-14 `[NTV]`
+1. **Ser uno de los Doce** — Lucas 6:13 registra la elección; su nombre está en la lista
+2. **Formar parte del grupo de Pentecostés** — Hechos 1:13-14
 
 Fuera de eso, el NT **no** registra ninguna actividad suya: ni predicación, ni viaje, ni carta.
 
 ## 4. Su enseñanza sobre Cristo
 
-Simón el Zelote **no aporta ninguna declaración** sobre Cristo en el NT. `[Estudio]` Lo único significativo es **su presencia misma** en el grupo: un nacionalista zelote dentro del círculo que Jesús eligió.
+Simón el Zelote **no aporta ninguna declaración** sobre Cristo en el NT. Lo único significativo es **su presencia misma** en el grupo: un nacionalista zelote dentro del círculo que Jesús eligió.
 
 | Hecho | Texto | Alcance |
 |:---|:---|:---|
@@ -63,7 +66,7 @@ Simón el Zelote **no aporta ninguna declaración** sobre Cristo en el NT. `[Est
 | "Simón (el zelote)" (Mt 10:4) | Su etiqueta permanente es política | El grupo incluye al extremo nacionalista |
 | Mateo, "el cobrador de impuestos" (Mt 10:3) | En el **mismo grupo** hay un colaboracionista de Roma | Dos extremos opuestos en un mismo círculo |
 
-Este último punto es el dato más llamativo: en los Doce coinciden **un zelote** (nacionalista anti-Roma) y **un cobrador de impuestos** (empleado del sistema romano). El NT lo registra sin comentario, pero es un hecho textual. `[Estudio]`
+Este último punto es el dato más llamativo: en los Doce coinciden **un zelote** (nacionalista anti-Roma) y **un cobrador de impuestos** (empleado del sistema romano). El NT lo registra sin comentario, pero es un hecho textual.
 
 ## 5. Citas textuales
 
@@ -83,7 +86,7 @@ Este último punto es el dato más llamativo: en los Doce coinciden **un zelote*
 
 ### 6.1 Síntesis
 
-Simón el Zelote es **el apóstol definido por su pasado**: a diferencia de los demás, su identidad en las listas no es un patronímico ("hijo de X") sino una **afiliación político-religiosa**. `[Estudio]`
+Simón el Zelote es **el apóstol definido por su pasado**: a diferencia de los demás, su identidad en las listas no es un patronímico ("hijo de X") sino una **afiliación político-religiosa**.
 
 El NT no cuenta qué hizo ni qué dijo. Su valor documental está en **la composición de los Doce**: el grupo de Jesús incluyó a un nacionalista radical **y** a un recaudador al servicio de Roma, sin que el texto registre ningún conflicto entre ellos.
 
@@ -99,7 +102,7 @@ El NT no cuenta qué hizo ni qué dijo. Su valor documental está en **la compos
 
 ### 6.3 Dudas abiertas
 
-- **¿Pertenecía al partido de los zelotes?** El NT **no** lo dice. La nota de la NTV solo aclara el sentido del término: "judíos nacionalistas". `[Estudio]`
+- **¿Pertenecía al partido de los zelotes?** El NT **no** lo dice. La nota de la NTV solo aclara el sentido del término: "judíos nacionalistas".
 - **¿Su militancia anterior?** No se documenta; la patrística local no lo menciona. `[Tradición]`
 - **Su muerte.** La Biblia no informa. `[Tradición]`
 

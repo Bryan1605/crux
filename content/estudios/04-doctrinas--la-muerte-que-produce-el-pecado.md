@@ -2,12 +2,12 @@
 title: "La muerte que produce el pecado (Santiago 1:14-16)"
 h1Busqueda: "Qué significa que el pecado produce muerte según la Biblia"
 category: "04-doctrinas"
-description: "Qué muerte da a luz el pecado según Santiago 1:14-16, la distinción entre tentación, muerte espiritual y muerte física en el creyente."
+description: "Qué muerte produce el pecado según Santiago 1:14-16: distinción entre deseo, muerte espiritual, disciplina física y muerte eterna."
 passage: "Santiago 1:14-16"
 tags: ["doctrina/hamartiologia", "doctrina/soteriologia", "estudio"]
 aliases: []
 published: "2026-09-26"
-updated: "2026-09-26"
+updated: "2026-12-06"
 ---
 
 # La muerte que produce el pecado (Santiago 1:14-16)
@@ -227,16 +227,16 @@ La discusión real es **una sola**: *¿puede un regenerado, que fue realmente he
 | Base | Juan 10:28; Romanos 8:38-39; 1 Co 11:32 | Juan 15:6; Hebreos 6:4-6; Romanos 8:13 |
 | En el fondo de la 1 Co 11:30 | La disciplina ES la misericordia que evita condenación | La disciplina puede ser llamada a perseverar o advertencia final |
 
-### 6.5 Qué dice la wiki — para profundizar
+### 6.5 Estudios relacionados para profundizar
 
-La wiki ya tiene dos estudios que desarrollan exactamente este debate:
+En Crux puedes ampliar este análisis doctrinal en dos estudios complementarios:
 
-- ¿Puede un hijo de Dios dejar de serlo?
-- La salvación no se pierde — análisis de los 54 argumentos de Francisco Israel (postura arminiana extrema) refutados uno a uno desde la NTV.
+- [¿Puede un hijo dejar de serlo?](/estudio/01-fundamentos--06-puede-un-hijo-dejar-de-serlo/)
+- [La salvación no se pierde](/estudio/01-fundamentos--18-la-salvacion-no-se-pierde/) — examen detallado de 54 argumentos arminianos sobre la seguridad eterna desde la NTV.
 
 ---
 
-## 7. Síntesis — respuesta completa a la pregunta del usuario
+## 7. Síntesis — qué muerte produce realmente el pecado
 
 Reunimos todo. La respuesta correcta depende de **quién** sea la persona y **qué** "muerte" se pregunta.
 

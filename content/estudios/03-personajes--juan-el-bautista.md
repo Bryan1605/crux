@@ -1,15 +1,18 @@
 ---
 title: "Juan el Bautista"
+h1Busqueda: "Quién fue Juan el Bautista en la Biblia: testimonio, cárcel y defensa frente a sectas"
 category: "03-personajes"
-description: "Juan el Bautista es el profeta que preparó el camino para el Mesías, bautizó a Jesús y fue ejecutado por Herodes Antipas (Mateo 11:2-11)."
+description: "Historia bíblica y defensa apologética de Juan el Bautista: testigo del Cordero, bautismo, prisión en Maqueronte, elogio de Cristo y testimonio de Josefo."
 passage: "Mateo 11:2-11"
 tags: ["personaje/profeta", "personaje/nuevo-testamento", "apologetica/sectas", "patristica/ireneo"]
 aliases: ["Juan el Bautista", "Juan el Bautizador", "Juan", "Precursor"]
 published: "2026-09-26"
-updated: "2026-09-26"
+updated: "2026-12-06"
 ---
 
 # Juan el Bautista
+
+> **Ficha biográfica interactiva:** explora la cronología histórica, citas patrísticas y escenas ilustradas de **Juan el Bautista** en [su perfil completo](/estudio/personajes/juan-bautista/).
 
 ## Resumen
 
@@ -112,8 +115,8 @@ Ireneo, *Contra las herejías* **III.9-11** (en la Biblia Patrística) usa a Jua
 
 Josefo, *Antigüedades judías* **18.5.2** (18.116-118), confirma independientemente la figura y la muerte de Juan:
 
-> Herod gave orders to slay him, who was a good man, and commanded the Jews to exercise virtue, both as to righteousness towards one another, and piety towards God... Herod, who feared lest the great influence John had over the people might put it into his power to raise a rebellion, thought it best, by putting him to death, to prevent any mischief.
-> — Flavio Josefo, *Antigüedades judías* 18.117-118 (trad. W. Whiston)
+> «Herodes ordenó darle muerte, aun siendo un hombre justo que exhortaba a los judíos a practicar la virtud, la justicia mutua y la piedad hacia Dios... Temiendo Herodes que la gran influencia de Juan sobre el pueblo le diera poder para provocar una rebelión, consideró preferible quitarle la vida antes de que estallara algún levantamiento».
+> — Flavio Josefo, *Antigüedades judías* 18.5.2 (§§ 117–118)
 
 - Josefo describe a Juan como "hombre bueno" que llamaba a la justicia mutua y a la piedad hacia Dios.
 - La ejecución fue **por temor político** (que Juan incitara una rebelión), no religioso — coincide con el relato neotestamentario de la denuncia del matrimonio de Herodes (Marcos 6:17-18).

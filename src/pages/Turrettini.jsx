@@ -566,7 +566,7 @@ export default function Turrettini() {
                 className="tur-bar-ctrl"
                 onClick={() => changeFontSize(-1)}
                 disabled={fontSize <= FS_MIN}
-                aria-label="Reducir tamaño de letra"
+                aria-label="Reducir tamaño de letra: A−"
               >
                 A−
               </button>
@@ -575,7 +575,7 @@ export default function Turrettini() {
                 className="tur-bar-ctrl"
                 onClick={() => changeFontSize(1)}
                 disabled={fontSize >= FS_MAX}
-                aria-label="Aumentar tamaño de letra"
+                aria-label="Aumentar tamaño de letra: A+"
               >
                 A+
               </button>

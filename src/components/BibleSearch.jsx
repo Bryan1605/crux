@@ -7,8 +7,46 @@ import { loadSearchIndex } from '../lib/exegesisTexts';
 import './BibleSearch.css';
 
 const MIN_CHARS = 3;
-const TESTAMENT_LABEL = { AT: 'Antiguo Testamento', NT: 'Nuevo Testamento' };
+const TESTAMENT_LABEL = {
+  es: { AT: 'Antiguo Testamento', NT: 'Nuevo Testamento' },
+  en: { AT: 'Old Testament', NT: 'New Testament' }
+};
 const AT_SEARCH_BOOKS = [...OT_BOOKS, ...CODEX_EXTRA_BOOKS];
+
+const COPY = {
+  es: {
+    placeholder: 'Buscar por palabras…',
+    clear: 'Borrar la búsqueda',
+    searchIn: s => `Buscar en ${s}`,
+    allScope: t => `Todo el ${t}`,
+    verse: 'versículo',
+    verses: 'versículos',
+    noResults: 'Sin resultados para',
+    inWord: 'en',
+    theWord: 'el',
+    preparing: 'Preparando el índice…',
+    searchAll: t => `Buscar en todo el ${t}`,
+    searchOther: t => `Buscar en el ${t}`,
+    searchAlso: t => `Buscar también en el ${t}`,
+    showing: (shown, total) => `Se muestran los primeros ${shown} de ${total}.`
+  },
+  en: {
+    placeholder: 'Search by words…',
+    clear: 'Clear search',
+    searchIn: s => `Search in ${s}`,
+    allScope: t => `All of the ${t}`,
+    verse: 'verse',
+    verses: 'verses',
+    noResults: 'No results for',
+    inWord: 'in',
+    theWord: 'the',
+    preparing: 'Preparing index…',
+    searchAll: t => `Search all of the ${t}`,
+    searchOther: t => `Search the ${t}`,
+    searchAlso: t => `Also search the ${t}`,
+    showing: (shown, total) => `Showing the first ${shown} of ${total}.`
+  }
+};
 
 /**
  * Buscador por palabras compartido por los lectores (`/biblia/ntv` y
@@ -36,8 +74,14 @@ export default function BibleSearch({
   includeCodexOnly = false,
   onPick,
   id = 'bsearch',
-  compact = false
+  compact = false,
+  lang = 'es',
+  loadGlobalIndex = loadSearchIndex,
+  booksByTestament = null,
+  formatRef = null
 }) {
+  const copy = COPY[lang === 'en' ? 'en' : 'es'];
+  const tLabels = TESTAMENT_LABEL[lang === 'en' ? 'en' : 'es'];
   const [query, setQuery] = useState('');
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(0);
@@ -60,24 +104,24 @@ export default function BibleSearch({
       if (global.status === 'loading') return;
       if (global.status === 'ok' && global.testament === scopeId) return;
       setGlobal({ status: 'loading', records: [], testament: scopeId });
-      loadSearchIndex(scopeId)
+      const scopeBooks =
+        booksByTestament?.[scopeId] ||
+        (scopeId === 'AT'
+          ? includeCodexOnly
+            ? AT_SEARCH_BOOKS
+            : OT_BOOKS
+          : NT_BOOKS);
+      loadGlobalIndex(scopeId)
         .then(index =>
           setGlobal({
             status: 'ok',
-            records: recordsFromIndex(
-              index,
-              scopeId === 'AT'
-                ? includeCodexOnly
-                  ? AT_SEARCH_BOOKS
-                  : OT_BOOKS
-                : NT_BOOKS
-            ),
+            records: recordsFromIndex(index, scopeBooks),
             testament: scopeId
           })
         )
         .catch(() => setGlobal({ status: 'error', records: [], testament: scopeId }));
     },
-    [global.status, global.testament, includeCodexOnly]
+    [global.status, global.testament, includeCodexOnly, loadGlobalIndex, booksByTestament]
   );
 
   const pick = useCallback(
@@ -153,10 +197,10 @@ export default function BibleSearch({
           id={id}
           type="search"
           className="bsearch__input"
-          placeholder="Buscar por palabras…"
+          placeholder={copy.placeholder}
           value={query}
           autoComplete="off"
-          aria-label={`Buscar en ${scopeLabel}`}
+          aria-label={copy.searchIn(scopeLabel)}
           onChange={event => {
             setQuery(event.target.value);
             setActive(0);
@@ -166,7 +210,7 @@ export default function BibleSearch({
           onKeyDown={onKeyDown}
         />
         {query && (
-          <button type="button" className="bsearch__clear" onClick={reset} aria-label="Borrar la búsqueda">
+          <button type="button" className="bsearch__clear" onClick={reset} aria-label={copy.clear}>
             ×
           </button>
         )}
@@ -175,17 +219,17 @@ export default function BibleSearch({
       {expanded && (
         <div className="bsearch__panel">
           <p className="bsearch__scope" aria-live="polite">
-            <span>{useGlobal ? `Todo el ${TESTAMENT_LABEL[globalTestament]}` : scopeLabel}</span>
+            <span>{useGlobal ? copy.allScope(tLabels[globalTestament]) : scopeLabel}</span>
             <span>
-              {total} {total === 1 ? 'versículo' : 'versículos'}
+              {total} {total === 1 ? copy.verse : copy.verses}
             </span>
           </p>
 
           {hits.length === 0 ? (
             <div className="bsearch__empty">
               <p>
-                Sin resultados para <b>{terms.join(' · ') || query}</b> en{' '}
-                {useGlobal ? `el ${TESTAMENT_LABEL[globalTestament]}` : scopeLabel}.
+                {copy.noResults} <b>{terms.join(' · ') || query}</b> {copy.inWord}{' '}
+                {useGlobal ? `${copy.theWord} ${tLabels[globalTestament]}` : scopeLabel}.
               </p>
               {!useGlobal && (
                 <button
@@ -194,7 +238,7 @@ export default function BibleSearch({
                   onClick={() => searchAll(testament)}
                   disabled={global.status === 'loading'}
                 >
-                  {global.status === 'loading' ? 'Preparando el índice…' : `Buscar en todo el ${TESTAMENT_LABEL[testament]}`}
+                  {global.status === 'loading' ? copy.preparing : copy.searchAll(tLabels[testament])}
                 </button>
               )}
               {useGlobal && (
@@ -204,7 +248,7 @@ export default function BibleSearch({
                   onClick={() => searchAll(globalTestament === 'AT' ? 'NT' : 'AT')}
                   disabled={global.status === 'loading'}
                 >
-                  {`Buscar en el ${TESTAMENT_LABEL[globalTestament === 'AT' ? 'NT' : 'AT']}`}
+                  {copy.searchOther(tLabels[globalTestament === 'AT' ? 'NT' : 'AT'])}
                 </button>
               )}
             </div>
@@ -219,9 +263,13 @@ export default function BibleSearch({
                       onMouseEnter={() => setActive(i)}
                       onClick={() => pick(hit)}
                     >
-                      <span className="bsearch__ref">{refLabel(hit.bookId, hit.chapter, hit.verse)}</span>
+                      <span className="bsearch__ref">
+                        {formatRef
+                          ? formatRef(hit.bookId, hit.chapter, hit.verse)
+                          : refLabel(hit.bookId, hit.chapter, hit.verse)}
+                      </span>
                       <span className={`bsearch__wit bsearch__wit--${hit.witness}`}>
-                        {hit.witness === 'codex' ? 'Codex' : 'NTV'}
+                        {hit.witness === 'codex' ? 'Codex' : hit.witness === 'web' ? 'WEB' : 'NTV'}
                       </span>
                       <span className="bsearch__text">
                         {snippet(hit.text, query).map((seg, k) =>
@@ -239,7 +287,7 @@ export default function BibleSearch({
                   onClick={() => searchAll(testament)}
                   disabled={global.status === 'loading'}
                 >
-                  {global.status === 'loading' ? 'Preparando el índice…' : `Buscar en todo el ${TESTAMENT_LABEL[testament]}`}
+                  {global.status === 'loading' ? copy.preparing : copy.searchAll(tLabels[testament])}
                 </button>
               ) : (
                 <button
@@ -248,11 +296,11 @@ export default function BibleSearch({
                   onClick={() => searchAll(globalTestament === 'AT' ? 'NT' : 'AT')}
                   disabled={global.status === 'loading'}
                 >
-                  {`Buscar también en el ${TESTAMENT_LABEL[globalTestament === 'AT' ? 'NT' : 'AT']}`}
+                  {copy.searchAlso(tLabels[globalTestament === 'AT' ? 'NT' : 'AT'])}
                 </button>
               )}
               {useGlobal && total > hits.length && (
-                <p className="bsearch__foot">Se muestran los primeros {hits.length} de {total}.</p>
+                <p className="bsearch__foot">{copy.showing(hits.length, total)}</p>
               )}
             </>
           )}

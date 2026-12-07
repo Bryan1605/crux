@@ -1,5 +1,6 @@
 ---
 title: "Evangelismo y Misiones"
+h1Busqueda: "Qué es el evangelismo bíblico y la misión de la Iglesia"
 category: "01-fundamentos"
 subcategory: "Soberanía y misión"
 description: "El evangelismo es la proclamación verbal del evangelio de Jesucristo a individuos para que crean y se salven (Mateo 28:18-20)."
@@ -25,7 +26,7 @@ El **evangelismo** es la proclamación verbal del evangelio de Jesucristo a indi
 - **"Vayan"** (πορευθέντες — *poreuthentes*) = "yéndose", no "esperando"
 - **"Hagan discípulos"** (μαθητεύσατε — *mathēteusate*) = el verbo principal
 - **"En todas las naciones"** (πάντα τὰ ἔθνη — *panta ta ethnē*) = todas las culturas, no solo Israel
-- **"Bautizándolos"** =入门 (initiation)
+- **"Bautizándolos"** = iniciación e incorporación al pueblo del pacto
 - **"Enseñándoles"** = ongoing instruction
 
 ### ¿Qué es el evangelio?

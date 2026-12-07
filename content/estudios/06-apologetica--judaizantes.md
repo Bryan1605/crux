@@ -1,5 +1,6 @@
 ---
 title: "Refutación a Judaizantes — Estudio Exegético-Histórico"
+h1Busqueda: "Qué enseñan los judaizantes hoy y cómo refutarlos con la Biblia"
 seoTitle: "Refutación a judaizantes: Gálatas 1–5 | Crux"
 description: "Estudio exegético e histórico de Gálatas 1:6-9 y Hechos 15 contra el legalismo judaizante: por qué exigir la circuncisión o la Ley anula la gracia de Cristo."
 category: "06-apologetica"
@@ -7,7 +8,7 @@ passage: "Gálatas 1:6-9"
 tags: ["apologetica", "judaizantes", "ley-mosaica", "sabado", "alimentacion", "circuncision"]
 aliases: []
 published: "2026-08-30"
-updated: "2026-08-30"
+updated: "2026-12-06"
 ---
 
 ## Introducción
@@ -438,7 +439,7 @@ El amor **confirma** la ley, no la destruye. Si amas a tu prójimo, no lo matar�
 - **Por qué sigue**: La venganza pertenece a Dios (Ro 12:19). El hombre no tiene autoridad para vengar.
 
 **No odiar al prójimo** — Lv 19:17, 1 Jn 3:15
-- **Por qué sigue**: El odio es asesinato en el corazón (1 Jn 3:15). Jesús elevó la标准: no solo no matar, sino no odiar.
+- **Por qué sigue**: El odio es asesinato en el corazón (1 Jn 3:15). Jesús elevó el estándar: no solo no matar, sino no odiar.
 
 **No practice homosexualidad** — Lv 18:22, 20:13, 1 Co 6:9-10, Rm 1:26-27
 - **Por qué sigue**: El diseño de Dios para la sexualidad es hombre-mujer (Gn 2:24). Pablo confirma que la homosexualidad contradice el diseño creado (Rm 1:26-27).
@@ -635,7 +636,7 @@ Estos mandamientos **no fueron abolidos** por Cristo. Fueron confirmados, expand
 |-------------|--------------|-------------|
 | **No juzgar a otros** | Mt 7:1-5, Romanos 14:10 | No condenar con arrogancia |
 | **Perdonar a otros** | Mt 6:14-15, Efesios 4:32 | Como Cristo nos perdonó |
-| **No ser hipócrita** | Mt 6:1-6, 16-18 | La fe es genuina, no表演 |
+| **No ser hipócrita** | Mt 6:1-6, 16-18 | La fe es genuina, no actuación teatral |
 | **Orar por los enemigos** | Mt 5:44 | Amar a los que nos persiguen |
 | **No acumular riquezas** | Mt 6:19-21, 1 Timoteo 6:9-10 | La riqueza no es la prioridad |
 | **No jurar en vano** | Mt 5:33-37 | La palabra es sí o no |
@@ -855,7 +856,7 @@ La distinción que hacen los judaizantes es **artificial**. Ambas palabras se us
 
 > *"Dios me ha enseñado que no llame a nadie común o impuro."* (Hch 10:28, NTV)
 
-La palabra **κοινός** (*koinós*) significa "común", "ordinario", "público". En contexto judío, se refiere a todo lo que está "disponible para uso común" —包括 alimentos que antes eran "santos" (separados) o "profanos" (comunes). Pero en Hechos 10:28, Pedro claramente se refiere a **personas** (gentiles), no a alimentos.
+La palabra **κοινός** (*koinós*) significa "común", "ordinario", "público". En contexto judío, se refiere a todo lo que está "disponible para uso común" —incluidos los alimentos que antes eran "santos" (separados) o "profanos" (comunes). Pero en Hechos 10:28, Pedro claramente se refiere a **personas** (gentiles), no a alimentos.
 
 #### El contexto resuelve la cuestión
 
@@ -1763,21 +1764,21 @@ Los judaizantes citan frecuentemente estas fuentes para "probar" que la Iglesia 
 
 > *"La Iglesia Católica, por más de mil años antes de la existencia de un protestante, por virtud de su misión divina, cambió el día del sábado al domingo."*
 
-**Contexto real**: El Catholic Mirror fue escrito **contra** los adventistas del séptimo día. El argumento católico era: "Si los protestantes quieren el domingo en vez del sábado, necesitan reconocer la autoridad apostólica de Roma (que传承 la tradición dominical de los apóstoles). No pueden tener el domingo sin el papado."
+**Contexto real**: El Catholic Mirror fue escrito **contra** los adventistas del séptimo día. El argumento católico era: "Si los protestantes quieren el domingo en vez del sábado, necesitan reconocer la autoridad apostólica de Roma (que transmite la tradición dominical de los apóstoles). No pueden tener el domingo sin el papado."
 
-Roma no estaba "jactándose" de cambiar la ley de Dios. Estaba diciendo: "Los apóstoles cambiaron el sábado al domingo; nosotros传承 esa tradición; los protestantes no tienen base bíblica para el domingo sin la tradición."
+Roma no estaba "jactándose" de cambiar la ley de Dios. Estaba diciendo: "Los apóstoles cambiaron el sábado al domingo; nosotros transmitimos esa tradición; los protestantes no tienen base bíblica para el domingo sin la tradición."
 
 **Cita 2: Arzobispo de Reggio en el Concilio de Trento (1562)**
 
 > *"La Iglesia tiene poder de cambiar los mandamientos."*
 
-**Contexto real**: El arzobispo argumentaba que la Iglesia tiene autoridad apostólica传承ada. Su punto era sobre la **sucesión apostólica**, no sobre un poder papal para reescribir la Ley de Dios.
+**Contexto real**: El arzobispo argumentaba que la Iglesia tiene autoridad apostólica transmitida. Su punto era sobre la **sucesión apostólica**, no sobre un poder papal para reescribir la Ley de Dios.
 
 **Cita 3: H.F. Thomas, Canciller del Cardenal Gibbons (1895)**
 
 > *"Por supuesto, la Iglesia Católica reclama que el cambio [del sábado al domingo] fue su acto... Y el acto es una marca de su autoridad eclesiástica en las cosas religiosas."*
 
-**Contexto real**: Thomas estaba respondiendo a adventistas. Su argumento era: "El cambio fue hecho por los apóstoles (según la tradición católica). Nosotros传承 eso. Ustedes no pueden tener el domingo sin reconocer esa传承."
+**Contexto real**: Thomas estaba respondiendo a adventistas. Su argumento era: "El cambio fue hecho por los apóstoles (según la tradición católica). Nosotros transmitimos eso. Ustedes no pueden tener el domingo sin reconocer esa transmisión."
 
 **¿Por qué son engañosas estas citas?**
 - Se citan **fuera de contexto** — el argumento real era sobre sucesión apostólica

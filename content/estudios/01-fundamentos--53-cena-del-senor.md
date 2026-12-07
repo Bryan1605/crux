@@ -1,8 +1,9 @@
 ---
 title: "Cena del Señor"
+h1Busqueda: "Qué es la Cena del Señor y cómo celebrarla"
 category: "01-fundamentos"
 subcategory: "La Iglesia"
-description: "La Cena del Señor (también llamada Comunión, Fracción del Pan o Eucaristía) es el acto de obediencia memorial mediante el cual los creyentes comen el pan."
+description: "Significado bíblico de la Cena del Señor en 1 Corintios 11:23-26: memorial del sacrificio de Cristo, comunión espiritual y anuncio de su venida."
 passage: "1 Corintios 11:23-26"
 tags: ["fundamento", "eclesiologia"]
 aliases: []

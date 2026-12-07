@@ -1,5 +1,6 @@
 ---
 title: "El Sábado / Día de Reposo"
+h1Busqueda: "Qué enseña el Nuevo Testamento sobre el sábado y el descanso"
 category: "01-fundamentos"
 subcategory: "Vida cristiana"
 description: "El sábado fue el séptimo día de la semana (sábado), instituido por Dios en el Génesis como día de descanso (Colosenses 2:16-17)."

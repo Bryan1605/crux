@@ -1,8 +1,9 @@
 ---
 title: "Sufrimiento / Propósito del Dolor"
+h1Busqueda: "Qué propósito tiene el sufrimiento en la vida cristiana"
 category: "01-fundamentos"
 subcategory: "Vida cristiana"
-description: "El sufrimiento no es un accidente sin propósito ni un castigo de Dios (Romanos 5:3-5)."
+description: "Cómo interpreta Romanos 5:3-5 y 8:28 el sufrimiento cristiano: prueba disciplinada por la soberanía de Dios para formar carácter y esperanza."
 passage: "Romanos 5:3-5"
 tags: ["fundamento", "vida-cristiana"]
 aliases: []

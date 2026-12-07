@@ -1,5 +1,6 @@
 ---
 title: "Disciplina Eclesiástica"
+h1Busqueda: "Cómo y por qué se practica la disciplina eclesiástica"
 category: "01-fundamentos"
 subcategory: "La Iglesia"
 description: "La disciplina eclesiástica es el proceso de restauración mediante el cual la Iglesia corrige a un creyente que vive en pecado (Mateo 18:15-17)."
@@ -77,7 +78,7 @@ La disciplina eclesiástica es el **proceso de restauración** mediante el cual 
 - La disciplina se hace **con amor**, el abuso con ira
 - La disciplina sigue **un proceso**, el abuso es arbitrario
 - La disciplina busca **restaurar**, el abuso busca destruir
-- La disciplina está sujeta a **accountability**, el abuso es unilateral
+- La disciplina está sujeta a **rendición de cuentas**, mientras que el abuso es unilateral
 
 **¿Cuándo NO disciplinar?**
 - Cuando el pecado es tema de conciencia (Ro 14), no de clara transgresión

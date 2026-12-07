@@ -249,7 +249,9 @@ try {
     await page.setViewport(state.mobile ? { width: 390, height: 844 } : { width: 1280, height: 900 });
     await page.goto(`${BASE}${state.path}`, { waitUntil: 'domcontentloaded' });
     await wait(2400);
-    if (state.action === 'nav-desktop') await page.evaluate(() => document.querySelector('.hamburger-menu')?.click());
+    if (state.action === 'nav-desktop') {
+      await page.evaluate(() => document.querySelector('.snav__trigger, .hamburger-menu')?.click());
+    }
     if (state.action === 'nav-mobile') {
       await page.evaluate(() => document.querySelector('.mnav-bottom__btn--menu')?.click());
       await page.waitForSelector('.mnav-drawer__panel', { timeout: 4000 }).catch(() => {});

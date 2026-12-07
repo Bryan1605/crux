@@ -1,13 +1,14 @@
 ---
 title: "La Semilla de Mostaza"
+h1Busqueda: "Qué significa la parábola de la semilla de mostaza en Mateo 13:31-32"
 category: "09-parabolas"
 subcategory: "Reino"
-description: "Jesús la contó después de la parábola de la cizaña (Mt 13:24-30), en el mismo discurso de parábolas junto al Mar de Galilea (Mateo 13:31-32)."
+description: "Exégesis de Mateo 13:31-32 sobre la semilla de mostaza: cómo el Reino iniciado humildemente en Galilea se extiende hasta abrazar a las naciones."
 passage: "Mateo 13:31-32"
 tags: ["parabola", "reino"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica

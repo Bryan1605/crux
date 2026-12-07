@@ -7,7 +7,7 @@ passage: "Gálatas 1:6-9"
 tags: ["apologetica", "judaizantes", "calvinismo", "luteranismo", "ley", "sabado"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 Archivo complementario de Refutación a Judaizantes. Compara la posición del estudio con las dos principales tradiciones de la Reforma Protestante.
@@ -243,7 +243,7 @@ El estudio de judaizantes se ubica en un **punto intermedio** entre las dos trad
 | Marco de pactos | | |
 | Adiáforo sobre domingo | | X |
 
-**Conclusión**: El estudio adopta la **exégesis** ( qué dice el texto) sin comprometerse con los **frameworks teológicos**系统áticos de ninguna tradición. Esto lo hace útil para dialogar con ambas audiencias: los Calvinistas verán que se toma en serio la ley moral; los luteranos verán que toma en serio la distinción entre sombra y realidad.
+**Conclusión**: El estudio adopta la **exégesis** (qué dice el texto) sin comprometerse con los **marcos teológicos** sistemáticos de ninguna tradición. Esto lo hace útil para dialogar con ambas audiencias: los calvinistas verán que se toma en serio la ley moral; los luteranos verán que toma en serio la distinción entre sombra y realidad.
 
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: "Perdón"
+h1Busqueda: "Qué es el perdón bíblico y cómo quita la culpa"
 seoTitle: "Perdón bíblico: qué es y cómo funciona | Crux"
 description: "Qué es el perdón bíblico según 1 Juan 1:9 y Efesios 1:7: Dios quita la culpa y la deuda del pecado mediante la sangre de Cristo y restaura la relación con Él."
 category: "01-fundamentos"
@@ -41,6 +42,11 @@ Dios no "ignora" el pecado. Lo pone sobre Cristo (la cruz) y luego lo quita de t
 | Miqueas 7:19 | *"Arrojará nuestros pecados a las profundidades del mar"* |
 | Colosenses 2:13-14 | Dios eliminó el acta de deuda que había contra nosotros, clavándola en la cruz |
 | Hebreos 10:17 | *"Nunca más me acordaré de sus pecados"* |
+
+## Cómo llegamos a esta conclusión y testimonio histórico
+
+- **Léxico del perdón:** El verbo principal en el Nuevo Testamento es **ἀφίημι** (*aphiēmi*, presente en nuestro [léxico griego](/exegesis/)), cuyo sentido base es «soltar, dejar ir, remitir una deuda». Dios no barre el pecado bajo la alfombra; lo transfiere legalmente a la cruz de Cristo (Col 2:13-14).
+- **Testimonio patrístico:** En los escritos más antiguos fuera del canon, **1 Clemente** (cap. 32, c. 96 d. C., en [la Biblia Patrística](/biblia/)) recuerda que los santos de todos los tiempos no fueron honrados «por sus obras, ni por la justicia que practicaron», sino justificados por Dios mediante la fe y la misericordia.
 
 ## 4. Aplicación práctica
 

@@ -3,7 +3,7 @@ title: "¿Puede un hijo de Dios mejorar por su conducta el regalo de ser hijo de
 h1Busqueda: "¿Puede un cristiano dejar de ser hijo de Dios?"
 category: "01-fundamentos"
 subcategory: "Salvación"
-description: "No puedes ser más hijo de lo que ya eres, la filiación se recibe completa al creer en Cristo (1 Juan 3:1)."
+description: "Qué enseña Gálatas 4:4-7 y Romanos 8:15-17 sobre la adopción filial: eres hijo desde el nuevo nacimiento y ninguna conducta te hace más adoptado."
 passage: "1 Juan 3:1"
 tags: ["fundamento", "doctrina/soteriologia"]
 aliases: []
@@ -63,6 +63,8 @@ updated: "2026-09-26"
 1. ¿Vives como hijo o como esclavo?
 2. ¿Crees que Dios te acepta menos cuando fallas?
 3. ¿Puedes llamar "Abba, Padre" con confianza?
+
+> **Lectura complementaria:** Este estudio se centra en la adopción (*huiothesia*). Para las objeciones pasaje por pasaje sobre la pérdida de la salvación, consulta [La salvación no se pierde (refutación bíblica)](/estudio/01-fundamentos--18-la-salvacion-no-se-pierde/).
 
 ## 5. Conclusión en una frase
 

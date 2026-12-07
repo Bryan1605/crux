@@ -1,20 +1,23 @@
 ---
 title: "Judas Tadeo — El apóstol de los tres nombres"
+h1Busqueda: "Quién fue Judas Tadeo en la Biblia: Tadeo, Judas de Santiago y su pregunta"
 category: "03-personajes"
 subcategory: "Apostoles"
-description: "Pocos apóstoles plantean un problema de identidad tan enredado. En el NT este hombre recibe tres designaciones distintas, y la relación entre ellas no está dicha en el texto: [Estudio]"
+description: "Estudio bíblico de Judas Tadeo: examen textual de sus tres nombres en Mateo, Marcos, Lucas y Hechos, y su única pregunta registrada en Juan 14:22."
 passage: "Juan 14:22-24"
 tags: ["personaje/apostol", "estudio"]
 aliases: ["Judas Tadeo", "Tadeo", "Judas hijo de Santiago", "Lebeo"]
 published: "2026-09-26"
-updated: "2026-09-26"
+updated: "2026-12-06"
 ---
 
 # 12. Judas Tadeo — El apóstol de los tres nombres
 
+> **Ficha biográfica interactiva:** explora la cronología histórica, citas patrísticas y escenas ilustradas de **Judas Tadeo** en [su perfil completo](/estudio/personajes/judas-tadeo/).
+
 ## 1. Identificación: el problema del nombre
 
-Pocos apóstoles plantean un problema de identidad tan enredado. En el NT este hombre recibe **tres designaciones distintas**, y la relación entre ellas **no está dicha en el texto**: `[Estudio]`
+Pocos apóstoles plantean un problema de identidad tan enredado. En el NT este hombre recibe **tres designaciones distintas**, y la relación entre ellas **no está dicha en el texto**:
 
 | Lista | Nombre usado | Línea |
 |:---|:---|:---|
@@ -28,28 +31,28 @@ La identificación tradicional une las tres: **Tadeo = Judas hijo de Santiago = 
 
 ### 1.1 Las variantes textuales: Lebeo
 
-La propia NTV aclara el problema en una nota al pie de Mateo 10:3. La marca `[bw]` dice: "**Otros manuscritos dicen Lebeo; incluso otros dicen Lebeo, a quien se llama Tadeo**". `[NTV]`
+La propia NTV aclara el problema en una nota al pie de Mateo 10:3. La marca `[bw]` dice: "**Otros manuscritos dicen Lebeo; incluso otros dicen Lebeo, a quien se llama Tadeo**".
 
-Es decir: los manuscritos griegos no coinciden. Unos leen "Tadeo", otros "Lebeo", otros "Lebeo, a quien se llama Tadeo". La NTV opta por "Tadeo" en el texto y consigna las variantes. `[NTV]`
+Es decir: los manuscritos griegos no coinciden. Unos leen "Tadeo", otros "Lebeo", otros "Lebeo, a quien se llama Tadeo". La NTV opta por "Tadeo" en el texto y consigna las variantes.
 
-Los tres nombres que circulan son, entonces: **Tadeo**, **Lebeo** y **Judas**. `[Estudio]`
+Los tres nombres que circulan son, entonces: **Tadeo**, **Lebeo** y **Judas**.
 
 ### 1.2 El otro Judas: el hermano del Señor
 
-Aquí está la dificultad mayor. Los evangelios nombran a los **hermanos de Jesús**: `[NTV]`
+Aquí está la dificultad mayor. Los evangelios nombran a los **hermanos de Jesús**:
 
 | Texto | Nombres | Línea |
 |:---|:---|:---|
 | Mateo 13:55 | "Santiago, José, Simón y **Judas**" | 64108 |
 | Marcos 6:3 | "Santiago, José, **Judas** y Simón" | 66017-66018 |
 
-Y la carta de Judas (Judas 1:1) se firma: "**Yo, Judas, esclavo de Jesucristo y hermano de Santiago**". `[NTV]`
+Y la carta de Judas (Judas 1:1) se firma: "**Yo, Judas, esclavo de Jesucristo y hermano de Santiago**".
 
-Como el "Santiago" más famoso de la iglesia primitiva es **Santiago el Justo, hermano del Señor** (Gálatas 1:19), surge la pregunta: ¿el autor de la carta es el **apóstol Judas**, o **Judas el hermano del Señor**? El NT **no lo resuelve**. `[Estudio]`
+Como el "Santiago" más famoso de la iglesia primitiva es **Santiago el Justo, hermano del Señor** (Gálatas 1:19), surge la pregunta: ¿el autor de la carta es el **apóstol Judas**, o **Judas el hermano del Señor**? El NT **no lo resuelve**.
 
 ### 1.3 Los Judases del NT
 
-Para orientarse, conviene ver que "Judas" era un nombre común: `[NTV]`
+Para orientarse, conviene ver que "Judas" era un nombre común:
 
 | Personaje | Pasajes | Quién es |
 |:---|:---|:---|
@@ -61,11 +64,11 @@ Para orientarse, conviene ver que "Judas" era un nombre común: `[NTV]`
 
 ### 1.4 Trampa metodológica: la patrística local
 
-La patrística recogida localmente (`Biblia_Patristica_Completa.md`) **no contiene ni una sola mención** de "Tadeo", "Lebeo" ni de este apóstol. `[Estudio]`
+La patrística recogida localmente (`Biblia_Patristica_Completa.md`) **no contiene ni una sola mención** de "Tadeo", "Lebeo" ni de este apóstol.
 
-Hay, sin embargo, una **trampa**: el archivo incluye bajo el encabezado "**Fragmento 3 - Sobre Judas**" (línea 1057) la frase: "Judas anduvo en este mundo como un ejemplo de impiedad". `[Estudio]`
+Hay, sin embargo, una **trampa**: el archivo incluye bajo el encabezado "**Fragmento 3 - Sobre Judas**" (línea 1057) la frase: "Judas anduvo en este mundo como un ejemplo de impiedad".
 
-Ese fragmento de Papías **no habla de Judas Tadeo**: se refiere a **Judas Iscariote** (es el testimonio sobre su muerte que recoge Eusebio). **No debe usarse** como fuente sobre este apóstol. `[Estudio]`
+Ese fragmento de Papías **no habla de Judas Tadeo**: se refiere a **Judas Iscariote** (es el testimonio sobre su muerte que recoge Eusebio). **No debe usarse** como fuente sobre este apóstol.
 
 ## 2. Historia
 
@@ -73,17 +76,17 @@ Ese fragmento de Papías **no habla de Judas Tadeo**: se refiere a **Judas Iscar
 
 En el cuarto evangelio, durante la última cena, este Judas **interrumpe con una pregunta**:
 
-> "**Judas (no Judas Iscariote, sino el otro discípulo con el mismo nombre) le dijo: —Señor, ¿por qué te darás a conocer sólo a nosotros y no al mundo en general?**" (Juan 14:22) `[NTV]`
+> "**Judas (no Judas Iscariote, sino el otro discípulo con el mismo nombre) le dijo: —Señor, ¿por qué te darás a conocer sólo a nosotros y no al mundo en general?**" (Juan 14:22)
 
 Jesús responde con una de las declaraciones más altas del evangelio:
 
-> "**Todos los que me aman harán lo que yo diga. Mi Padre los amará, y vendremos para vivir con cada uno de ellos.** El que no me ama no me obedece." (Juan 14:23-24) `[NTV]`
+> "**Todos los que me aman harán lo que yo diga. Mi Padre los amará, y vendremos para vivir con cada uno de ellos.** El que no me ama no me obedece." (Juan 14:23-24)
 
-El texto **no** vuelve a mencionarlo después de la cena. `[Estudio]`
+El texto **no** vuelve a mencionarlo después de la cena.
 
 ### 2.2 Los silencios
 
-A diferencia de otros apóstoles, Judas Tadeo **no** aparece en: `[Estudio]`
+A diferencia de otros apóstoles, Judas Tadeo **no** aparece en:
 
 - Getsemaní (solo Pedro, Santiago y Juan: Mateo 26:37)
 - La crucifixión (solo Juan se nombra: Juan 19:26)
@@ -91,15 +94,15 @@ A diferencia de otros apóstoles, Judas Tadeo **no** aparece en: `[Estudio]`
 - El mar de Tiberias (siete discípulos: Juan 21:2)
 - Ningún relato de misión, viaje o predicación
 
-Solo está **en las listas** y **en Hechos 1:13**, entre los once del aposento alto. `[NTV]`
+Solo está **en las listas** y **en Hechos 1:13**, entre los once del aposento alto.
 
 ## 3. Misión
 
-La misión de Judas Tadeo según el NT: `[Estudio]`
+La misión de Judas Tadeo según el NT:
 
-1. **Ser uno de los Doce** — elegido por Jesús (Lucas 6:13-16) `[NTV]`
-2. **Preguntar** en la cena, provocando la respuesta sobre la inhabitación (Juan 14:22-23) `[NTV]`
-3. **Perseverar en oración** antes de Pentecostés (Hechos 1:13-14) `[NTV]`
+1. **Ser uno de los Doce** — elegido por Jesús (Lucas 6:13-16)
+2. **Preguntar** en la cena, provocando la respuesta sobre la inhabitación (Juan 14:22-23)
+3. **Perseverar en oración** antes de Pentecostés (Hechos 1:13-14)
 
 **Si** se acepta la identificación tradicional con el autor de la carta de Judas, hay una cuarta misión: **escribir** una de las cartas más breves del NT (25 versículos). Esto se estudia aparte en la carta de Judas. `[Tradición]`
 
@@ -117,11 +120,11 @@ Su pregunta provoca una declaración **única** sobre la relación entre Cristo,
 | "Mi Padre los amará" | El Padre responde al amor por el Hijo |
 | "**vendremos para vivir con cada uno de ellos**" | Inhabitación: el Padre y el Hijo vienen juntos a morar |
 
-Es uno de los textos más explícitos del NT sobre la **morada de Dios en el creyente**, y nace de una pregunta de este apóstol. `[Estudio]`
+Es uno de los textos más explícitos del NT sobre la **morada de Dios en el creyente**, y nace de una pregunta de este apóstol.
 
 ### 4.2 Desde la carta (si es el autor)
 
-La carta de Judas presenta a Cristo con títulos muy definidos: `[NTV]`
+La carta de Judas presenta a Cristo con títulos muy definidos:
 
 | Título | Versículo |
 |:---|:---|
@@ -154,9 +157,9 @@ La carta de Judas presenta a Cristo con títulos muy definidos: `[NTV]`
 
 ### 6.1 Síntesis
 
-Judas Tadeo es **el apóstol que plantea más preguntas que datos**: tres nombres en circulación (Tadeo, Lebeo, Judas), dos identificaciones posibles (el apóstol o el hermano del Señor) y una sola escena en todo el NT. `[Estudio]`
+Judas Tadeo es **el apóstol que plantea más preguntas que datos**: tres nombres en circulación (Tadeo, Lebeo, Judas), dos identificaciones posibles (el apóstol o el hermano del Señor) y una sola escena en todo el NT.
 
-Su único diálogo registrado —la pregunta de Juan 14:22— provoca una de las declaraciones más altas del evangelio: **el Padre y el Hijo vienen a morar en quien los ama**. `[NTV]`
+Su único diálogo registrado —la pregunta de Juan 14:22— provoca una de las declaraciones más altas del evangelio: **el Padre y el Hijo vienen a morar en quien los ama**.
 
 ### 6.2 Puntos para profundizar
 
@@ -170,9 +173,9 @@ Su único diálogo registrado —la pregunta de Juan 14:22— provoca una de las
 
 ### 6.3 Dudas abiertas
 
-- **¿Es el mismo que Lebeo?** El NT no lo dice; la nota de la NTV solo registra la variante manuscrita. `[Estudio]`
-- **¿Es el mismo que el "Judas" hermano de Jesús?** No se resuelve con el NT. La carta se firma "hermano de Santiago", lo que al menos lo vincula con el círculo de Santiago el Justo. `[Estudio]`
-- **¿Escribió la carta de Judas?** Discutido; ver la página de la carta. `[Estudio]`
+- **¿Es el mismo que Lebeo?** El NT no lo dice; la nota de la NTV solo registra la variante manuscrita.
+- **¿Es el mismo que el "Judas" hermano de Jesús?** No se resuelve con el NT. La carta se firma "hermano de Santiago", lo que al menos lo vincula con el círculo de Santiago el Justo.
+- **¿Escribió la carta de Judas?** Discutido; ver la página de la carta.
 - **Su muerte.** La Biblia no informa. La patrística local **no lo menciona** y el único "Fragmento sobre Judas" del archivo se refiere a Iscariote. `[Tradición]`
 
 ## Fuentes

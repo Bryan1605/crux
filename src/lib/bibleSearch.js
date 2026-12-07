@@ -106,7 +106,7 @@ export function buildRecords({ witness, bookId, bookName, chapters }) {
  */
 export function recordsFromIndex(index, books) {
   const records = [];
-  for (const witness of ['codex', 'ntv']) {
+  for (const witness of ['codex', 'ntv', 'web']) {
     const byBook = index?.[witness];
     if (!byBook) continue;
     for (const book of books) {

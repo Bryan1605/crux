@@ -32,7 +32,7 @@ El ser humano está compuesto por **cuerpo, alma y espíritu**. Esta visión tri
 
 ### Hebreos 4:12 — División de alma y espíritu
 
-**"Más cortante que cualquier espádo... penetrando hasta el punto de dividir alma y espíritu"** — la palabra de Dios puede distinguir entre alma y espíritu, lo que sugiere que son realidades distintas, no solo sinónimos.
+**"Más cortante que cualquier espada... penetrando hasta el punto de dividir alma y espíritu"** — la palabra de Dios puede distinguir entre alma y espíritu, lo que sugiere que son realidades distintas, no solo sinónimos.
 
 ### Génesis 2:7 — El origen del ser humano
 
@@ -80,6 +80,11 @@ El ser humano está compuesto por **cuerpo, alma y espíritu**. Esta visión tri
 | Romanos 8:10-11 | Cuerpo muerto, espíritu vivo, cuerpo prometido a la resurrección |
 | Santiago 2:26 | "El cuerpo sin espíritu está muerto" — el espíritu es esencial |
 | Mateo 10:28 | "Temen a quien puede destruir tanto el alma como el cuerpo en el infierno" |
+
+## Cómo llegamos a esta conclusión y testimonio histórico
+
+- **Unidad psicosomática frente a todo dualismo pagano:** Ya se sintetice al ser humano en clave **dicotómica** (dimensión material / cuerpo e inmaterial / alma-espíritu) o **tricótoma** (alma-mente y espíritu como funciones diferenciadas en 1 Ts 5:23 y He 4:12), la Biblia rechaza la idea griega o gnóstica de que el cuerpo sea una cárcel despreciable.
+- **Testimonio patrístico:** **Ireneo de Lyon** (*Contra las herejías* I.22 y Libro V, en [la Biblia Patrística](/biblia/)) refutó a los sectarios que despreciaban la materia y negaban la salvación corporal, recordando que Dios formó al hombre en unidad y que el mismo cuerpo mortal será levantado en la resurrección final.
 
 ## 4. Aplicación práctica
 

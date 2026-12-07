@@ -1,127 +1,166 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
-import { useLocation } from 'react-router-dom';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import anunciosStatic from '../../../content/anuncios.json';
+import versiculosStatic from '../../../content/versiculos.json';
 import { useSite } from '../../lib/site';
-
-import BendingMarquee from '../BendingMarquee/BendingMarquee';
 
 import './MarqueeBar.css';
 
+const BAR_HEIGHT = 34;
+
 /**
- * Barra fija superior, encima del menú, en todas las rutas: anuncios importantes + un versículo
- * aleatorio que se renueva en cada carga y en cada cambio de ruta.
- * Al cerrarla (✕) se oculta durante la visita actual y reaparece al recargar la página.
- * En dev, los datos vienen de /api/content/anuncios y /api/content/versiculos.
- * En build, se importan estáticamente desde content/.
+ * Barra superior fija sobre la navegación con avisos editoriales y un versículo.
+ * Importa los datos de forma síncrona para montar desde el primer pintado con
+ * `--marquee-h: 34px` (cero salto vertical CLS), calcula dinámicamente el número
+ * de repeticiones para evitar huecos vacíos en pantallas anchas y conserva el
+ * desplazamiento continuo al navegar entre rutas.
  */
 export default function MarqueeBar() {
-  const site = useSite();
-  const { marquee } = site;
-  const location = useLocation();
+  const { marquee } = useSite();
   const barRef = useRef(null);
+  const viewportRef = useRef(null);
+  const probeRef = useRef(null);
 
-  // Estado para datos dinámicos (dev) o estáticos (build)
-  const [anuncios, setAnuncios] = useState(null);
-  const [versiculos, setVersiculos] = useState(null);
-  const [loaded, setLoaded] = useState(false);
-
-  // Cargar datos
-  useEffect(() => {
-    let mounted = true;
-    async function load() {
-      if (import.meta.env.DEV) {
-        try {
-          const [aRes, vRes] = await Promise.all([
-            fetch('/api/content/anuncios'),
-            fetch('/api/content/versiculos')
-          ]);
-          if (mounted) {
-            const aData = await aRes.json();
-            const vData = await vRes.json();
-            setAnuncios(JSON.parse(aData.raw || '{}'));
-            setVersiculos(JSON.parse(vData.raw || '[]'));
-            setLoaded(true);
-          }
-        } catch {
-          setLoaded(true);
-        }
-      } else {
-        // En build, importar estáticamente
-        const aMod = await import('../../../content/anuncios.json');
-        const vMod = await import('../../../content/versiculos.json');
-        if (mounted) {
-          setAnuncios(aMod.default);
-          setVersiculos(vMod.default);
-          setLoaded(true);
-        }
-      }
-    }
-    load();
-    return () => { mounted = false; };
-  }, []);
-
-  const pickVerse = () => {
-    if (!Array.isArray(versiculos) || versiculos.length === 0) return '';
-    return versiculos[Math.floor(Math.random() * versiculos.length)];
-  };
-
+  const [anuncios, setAnuncios] = useState(anunciosStatic);
+  const [versiculos, setVersiculos] = useState(versiculosStatic);
   const [closed, setClosed] = useState(false);
-  const [verse, setVerse] = useState(pickVerse);
+  const [copies, setCopies] = useState(4);
+  const [durationSec, setDurationSec] = useState(32);
 
+  // Versículo fijo por sesión de carga (no reinicia al navegar entre páginas).
+  const [verseSlot] = useState(() => {
+    if (!Array.isArray(versiculosStatic) || versiculosStatic.length === 0) return 0;
+    return Math.floor(Math.random() * versiculosStatic.length);
+  });
+
+  // En desarrollo refresca sin desmontar la barra si se edita desde /admin.
   useEffect(() => {
-    setVerse(pickVerse());
-    // pickVerse cambia con los datos; se recalcula al navegar y al cargar datos
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [location.pathname, versiculos]);
+    if (!import.meta.env.DEV) return undefined;
+    let alive = true;
+    Promise.all([fetch('/api/content/anuncios'), fetch('/api/content/versiculos')])
+      .then(async ([aRes, vRes]) => {
+        if (!alive) return;
+        const aData = await aRes.json();
+        const vData = await vRes.json();
+        if (!alive) return;
+        setAnuncios(JSON.parse(aData.raw || '{}'));
+        setVersiculos(JSON.parse(vData.raw || '[]'));
+      })
+      .catch(() => {
+        /* mantiene la importación estática */
+      });
+    return () => {
+      alive = false;
+    };
+  }, []);
 
   const enabled = anuncios?.enabled !== false && marquee.enabled;
   const dismissable = anuncios?.dismissable !== false && marquee.dismissable;
+  const rawSep = String(marquee.separator || '✝').trim();
+  const separator = `\u00A0\u00A0${rawSep}\u00A0\u00A0`;
+  const speed = Number(marquee.speed) > 0 ? Number(marquee.speed) : 42;
 
-  const items = useMemo(() => {
-    if (!loaded) return [];
+  const activeVerse =
+    Array.isArray(versiculos) && versiculos.length > 0
+      ? versiculos[verseSlot % versiculos.length]
+      : '';
+
+  const phrase = useMemo(() => {
     const announce = Array.isArray(anuncios?.items) ? anuncios.items.filter(Boolean) : [];
-    return [...announce, verse].filter(Boolean);
-  }, [verse, loaded, anuncios]);
+    return [...announce, activeVerse].filter(Boolean).join(separator) || 'Crux';
+  }, [anuncios, activeVerse, separator]);
 
-  // La altura de la barra se publica como `--marquee-h` (y como padding
-  // superior del body) para que ni el menú ni las páginas queden tapados. Las dependencias
-  // incluyen `loaded` e `items.length`: en la primera pasada la barra aún no
-  // está montada (h = 0) y sin reevaluar se quedaba clavada en 0px para siempre.
-  useEffect(() => {
-    if (!enabled || closed || !loaded || items.length === 0) {
+  const run = `${phrase}${separator}`;
+  const visible = enabled && !closed && phrase.length > 0;
+
+  // Reserva inmediata de altura en el DOM para evitar CLS en el primer paint.
+  useLayoutEffect(() => {
+    if (!visible) {
       document.body.style.paddingTop = '';
       document.documentElement.style.removeProperty('--marquee-h');
       return undefined;
     }
-    const apply = () => {
-      const h = barRef.current?.offsetHeight || 0;
+
+    const syncHeight = () => {
+      const h = barRef.current?.offsetHeight || BAR_HEIGHT;
       document.body.style.paddingTop = `${h}px`;
       document.documentElement.style.setProperty('--marquee-h', `${h}px`);
     };
-    apply();
-    const ro = new ResizeObserver(apply);
-    if (barRef.current) ro.observe(barRef.current);
+
+    syncHeight();
+    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(syncHeight) : null;
+    if (ro && barRef.current) ro.observe(barRef.current);
+
     return () => {
-      ro.disconnect();
+      ro?.disconnect();
       document.body.style.paddingTop = '';
       document.documentElement.style.removeProperty('--marquee-h');
     };
-  }, [enabled, closed, loaded, items.length]);
+  }, [visible]);
 
-  // `closed` debe cortar el render: si no, el ✕ guarda la preferencia pero la
-  // barra sigue pintada (era el bug de "no se puede cerrar la marquesina").
-  if (!enabled || closed || !loaded || items.length === 0) return null;
+  // Mide una única unidad e iguala ambas mitades del carril sin huecos negros.
+  useLayoutEffect(() => {
+    if (!visible) return undefined;
+
+    const measure = () => {
+      const vp = viewportRef.current;
+      const probe = probeRef.current;
+      if (!vp || !probe) return;
+      const stageW = vp.clientWidth;
+      const unitW = probe.getBoundingClientRect().width;
+      if (!stageW || !unitW) return;
+
+      const nextCopies = Math.max(2, Math.ceil((stageW + 240) / Math.max(120, unitW)));
+      const halfW = unitW * nextCopies;
+      const nextDuration = Math.max(8, Number((halfW / speed).toFixed(2)));
+
+      setCopies(prev => (prev === nextCopies ? prev : nextCopies));
+      setDurationSec(prev => (prev === nextDuration ? prev : nextDuration));
+    };
+
+    measure();
+    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(measure) : null;
+    if (ro && viewportRef.current) ro.observe(viewportRef.current);
+    if (document.fonts?.ready) document.fonts.ready.then(measure).catch(() => {});
+
+    return () => ro?.disconnect();
+  }, [visible, run, speed]);
+
+  if (!visible) return null;
+
+  const units = Array.from({ length: copies }, (_, i) => i);
 
   return (
     <aside className="marquee-bar" ref={barRef} aria-label="Avisos y versículo">
-      <BendingMarquee
-        items={items}
-        speed={marquee.speed}
-        separator={marquee.separator}
-        fontSize={13}
-        height={34}
-        bend={0}
-        bandColor="#0a0a0b"
-      />
+      <p className="sr-only">{phrase}</p>
+
+      <div className="marquee-bar__viewport" ref={viewportRef} aria-hidden="true">
+        <span className="marquee-bar__probe" ref={probeRef}>
+          {run}
+        </span>
+
+        <div
+          className="marquee-bar__track"
+          style={{ '--mb-duration': `${durationSec}s` }}
+        >
+          <div className="marquee-bar__half">
+            {units.map(idx => (
+              <span className="marquee-bar__unit" key={`a-${idx}`}>
+                {run}
+              </span>
+            ))}
+          </div>
+          <div className="marquee-bar__half">
+            {units.map(idx => (
+              <span className="marquee-bar__unit" key={`b-${idx}`}>
+                {run}
+              </span>
+            ))}
+          </div>
+        </div>
+
+        <p className="marquee-bar__static">{phrase}</p>
+      </div>
+
       {dismissable && (
         <button
           type="button"
@@ -129,7 +168,7 @@ export default function MarqueeBar() {
           aria-label="Cerrar aviso"
           onClick={() => setClosed(true)}
         >
-          ✕
+          <span aria-hidden="true">✕</span>
         </button>
       )}
     </aside>

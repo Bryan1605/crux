@@ -1,5 +1,6 @@
 ---
 title: "Apologética"
+h1Busqueda: "Qué es la apologética cristiana según 1 Pedro 3:15"
 category: "01-fundamentos"
 subcategory: "Soberanía y misión"
 description: "La apologética es la defensa razonada de la fe cristiana ante las objeciones, preguntas y ataques de incrédulos y herejes (1 Pedro 3:15)."

@@ -1,8 +1,9 @@
 ---
 title: "La Fe"
+h1Busqueda: "Qué es la fe bíblica según Hebreos 11"
 category: "01-fundamentos"
 subcategory: "Vida cristiana"
-description: "La fe no es \"creer sin pruebas\" ni \"desear algo intensamente\" (Hebreos 11:1)."
+description: "Qué es la fe bíblica según Hebreos 11:1 y Romanos 10:17: no optimismo ciego, sino confianza firme en las promesas verificables de Dios en Cristo."
 passage: "Hebreos 11:1"
 tags: ["fundamento", "vida-cristiana"]
 aliases: []

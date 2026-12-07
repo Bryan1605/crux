@@ -1,13 +1,14 @@
 ---
 title: "Síntesis — Los 7 patrones comunes"
+h1Busqueda: "Qué tienen en común las sectas nacidas en Estados Unidos"
 category: "06-apologetica"
 subcategory: "Origenes Usa"
-description: "La Primera Enmienda (1791) eliminó la religión establecida, creando el primer \"libre mercado\" religioso del mundo (Hebreos 13:9)."
+description: "Síntesis de 7 patrones sectarios tras la Primera Enmienda (1791): revelación nueva, profecías fallidas e instrumentos bíblicos en Hebreos 13:9."
 passage: "Hebreos 13:9"
 tags: ["apologetica/sintesis", "origen/usa"]
 aliases: ["Síntesis de orígenes estadounidenses", "7 patrones de sectas"]
 published: "2026-09-13"
-updated: "2026-09-13"
+updated: "2026-12-06"
 ---
 
 > Todos los movimientos de esta carpeta comparten el mismo ADN: nacieron del "mercado libre religioso" estadounidense y se caracterizan por una revelación nueva, una profecía fallida reinterpretada y una autoridad inapelable.
@@ -52,10 +53,10 @@ Frente a cada fundador que dice traer "revelación nueva", la Biblia da las mism
 
 ## 5. Cómo usar esta serie
 
-1. **Lee cada archivo con su contexto histórico**: nada de estos movimientos se entiende sin su "ADN americano".
-2. **Usa el mapa de parentesco** (ver `_index.md`) para ubicar la doctrina que te preguntan: casi siempre proviene de un avivamiento o de una profecía fallida.
-3. **Responder con la Biblia y con la historia**: muestra el patrón (revelación nueva → profecía fallida → reinterpretación) en cada grupo.
-4. **Predica el evangelio, no la polémica**: la conclusión de toda la serie es que solo Cristo es la Palabra definitiva (Heb 1:1-2).
+1. **Lee cada archivo con su contexto histórico**: ninguno de estos movimientos se entiende sin su «ADN americano».
+2. **Usa la ruta de la serie** y los fascículos mayores ([Adventismo](/apologetica/adventismo/) y [Dispensacionalismo](/apologetica/dispensacionalismo/)) para ubicar cualquier doctrina en su linaje histórico.
+3. **Responde con la Biblia y con la historia**: muestra el patrón (revelación nueva → profecía fallida → reinterpretación) en cada grupo.
+4. **Predica el evangelio, no la polémica**: la conclusión de toda la serie es que solo Cristo es la Palabra definitiva (Heb 1:1-2; Gá 1:6-9; 1 Jn 4:1-3).
 
 ## 6. Conclusión
 

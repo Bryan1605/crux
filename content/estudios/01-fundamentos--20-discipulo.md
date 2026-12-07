@@ -1,8 +1,9 @@
 ---
 title: "Discípulo"
+h1Busqueda: "Qué es un verdadero discípulo de Jesús"
 category: "01-fundamentos"
 subcategory: "Identidad y servicio"
-description: "Un discípulo es un seguidor de Jesús que aprende de Él para vivir como Él (Mateo 28:19-20)."
+description: "Qué implica ser discípulo de Jesús en Mateo 28:19-20 y Lucas 9:23: aprender del Maestro, obedecer su Palabra y formar a otros en el camino."
 passage: "Mateo 28:19-20"
 tags: ["fundamento"]
 aliases: []

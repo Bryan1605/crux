@@ -1,13 +1,14 @@
 ---
 title: "El siervo inútil"
+h1Busqueda: "Qué significa ser siervos inútiles en Lucas 17:7-10"
 category: "09-parabolas"
 subcategory: "Vida Cristiana"
-description: "Esta parábola es exclusiva de Lucas. El contexto inmediato (Lc 17:1-6) trata el escándalo, el perdón ilimitado y la fe como grano de mostaza."
+description: "Exégesis de Lucas 17:7-10 sobre el siervo que solo cumple su deber: humildad ante Dios que descarta cualquier pretensión de acumular méritos."
 passage: "Lucas 17:7-10"
 tags: ["parabola", "vida-cristiana"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica

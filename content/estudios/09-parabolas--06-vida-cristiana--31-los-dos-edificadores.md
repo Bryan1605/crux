@@ -1,13 +1,14 @@
 ---
-title: "Los dos edificadores"
+title: "Los Dos Edificadores"
+h1Busqueda: "Qué significa la parábola de los dos edificadores sobre la roca y la arena"
 category: "09-parabolas"
 subcategory: "Vida Cristiana"
-description: "Esta parábola cierra el Sermón del Monte (Mateo) y el Sermón de la Llanura (Lucas) (Mateo 7:24-27)."
+description: "Exégesis de Mateo 7:24-27 sobre edificar sobre roca o arena: obediencia perseverante a la palabra de Cristo ante las pruebas y el juicio final."
 passage: "Mateo 7:24-27"
-tags: ["parabola", "vida-cristiana"]
-aliases: []
+tags: ["parabola", "vida-cristiana", "juicio"]
+aliases: ["Casa sobre la roca", "Mateo 7:24-27"]
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica
@@ -20,7 +21,7 @@ updated: "2026-09-05"
 Esta parábola cierra el Sermón del Monte (Mateo) y el Sermón de la Llanura (Lucas). En Palestina, las casas de campesinos se construían con barro y piedra; las de rico, con bloques de caliza. Las crecidas del invierno eran comunes en el valle del Kidrón y otras zonas. Construir sobre roca requería excavar hasta encontrar la base sólida, práctica conocida en la ingeniería del antiguo Israel.
 
 ## 3. Texto bíblico (NTV)
-> «Así que todo el que escuche estas palabras mías y las obedezca será como un hombre prudente que construyó su casa sobre la roca. Llovieron grandes torrentes, soplaron vientos violentos y golpearon contra la casa; pero no se derrumbó porque estaba cimentada sobre la roca. Pero todo el que escuche estas palabras mías y no las obedezca será como un insensato que construyó su casa sobre la arena. Llovieron grandes torrentes, soplaron vientos violentos y golpearon contra la casa; y esta se derrumbó completamente. ¡Qué terrible fue su caída!» (Mt 7:24-27 NTV).
+> **Mateo 7:24-27** — «"Todo el que escucha mi enseñanza y la sigue es sabio, como la persona que construye su casa sobre una roca sólida. 25 Aunque llueva a cántaros y suban las aguas de la inundación y los vientos golpeen contra esa casa, no se vendrá abajo porque está construida sobre un lecho de roca. 26 Sin embargo, el que oye mi enseñanza y no la obedece es un necio, como la persona que construye su casa sobre la arena. 27 Cuando vengan las lluvias y lleguen las inundaciones y los vientos golpeen contra esa casa, se derrumbará con un gran estruendo"».
 
 ## 4. Exégesis
 ### La fundación (θεμέλιος / themelios)
@@ -56,4 +57,4 @@ Identifica hoy una enseñanza de Jesús que conoces pero no practicas. Ponte en 
 La obediencia a la Palabra de Cristo es el único cimiento que resiste el juicio.
 
 ## 10. Para memorizar
-«Así que todo el que escuche estas palabras mías y las obedezca será como un hombre prudente que construyó su casa sobre la roca.» — Mateo 7:24 (NTV)
+> «Todo el que escucha mi enseñanza y la sigue es sabio, como la persona que construye su casa sobre una roca sólida» (Mateo 7:24, NTV).

@@ -1,13 +1,14 @@
 ---
 title: "Contar el costo"
+h1Busqueda: "Qué enseña Jesús sobre calcular el costo del discipulado en Lucas 14:28-33"
 category: "09-parabolas"
 subcategory: "Vida Cristiana"
-description: "Jesús habla en casa de un fariseo (Lc 14:1) durante un banquete (Lucas 14:28-33)."
+description: "Exégesis de Lucas 14:28-33 sobre el constructor de la torre y el rey en campaña: el costo real, consciente y total de seguir a Jesucristo."
 passage: "Lucas 14:28-33"
 tags: ["parabola", "vida-cristiana"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica

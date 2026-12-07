@@ -58,6 +58,11 @@ Justificación no es "Dios te ayuda a ser justo". Es **Dios te declara justo** c
 | Filipenses 3:9 | Justicia que viene de Dios por la fe |
 | 2 Corintios 5:21 | Cristo fue hecho pecado para que seamos justicia en Él |
 
+## Cómo llegamos a esta conclusión y testimonio histórico
+
+- **Léxico y coherencia canónica:** El sustantivo **δικαιοσύνη** (*dikaiosynē*, ver [léxico](/exegesis/)) y el verbo *dikaioō* tienen sentido **forense** en Pablo: declarar justo en el tribunal de Dios al creyente por la obediencia de Cristo (Ro 3:24-28). Cuando Santiago 2 pregunta si una fe muerta justifica, evalúa la **autenticidad** de la profesión delante de los hombres, no la causa legal de la salvación delante de Dios.
+- **Testimonio patrístico:** Ya en el siglo I, **1 Clemente** (cap. 32, en [la Biblia Patrística](/biblia/)) confesó literalmente: *«no somos justificados por nosotros mismos, ni por nuestra propia sabiduría... ni las obras que hemos hecho con santidad de corazón; sino por aquella fe por la cual el Dios omnipotente ha justificado desde el principio a todos los hombres»*.
+
 ## 4. Aplicación práctica
 
 **¿Por qué es tan importante la justificación?**

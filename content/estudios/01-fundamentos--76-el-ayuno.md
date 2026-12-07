@@ -1,5 +1,6 @@
 ---
 title: "El Ayuno"
+h1Busqueda: "Qué es el ayuno bíblico y cuál es su propósito"
 category: "01-fundamentos"
 subcategory: "Vida cristiana"
 description: "El ayuno es la abstinencia voluntaria de comida (u otras cosas) con un propósito espiritual: buscar a Dios con mayor intensidad (Mateo 6:16-18)."
@@ -25,7 +26,7 @@ El ayuno es la **abstinencia voluntaria de comida** (u otras cosas) con un prop�
 
 ### Tipos de ayuno bíblico
 1. **Ayuno total**: sin comida ni agua (3 días — Ex 34:28, 40 días — Dt 9:9)
-2. **Ayuno parcial**: sin comida pero con agua (常见)
+2. **Ayuno parcial**: sin comida pero con agua (práctica común)
 3. **Ayuno de alimentos selectivos**: "no comí carne ni vino" (Dn 10:3)
 4. **Ayuno de activities**: "ayunar del mundo" — no necesariamente sin comida
 

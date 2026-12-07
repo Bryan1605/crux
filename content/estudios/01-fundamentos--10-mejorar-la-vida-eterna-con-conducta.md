@@ -3,7 +3,7 @@ title: "¿Puede mejorar un hijo de Dios por su conducta el regalo de la Vida Ete
 h1Busqueda: "¿Se puede mejorar o perder la vida eterna por las obras?"
 category: "01-fundamentos"
 subcategory: "Salvación"
-description: "La vida eterna no se mejora, no se aumenta, no se pierde, se recibe completa por fe en Cristo y punto (Juan 10:28)."
+description: "Según Juan 5:24 y 10:28, la vida eterna comienza hoy por la fe en Cristo como don presente e irrevocable que no aumenta ni disminuye con méritos."
 passage: "Juan 10:28"
 tags: ["fundamento", "doctrina/soteriologia"]
 aliases: []
@@ -61,9 +61,11 @@ updated: "2026-09-26"
 2. ¿Tu conducta te hace dudar de tu salvación? Recuerda: la salvación es por fe, no por obras.
 3. ¿Vives con la seguridad de que tu vida eterna está segura en Cristo?
 
+> **Lectura complementaria:** Este estudio profundiza en la posesión presente de la vida eterna (*zōē aiōnios*, Jn 5:24). Para el examen de pasajes de advertencia, ver [La salvación no se pierde (refutación bíblica)](/estudio/01-fundamentos--18-la-salvacion-no-se-pierde/).
+
 ## 5. Conclusión en una frase
 
-La vida eterna no se mejora, no se aumenta, no se pierde — se recibe completa por fe en Cristo y punto.
+La vida eterna no se mejora, no se aumenta ni se pierde: se recibe completa hoy por fe en Cristo como don irrevocable de Dios.
 
 ## 6. Para memorizar
 

@@ -1,5 +1,6 @@
 ---
 title: "Evangelizar / Hablar de Cristo en el día a día"
+h1Busqueda: "Cómo compartir el evangelio en la vida cotidiana"
 category: "01-fundamentos"
 subcategory: "Soberanía y misión"
 description: "Evangelizar es compartir el evangelio de Jesucristo con la vida y con las palabras en la vida cotidiana (Colosenses 4:5-6)."
@@ -36,7 +37,7 @@ Evangelizar es compartir el evangelio de Jesucristo **con la vida y con las pala
 
 **"Siempre preparados para responder"** — **ἕτοιμοι ἀεί** (*hetoimoi aei*): estar siempre listos, no improvisar. Prepararse es conocer la Palabra y la persona.
 
-**"Con mansedumbre y respetuosa"** — **πραΰτητος καὶ φόβου** (repite la frase de Colosenses): mansedumbre (no吾) y respeto (no arrogancia).
+**"Con mansedumbre y respetuosa"** — **πραΰτητος καὶ φόβου** (repite la frase de Colosenses): mansedumbre (no dureza) y respeto (no arrogancia).
 
 **"Con buena conciencia"** — la vida del creyente debe respaldar sus palabras. Evangelismo sin vida es hipocresía.
 

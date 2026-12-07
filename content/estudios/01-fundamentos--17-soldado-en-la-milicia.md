@@ -1,5 +1,6 @@
 ---
 title: "Soldado en la milicia"
+h1Busqueda: "Qué significa ser soldado en la milicia de Cristo"
 category: "01-fundamentos"
 subcategory: "Identidad y servicio"
 description: "Un soldado en la milicia de Dios es un creyente que soporta dificultades con disciplina para cumplir la misión que Cristo le encomendó (2 Timoteo 2:3-4)."

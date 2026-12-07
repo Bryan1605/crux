@@ -1,13 +1,14 @@
 ---
 title: "Las Minas"
+h1Busqueda: "Qué enseña la parábola de las diez minas en Lucas 19:12-27"
 category: "09-parabolas"
 subcategory: "Mayordomia"
-description: "Pero los ciudadanos de su país lo odiaron y enviaron una embajada detrás de él diciendo: \"No queremos que este hombre reine sobre nosotros.\"."
+description: "Exégesis de Lucas 19:12-27 sobre las diez minas y el rey rechazado: fidelidad laboriosa de los siervos en el Reino mientras aguardan el juicio."
 passage: "Lucas 19:12-27"
 tags: ["parabola", "mayordomia"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica
@@ -70,7 +71,7 @@ Esta es una de las parábolas más abiertamente **políticas** de Jesús. El rei
 ## 8. Aplicación práctica
 - Todos tenemos la misma mina: el evangelio. La pregunta es qué hacemos con ella
 - No excuses tu inactividad con el miedo a equivocarte
-- El siervo que enterra su mina pierde lo que tenía — la fe sin obras muere (St 2:26)
+- El siervo que entierra su mina pierde lo que tenía — la fe sin obras muere (St 2:26)
 - Busca multiplicar: comparte, enseña, invierte en otros
 
 ## 9. Conclusión en una frase

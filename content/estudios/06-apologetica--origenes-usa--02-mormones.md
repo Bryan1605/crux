@@ -1,5 +1,6 @@
 ---
 title: "Mormonismo — Joseph Smith y el Libro de Mormón"
+h1Busqueda: "Qué enseñan los mormones y cómo contradice la Biblia"
 seoTitle: "Mormonismo: Joseph Smith ante la Biblia | Crux"
 description: "Examen de Joseph Smith y el Libro de Mormón a la luz de Gálatas 1:8-9 y Deuteronomio 13:1-4: contraste entre el cristianismo bíblico y la nueva revelación."
 category: "06-apologetica"
@@ -8,7 +9,7 @@ passage: "Deuteronomio 13:1-4"
 tags: ["apologetica/secta", "origen/usa", "mormones"]
 aliases: ["Mormonismo", "Santos de los Últimos Días", "SUD", "Joseph Smith"]
 published: "2026-09-13"
-updated: "2026-09-13"
+updated: "2026-12-06"
 ---
 
 # 2. Mormonismo — Joseph Smith y el Libro de Mormón
@@ -75,7 +76,7 @@ En ese ambiente, Smith presentó su visión como una **"restauración"** de la i
 ## 5. Conexiones y parentesco
 
 - 01. Testigos de Jehová — ambos nacen del restauracionismo estadounidense del XIX, añaden profetas modernos a la revelación y reinterpretan textos proféticos.
-- 03. Adventismo — ambos surgen del revivalsimo del Burned-Over District y de fechas proféticas reinterpretadas tras el fracaso.
+- 03. Adventismo — ambos surgen del revivalismo del Burned-Over District y de fechas proféticas reinterpretadas tras el fracaso.
 - 04. Unicitarios — comparten el origen en el fervor restauracionista aunque divergen en la doctrina de Dios.
 - 05. Raíces hebreas — ambos proponen "restaurar" una práctica de iglesia primitiva que, dicen, se perdió.
 - 06. Teología de la Prosperidad — comparten la lógica de "gobierno de Dios sobre lo material/temporal" aplicada a un pueblo elegido.
@@ -95,7 +96,9 @@ Los misioneros mormones llegaron a la región desde **1945-1950** (Brasil y Méx
 
 **2. El testimonio de Moroni queda excluido por Gálatas.** El ángel que supuestamente reveló las planchas no vino a proclamar el evangelio de la gracia, sino un sistema de obras, ritos y grados de gloria. Pablo es tajante: *"Lo que digo es sorprendente: si alguien viene a ustedes predicando un evangelio diferente del que ya les predicamos —aunque se trate de un ángel del cielo—, ¡sea maldito! Lo repito: si alguien les predica un evangelio diferente del que ya recibieron, ¡sea maldito!"* (Gálatas 1:8-9, NTV). Aun un ángel no puede anular la revelación de Cristo y los apóstoles.
 
-**3. "Dios fue hombre" niega al Dios único.** La exaltación de Lorenzo Snow queda refutada por el monoteísmo radical de Isaías: *"¡Ustedes son mis testigos! —declara el Señor—, y mi siervo, a quien elegí. Yo soy el Señor desde el principio y después de mí no habrá otro. Aparte de mí, no hay otro Dios"* (Isaías 44:6, NTV). Y la divinización del hombre contradice su trascendencia: *"Yo soy el Señor. Ese es mi nombre. A nadie más le daré mi gloria"* (Isaías 42:8, NTV).
+**3. «Dios fue hombre» y el sermón *King Follett* (1844) niegan al Dios único.** En el funeral de King Follett en Nauvoo (abril de 1844), Joseph Smith enseñó abiertamente que Dios mismo fue antes un hombre y que los fieles pueden progresar hasta convertirse en dioses —doctrina resumida después en el pareado de Lorenzo Snow (*«Como es el hombre ahora, Dios fue una vez; como es Dios ahora, el hombre puede llegar a ser»*)—. Ese politeísmo progresivo queda refutado por el monoteísmo absoluto de Isaías: *"¡Ustedes son mis testigos! —declara el Señor—, y mi siervo, a quien elegí. Yo soy el Señor desde el principio y después de mí no habrá otro. Aparte de mí, no hay otro Dios"* (Isaías 44:6; 43:10, NTV). Y la divinización del hombre contradice su trascendencia: *"Yo soy el Señor. Ese es mi nombre. A nadie más le daré mi gloria"* (Isaías 42:8, NTV).
+
+**3b. La brecha histórica y arqueológica del Libro de Mormón.** A diferencia de los Evangelios y Hechos —confirmados por inscripciones, geografía verificable y centenares de testigos contemporáneos—, el *Libro de Mormón* sitúa civilizaciones hebreas masivas en América (nefitas, lamanitas, jareditas) con acero, caballos, carros y monedas que carecen de respaldo arqueológico o genético independiente, y cuyos textos del Libro de Abraham (1835–1842) resultaron ser papiros funerarios egipcios comunes (*Libro de los Alientos*) traducidos de manera ficticia.
 
 **4. Dios es Espíritu e inmutable.** La idea de un Dios que progresó de hombre presupone cambio y corporeidad: *"Dios es espíritu, por eso los que lo adoran deben adorarlo en espíritu y en verdad"* (Juan 4:24, NTV). Además, *"Yo, el Señor, no cambio"* (Malaquías 3:6, NTV); un Dios que "progresa" sería mutable y, por tanto, no sería Dios.
 
@@ -120,9 +123,8 @@ Los misioneros mormones llegaron a la región desde **1945-1950** (Brasil y Méx
 
 ## 9. Fuentes
 
-- Bill of Rights Institute, "The Mormon Trail" (contexto del Burned-Over District): https://billofrightsinstitute.org/essays/the-mormon-trail
-- Wikipedia, "Joseph Smith": https://es.wikipedia.org/wiki/Joseph_Smith
-- Wikipedia, "Libro de Mormón": https://es.wikipedia.org/wiki/Libro_de_Morm%C3%B3n
-- Wikipedia, "Burned-Over District": https://en.wikipedia.org/wiki/Burned-over_district
-- Wikipedia, "Orden de exterminio mormón": https://es.wikipedia.org/wiki/Orden_de_exterminio_morm%C3%B3n
-- Sitio oficial de la Iglesia de Jesucristo de los Santos de los Últimos Días: https://www.churchofjesuschrist.org
+- Fawn M. Brodie, *No Man Knows My History: The Life of Joseph Smith* (Vintage Books, 1945/1971).
+- Richard Lyman Bushman, *Joseph Smith: Rough Stone Rolling* (Alfred A. Knopf, 2005).
+- Charles M. Larson, *By His Own Hand Upon Papyrus: A New Look at the Joseph Smith Papyri* (Institute for Religious Research, 1992).
+- Gálatas 1:8-9; Deuteronomio 13:1-4; Isaías 43:10; 44:6; 45:5; Efesios 2:8-9; Apocalipsis 22:18-19 (NTV).
+- Sitio oficial de la Iglesia de Jesucristo de los Santos de los Últimos Días (para citas primarias doctrinales): https://www.churchofjesuschrist.org

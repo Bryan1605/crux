@@ -1,5 +1,6 @@
 ---
 title: "Arrepentimiento"
+h1Busqueda: "Qué es el arrepentimiento bíblico verdadero"
 seoTitle: "Arrepentimiento bíblico: metanoia y fruto | Crux"
 description: "Significado de metanoia en Lucas 13:3 y Hechos 26:20: por qué el arrepentimiento bíblico es un cambio de mente hacia Dios con fruto visible, no penitencia."
 category: "01-fundamentos"
@@ -58,6 +59,11 @@ Juan Bautista no aceptaba palabras vacías. Exigía **evidencia**. μετάνο�
 | Lucas 13:3 | *"Si no se arrepienten, ustedes también morirán"* |
 | Lucas 15:7 | *"Hay más alegría en el cielo por un pecador que se arrepiente"* |
 | Mateo 3:8 | *"Produzcan frutos que demuestren su arrepentimiento"* |
+
+## Cómo llegamos a esta conclusión y testimonio histórico
+
+- **Léxico del arrepentimiento:** El Nuevo Testamento distingue entre **μεταμέλομαι** (*metamelomai*, simple remordimiento emocional por las consecuencias, como en Judas en Mt 27:3) y **μετάνοια** (*metanoia*), que designa un giro profundo de mente, afectos y lealtad desde los ídolos hacia el Dios vivo (1 Ts 1:9; Hch 26:20).
+- **Testimonio histórico:** Cuando las primeras versiones latinas vertieron *metanoia* como *paenitentia*, algunos redujeron el término a actos externos de castigo. Ya **Tertuliano** (*De Paenitentia*, en [la Biblia Patrística](/biblia/)) advertía que el arrepentimiento cristiano verdadero no es una teatralidad vacía ni un regateo de méritos, sino humillación real del corazón ante Dios que produce cambio de vida.
 
 ## 4. Aplicación práctica
 

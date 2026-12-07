@@ -1,13 +1,14 @@
 ---
 title: "Refutación Doctrinal — Shincheonji vs. La Biblia"
+h1Busqueda: "12 errores doctrinales de Shincheonji refutados con la Biblia"
 category: "06-apologetica"
 subcategory: "Shincheonji"
-description: "Contraste punto por punto entre la doctrina de Shincheonji (extraída del Curso Virtual de Teología) y las Escrituras (basado en la NTV). 12 puntos de refutación con análisis exegético."
+description: "Contraste punto por punto en 12 tesis clave entre el Curso Virtual de Shincheonji y la Biblia (NTV): gracia, mediación única de Cristo y Apocalipsis."
 passage: "Efesios 2:8-9"
 tags: ["shincheonji/refutacion", "apologetica/contraste", "doctrina/biblica"]
 aliases: ["Refutación doctrinal Shincheonji", "Contraste bíblico Shincheonji"]
 published: "2026-09-26"
-updated: "2026-09-26"
+updated: "2026-12-06"
 ---
 
 # Refutación Doctrinal — Shincheonji vs. La Biblia
@@ -125,12 +126,11 @@ Shincheonji cita este versículo para proteger su doctrina, pero son ellos quien
 
 ## Conexiones
 
-- Análisis Doctrinal — contexto del curso y hermenéutica
-- Los Cuatro Campos — refutación específica del punto 3
-- La Parábola del Fuego — refutación específica del punto 4
-- Perdón — la doctrina bíblica del perdón vs. las 3 condiciones
-- ¿La conducta mejora la salvación? — gracia vs. obras
-- La salvación no se pierde — seguridad eterna vs. sistema de méritos
+- [Dossier principal: 100 preguntas sobre Shincheonji](/apologetica/shincheonji/) — respuestas al curso completo y textos griegos.
+- [Los Cuatro Campos](/estudio/06-apologetica--shincheonji--los-cuatro-campos/) — refutación específica del punto 3.
+- [La Parábola del Fuego](/estudio/06-apologetica--shincheonji--la-parabola-del-fuego/) — refutación específica del punto 4.
+- [¿La conducta mejora la salvación?](/estudio/01-fundamentos--10-mejorar-la-vida-eterna-con-conducta/) — gracia frente a sistema de méritos.
+- [La salvación no se pierde](/estudio/01-fundamentos--18-la-salvacion-no-se-pierde/) — seguridad eterna en Cristo frente al control sectario.
 
 ---
 

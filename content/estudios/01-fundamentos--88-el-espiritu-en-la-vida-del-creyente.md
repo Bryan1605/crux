@@ -1,5 +1,6 @@
 ---
 title: "El Espíritu en la vida del creyente"
+h1Busqueda: "Cómo obra el Espíritu Santo en el creyente cada día"
 category: "01-fundamentos"
 subcategory: "Espíritu Santo"
 description: "El Espíritu Santo habita permanentemente en todo creyente desde el momento de la conversión, y su ministerio es guiar, convencer, consolar, interceder y transformar."

@@ -1,8 +1,9 @@
 ---
 title: "El Amor de Dios"
+h1Busqueda: "Cómo describe la Biblia el amor de Dios"
 category: "01-fundamentos"
 subcategory: "Vida cristiana"
-description: "El amor de Dios no es un sentimiento tierno ni una emoción pasajera (1 Juan 4:8-10)."
+description: "Qué revela 1 Juan 4:8-10 sobre el amor de Dios (agapē): amor sacrificial de pacto demostrado históricamente en la entrega de su Hijo."
 passage: "1 Juan 4:8-10"
 tags: ["fundamento", "vida-cristiana"]
 aliases: []

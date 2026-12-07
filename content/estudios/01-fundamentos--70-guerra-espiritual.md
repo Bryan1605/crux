@@ -1,5 +1,6 @@
 ---
 title: "Guerra Espiritual"
+h1Busqueda: "Cómo describe la Biblia la guerra espiritual del creyente"
 category: "01-fundamentos"
 subcategory: "Vida cristiana"
 description: "La guerra espiritual es la realidad de que existen fuerzas demoníacas organizadas que se oponen a Dios y a Su pueblo (Efesios 6:10-18)."

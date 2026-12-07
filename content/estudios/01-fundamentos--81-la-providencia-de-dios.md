@@ -1,8 +1,9 @@
 ---
 title: "La Providencia de Dios"
+h1Busqueda: "Qué es la providencia soberana de Dios"
 category: "01-fundamentos"
 subcategory: "Soberanía y misión"
-description: "La providencia de Dios es el gobierno soberano de Dios sobre todas las cosas para que cumplan Su propósito. No es una fuerza impersonal ni \"suerte\"."
+description: "Qué es la providencia de Dios según Romanos 8:28 y Génesis 50:20: gobierno soberano y continuo del Creador sobre toda la historia y creación."
 passage: "Romanos 8:28"
 tags: ["fundamento", "otros"]
 aliases: []
@@ -32,7 +33,7 @@ El NT describe la providencia con varios conceptos:
 **2. Los reinos**: "el corazón del rey está en la mano del Señor; como corriente de agua, lo dirige hacia donde quiere" (Pb 21:1)
 **3. Las circunstancias**: "yo hago prosperar y yo hago fracasar" (1 S 2:7)
 **4. Los enemigos**: "Satanás fue derrotado por medio de la cruz" (Col 2:15)
-**5. Las decisiones humanas**: "los hombres caminaron según su硬心" pero Dios usó eso para Su propósito (Ex 4:21, Ro 9:17-18)
+**5. Las decisiones humanas**: "los hombres caminaron según la dureza de su corazón" pero Dios usó eso para Su propósito (Ex 4:21, Ro 9:17-18)
 
 ### ¿Cómo funciona la providencia con el libre albedrío?
 **Filipenses 2:12-13** — *"Ocuparse en su salvación con temor y temblor, porque es Dios quien obra en ustedes tanto el querer como el hacer, para cumplir su buena voluntad."*

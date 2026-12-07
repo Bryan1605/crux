@@ -181,6 +181,11 @@ La resurrección es la derrota definitiva de la muerte. El último enemigo ha si
 
 ---
 
+## Cómo llegamos a esta conclusión y testimonio histórico
+
+- **Hecho histórico y cuerpo transformado:** Los cuatro Evangelios y 1 Corintios 15:3-8 anclan la fe cristiana en una tumba vacía verificable y en apariciones corporales múltiples —ante mujeres, ante los Doce y ante más de quinientos testigos— que transformaron a discípulos temerosos en apóstoles dispuestos al martirio.
+- **Testimonio patrístico:** **Ignacio de Antioquía** (*Carta a los Tralianos* cap. 9, en [la Biblia Patrística](/biblia/)) confiesa que Cristo *«verdaderamente resucitó de entre los muertos, vivificándole su Padre»* como primicia de nuestra propia resurrección; y **Justino Mártir** (*Primera Apología* caps. 50–52) señala que tras verlo resucitado y ascendido, los apóstoles vencieron el miedo y llevaron el evangelio a las naciones.
+
 ## 6. Aplicación práctica
 
 **¿Qué significa la resurrección para tu vida diaria?**

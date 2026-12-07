@@ -1,8 +1,9 @@
 ---
 title: "Mayordomía Cristiana"
+h1Busqueda: "Qué es la mayordomía cristiana ante Dios"
 category: "01-fundamentos"
 subcategory: "Vida cristiana"
-description: "La mayordomía cristiana es el principio de que todo lo que tenemos pertenece a Dios y nosotros somos administradores responsables: nuestro tiempo."
+description: "Qué enseña 1 Pedro 4:10 sobre la mayordomía cristiana: administrar tiempo, dones y bienes como fideicomiso recibido de Dios para su gloria."
 passage: "1 Pedro 4:10"
 tags: ["fundamento", "vida-cristiana"]
 aliases: []
@@ -74,7 +75,7 @@ La mayordomía cristiana es el **principio de que todo lo que tenemos pertenece 
 2. **Dale primero a Dios**: el diezmo y la ofrenda son prioritarios
 3. **Usa tus dones**: no los entierres como el siervo inútil (Mt 25:26)
 4. **Vive con generosidad**: "den y se les dará" (Lc 6:38)
-5. **Rinde cuentas**:有一天 tendrás que dar cuentas (He 4:13)
+5. **Rinde cuentas**: algún día tendrás que dar cuentas (He 4:13)
 
 **Errores comunes:**
 - **"El dinero es mío"**: lo que tienes viene de Dios

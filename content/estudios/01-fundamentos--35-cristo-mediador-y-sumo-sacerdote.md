@@ -1,8 +1,9 @@
 ---
 title: "Cristo como Mediador y Sumo Sacerdote"
+h1Busqueda: "Por qué Cristo es el único Mediador y Sumo Sacerdote"
 category: "01-fundamentos"
 subcategory: "Cristo"
-description: "Cristo es nuestro Mediador porque es el único puente entre Dios y los hombres (1 Timoteo 2:5-6)."
+description: "Por qué Cristo es el único Mediador y Sumo Sacerdote según 1 Timoteo 2:5-6 y Hebreos 4:14-16: acceso directo al Padre por su sacrificio perfecto."
 passage: "1 Timoteo 2:5-6"
 tags: ["fundamento", "doctrina/cristologia"]
 aliases: []

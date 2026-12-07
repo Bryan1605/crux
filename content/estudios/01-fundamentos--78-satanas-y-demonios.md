@@ -1,8 +1,9 @@
 ---
 title: "Satanás y Demonios"
+h1Busqueda: "Qué enseña la Biblia sobre Satanás y los demonios"
 category: "01-fundamentos"
 subcategory: "Mundo espiritual"
-description: "Satanás es un ángel caído, la cabeza de una rebelión contra Dios, que junto con un tercio de los ángeles que cayeron con él, busca engañar (1 Pedro 5:8)."
+description: "Qué enseña 1 Pedro 5:8 y Colosenses 2:15 sobre Satanás y los demonios: ángeles caídos activos bajo el límite soberano del Cristo victorioso."
 passage: "1 Pedro 5:8"
 tags: ["fundamento", "angelologia"]
 aliases: []

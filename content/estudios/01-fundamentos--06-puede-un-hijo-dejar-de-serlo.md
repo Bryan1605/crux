@@ -68,6 +68,13 @@ Juan no dice "los creyentes pueden perder la salvación". Dice que **los que se 
 2. ¿Crees que Jesús puede perder a los que el Padre le dio? (Jn 6:39)
 3. ¿Vives con miedo de perder tu salvación o con la confianza de que Dios te guarda?
 
+> **Lectura complementaria:** Para el desarrollo exegético paso a paso frente a los textos de advertencia y las objeciones más citadas, consulta [La salvación no se pierde (refutación bíblica)](/estudio/01-fundamentos--18-la-salvacion-no-se-pierde/).
+
+## Otras lecturas y objeciones
+
+- **La postura condicional (tradición arminiana y wesleyana):** Señala advertencias severas como Hebreos 6:4-6, Hebreos 10:26-29, Gálatas 5:4 y 2 Pedro 2:20-22. Desde esa lectura, el libre albedrío humano puede repudiar después una fe inicial auténtica y perder la filiación recibida.
+- **Respuesta exegética desde nuestra tradición:** La teología evangélica reformada toma con entera seriedad esas advertencias sin vaciar las promesas absolutas de Juan 10:28-29 y Romanos 8:38-39. En la Escritura existen dos realidades distintas: la **adhesión visible** al pueblo del pacto (quienes prueban el mensaje sin nacer de nuevo, cf. 1 Jn 2:19; Mt 13:20-21) y la **regeneración salvífica** sellada por el Espíritu (Ef 1:13-14; Fil 1:6). Las advertencias no describen a regenerados fracasando, sino que funcionan como **medios reales** con los que Dios preserva a los suyos en el temor reverente y desenmascara la apostasía de quienes nunca pertenecieron a Cristo.
+
 ## 5. Conclusión en una frase
 
 Si la salvación dependiera de ti para mantenerse, se perdería; como depende de Dios, es eternamente segura.

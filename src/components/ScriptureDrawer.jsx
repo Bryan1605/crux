@@ -68,7 +68,7 @@ export default function ScriptureDrawer({ passageRef, onClose }) {
   const isFullChapter = !passageRef.verses;
   const visibleItems = isFullChapter && !expandedChapter ? allItems.slice(0, 12) : allItems;
   const exegesisHref = data?.book?.testament === 'AT' && !data?.hasGreek
-    ? `/hebreo?libro=${passageRef.bookId}&cap=${passageRef.chapter}`
+    ? `/biblia/hebreo?libro=${passageRef.bookId}&cap=${passageRef.chapter}`
     : `/exegesis?libro=${passageRef.bookId}&cap=${passageRef.chapter}`;
   const ntvHref = `/biblia/ntv?libro=${passageRef.bookId}&cap=${passageRef.chapter}`;
 

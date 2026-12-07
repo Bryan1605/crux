@@ -1,13 +1,14 @@
 ---
 title: "El Juez Inicuo"
+h1Busqueda: "Qué enseña la parábola del juez inicuo y la viuda en Lucas 18:1-8"
 category: "09-parabolas"
 subcategory: "Oracion"
-description: "En el sistema judicial del primer siglo, los jueces (gr. κριτής, krites) eran autoridades civiles, no sacerdotales. La viuda (gr (Lucas 18:1-8)."
+description: "Exégesis de Lucas 18:1-8 sobre la viuda persistente y el juez injusto: por qué los elegidos deben orar siempre y no desanimarse en la espera."
 passage: "Lucas 18:1-8"
 tags: ["parabola", "oracion", "perseverancia", "justicia", "luke"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica

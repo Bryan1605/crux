@@ -1,13 +1,14 @@
 ---
 title: "Vino nuevo en odres nuevos"
+h1Busqueda: "Qué significa vino nuevo en odres nuevos en Mateo 9:16-17"
 category: "09-parabolas"
 subcategory: "Vida Cristiana"
-description: "Los tres sinópticos sitúan esta parábola en el contexto de la llamada de Leví (Mateo) y el debate sobre el ayuno (Mateo 9:16-17)."
+description: "Exégesis de Mateo 9:16-17 sobre el remiendo y el vino nuevo: por qué el Nuevo Pacto de Cristo no cabe dentro de los moldes del legalismo fariseo."
 passage: "Mateo 9:16-17"
 tags: ["parabola", "vida-cristiana"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica

@@ -1,13 +1,14 @@
 ---
 title: "El escriba instruido"
+h1Busqueda: "Qué significa la parábola del escriba instruido en Mateo 13:51-52"
 category: "09-parabolas"
 subcategory: "Vida Cristiana"
-description: "Mateo sitúa esta parábola al final del discurso en parábolas (cap. 13) (Mateo 13:51-52)."
+description: "Exégesis de Mateo 13:51-52 sobre el escriba discipulado en el Reino que saca tesoros nuevos y viejos: unidad del Antiguo y Nuevo Testamento."
 passage: "Mateo 13:51-52"
 tags: ["parabola", "vida-cristiana"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica

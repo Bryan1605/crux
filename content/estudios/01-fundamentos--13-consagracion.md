@@ -1,8 +1,9 @@
 ---
 title: "Consagración"
+h1Busqueda: "Qué significa consagrarse a Dios según Romanos 12"
 category: "01-fundamentos"
 subcategory: "Santificación"
-description: "Consagración es el acto de dedicar toda la vida a Dios como respuesta a Su misericordia (Romanos 12:1)."
+description: "Cómo se vive la consagración cristiana según Romanos 12:1-2: ofrecer toda la vida a Dios como respuesta voluntaria a su misericordia en Cristo."
 passage: "Romanos 12:1"
 tags: ["fundamento"]
 aliases: []

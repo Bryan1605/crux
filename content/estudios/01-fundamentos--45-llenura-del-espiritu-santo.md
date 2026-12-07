@@ -1,5 +1,6 @@
 ---
 title: "Llenura del Espíritu Santo"
+h1Busqueda: "Qué significa estar lleno del Espíritu Santo"
 category: "01-fundamentos"
 subcategory: "Espíritu Santo"
 description: "La llenura del Espíritu Santo es la sumisión continua de la vida del creyente al control del Espíritu (Efesios 5:18)."

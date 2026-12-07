@@ -3,9 +3,12 @@ import { Link } from 'react-router-dom';
 import { MotionConfig, motion, useScroll, useSpring } from 'motion/react';
 
 import { ntvPath, parsePassage } from '../../data/exegesis';
-import { FUNDAMENTOS_BLOQUES, FUNDAMENTOS_PUNTOS } from '../../data/fundamentosDoctrina';
+import { STUDIES } from '../../data/estudios';
+import { FUNDAMENTOS_BLOQUES, FUNDAMENTOS_PUNTOS, FUNDAMENTOS_SLUG } from '../../data/fundamentosDoctrina';
 import { assetUrl } from '../../lib/assets';
+import { findPlainBibleRefs } from '../../lib/bibleRefs';
 import AuthorByline from '../AuthorByline';
+import ScriptureDrawer from '../ScriptureDrawer';
 
 import './FundamentosShowcase.css';
 
@@ -74,16 +77,33 @@ function CruxEmblem() {
   );
 }
 
-/** Cita NTV estilizada con enlace directo al capítulo/versículo en el lector NTV. */
-function VerseBlock({ verse }) {
+function resolveDrawerRef(refStr) {
+  return findPlainBibleRefs(refStr, { allowCommaChapterVerse: true })[0]?.ref || null;
+}
+
+/** Cita NTV estilizada que abre el pasaje en ScriptureDrawer (o enlaza al lector NTV). */
+function VerseBlock({ verse, onOpenRef }) {
   const parsed = useMemo(() => parsePassage(verse.ref), [verse.ref]);
+  const drawerRef = useMemo(() => resolveDrawerRef(verse.ref), [verse.ref]);
   const href = parsed ? ntvPath(parsed) : null;
 
   return (
     <blockquote className="fund-verse">
       <p className="fund-verse__meta">
         <span className="fund-verse__source">NTV</span>
-        {href ? (
+        {drawerRef && onOpenRef ? (
+          <button
+            type="button"
+            className="fund-verse__ref fund-verse__ref--btn"
+            onClick={() => onOpenRef(drawerRef)}
+            aria-label={`Abrir ${verse.ref} en NTV y texto original`}
+          >
+            <span>{verse.ref}</span>
+            <span className="fund-verse__arrow" aria-hidden="true">
+              ↗
+            </span>
+          </button>
+        ) : href ? (
           <Link
             className="fund-verse__ref"
             to={href}
@@ -104,12 +124,13 @@ function VerseBlock({ verse }) {
 }
 
 /** Cuerpo específico de cada punto según su tipo doctrinal. */
-function PointSpecialContent({ punto }) {
+function PointSpecialContent({ punto, onOpenRef }) {
   if (punto.layout === 'salvation-grid' && punto.salvationItems) {
     return (
       <div className="fund-salvation-grid" role="list" aria-label="Cinco liberaciones del creyente">
         {punto.salvationItems.map((item, idx) => {
           const parsed = parsePassage(item.ref);
+          const drawerRef = resolveDrawerRef(item.ref);
           const href = parsed ? ntvPath(parsed) : null;
           return (
             <motion.div
@@ -127,7 +148,16 @@ function PointSpecialContent({ punto }) {
               <h4 className="fund-salvation-item__title">{item.title}</h4>
               <p className="fund-salvation-item__quote">«{item.quote}»</p>
               <p className="fund-salvation-item__ref-wrap">
-                {href ? (
+                {drawerRef && onOpenRef ? (
+                  <button
+                    type="button"
+                    className="fund-salvation-item__ref fund-salvation-item__ref--btn"
+                    onClick={() => onOpenRef(drawerRef)}
+                    aria-label={`Abrir ${item.ref} en NTV y texto original`}
+                  >
+                    {item.ref} <span aria-hidden="true">↗</span>
+                  </button>
+                ) : href ? (
                   <Link className="fund-salvation-item__ref" to={href}>
                     {item.ref} <span aria-hidden="true">↗</span>
                   </Link>
@@ -147,7 +177,7 @@ function PointSpecialContent({ punto }) {
       {punto.verses?.length > 0 && (
         <div className="fund-verses">
           {punto.verses.map(v => (
-            <VerseBlock key={`${punto.id}-${v.ref}`} verse={v} />
+            <VerseBlock key={`${punto.id}-${v.ref}`} verse={v} onOpenRef={onOpenRef} />
           ))}
         </div>
       )}
@@ -198,6 +228,7 @@ function PointSpecialContent({ punto }) {
           <ol className="fund-steps__list">
             {punto.steps.map((step, idx) => {
               const parsed = step.ref ? parsePassage(step.ref) : null;
+              const drawerRef = step.ref ? resolveDrawerRef(step.ref) : null;
               const href = parsed ? ntvPath(parsed) : null;
               return (
                 <li key={step.label} className="fund-steps__item">
@@ -209,7 +240,15 @@ function PointSpecialContent({ punto }) {
                     {step.ref && (
                       <>
                         {' '}
-                        {href ? (
+                        {drawerRef && onOpenRef ? (
+                          <button
+                            type="button"
+                            className="fund-inline-ref fund-inline-ref--btn"
+                            onClick={() => onOpenRef(drawerRef)}
+                          >
+                            ({step.ref})
+                          </button>
+                        ) : href ? (
                           <Link className="fund-inline-ref" to={href}>
                             ({step.ref})
                           </Link>
@@ -384,6 +423,7 @@ export default function FundamentosShowcase({ study }) {
   const { scrollYProgress } = useScroll();
   const scaleX = useSpring(scrollYProgress, { stiffness: 220, damping: 32, restDelta: 0.001 });
   const [activeAnchor, setActiveAnchor] = useState('punto-01');
+  const [activeRef, setActiveRef] = useState(null);
   const clickLockRef = useRef(0);
 
   const groupedBlocks = useMemo(
@@ -394,6 +434,19 @@ export default function FundamentosShowcase({ study }) {
       })),
     []
   );
+
+  const subcategoryMap = useMemo(() => {
+    const groups = new Map();
+    const list = STUDIES.filter(
+      s => s.category === '01-fundamentos' && s.slug !== FUNDAMENTOS_SLUG
+    );
+    for (const item of list) {
+      const key = item.subcategory || 'General';
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(item);
+    }
+    return Array.from(groups.entries()).map(([name, items]) => ({ name, items }));
+  }, []);
 
   // Scrollspy sobre los 20 puntos y el mapa doctrinal.
   useEffect(() => {
@@ -621,13 +674,13 @@ export default function FundamentosShowcase({ study }) {
 
                       {punto.lead && <p className="fund-card__lead">{punto.lead}</p>}
 
-                      <PointSpecialContent punto={punto} />
+                      <PointSpecialContent punto={punto} onOpenRef={setActiveRef} />
 
                       {punto.closing && <p className="fund-card__closing">{punto.closing}</p>}
 
                       {punto.studySlug && (
                         <footer className="fund-card__foot">
-                          <Link className="fund-card__more" to={`/estudio/${punto.studySlug}`}>
+                          <Link className="fund-card__more" to={`/estudio/${punto.studySlug}/`}>
                             <span>Profundizar en la ficha completa</span>
                             <span aria-hidden="true">→</span>
                           </Link>
@@ -641,11 +694,57 @@ export default function FundamentosShowcase({ study }) {
 
             <DoctrinalMap onJump={jumpTo} />
 
+            <section id="mapa-fundamentos" className="fund-atlas" aria-labelledby="mapa-fundamentos-titulo">
+              <div className="fund-atlas__head">
+                <p className="eyebrow">Archivo completo</p>
+                <h2 id="mapa-fundamentos-titulo">Mapa completo de Fundamentos</h2>
+                <p className="muted">
+                  Las {subcategoryMap.reduce((sum, g) => sum + g.items.length, 0)} fichas de estudio
+                  individuales organizadas por sus {subcategoryMap.length} subcategorías doctrinales.
+                </p>
+              </div>
+              <div className="fund-atlas__grid">
+                {subcategoryMap.map(group => (
+                  <details className="fund-atlas__group" key={group.name}>
+                    <summary className="fund-atlas__summary">
+                      <span className="fund-atlas__name">{group.name}</span>
+                      <span className="fund-atlas__count">{group.items.length} fichas</span>
+                    </summary>
+                    <ul className="fund-atlas__list">
+                      {group.items.map(item => (
+                        <li key={item.slug}>
+                          <Link to={`/estudio/${item.slug}/`}>
+                            <span>{item.h1Busqueda || item.title}</span>
+                            {item.passage && <span className="fund-atlas__ref">{item.passage}</span>}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </details>
+                ))}
+              </div>
+              <div className="fund-atlas__foot">
+                <Link className="btn btn--ghost" to="/estudio/?cat=01-fundamentos">
+                  Explorar índice completo de Fundamentos →
+                </Link>
+              </div>
+            </section>
+
+            <details className="fund-method">
+              <summary>Nota editorial y método de Crux</summary>
+              <p>
+                Las citas de esta síntesis siguen la Nueva Traducción Viviente (NTV) y pueden abrirse en
+                paralelo con el texto griego o hebreo mediante el lector emergente. El análisis responde a una
+                hermenéutica histórico-gramatical desde la teología evangélica reformada.
+              </p>
+            </details>
+
             <p className="fund-source-note">
               <strong>Referencia:</strong> Todas las citas son de la NTV (Nueva Traducción Viviente).
             </p>
           </div>
         </div>
+        <ScriptureDrawer passageRef={activeRef} onClose={() => setActiveRef(null)} />
       </div>
     </MotionConfig>
   );

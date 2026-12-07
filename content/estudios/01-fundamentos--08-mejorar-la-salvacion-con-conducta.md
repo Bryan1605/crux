@@ -66,6 +66,8 @@ Las buenas obras no son la **causa** de la salvación sino el **propósito** de 
 2. ¿Sirves a Dios por gratitud o por obligación de "ganarte" Su favor?
 3. ¿Descansas en el regalo o estás tratando de mejorarlo?
 
+> **Lectura complementaria:** Para el desarrollo exegético completo contra las objeciones más citadas sobre la seguridad eterna, consulta [La salvación no se pierde (refutación bíblica)](/estudio/01-fundamentos--18-la-salvacion-no-se-pierde/).
+
 ## 5. Conclusión en una frase
 
 La salvación no se mejora con buenas obras porque el regalo de Dios ya es perfecto — se recibe o no se recibe, no se escala.

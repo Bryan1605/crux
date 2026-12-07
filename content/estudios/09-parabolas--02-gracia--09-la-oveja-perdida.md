@@ -1,13 +1,14 @@
 ---
 title: "La Oveja Perdida"
+h1Busqueda: "Qué enseña la parábola de la oveja perdida en Mateo 18 y Lucas 15"
 category: "09-parabolas"
 subcategory: "Gracia"
-description: "Jesús relata esta parábola en dos ocasiones distintas. En Mateo, responde a la pregunta de los discípulos sobre quién es el mayor en el Reino."
+description: "Exégesis de Mateo 18:10-14 y Lucas 15:4-7 sobre el pastor que deja noventa y nueve ovejas en el campo: el gozo de Dios al rescatar al perdido."
 passage: "Mateo 18:10-14"
 tags: ["parabola", "gracia"]
 aliases: []
 published: "2026-09-05"
-updated: "2026-09-05"
+updated: "2026-12-06"
 ---
 
 ## 1. Referencia bíblica
@@ -27,10 +28,10 @@ Jesús relata esta parábola en dos ocasiones distintas. En Mateo, responde a la
 «Supongamos que uno de ustedes tiene cien ovejas y pierde una. ¿No deja las noventa y nueve otras en el campo y va a buscar la que se perdió hasta encontrarla? Y cuando la encuentra, la carga con alegría sobre sus hombros, y llegando a casa, reúne a sus amigos y vecinos y les dice: "¡Alégrense conmigo, porque encontré la oveja que se me había perdido!" Yo les digo que del mismo modo habrá más alegría en el cielo por un solo pecador que se arrepienta que por los noventa y nueve justos que no necesitan arrepentimiento.»
 
 ## 4. Exégesis
-### El_pastor que busca ( searchData:4-6)
+### El pastor que busca (Lucas 15:4-6)
 La palabra griega «ἐκζητεῖ» (ekzetei) implica búsqueda activa y persistente — no buscar pasivamente, sino investigar hasta hallar. El pastor no deja que la oveja vuelva sola; la busca. En la parábola de Lucas, el énfasis está en la iniciativa del pastor; en Mateo, en el valor de la oveja pequeña (μικρῶν τούτων, mikrōn toutōn).
 
-### La_alegría que restaura
+### La alegría que restaura
 El verbo «συγχαίρει» (synchairei) denota celebración comunitaria. No es alegría privada; el pastor invita a otros a alegrarse. Esto refleja la teología del cielo que celebra el arrepentimiento de uno solo (Luke 15:7).
 
 ## 5. Personajes

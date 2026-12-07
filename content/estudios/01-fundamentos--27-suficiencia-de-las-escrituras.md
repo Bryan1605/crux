@@ -47,6 +47,11 @@ La suficiencia de las Escrituras significa que la Biblia **contiene todo lo que 
 | Salmos 119:105 | *"Tu palabra es una lámpara que guía mis pies"* |
 | Deuteronomio 4:2 | *"No añadan ni quiten nada a lo que yo les ordeno"* |
 
+## Cómo llegamos a esta conclusión y testimonio histórico
+
+- **Exégesis de 2 Timoteo 3:16-17:** El participio **ἐξηρτισμένος** (*exērtismenos*, «completamente capacitado / equipado») enseña que la Escritura inspirada basta como norma última para toda doctrina y obra piadosa del pueblo de Dios, sin requerir revelaciones extrabíblicas normativas.
+- **Testimonio patrístico:** Frente a los grupos gnósticos que alegaban poseer tradiciones secretas superiores al texto público, **Ireneo de Lyon** (*Contra las herejías* I.22 y Libro III, c. 180 d. C., en [la Biblia Patrística](/biblia/)) sostuvo que la «regla de la verdad» apostólica está abierta y custodiada en la Ley, los Profetas y los cuatro Evangelios canonizados por la Iglesia.
+
 ## 4. Aplicación práctica
 
 **¿Qué significa que la Escritura es suficiente?**
