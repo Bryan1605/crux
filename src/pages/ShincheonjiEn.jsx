@@ -4,10 +4,12 @@ import data from '../../content/apologetica/shincheonji-preguntas-en.json';
 import clavesData from '../../content/apologetica/shincheonji-claves-en.json';
 import doctrina from '../../content/apologetica/shincheonji-doctrina-en.json';
 import ApologeticaFasciculo from './ApologeticaFasciculo';
+import ShincheonjiGuideEn from './ShincheonjiGuideEn';
+import ShincheonjiTratado from './ShincheonjiTratado';
 
 /*
- * «100 questions for Shincheonji, only with the Bible» (/en/apologetics/shincheonji).
- * English translation of the Shincheonji fascicle using the public-domain WEB.
+ * «100 questions for Shincheonji, only with the Bible» (/en/apologetics/shincheonji/)
+ * + 63 verbatim quotes (/doctrine/) + 6-chapter treatise (/treatise/) + plain-language guide (/guide/).
  */
 const COPY = {
   eyebrow: 'For Shincheonji members and Bible students',
@@ -34,22 +36,42 @@ const COPY = {
   ),
   fuenteExtra: (
     <p>
-      <strong>Full Spanish Treatise & Printable Trifolds:</strong> For extended historical documentation on Lee
-      Man-hee (1957–1984), Hebrew analysis of Isaiah 34:16, Church Fathers (Ireneus, Ignatius, Eusebius, Tertullian),
-      and two printable evangelistic trifolds, see the{' '}
-      <Link to="/apologetica/shincheonji/tratado/">Tratado apologético integral (ES)</Link>.
+      <strong>Full Treatise, Plain-Language Guide &amp; Printable Trifolds:</strong> For extended
+      historical documentation on Lee Man-hee (1957–1984), Hebrew analysis of Isaiah 34:16, Church Fathers
+      (Irenaeus, Ignatius, Eusebius, Tertullian), Francis Turrettini, and two print-ready trifolds, see
+      the <Link to="/en/apologetics/shincheonji/treatise/">Apologetic Treatise (6 Chapters)</Link> or
+      the <Link to="/en/apologetics/shincheonji/guide/">Plain-Language Study Guide</Link>.
     </p>
   )
 };
 
+const TRATADO_EXTRA = {
+  to: '/en/apologetics/shincheonji/treatise/',
+  heroCta: 'Full Apologetic Treatise (6 chapters + trifolds)',
+  chip: 'Full treatise & trifolds →',
+  title: 'Full Apologetic Treatise and 2 Printable Trifolds',
+  summary:
+    'Systematic 6-chapter refutation covering real Korean history (1957–1984), Isaiah 34:16 in Hebrew, patristic parallels with Montanus and Cerinthus, Revelation through Partial Preterism and Francis Turrettini, plus 2 double-sided printable trifolds.',
+  bannerCta: 'Open 6-chapter treatise →',
+  fichaTo: '/en/apologetics/shincheonji/guide/',
+  fichaCta: 'Read plain-language study guide →'
+};
+
 export default function ShincheonjiEn({ routeMode = 'auto' }) {
-  const { bloque } = useParams();
+  const { bloque, capSlug } = useParams();
+  if (routeMode === 'tratado') {
+    return <ShincheonjiTratado capSlug={capSlug || ''} lang="en" />;
+  }
+  if (routeMode === 'guide') {
+    return <ShincheonjiGuideEn />;
+  }
   return (
     <ApologeticaFasciculo
       slug="shincheonji-en"
       data={data}
       clavesData={clavesData}
       doctrina={doctrina}
+      tratadoExtra={TRATADO_EXTRA}
       copy={COPY}
       lang="en"
       altLang={{ label: 'Leer en español', to: '/apologetica/shincheonji/' }}

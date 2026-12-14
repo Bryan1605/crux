@@ -1,0 +1,259 @@
+{
+  "updated": "December 2026",
+  "monograph": {
+    "id": "shincheonji-en",
+    "nombre": "Apologetic Treatise on Shincheonji",
+    "subtitle": "Full 6-chapter refutation with the Codex Sinaiticus, Patristics, Partial Preterism, Turrettini, and 2 printable trifolds",
+    "summary": "Six chapters of historical, exegetical, and pastoral analysis examining Shincheonji and all 63 verbatim quotes from The Creation of Heaven and Earth against fourth-century Greek, the ancient Church, Crux Systematic Theology, and Francis Turrettini.",
+    "pasajeClave": "John 14:16–26 · Hebrews 7:24–25 · Revelation 1:1–4 · Isaiah 34:16 · 2 Corinthians 4:2",
+    "cover": "/img/apologetica/shincheonji.webp",
+    "coverAlt": "Open Greek codex beside seven golden lampstands facing a false closed door in shadows",
+    "chapterCount": 6,
+    "words": 13150,
+    "minutes": 63,
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "chapters": [
+      {
+        "id": "shincheonji-en/01-history-moryak-and-leadership",
+        "urlSlug": "history-moryak-and-leadership",
+        "esSlug": "historia-moryak-y-liderazgo",
+        "code": "Ch. I",
+        "title": "Real History, Moryak Doctrine, and Apologetics of Leadership",
+        "shortTitle": "History & Moryak",
+        "subtitle": "Korean genealogy (1957–1984), covert recruitment funnel, and legal record",
+        "thesis": "Lee Man-hee synthesized doctrines from three earlier Korean sects before 1984, and the covert Moryak method directly contradicts the apostolic transparency of 2 Corinthians 4:2.",
+        "description": "Real history of Shincheonji (1957–1984), analysis of the covert Moryak doctrine, and Lee Man-hee’s legal record examined beside 1 Timothy 3 pastoral standards.",
+        "aidType": "historia-moryak",
+        "witnesses": [
+          "ignacio",
+          "ireneo",
+          "tertuliano"
+        ],
+        "published": "2026-12-14",
+        "updated": "2026-12-14",
+        "file": "/textos/apologetica/shincheonji-en/01-history-moryak-and-leadership.md",
+        "words": 2592,
+        "minutes": 12,
+        "sections": [
+          {
+            "id": "1-from-cheongdo-to-gwacheon-1957-1984-the-korean-lineage-the-course-conceals",
+            "title": "From Cheongdo to Gwacheon (1957–1984): The Korean Lineage the Course Conceals"
+          },
+          {
+            "id": "2-the-doctrine-of-concealment-moryak-and-the-step-by-step-recruitment-funnel",
+            "title": "The Doctrine of Concealment (Moryak) and the Step-by-Step Recruitment Funnel"
+          },
+          {
+            "id": "3-legal-and-organizational-record-1984-2026-procedural-precision-and-biblical-leadership",
+            "title": "Legal and Organizational Record (1984–2026): Procedural Precision and Biblical Leadership"
+          }
+        ]
+      },
+      {
+        "id": "shincheonji-en/02-hermeneutics-parables-and-jjak",
+        "urlSlug": "hermeneutics-parables-and-jjak",
+        "esSlug": "hermeneutica-parabolas-y-jjak",
+        "code": "Ch. II",
+        "title": "Hermeneutical Deconstruction: Parables, Pairing Theory, and Sola Scriptura",
+        "shortTitle": "Parables & Jjak",
+        "subtitle": "Isaiah 34:16 in Hebrew, purpose of parables in Mark 4, and clarity in Turrettini",
+        "thesis": "Isaiah 34:16 depicts desert wildlife inhabiting Edom’s ruins, not hidden paired verses; Christ already explained his parables in the first century (Mark 4:34; Eph 3:5).",
+        "description": "Exegetical refutation of Shincheonji’s parable dictionary and Isaiah 34:16 pairing theory in Hebrew, examining Mark 4:34 and Francis Turrettini on clarity.",
+        "aidType": "hermeneutica-jjak",
+        "witnesses": [
+          "ireneo",
+          "crisostomo",
+          "agustin",
+          "turrettini"
+        ],
+        "published": "2026-12-14",
+        "updated": "2026-12-14",
+        "file": "/textos/apologetica/shincheonji-en/02-hermeneutics-parables-and-jjak.md",
+        "words": 2229,
+        "minutes": 11,
+        "sections": [
+          {
+            "id": "1-the-master-key-that-locks-the-bible-why-method-determines-everything",
+            "title": "The Master Key That Locks the Bible: Why Method Determines Everything"
+          },
+          {
+            "id": "2-hebrew-exegesis-of-isaiah-34-16-why-the-mate-jjak-refers-to-birds-in-edom-not-secret-verses",
+            "title": "Hebrew Exegesis of Isaiah 34:16: Why the “Mate” (Jjak) Refers to Birds in Edom, Not Secret Verses"
+          },
+          {
+            "id": "3-the-true-purpose-of-parables-and-the-already-revealed-mystery",
+            "title": "The True Purpose of Parables (παραβολή) and the Already-Revealed Mystery"
+          },
+          {
+            "id": "4-the-myth-of-food-in-due-season-matthew-24-45-and-francois-turrettini-s-reformed-defense",
+            "title": "The Myth of “Food in Due Season” (Matthew 24:45) and François Turrettini’s Reformed Defense"
+          }
+        ]
+      },
+      {
+        "id": "shincheonji-en/03-christology-pneumatology-and-heresies",
+        "urlSlug": "christology-pneumatology-and-heresies",
+        "esSlug": "cristologia-pneumatologia-y-herejias",
+        "code": "Ch. III",
+        "title": "Christology, Usurpation of the Paraclete, and Second-Century Heresies",
+        "shortTitle": "Christ & Paraclete",
+        "subtitle": "John 14:16–26, Hebrews 7:24, and patristic parallels with Montanus and Cerinthus",
+        "thesis": "John 14:17–26 defines the Paraclete as the invisible eternal Spirit and Hebrews 7:24 declares Christ’s priesthood non-transferable, exposing the echo of Montanus.",
+        "description": "Examination of Lee Man-hee against Christ’s deity, the Spirit in John 14:16–26, Christ’s priesthood in Hebrews 7:24, and Montanist parallels in patristics.",
+        "aidType": "cristologia-herejias",
+        "witnesses": [
+          "ignacio",
+          "justino",
+          "ireneo",
+          "eusebio",
+          "tertuliano"
+        ],
+        "published": "2026-12-14",
+        "updated": "2026-12-14",
+        "file": "/textos/apologetica/shincheonji-en/03-christology-pneumatology-and-heresies.md",
+        "words": 2509,
+        "minutes": 12,
+        "sections": [
+          {
+            "id": "1-what-lee-man-hee-teaches-about-god-jesus-and-the-spirit-verbatim-documentation",
+            "title": "What Lee Man-hee Teaches About God, Jesus, and the Spirit (Verbatim Documentation)"
+          },
+          {
+            "id": "2-greek-exegesis-of-john-14-16-26-hebrews-7-24-25-luke-24-39-and-1-john-4-2-3",
+            "title": "Greek Exegesis of John 14:16–26, Hebrews 7:24–25, Luke 24:39, and 1 John 4:2–3"
+          },
+          {
+            "id": "3-direct-patristic-parallels-cerinthus-the-gnostics-and-montanus-in-the-2nd-century",
+            "title": "Direct Patristic Parallels: Cerinthus, the Gnostics, and Montanus in the 2nd Century"
+          },
+          {
+            "id": "4-the-non-negotiable-historic-confession-nicaea-381-and-chalcedon-451",
+            "title": "The Non-Negotiable Historic Confession: Nicaea (381) and Chalcedon (451)"
+          }
+        ]
+      },
+      {
+        "id": "shincheonji-en/04-revelation-partial-preterism-and-prophecies",
+        "urlSlug": "revelation-partial-preterism-and-prophecies",
+        "esSlug": "apocalipsis-preterismo-parcial-y-profecias",
+        "code": "Ch. IV",
+        "title": "Revelation, Partial Preterism, Turrettini, and Failed Prophecies",
+        "shortTitle": "Revelation & Prophecies",
+        "subtitle": "First-century audience (en tachei), 144,000, Disputatio Septima, and 1985–2023 revisions",
+        "thesis": "Revelation was sent unsealed to seven churches in Asia Minor for near fulfillment (Rev 1:1–3), refuting both the 1984 Korean cipher and Lee’s internal revisions.",
+        "description": "Revelation 1:1–4 and the 144,000 through partial preterism and Turrettini’s Disputatio Septima, exposing Lee Man-hee’s doctrinal revisions from 1985 to 2023.",
+        "aidType": "apocalipsis-preterismo",
+        "witnesses": [
+          "josefo",
+          "ireneo",
+          "eusebio",
+          "turrettini"
+        ],
+        "published": "2026-12-14",
+        "updated": "2026-12-14",
+        "file": "/textos/apologetica/shincheonji-en/04-revelation-partial-preterism-and-prophecies.md",
+        "words": 1884,
+        "minutes": 9,
+        "sections": [
+          {
+            "id": "1-shincheonji-s-eschatological-core-and-the-direct-medicine-of-partial-preterism",
+            "title": "Shincheonji’s Eschatological Core and the Direct Medicine of Partial Preterism"
+          },
+          {
+            "id": "2-point-by-point-examination-of-shincheonji-s-apocalyptic-keys",
+            "title": "Point-by-Point Examination of Shincheonji’s Apocalyptic Keys"
+          },
+          {
+            "id": "3-francois-turrettini-disputatio-septima-and-1st-century-historical-witnesses",
+            "title": "François Turrettini (Disputatio Septima) and 1st-Century Historical Witnesses"
+          },
+          {
+            "id": "4-the-biblical-test-of-a-prophet-deuteronomy-18-21-22-and-the-mortality-dilemma-hebrews-7-23-25",
+            "title": "The Biblical Test of a Prophet (Deuteronomy 18:21–22) and the Mortality Dilemma (Hebrews 7:23–25)"
+          }
+        ]
+      },
+      {
+        "id": "shincheonji-en/05-soteriology-ecclesiology-patristics-and-turrettini",
+        "urlSlug": "soteriology-ecclesiology-patristics-and-turrettini",
+        "esSlug": "soteriologia-eclesiologia-patristica-y-turrettini",
+        "code": "Ch. V",
+        "title": "Soteriology, Tertullian’s Rule, Patristics, and Comparative Matrix",
+        "shortTitle": "Grace & Patristics",
+        "subtitle": "Sola fide vs. sealing exams, De Praescriptione 20–36, Eusebius HE 3.32, and five systems",
+        "thesis": "Free salvation in Christ and the apostolic continuity attested by Tertullian and Eusebius dismantle the myth of a dead Church until South Korea in 1984.",
+        "description": "Sola fide versus Shincheonji’s sealing exams, Tertullian’s rule of prescription, Eusebius HE 3.32, and a five-system comparison in light of Scripture.",
+        "aidType": "soteriologia-matriz",
+        "witnesses": [
+          "didaje",
+          "ignacio",
+          "ireneo",
+          "tertuliano",
+          "agustin",
+          "turrettini"
+        ],
+        "published": "2026-12-14",
+        "updated": "2026-12-14",
+        "file": "/textos/apologetica/shincheonji-en/05-soteriology-ecclesiology-patristics-and-turrettini.md",
+        "words": 1921,
+        "minutes": 9,
+        "sections": [
+          {
+            "id": "1-finished-grace-sola-fide-vs-merit-quotas-exams-and-sealing",
+            "title": "Finished Grace (Sola Fide) vs. Merit Quotas, Exams, and “Sealing”"
+          },
+          {
+            "id": "2-apostolic-ecclesiology-the-1-900-year-blackout-vs-tertullian-irenaeus-and-eusebius",
+            "title": "Apostolic Ecclesiology: The “1,900-Year Blackout” vs. Tertullian, Irenaeus, and Eusebius"
+          },
+          {
+            "id": "3-comparative-apologetic-matrix-five-systems-before-scripture-volume-iv",
+            "title": "Comparative Apologetic Matrix: Five Systems Before Scripture (Volume IV)"
+          }
+        ]
+      },
+      {
+        "id": "shincheonji-en/06-pastoral-guide-and-printable-trifolds",
+        "urlSlug": "pastoral-guide-and-printable-trifolds",
+        "esSlug": "guia-pastoral-y-tripticos-imprimibles",
+        "code": "Ch. VI",
+        "title": "Practical Pastoral Guide and 2 Printable Prevention Trifolds",
+        "shortTitle": "Guide & Trifolds",
+        "subtitle": "Socratic dialogue with loved ones, restoring former members, and Letter/A4 landscape print",
+        "thesis": "Calm dialogue through Berean questions disarms sectarian thought-stopping better than heated debate; the two printable trifolds equip clear church prevention.",
+        "description": "Pastoral guide for walking with loved ones inside Shincheonji Bible courses and printable landscape edition of two evangelism and prevention trifolds today.",
+        "aidType": "guia-tripticos",
+        "witnesses": [
+          "didaje",
+          "ignacio",
+          "crisostomo",
+          "turrettini"
+        ],
+        "published": "2026-12-14",
+        "updated": "2026-12-14",
+        "file": "/textos/apologetica/shincheonji-en/06-pastoral-guide-and-printable-trifolds.md",
+        "words": 2015,
+        "minutes": 10,
+        "sections": [
+          {
+            "id": "1-how-to-dialogue-without-triggering-the-persecution-shield",
+            "title": "How to Dialogue Without Triggering the “Persecution Shield”"
+          },
+          {
+            "id": "2-technical-printing-respectful-distribution-guide",
+            "title": "Technical Printing & Respectful Distribution Guide"
+          },
+          {
+            "id": "3-trifold-a-early-detection-alert-for-new-course-students",
+            "title": "Trifold A — Early Detection Alert (For New Course Students)"
+          },
+          {
+            "id": "4-trifold-b-who-is-jesus-christ-according-to-your-bible-course-for-intermediate-advanced-students",
+            "title": "Trifold B — Who Is Jesus Christ According to Your Bible Course? (For Intermediate & Advanced Students)"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -17,7 +17,7 @@ import {
   fasciculoTratadoSeo
 } from '../lib/apologeticaSeo';
 import { assetUrl } from '../lib/assets';
-import { findPlainBibleRefs } from '../lib/bibleRefs';
+import { EN_BOOK_NAMES, findPlainBibleRefs } from '../lib/bibleRefs';
 import { renderProse } from '../lib/markdown';
 import { ogImageForRoute } from '../lib/og';
 import { AUTHOR_ID, articleSchema, breadcrumbSchema, pageGraphSchema } from '../lib/schema';
@@ -32,11 +32,27 @@ const FONT_KEY = 'crux.scjtratado.letra';
 const FS_MIN = 15;
 const FS_MAX = 22;
 
-const PAPERS = [
-  { id: 'noche', label: 'Noche', swatch: '#0e0e12' },
-  { id: 'crema', label: 'Crema', swatch: '#fbf8f1' },
-  { id: 'sepia', label: 'Sepia', swatch: '#f1e4cc' }
-];
+const PAPERS = {
+  es: [
+    { id: 'noche', label: 'Noche', swatch: '#0e0e12' },
+    { id: 'crema', label: 'Crema', swatch: '#fbf8f1' },
+    { id: 'sepia', label: 'Sepia', swatch: '#f1e4cc' }
+  ],
+  en: [
+    { id: 'noche', label: 'Night', swatch: '#0e0e12' },
+    { id: 'crema', label: 'Cream', swatch: '#fbf8f1' },
+    { id: 'sepia', label: 'Sepia', swatch: '#f1e4cc' }
+  ]
+};
+
+const ES_TO_EN_SLUG = {
+  'historia-moryak-y-liderazgo': 'history-moryak-and-leadership',
+  'hermeneutica-parabolas-y-jjak': 'hermeneutics-parables-and-jjak',
+  'cristologia-pneumatologia-y-herejias': 'christology-pneumatology-and-heresies',
+  'apocalipsis-preterismo-parcial-y-profecias': 'revelation-partial-preterism-and-prophecies',
+  'soteriologia-eclesiologia-patristica-y-turrettini': 'soteriology-ecclesiology-patristics-and-turrettini',
+  'guia-pastoral-y-tripticos-imprimibles': 'pastoral-guide-and-printable-trifolds'
+};
 
 const pad2 = n => String(n).padStart(2, '0');
 
@@ -72,17 +88,30 @@ function getCellContext(el, baseContext = {}) {
 }
 
 function defaultContextForChapter(capSlug = '') {
-  if (capSlug.includes('historia')) return { bookId: '2-corintios', bookName: '2 Corintios', chapter: 4 };
-  if (capSlug.includes('hermeneutica')) return { bookId: 'isaias', bookName: 'Isaías', chapter: 34 };
-  if (capSlug.includes('cristologia')) return { bookId: 'juan', bookName: 'Juan', chapter: 14 };
-  if (capSlug.includes('apocalipsis')) return { bookId: 'apocalipsis', bookName: 'Apocalipsis', chapter: 1 };
-  if (capSlug.includes('soteriologia')) return { bookId: 'efesios', bookName: 'Efesios', chapter: 2 };
-  if (capSlug.includes('guia')) return { bookId: '1-pedro', bookName: '1 Pedro', chapter: 3 };
+  if (capSlug.includes('historia') || capSlug.includes('history')) {
+    return { bookId: '2-corintios', bookName: '2 Corintios', chapter: 4 };
+  }
+  if (capSlug.includes('hermeneutica') || capSlug.includes('hermeneutics')) {
+    return { bookId: 'isaias', bookName: 'Isaías', chapter: 34 };
+  }
+  if (capSlug.includes('cristologia') || capSlug.includes('christology')) {
+    return { bookId: 'juan', bookName: 'Juan', chapter: 14 };
+  }
+  if (capSlug.includes('apocalipsis') || capSlug.includes('revelation')) {
+    return { bookId: 'apocalipsis', bookName: 'Apocalipsis', chapter: 1 };
+  }
+  if (capSlug.includes('soteriologia') || capSlug.includes('soteriology')) {
+    return { bookId: 'efesios', bookName: 'Efesios', chapter: 2 };
+  }
+  if (capSlug.includes('guia') || capSlug.includes('pastoral')) {
+    return { bookId: '1-pedro', bookName: '1 Pedro', chapter: 3 };
+  }
   return { bookId: 'apocalipsis', bookName: 'Apocalipsis', chapter: 1 };
 }
 
-function compileTratadoHtml(md, capSlug = '') {
+function compileTratadoHtml(md, capSlug = '', lang = 'es') {
   if (!md) return '';
+  const isEn = lang === 'en';
   let clean = md.replace(/\r\n?/g, '\n');
   clean = clean.replace(/^\s*#\s+[^\n]+\n+/, '');
   const rawHtml = renderProse(clean);
@@ -128,7 +157,10 @@ function compileTratadoHtml(md, capSlug = '') {
       btn.className = 'tr-bref';
       btn.textContent = hit.text;
       btn.dataset.bref = JSON.stringify(hit.ref);
-      btn.title = `Abrir ${hit.ref.bookName} ${hit.ref.chapter} en NTV y texto original`;
+      const bookDisplay = isEn ? EN_BOOK_NAMES[hit.ref.bookId] || hit.ref.bookName : hit.ref.bookName;
+      btn.title = isEn
+        ? `Open ${bookDisplay} ${hit.ref.chapter} in WEB and original text`
+        : `Abrir ${bookDisplay} ${hit.ref.chapter} en NTV y texto original`;
       frag.appendChild(btn);
       cursor = hit.end;
     }
@@ -136,7 +168,7 @@ function compileTratadoHtml(md, capSlug = '') {
     textNode.replaceWith(frag);
   }
 
-  enhanceAuthorQuotes(doc.body);
+  enhanceAuthorQuotes(doc.body, { lang });
 
   for (const table of [...doc.body.querySelectorAll('table')]) {
     const headerCells = [...table.querySelectorAll('thead th')];
@@ -160,7 +192,7 @@ function compileTratadoHtml(md, capSlug = '') {
       const wrap = doc.createElement('div');
       wrap.className = 'tr-table-wrap';
       wrap.setAttribute('role', 'region');
-      wrap.setAttribute('aria-label', 'Tabla comparativa');
+      wrap.setAttribute('aria-label', isEn ? 'Comparison table' : 'Tabla comparativa');
       wrap.tabIndex = 0;
       table.parentNode.insertBefore(wrap, table);
       wrap.appendChild(table);
@@ -204,16 +236,18 @@ function ShincheonjiSvgFallbackCover({ label = 'Apologética · Shincheonji' }) 
   );
 }
 
-function ShincheonjiFolioReader({ monograph, chapter }) {
+function ShincheonjiFolioReader({ monograph, chapter, lang = 'es' }) {
+  const isEn = lang === 'en';
   const site = useSite();
   const navigate = useNavigate();
   const articleRef = useRef(null);
-  const fasc = FASCICULO_BY_SLUG.get('shincheonji');
+  const fasc = FASCICULO_BY_SLUG.get(isEn ? 'shincheonji-en' : 'shincheonji');
+  const papers = PAPERS[isEn ? 'en' : 'es'];
 
   const [paper, setPaper] = useState(() => {
     try {
       const saved = localStorage.getItem(PAPER_KEY);
-      return PAPERS.some(p => p.id === saved) ? saved : 'noche';
+      return papers.some(p => p.id === saved) ? saved : 'noche';
     } catch {
       return 'noche';
     }
@@ -232,7 +266,15 @@ function ShincheonjiFolioReader({ monograph, chapter }) {
   const [activeRef, setActiveRef] = useState(null);
   const [progress, setProgress] = useState(0);
 
-  const capPath = `/apologetica/shincheonji/tratado/${chapter.urlSlug}/`;
+  const hubPath = isEn ? '/en/apologetics/shincheonji/' : '/apologetica/shincheonji/';
+  const doctrinePath = isEn ? '/en/apologetics/shincheonji/doctrine/' : '/apologetica/shincheonji/doctrina/';
+  const guidePath = isEn ? '/en/apologetics/shincheonji/guide/' : '/estudio/06-apologetica--shincheonji/';
+  const tratadoBase = isEn ? '/en/apologetics/shincheonji/treatise/' : '/apologetica/shincheonji/tratado/';
+  const capPath = `${tratadoBase}${chapter.urlSlug}/`;
+  const altCapPath = isEn
+    ? `/apologetica/shincheonji/tratado/${chapter.esSlug || chapter.urlSlug}/`
+    : `/en/apologetics/shincheonji/treatise/${ES_TO_EN_SLUG[chapter.urlSlug] || chapter.urlSlug}/`;
+
   const seo = fasciculoTratadoCapSeo(fasc, chapter, site.marca.nombre);
   const ogImg = ogImageForRoute(capPath);
 
@@ -244,14 +286,23 @@ function ShincheonjiFolioReader({ monograph, chapter }) {
   });
 
   const crumbs = useMemo(
-    () => [
-      { label: 'Inicio', to: '/' },
-      { label: 'Apologética', to: '/estudio/?cat=06-apologetica' },
-      { label: 'Shincheonji', to: '/apologetica/shincheonji/' },
-      { label: 'Tratado apologético', to: '/apologetica/shincheonji/tratado/' },
-      { label: chapter.shortTitle || chapter.title, to: capPath }
-    ],
-    [chapter, capPath]
+    () =>
+      isEn
+        ? [
+            { label: 'Home', to: '/' },
+            { label: 'Apologetics', to: '/en/apologetics/shincheonji/' },
+            { label: 'Shincheonji', to: hubPath },
+            { label: 'Apologetic Treatise', to: tratadoBase },
+            { label: chapter.shortTitle || chapter.title, to: capPath }
+          ]
+        : [
+            { label: 'Inicio', to: '/' },
+            { label: 'Apologética', to: '/estudio/?cat=06-apologetica' },
+            { label: 'Shincheonji', to: hubPath },
+            { label: 'Tratado apologético', to: tratadoBase },
+            { label: chapter.shortTitle || chapter.title, to: capPath }
+          ],
+    [isEn, hubPath, tratadoBase, chapter, capPath]
   );
 
   const jsonLd = useMemo(
@@ -259,6 +310,7 @@ function ShincheonjiFolioReader({ monograph, chapter }) {
       pageGraphSchema({
         site,
         autor,
+        lang,
         extra: [
           articleSchema({
             titulo: seo.title,
@@ -267,12 +319,13 @@ function ShincheonjiFolioReader({ monograph, chapter }) {
             imagen: ogImg,
             publicado: chapter.published || '2026-12-14',
             actualizado: chapter.updated || '2026-12-14',
-            autorId: AUTHOR_ID
+            autorId: AUTHOR_ID,
+            inLanguage: lang
           }),
           breadcrumbSchema(crumbs, `${SITE_URL}${capPath}`)
         ]
       }),
-    [site, seo, capPath, ogImg, chapter, crumbs]
+    [site, lang, seo, capPath, ogImg, chapter, crumbs]
   );
 
   const chapters = monograph.chapters || [];
@@ -310,7 +363,7 @@ function ShincheonjiFolioReader({ monograph, chapter }) {
       })
       .then(md => {
         if (!alive) return;
-        setState({ status: 'ok', html: compileTratadoHtml(md, chapter.urlSlug) });
+        setState({ status: 'ok', html: compileTratadoHtml(md, chapter.urlSlug, lang) });
         setActiveSec(chapter.sections?.[0]?.id || '');
       })
       .catch(() => {
@@ -320,7 +373,7 @@ function ShincheonjiFolioReader({ monograph, chapter }) {
     return () => {
       alive = false;
     };
-  }, [chapter]);
+  }, [chapter, lang]);
 
   useEffect(() => {
     let raf = 0;
@@ -390,18 +443,18 @@ function ShincheonjiFolioReader({ monograph, chapter }) {
     el.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
   };
 
-  const witnesses = useMemo(() => witnessesForIds(chapter.witnesses || []), [chapter]);
+  const witnesses = useMemo(() => witnessesForIds(chapter.witnesses || [], lang), [chapter, lang]);
 
   return (
     <main id="main" className={`tr-reader teo-papel--${paper}`}>
       <JsonLd data={jsonLd} />
 
-      <div className="tr-reader__bar" role="region" aria-label="Controles de lectura">
+      <div className="tr-reader__bar" role="region" aria-label={isEn ? 'Reading controls' : 'Controles de lectura'}>
         <div className="tr-reader__progress" style={{ transform: `scaleX(${progress})` }} aria-hidden="true" />
         <div className="container tr-reader__bar-inner">
           <div className="tr-reader__left">
-            <Link className="tr-ctrl" to="/apologetica/shincheonji/tratado/">
-              ← Índice del tratado
+            <Link className="tr-ctrl" to={tratadoBase}>
+              {isEn ? '← Treatise Index' : '← Índice del tratado'}
             </Link>
             <span className="tr-reader__crumb">
               Shincheonji · <strong>{chapter.code}</strong>
@@ -409,8 +462,8 @@ function ShincheonjiFolioReader({ monograph, chapter }) {
           </div>
 
           <div className="tr-reader__right">
-            <div className="tr-paper-group" role="group" aria-label="Tema de papel">
-              {PAPERS.map(p => (
+            <div className="tr-paper-group" role="group" aria-label={isEn ? 'Paper theme' : 'Tema de papel'}>
+              {papers.map(p => (
                 <button
                   key={p.id}
                   type="button"
@@ -424,12 +477,12 @@ function ShincheonjiFolioReader({ monograph, chapter }) {
               ))}
             </div>
 
-            <div className="tr-fontsize" role="group" aria-label="Tamaño de letra">
+            <div className="tr-fontsize" role="group" aria-label={isEn ? 'Font size' : 'Tamaño de letra'}>
               <button
                 type="button"
                 className="tr-ctrl"
                 onClick={() => setFontSize(s => Math.max(FS_MIN, s - 1))}
-                aria-label="A− Reducir tamaño de letra"
+                aria-label={isEn ? 'A− Decrease font size' : 'A− Reducir tamaño de letra'}
               >
                 A−
               </button>
@@ -437,7 +490,7 @@ function ShincheonjiFolioReader({ monograph, chapter }) {
                 type="button"
                 className="tr-ctrl"
                 onClick={() => setFontSize(s => Math.min(FS_MAX, s + 1))}
-                aria-label="A+ Aumentar tamaño de letra"
+                aria-label={isEn ? 'A+ Increase font size' : 'A+ Aumentar tamaño de letra'}
               >
                 A+
               </button>
@@ -447,9 +500,9 @@ function ShincheonjiFolioReader({ monograph, chapter }) {
       </div>
 
       <div className="container tr-folio-grid">
-        <aside className="tr-side" aria-label="Índice del capítulo">
+        <aside className="tr-side" aria-label={isEn ? 'Chapter contents' : 'Índice del capítulo'}>
           <div className="tr-side__inner">
-            <p className="tr-side__heading">En este capítulo</p>
+            <p className="tr-side__heading">{isEn ? 'In this chapter' : 'En este capítulo'}</p>
             <ol className="tr-side__list">
               {(chapter.sections || []).map((sec, idx) => (
                 <li key={sec.id}>
@@ -467,12 +520,14 @@ function ShincheonjiFolioReader({ monograph, chapter }) {
             </ol>
 
             <div className="tr-side__chapters">
-              <p className="tr-side__heading">Capítulos ({chapters.length})</p>
+              <p className="tr-side__heading">
+                {isEn ? `Chapters (${chapters.length})` : `Capítulos (${chapters.length})`}
+              </p>
               <ul className="tr-side__cap-list">
                 {chapters.map(c => (
                   <li key={c.urlSlug}>
                     <Link
-                      to={`/apologetica/shincheonji/tratado/${c.urlSlug}/`}
+                      to={`${tratadoBase}${c.urlSlug}/`}
                       className={`tr-side__cap${c.urlSlug === chapter.urlSlug ? ' is-current' : ''}`}
                     >
                       <span>{c.code}</span>
@@ -484,18 +539,24 @@ function ShincheonjiFolioReader({ monograph, chapter }) {
             </div>
 
             <div className="tr-side__bridge">
-              <p className="tr-side__heading">Dossier en Crux</p>
-              <Link className="tr-side__cap" to="/apologetica/shincheonji/">
-                <span>100 preg.</span>
-                <span>Abrir 100 preguntas con la Biblia →</span>
+              <p className="tr-side__heading">{isEn ? 'Crux Dossier' : 'Dossier en Crux'}</p>
+              <Link className="tr-side__cap" to={hubPath}>
+                <span>{isEn ? '100 Qs' : '100 preg.'}</span>
+                <span>{isEn ? 'Open 100 questions with the Bible →' : 'Abrir 100 preguntas con la Biblia →'}</span>
               </Link>
-              <Link className="tr-side__cap" to="/apologetica/shincheonji/doctrina/">
-                <span>63 citas</span>
-                <span>¿Qué cree Shincheonji? (citas bilingües) →</span>
+              <Link className="tr-side__cap" to={doctrinePath}>
+                <span>{isEn ? '63 quotes' : '63 citas'}</span>
+                <span>
+                  {isEn ? 'What Does Shincheonji Believe? →' : '¿Qué cree Shincheonji? (citas bilingües) →'}
+                </span>
               </Link>
-              <Link className="tr-side__cap" to="/estudio/06-apologetica--shincheonji/">
-                <span>Ficha</span>
-                <span>Guía clara para lectores nuevos →</span>
+              <Link className="tr-side__cap" to={guidePath}>
+                <span>{isEn ? 'Guide' : 'Ficha'}</span>
+                <span>{isEn ? 'Plain-language reader guide →' : 'Guía clara para lectores nuevos →'}</span>
+              </Link>
+              <Link className="tr-side__cap" to={altCapPath}>
+                <span>{isEn ? 'ES' : 'EN'}</span>
+                <span>{isEn ? 'Leer en español →' : 'Read in English →'}</span>
               </Link>
             </div>
           </div>
@@ -510,46 +571,78 @@ function ShincheonjiFolioReader({ monograph, chapter }) {
 
           <header className="tr-article__head">
             <p className="tr-eyebrow">
-              Fascículo I · Apologética Integral y Patrística · {chapter.code}
+              {isEn
+                ? `Tractate I · Integral Apologetics & Patristics · ${chapter.code}`
+                : `Fascículo I · Apologética Integral y Patrística · ${chapter.code}`}
             </p>
             <h1>{chapter.title}</h1>
             {chapter.subtitle && <p className="tr-article__sub">{chapter.subtitle}</p>}
             <div className="tr-article__meta">
-              <span>{chapter.minutes} min de lectura</span>
-              <span>{chapter.words.toLocaleString('es-ES')} palabras</span>
-              <span>Base: {monograph.pasajeClave}</span>
+              <span>{isEn ? `${chapter.minutes} min read` : `${chapter.minutes} min de lectura`}</span>
+              <span>
+                {isEn
+                  ? `${chapter.words.toLocaleString('en-US')} words`
+                  : `${chapter.words.toLocaleString('es-ES')} palabras`}
+              </span>
+              <span>{isEn ? `Anchor: ${monograph.pasajeClave}` : `Base: ${monograph.pasajeClave}`}</span>
             </div>
             <div className="tr-article__byline">
-              <AuthorByline published={chapter.published} updated={chapter.updated} />
-              <ShareButton path={capPath} title={seo.title} label="Compartir capítulo" />
+              <AuthorByline published={chapter.published} updated={chapter.updated} lang={lang} />
+              <ShareButton
+                path={capPath}
+                title={seo.title}
+                label={isEn ? 'Share chapter' : 'Compartir capítulo'}
+                lang={lang}
+              />
             </div>
             {chapter.thesis && (
               <blockquote className="tr-thesis">
-                <strong>Tesis del {chapter.code}:</strong> {chapter.thesis}
+                <strong>{isEn ? `Thesis (${chapter.code}):` : `Tesis del ${chapter.code}:`}</strong>{' '}
+                {chapter.thesis}
               </blockquote>
             )}
           </header>
 
-          <aside className="tr-bridge" aria-label="Volver al examen de 100 preguntas y citas de Lee Man-hee">
+          <aside
+            className="tr-bridge"
+            aria-label={
+              isEn
+                ? 'Jump to 100 questions and verbatim Lee Man-hee quotes'
+                : 'Volver al examen de 100 preguntas y citas de Lee Man-hee'
+            }
+          >
             <div>
-              <p className="tr-bridge__kicker">¿Quieres verificar cada cita literal o pasaje bíblico?</p>
+              <p className="tr-bridge__kicker">
+                {isEn
+                  ? 'Verify every verbatim quote and Bible passage'
+                  : '¿Quieres verificar cada cita literal o pasaje bíblico?'}
+              </p>
               <p className="tr-bridge__text">
-                Consulta las 100 preguntas bíblicas y las 63 citas bilingües documentales de The Creation of Heaven and Earth.
+                {isEn
+                  ? 'Inspect the 100 Bible questions and all 63 documentary citations from The Creation of Heaven and Earth.'
+                  : 'Consulta las 100 preguntas bíblicas y las 63 citas bilingües documentales de The Creation of Heaven and Earth.'}
               </p>
             </div>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
-              <Link className="btn btn--ghost" to="/apologetica/shincheonji/">
-                100 preguntas →
+              <Link className="btn btn--ghost" to={hubPath}>
+                {isEn ? '100 questions →' : '100 preguntas →'}
               </Link>
-              <Link className="btn btn--ghost" to="/apologetica/shincheonji/doctrina/">
-                63 citas de Lee →
+              <Link className="btn btn--ghost" to={doctrinePath}>
+                {isEn ? '63 Lee quotes →' : '63 citas de Lee →'}
+              </Link>
+              <Link className="btn btn--ghost" to={altCapPath}>
+                {isEn ? 'Leer en español →' : 'Read in English →'}
               </Link>
             </div>
           </aside>
 
           {chapter.sections?.length > 0 && (
             <details className="tr-toc-mobile">
-              <summary>Índice de este capítulo ({chapter.sections.length} secciones)</summary>
+              <summary>
+                {isEn
+                  ? `Chapter contents (${chapter.sections.length} sections)`
+                  : `Índice de este capítulo (${chapter.sections.length} secciones)`}
+              </summary>
               <ol className="tr-side__list">
                 {chapter.sections.map((sec, idx) => (
                   <li key={sec.id}>
@@ -567,13 +660,19 @@ function ShincheonjiFolioReader({ monograph, chapter }) {
             </details>
           )}
 
-          <ShincheonjiMotionAid aidType={chapter.aidType} />
+          <ShincheonjiMotionAid aidType={chapter.aidType} lang={lang} />
 
           {state.status === 'loading' && (
-            <p className="tr-muted">Cargando análisis apologético, textos griegos y citas patrísticas…</p>
+            <p className="tr-muted">
+              {isEn
+                ? 'Loading apologetic analysis, Greek texts, and patristic citations…'
+                : 'Cargando análisis apologético, textos griegos y citas patrísticas…'}
+            </p>
           )}
           {state.status === 'error' && (
-            <p className="tr-muted">No se pudo cargar este capítulo.</p>
+            <p className="tr-muted">
+              {isEn ? 'Could not load this chapter.' : 'No se pudo cargar este capítulo.'}
+            </p>
           )}
           {state.status === 'ok' && (
             <div
@@ -586,30 +685,33 @@ function ShincheonjiFolioReader({ monograph, chapter }) {
           {witnesses.length > 0 && (
             <ConcilioWitnessChamber
               witnesses={witnesses}
-              title="Testigos Históricos, Patrísticos y Reformados del Capítulo"
-              subtitle="Voces de la Iglesia antigua y de la Reforma que responden a este capítulo."
+              lang={lang}
+              title={
+                isEn
+                  ? 'Historical, Patristic & Reformed Witnesses in This Chapter'
+                  : 'Testigos Históricos, Patrísticos y Reformados del Capítulo'
+              }
+              subtitle={
+                isEn
+                  ? 'Voices from the early Church and the Reformation answering the claims examined here.'
+                  : 'Voces de la Iglesia antigua y de la Reforma que responden a este capítulo.'
+              }
             />
           )}
 
           {(prevCap || nextCap) && (
-            <nav className="tr-cap-nav" aria-label="Navegación entre capítulos">
+            <nav className="tr-cap-nav" aria-label={isEn ? 'Chapter navigation' : 'Navegación entre capítulos'}>
               {prevCap ? (
-                <Link
-                  className="tr-cap-nav__card"
-                  to={`/apologetica/shincheonji/tratado/${prevCap.urlSlug}/`}
-                >
-                  <span>← Anterior · {prevCap.code}</span>
+                <Link className="tr-cap-nav__card" to={`${tratadoBase}${prevCap.urlSlug}/`}>
+                  <span>{isEn ? `← Previous · ${prevCap.code}` : `← Anterior · ${prevCap.code}`}</span>
                   <strong>{prevCap.title}</strong>
                 </Link>
               ) : (
                 <span />
               )}
               {nextCap && (
-                <Link
-                  className="tr-cap-nav__card tr-cap-nav__card--next"
-                  to={`/apologetica/shincheonji/tratado/${nextCap.urlSlug}/`}
-                >
-                  <span>Siguiente · {nextCap.code} →</span>
+                <Link className="tr-cap-nav__card tr-cap-nav__card--next" to={`${tratadoBase}${nextCap.urlSlug}/`}>
+                  <span>{isEn ? `Next · ${nextCap.code} →` : `Siguiente · ${nextCap.code} →`}</span>
                   <strong>{nextCap.title}</strong>
                 </Link>
               )}
@@ -618,15 +720,20 @@ function ShincheonjiFolioReader({ monograph, chapter }) {
         </article>
       </div>
 
-      <ScriptureDrawer passageRef={activeRef} onClose={() => setActiveRef(null)} />
+      <ScriptureDrawer passageRef={activeRef} onClose={() => setActiveRef(null)} lang={lang} />
     </main>
   );
 }
 
-function ShincheonjiTratadoIndex({ monograph, site }) {
+function ShincheonjiTratadoIndex({ monograph, site, lang = 'es' }) {
+  const isEn = lang === 'en';
   const [coverFailed, setCoverFailed] = useState(false);
-  const fasc = FASCICULO_BY_SLUG.get('shincheonji');
-  const indexPath = '/apologetica/shincheonji/tratado/';
+  const fasc = FASCICULO_BY_SLUG.get(isEn ? 'shincheonji-en' : 'shincheonji');
+  const hubPath = isEn ? '/en/apologetics/shincheonji/' : '/apologetica/shincheonji/';
+  const doctrinePath = isEn ? '/en/apologetics/shincheonji/doctrine/' : '/apologetica/shincheonji/doctrina/';
+  const guidePath = isEn ? '/en/apologetics/shincheonji/guide/' : '/estudio/06-apologetica--shincheonji/';
+  const indexPath = isEn ? '/en/apologetics/shincheonji/treatise/' : '/apologetica/shincheonji/tratado/';
+  const altIndexPath = isEn ? '/apologetica/shincheonji/tratado/' : '/en/apologetics/shincheonji/treatise/';
   const indexSeo = fasciculoTratadoSeo(fasc);
 
   useSeo({
@@ -637,13 +744,21 @@ function ShincheonjiTratadoIndex({ monograph, site }) {
   });
 
   const crumbs = useMemo(
-    () => [
-      { label: 'Inicio', to: '/' },
-      { label: 'Apologética', to: '/estudio/?cat=06-apologetica' },
-      { label: 'Shincheonji', to: '/apologetica/shincheonji/' },
-      { label: 'Tratado apologético', to: indexPath }
-    ],
-    [indexPath]
+    () =>
+      isEn
+        ? [
+            { label: 'Home', to: '/' },
+            { label: 'Apologetics', to: hubPath },
+            { label: 'Shincheonji', to: hubPath },
+            { label: 'Apologetic Treatise', to: indexPath }
+          ]
+        : [
+            { label: 'Inicio', to: '/' },
+            { label: 'Apologética', to: '/estudio/?cat=06-apologetica' },
+            { label: 'Shincheonji', to: hubPath },
+            { label: 'Tratado apologético', to: indexPath }
+          ],
+    [isEn, hubPath, indexPath]
   );
 
   const jsonLd = useMemo(
@@ -651,6 +766,7 @@ function ShincheonjiTratadoIndex({ monograph, site }) {
       pageGraphSchema({
         site,
         autor,
+        lang,
         extra: [
           articleSchema({
             titulo: indexSeo.title,
@@ -659,26 +775,23 @@ function ShincheonjiTratadoIndex({ monograph, site }) {
             imagen: ogImageForRoute(indexPath),
             publicado: monograph.published || '2026-12-14',
             actualizado: monograph.updated || '2026-12-14',
-            autorId: AUTHOR_ID
+            autorId: AUTHOR_ID,
+            inLanguage: lang
           }),
           breadcrumbSchema(crumbs, `${SITE_URL}${indexPath}`)
         ]
       }),
-    [site, monograph, indexSeo, indexPath, crumbs]
+    [site, lang, monograph, indexSeo, indexPath, crumbs]
   );
 
-  const featuredWitnesses = witnessesForIds([
-    'josefo',
-    'didaje',
-    'ignacio',
-    'justino',
-    'ireneo',
-    'eusebio',
-    'tertuliano',
-    'crisostomo',
-    'agustin',
-    'turrettini'
-  ]);
+  const featuredWitnesses = useMemo(
+    () =>
+      witnessesForIds(
+        ['josefo', 'didaje', 'ignacio', 'justino', 'ireneo', 'eusebio', 'tertuliano', 'crisostomo', 'agustin', 'turrettini'],
+        lang
+      ),
+    [lang]
+  );
 
   const showImgCover = Boolean(monograph.cover && !coverFailed);
 
@@ -687,7 +800,7 @@ function ShincheonjiTratadoIndex({ monograph, site }) {
       <JsonLd data={jsonLd} />
 
       <header className="tr-hero">
-        <ShincheonjiSvgFallbackCover label="Apologética · Shincheonji" />
+        <ShincheonjiSvgFallbackCover label={isEn ? 'Apologetics · Shincheonji' : 'Apologética · Shincheonji'} />
         {showImgCover && (
           <div className="tr-hero__media" aria-hidden="true">
             <img
@@ -700,8 +813,8 @@ function ShincheonjiTratadoIndex({ monograph, site }) {
         <div className="container tr-hero__inner">
           <Breadcrumb items={crumbs} />
           <div className="tr-hero__meta">
-            <span>Fascículo I · Tratado Apologético Integral</span>
-            <span>{monograph.chapterCount} capítulos</span>
+            <span>{isEn ? 'Tractate I · Full Apologetic Treatise' : 'Fascículo I · Tratado Apologético Integral'}</span>
+            <span>{isEn ? `${monograph.chapterCount} chapters` : `${monograph.chapterCount} capítulos`}</span>
             <span>{monograph.pasajeClave}</span>
           </div>
           <h1 className="tr-hero__title">{monograph.nombre}</h1>
@@ -715,71 +828,94 @@ function ShincheonjiTratadoIndex({ monograph, site }) {
                   className="btn btn--primary"
                   to={`${indexPath}${monograph.chapters[0].urlSlug}/`}
                 >
-                  Comenzar por el {monograph.chapters[0].code} →
+                  {isEn ? `Start with ${monograph.chapters[0].code} →` : `Comenzar por el ${monograph.chapters[0].code} →`}
                 </Link>
-                <Link className="btn btn--ghost" to="/apologetica/shincheonji/">
-                  Abrir 100 preguntas →
+                <Link className="btn btn--ghost" to={hubPath}>
+                  {isEn ? 'Open 100 questions →' : 'Abrir 100 preguntas →'}
                 </Link>
-                <Link className="btn btn--ghost" to="/apologetica/shincheonji/doctrina/">
-                  63 citas de Lee Man-hee →
+                <Link className="btn btn--ghost" to={doctrinePath}>
+                  {isEn ? '63 Lee Man-hee quotes →' : '63 citas de Lee Man-hee →'}
+                </Link>
+                <Link className="btn btn--ghost" to={altIndexPath}>
+                  {isEn ? 'Leer en español →' : 'Read in English →'}
                 </Link>
               </div>
             </div>
 
-            <dl className="tr-ledger" aria-label="Cifras del tratado apologético">
+            <dl className="tr-ledger" aria-label={isEn ? 'Apologetic treatise figures' : 'Cifras del tratado apologético'}>
               <div>
-                <dt>Capítulos</dt>
-                <dd>{monograph.chapterCount} capítulos + 2 trípticos</dd>
+                <dt>{isEn ? 'Chapters' : 'Capítulos'}</dt>
+                <dd>{isEn ? `${monograph.chapterCount} chapters + 2 trifolds` : `${monograph.chapterCount} capítulos + 2 trípticos`}</dd>
               </div>
               <div>
-                <dt>Extensión</dt>
-                <dd>{monograph.words.toLocaleString('es-ES')} palabras</dd>
+                <dt>{isEn ? 'Length' : 'Extensión'}</dt>
+                <dd>
+                  {isEn
+                    ? `${monograph.words.toLocaleString('en-US')} words`
+                    : `${monograph.words.toLocaleString('es-ES')} palabras`}
+                </dd>
               </div>
               <div>
-                <dt>Lectura estimada</dt>
-                <dd>~{monograph.minutes} minutos</dd>
+                <dt>{isEn ? 'Estimated reading' : 'Lectura estimada'}</dt>
+                <dd>{isEn ? `~${monograph.minutes} minutes` : `~${monograph.minutes} minutos`}</dd>
               </div>
               <div>
-                <dt>Fuentes</dt>
-                <dd>Sinaiticus · Patrística · Turrettini</dd>
+                <dt>{isEn ? 'Sources' : 'Fuentes'}</dt>
+                <dd>{isEn ? 'Sinaiticus · Patristics · Turrettini' : 'Sinaiticus · Patrística · Turrettini'}</dd>
               </div>
             </dl>
           </div>
         </div>
       </header>
 
-      <section className="section" aria-label="Recursos complementarios en Crux">
+      <section className="section" aria-label={isEn ? 'Companion resources in Crux' : 'Recursos complementarios en Crux'}>
         <div className="container tr-bridges-grid">
           <article className="tr-bridge-card">
-            <p className="tr-bridge__kicker">Cotejo bíblico directo (ES / EN)</p>
-            <h2>100 preguntas a Shincheonji y 63 citas de Lee Man-hee</h2>
+            <p className="tr-bridge__kicker">
+              {isEn ? 'Direct biblical comparison (WEB / Codex)' : 'Cotejo bíblico directo (ES / EN)'}
+            </p>
+            <h2>
+              {isEn
+                ? '100 Questions for Shincheonji & 63 Verbatim Lee Quotes'
+                : '100 preguntas a Shincheonji y 63 citas de Lee Man-hee'}
+            </h2>
             <p>
-              Recorre los 10 bloques bíblicos en Codex Sinaiticus frente a la NTV o examina las 63 citas bilingües con número de página de The Creation of Heaven and Earth.
+              {isEn
+                ? 'Work through 10 topical biblical blocks in the fourth-century Codex Sinaiticus alongside WEB English, or verify all 63 verbatim page-cited quotes from The Creation of Heaven and Earth.'
+                : 'Recorre los 10 bloques bíblicos en Codex Sinaiticus frente a la NTV o examina las 63 citas bilingües con número de página de The Creation of Heaven and Earth.'}
             </p>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.6rem', marginTop: '0.5rem' }}>
-              <Link className="btn btn--ghost" to="/apologetica/shincheonji/">
-                100 preguntas →
+              <Link className="btn btn--ghost" to={hubPath}>
+                {isEn ? '100 questions →' : '100 preguntas →'}
               </Link>
-              <Link className="btn btn--ghost" to="/apologetica/shincheonji/doctrina/">
-                ¿Qué cree Shincheonji? →
+              <Link className="btn btn--ghost" to={doctrinePath}>
+                {isEn ? 'What Does Shincheonji Believe? →' : '¿Qué cree Shincheonji? →'}
               </Link>
             </div>
           </article>
           <article className="tr-bridge-card">
-            <p className="tr-bridge__kicker">Base sistemática y guía accesible</p>
-            <h2>Preterismo Parcial, Turrettini y Ficha didáctica</h2>
+            <p className="tr-bridge__kicker">
+              {isEn ? 'Accessible guide & systematic foundation' : 'Base sistemática y guía accesible'}
+            </p>
+            <h2>
+              {isEn
+                ? 'Plain-Language Guide, Partial Preterism & Turrettini'
+                : 'Preterismo Parcial, Turrettini y Ficha didáctica'}
+            </h2>
             <p>
-              Amplía la respuesta sobre el siglo I en nuestra Teología Sistemática, lee la Disputación Séptima de Turrettini o comparte la ficha clara en palabras sencillas.
+              {isEn
+                ? 'Share our plain-English study guide for beginners, or consult our Systematic Theology and Francis Turrettini’s Disputatio Septima in the Spanish archive.'
+                : 'Amplía la respuesta sobre el siglo I en nuestra Teología Sistemática, lee la Disputación Séptima de Turrettini o comparte la ficha clara en palabras sencillas.'}
             </p>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.6rem', marginTop: '0.5rem' }}>
-              <Link className="btn btn--ghost" to="/estudio/06-apologetica--shincheonji/">
-                Ficha didáctica →
+              <Link className="btn btn--ghost" to={guidePath}>
+                {isEn ? 'Plain-language guide →' : 'Ficha didáctica →'}
               </Link>
               <Link className="btn btn--ghost" to="/teologia/">
-                Teología Sistemática →
+                {isEn ? 'Systematic Theology (in Spanish) →' : 'Teología Sistemática →'}
               </Link>
               <Link className="btn btn--ghost" to="/biblioteca/turrettini/">
-                Turrettini →
+                {isEn ? 'Turrettini (in Spanish) →' : 'Turrettini →'}
               </Link>
             </div>
           </article>
@@ -789,10 +925,16 @@ function ShincheonjiTratadoIndex({ monograph, site }) {
       <section className="section section--alt" aria-labelledby="scjt-caps-title">
         <div className="container">
           <header className="tr-sec-head">
-            <span className="eyebrow">Refutación sistemática</span>
-            <h2 id="scjt-caps-title">Los seis capítulos y los dos trípticos imprimibles</h2>
+            <span className="eyebrow">{isEn ? 'Systematic refutation' : 'Refutación sistemática'}</span>
+            <h2 id="scjt-caps-title">
+              {isEn
+                ? 'Six Chapters and Two Printable Trifolds'
+                : 'Los seis capítulos y los dos trípticos imprimibles'}
+            </h2>
             <p className="muted">
-              De la genealogía coreana y la doctrina Moryak a Isaías 34:16, Juan 14, Apocalipsis en el siglo I, la Regla de Tertuliano y dos folletos listos para imprimir.
+              {isEn
+                ? 'From Korean origins and Moryak secrecy to Isaiah 34:16, John 14, first-century Revelation, Tertullian’s Rule, and two print-ready evangelism tracts.'
+                : 'De la genealogía coreana y la doctrina Moryak a Isaías 34:16, Juan 14, Apocalipsis en el siglo I, la Regla de Tertuliano y dos folletos listos para imprimir.'}
             </p>
           </header>
 
@@ -812,8 +954,9 @@ function ShincheonjiTratadoIndex({ monograph, site }) {
                     <h3>{cap.title}</h3>
                     <p>{cap.thesis}</p>
                     <span className="tr-cap-card__stats">
-                      {cap.minutes} min · {cap.words.toLocaleString('es-ES')} palabras ·{' '}
-                      {(cap.sections || []).length} secciones
+                      {isEn
+                        ? `${cap.minutes} min · ${cap.words.toLocaleString('en-US')} words · ${(cap.sections || []).length} sections`
+                        : `${cap.minutes} min · ${cap.words.toLocaleString('es-ES')} palabras · ${(cap.sections || []).length} secciones`}
                     </span>
                   </div>
                   <span className="tr-cap-card__arrow" aria-hidden="true">→</span>
@@ -824,12 +967,21 @@ function ShincheonjiTratadoIndex({ monograph, site }) {
         </div>
       </section>
 
-      <section className="section" aria-label="Cámara de testigos históricos">
+      <section className="section" aria-label={isEn ? 'Chamber of historical witnesses' : 'Cámara de testigos históricos'}>
         <div className="container">
           <ConcilioWitnessChamber
             witnesses={featuredWitnesses}
-            title="Testigos Históricos: Patrística (siglos I–V) y Reforma"
-            subtitle="Diez testigos documentales que refutan las afirmaciones de una Iglesia muerta y un nuevo Paráclito."
+            lang={lang}
+            title={
+              isEn
+                ? 'Historical Witnesses: Patristics (Centuries I–V) & Reformation'
+                : 'Testigos Históricos: Patrística (siglos I–V) y Reforma'
+            }
+            subtitle={
+              isEn
+                ? 'Ten documentary witnesses refuting the claim of a dead Church and a new physical Paraclete.'
+                : 'Diez testigos documentales que refutan las afirmaciones de una Iglesia muerta y un nuevo Paráclito.'
+            }
           />
         </div>
       </section>
@@ -837,14 +989,29 @@ function ShincheonjiTratadoIndex({ monograph, site }) {
   );
 }
 
-export default function ShincheonjiTratado({ capSlug = '' }) {
+export default function ShincheonjiTratado({ capSlug = '', lang = 'es' }) {
+  const isEn = lang === 'en';
   const site = useSite();
   const [catalog, setCatalog] = useState(null);
   const [error, setError] = useState(false);
 
   useEffect(() => {
+    const prev = document.documentElement.lang;
+    document.documentElement.lang = lang;
+    return () => {
+      document.documentElement.lang = prev || 'es';
+    };
+  }, [lang]);
+
+  const indexJsonUrl = isEn
+    ? '/textos/apologetica/shincheonji-en/index.json'
+    : '/textos/apologetica/shincheonji/index.json';
+
+  useEffect(() => {
     let alive = true;
-    fetch(assetUrl('/textos/apologetica/shincheonji/index.json'))
+    setCatalog(null);
+    setError(false);
+    fetch(assetUrl(indexJsonUrl))
       .then(r => {
         if (!r.ok) throw new Error(`HTTP ${r.status}`);
         return r.json();
@@ -858,7 +1025,7 @@ export default function ShincheonjiTratado({ capSlug = '' }) {
     return () => {
       alive = false;
     };
-  }, []);
+  }, [indexJsonUrl]);
 
   const monograph = catalog?.monograph || null;
   const chapter = useMemo(
@@ -866,17 +1033,22 @@ export default function ShincheonjiTratado({ capSlug = '' }) {
     [monograph, capSlug]
   );
 
-  const indexPath = '/apologetica/shincheonji/tratado/';
+  const hubPath = isEn ? '/en/apologetics/shincheonji/' : '/apologetica/shincheonji/';
+  const indexPath = isEn ? '/en/apologetics/shincheonji/treatise/' : '/apologetica/shincheonji/tratado/';
 
   if (error) {
     return (
       <main id="main" className="tr-state">
         <div className="container">
-          <h1>Error al cargar el tratado apologético</h1>
-          <p className="muted">Vuelve al fascículo de Shincheonji o recarga la página.</p>
+          <h1>{isEn ? 'Error loading apologetic treatise' : 'Error al cargar el tratado apologético'}</h1>
+          <p className="muted">
+            {isEn
+              ? 'Return to the Shincheonji 100-question tractate or reload this page.'
+              : 'Vuelve al fascículo de Shincheonji o recarga la página.'}
+          </p>
           <p>
-            <Link className="btn btn--primary" to="/apologetica/shincheonji/">
-              Volver a 100 preguntas
+            <Link className="btn btn--primary" to={hubPath}>
+              {isEn ? 'Back to 100 questions' : 'Volver a 100 preguntas'}
             </Link>
           </p>
         </div>
@@ -888,7 +1060,11 @@ export default function ShincheonjiTratado({ capSlug = '' }) {
     return (
       <main id="main" className="tr-state" aria-busy="true">
         <div className="container">
-          <p className="muted">Cargando tratado apologético y fuentes documentales…</p>
+          <p className="muted">
+            {isEn
+              ? 'Loading apologetic treatise and primary sources…'
+              : 'Cargando tratado apologético y fuentes documentales…'}
+          </p>
         </div>
       </main>
     );
@@ -898,11 +1074,13 @@ export default function ShincheonjiTratado({ capSlug = '' }) {
     return (
       <main id="main" className="tr-state">
         <div className="container">
-          <h1>Capítulo del tratado no encontrado</h1>
-          <p className="muted">Revisa la dirección o elige uno de los seis capítulos.</p>
+          <h1>{isEn ? 'Treatise chapter not found' : 'Capítulo del tratado no encontrado'}</h1>
+          <p className="muted">
+            {isEn ? 'Check the URL or pick one of the six chapters.' : 'Revisa la dirección o elige uno de los seis capítulos.'}
+          </p>
           <p>
             <Link className="btn btn--primary" to={indexPath}>
-              Ir al índice del tratado
+              {isEn ? 'Go to treatise index' : 'Ir al índice del tratado'}
             </Link>
           </p>
         </div>
@@ -911,8 +1089,8 @@ export default function ShincheonjiTratado({ capSlug = '' }) {
   }
 
   if (chapter) {
-    return <ShincheonjiFolioReader monograph={monograph} chapter={chapter} />;
+    return <ShincheonjiFolioReader monograph={monograph} chapter={chapter} lang={lang} />;
   }
 
-  return <ShincheonjiTratadoIndex monograph={monograph} site={site} />;
+  return <ShincheonjiTratadoIndex monograph={monograph} site={site} lang={lang} />;
 }

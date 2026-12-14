@@ -219,10 +219,174 @@ export const CONCILIOS_WITNESSES = {
   }
 };
 
-export function witnessesForIds(ids = []) {
-  return ids.map(id => CONCILIOS_WITNESSES[id]).filter(Boolean);
+export const CONCILIOS_WITNESSES_EN = {
+  josefo: {
+    id: 'josefo',
+    name: 'Flavius Josephus',
+    dates: '37 – c. AD 100',
+    era: '1st Century · Judeo-Roman Historiography',
+    eraGroup: 'siglo-1',
+    seatLabel: 'Josephus · c. 93',
+    role: '1st-century Judeo-Roman historian',
+    portrait: '/img/testigos/josefo.webp',
+    alt: 'Editorial portrait of Flavius Josephus',
+    work: 'Antiquities of the Jews 20.34–48 · War 7.43–45',
+    quote:
+      '“Ananias taught King Izates that he could worship God rightly without circumcision, while Eleazar insisted that reading the Law without circumcision was impiety.”',
+    verdict: 'Documents 1st-century historical events in Judea and Syria that corroborate the near fulfillment of Christ’s Olivet warnings in AD 70.',
+    note: 'Firsthand historical witness grounding 1st-century prophetic fulfillment against modern Korean allegorizations.'
+  },
+  didaje: {
+    id: 'didaje',
+    name: 'Didache (Teaching of the Twelve)',
+    dates: 'c. AD 70 – 110',
+    era: '1st–2nd c. · Apostolic Fathers',
+    eraGroup: 'apostolicos',
+    seatLabel: 'Didache · c. 90',
+    role: 'Early apostolic catechism for Gentile churches',
+    portrait: '/img/obras/1-1-didache.webp',
+    alt: 'Editorial illustration of the Didache',
+    work: 'Didache 6:2–3 · 7:1–4 · 14:1',
+    quote:
+      '“Concerning food, bear what you can; but strictly avoid what is offered to idols, for it is worship of dead gods… Gather every Lord’s Day to break bread and give thanks.”',
+    verdict: 'Demonstrates unbroken apostolic liturgy, Trinitarian baptism, and Lord’s Day worship right after the apostolic age.',
+    note: 'Refutes Shincheonji’s claim that the Christian church fell into total apostasy immediately after the apostles.'
+  },
+  ignacio: {
+    id: 'ignacio',
+    name: 'Ignatius of Antioch',
+    dates: 'c. 35 – c. AD 110',
+    era: '1st–2nd c. · Apostolic Fathers',
+    eraGroup: 'apostolicos',
+    seatLabel: 'Ignatius · c. 110',
+    role: 'Bishop of Antioch of Syria · Martyr',
+    portrait: '/img/obras/1-3-ignacio-de-antioquia.webp',
+    alt: 'Editorial illustration of Ignatius of Antioch',
+    work: 'To the Smyrnaeans 1–3 · To the Magnesians 6–8 · To Polycarp 2–3',
+    quote:
+      '“For I know that after His resurrection also He was still possessed of flesh, and I believe that He is so now. When, for instance, He came to those who were with Peter, He said to them, ‘Lay hold, handle Me, and see that I am not an incorporeal spirit.’”',
+    verdict: 'Directly refutes docetic denials of Christ’s bodily resurrection and demands open pastoral concord without secrecy.',
+    note: 'Testifies within one generation of the apostles to one Christ in flesh and spirit, uniting true deity and true humanity.'
+  },
+  justino: {
+    id: 'justino',
+    name: 'Justin Martyr',
+    dates: 'c. 100 – AD 165',
+    era: '2nd Century · Greek Apologists',
+    eraGroup: 'siglos-2-3',
+    seatLabel: 'Justin · c. 155',
+    role: 'Christian philosopher and apologist',
+    portrait: '/img/obras/2-1-justino-martir.webp',
+    alt: 'Editorial illustration of Justin Martyr',
+    work: 'First Apology 67 · Dialogue with Trypho 11, 46–47',
+    quote:
+      '“On the day called Sunday, all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read.”',
+    verdict: 'Confirms public reading of Scripture across 2nd-century churches and devotion to the one crucified Mediator.',
+    note: 'Public Christian assemblies openly examined Scripture—the exact opposite of Moryak secret recruitment.'
+  },
+  eusebio: {
+    id: 'eusebio',
+    name: 'Eusebius of Caesarea',
+    dates: 'c. 260 – AD 339',
+    era: '2nd–4th c. · Church Historiography',
+    eraGroup: 'siglos-2-3',
+    seatLabel: 'Eusebius · c. 324',
+    role: 'Church Historian',
+    portrait: '/img/testigos/eusebio.webp',
+    alt: 'Editorial portrait of Eusebius of Caesarea',
+    work: 'Ecclesiastical History III.32.7–8 · V.14–18',
+    quote:
+      '“For some persons, like venomous reptiles, crept over Asia and Phrygia, boasting that Montanus was the Paraclete, and that the women who followed him, Priscilla and Maximilla, were prophetesses of Montanus.”',
+    verdict: 'Records the Church’s rejection of 2nd-century Montanism—the exact ancient blueprint of claiming a human Paraclete and relocation of New Jerusalem.',
+    note: 'Simultaneously documents faithful continuity of the apostolic church from the apostles down through the persecution era.'
+  },
+  ireneo: {
+    id: 'ireneo',
+    name: 'Irenaeus of Lyons',
+    dates: 'c. 130 – AD 202',
+    era: '2nd Century · Ante-Nicene Fathers',
+    eraGroup: 'siglos-2-3',
+    seatLabel: 'Irenaeus · c. 180',
+    role: 'Bishop of Lyons · Disciple of Polycarp',
+    portrait: '/img/obras/3-1-ireneo-de-lyon.webp',
+    alt: 'Editorial illustration of Irenaeus of Lyons',
+    work: 'Against Heresies I.8.1 · I.26.1 · III.3.1 · IV.26.2',
+    quote:
+      '“They disregard the order and the connection of the Scriptures, and so far as in them lies, dismember and destroy the truth… as if one should take a beautiful image of a king constructed out of precious jewels and rearrange those gems to make the form of a dog or of a fox.”',
+    verdict: 'Exposes both arbitrary verse-pairing (jjak) and Cerinthus’s separation of Jesus from a descending Christ-spirit.',
+    note: 'Confirms that the apostles entrusted all saving truth openly to the churches without hidden oral codes.'
+  },
+  tertuliano: {
+    id: 'tertuliano',
+    name: 'Tertullian of Carthage',
+    dates: 'c. 155 – AD 220',
+    era: '2nd–3rd c. · North Africa',
+    eraGroup: 'siglos-2-3',
+    seatLabel: 'Tertullian · c. 200',
+    role: 'North African jurist and apologist',
+    portrait: '/img/obras/4-1-tertuliano-de-cartago.webp',
+    alt: 'Editorial illustration of Tertullian of Carthage',
+    work: 'De Praescriptione Haereticorum 7, 21, 32',
+    quote:
+      '“Every doctrine which agrees with the apostolic churches—those molds and original sources of the faith—must be reckoned for truth, as undoubtedly containing that which the said churches received from the apostles, the apostles from Christ, Christ from God.”',
+    verdict: 'Establishes the legal rule of priority: whatever originates centuries after Christ and the apostles is by definition false novelty.',
+    note: 'A 1984 Korean movement claiming Christianity disappeared for 1,900 years falls immediately under Tertullian’s rule.'
+  },
+  crisostomo: {
+    id: 'crisostomo',
+    name: 'John Chrysostom',
+    dates: 'c. 347 – AD 407',
+    era: '4th–5th c. · Antiochene Exegesis',
+    eraGroup: 'siglos-4-5',
+    seatLabel: 'Chrysostom · c. 400',
+    role: 'Archbishop of Constantinople · Antiochene exegete',
+    portrait: '/img/testigos/crisostomo.webp',
+    alt: 'Editorial portrait of St. John Chrysostom',
+    work: 'Homilies on Matthew · Homilies on 2 Timothy 6',
+    quote:
+      'Teaches within the Antiochene exegetical tradition that whenever Scripture employs parables or figurative speech, its own context and clear parallel passages provide the key, and pastors must refute error with gentleness and open Scripture.',
+    verdict: 'Upheld contextual historical-grammatical reading and compassionate pastoral patience.',
+    note: 'Refutes forced secret allegories and coercive authoritarian instruction.'
+  },
+  agustin: {
+    id: 'agustin',
+    name: 'Augustine of Hippo',
+    dates: '354 – AD 430',
+    era: '4th–5th c. · Western Synthesis',
+    eraGroup: 'siglos-4-5',
+    seatLabel: 'Augustine · c. 400',
+    role: 'Bishop of Hippo · Latin Church Father',
+    portrait: '/img/testigos/agustin.webp',
+    alt: 'Editorial portrait of St. Augustine of Hippo',
+    work: 'The City of God XXI.17–24 · Against Faustus',
+    quote:
+      'Reaffirms the unanimous biblical teaching against post-mortem evangelization or second probation in the realm of the dead: after physical death an unbridgeable gulf remains, and Christ’s saving grace must be received by faith in this life.',
+    verdict: 'Refutes Shincheonji’s doctrine of preaching to spirits in Hades and upholds Sola Gratia.',
+    note: 'Grounds eternal security directly in Luke 16:26 and Hebrews 9:27.'
+  },
+  turrettini: {
+    id: 'turrettini',
+    name: 'François Turrettini',
+    dates: '1623 – 1687',
+    era: '17th Century · Reformed Scholasticism',
+    eraGroup: 'reforma',
+    seatLabel: 'Turrettini · 1687',
+    role: 'Professor of Theology at the Academy of Geneva',
+    portrait: '/img/testigos/turrettini.webp',
+    alt: 'Editorial portrait of François Turrettini',
+    work: 'Institutio Theologiae Elencticae Locus II, XVIII · Disputatio Septima § III, XLVII',
+    quote:
+      '“Both meanings must hold here. For in this Antichrist shows himself the great adversary of Christ: insofar as he equals himself to Christ as a rival (aemulus) and professes to hold the place of Christ on earth as Christ’s vicar (vicarius).”',
+    verdict: 'Exposes the pattern of any religious figure claiming to act as Christ’s indispensable earthly vicar and defends the perspicuity of Scripture.',
+    note: 'Demonstrates from Locus II & XVIII that every believer can understand the way of salvation in Scripture without an infallible Korean oracle.'
+  }
+};
+
+export function witnessesForIds(ids = [], lang = 'es') {
+  const map = lang === 'en' ? CONCILIOS_WITNESSES_EN : CONCILIOS_WITNESSES;
+  return ids.map(id => map[id] || CONCILIOS_WITNESSES[id]).filter(Boolean);
 }
 
-export function witnessesForConcilioChapter(ids = []) {
-  return witnessesForIds(ids);
+export function witnessesForConcilioChapter(ids = [], lang = 'es') {
+  return witnessesForIds(ids, lang);
 }

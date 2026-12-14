@@ -653,6 +653,90 @@ try {
       `panels=${scjtCap.panels} · brefs=${scjtCap.brefs} · witnessCards=${scjtCap.quotes} · err=${scjtErr.length} · ${scjtCap.over}px`
     );
     await pScjt.close();
+
+    // -------------------- English Treatise + Plain-Language Guide --------------------
+    const pScjtEn = await browser.newPage();
+    await pScjtEn.setViewport({ width: w, height: h, isMobile: w < 800, hasTouch: w < 800 });
+    const scjtEnErr = [];
+    pScjtEn.on('pageerror', e => scjtEnErr.push(e.message));
+
+    const resScjtEnIdx = await pScjtEn.goto(`${BASE}/en/apologetics/shincheonji/treatise/`, {
+      waitUntil: 'networkidle2',
+      timeout: 60000
+    });
+    await pScjtEn.waitForSelector('.tr-cap-card', { timeout: 30000 });
+    const scjtEnIdx = await pScjtEn.evaluate(() => {
+      const mainText = document.querySelector('main#main')?.textContent || '';
+      return {
+        htmlLang: document.documentElement.lang,
+        caps: document.querySelectorAll('.tr-cap-card').length,
+        witnesses: document.querySelectorAll('.chamber__seat').length,
+        leak: /Testigos Históricos|Extensión|Lectura estimada|Comenzar por|Cifras del tratado/.test(mainText),
+        over: document.documentElement.scrollWidth - window.innerWidth
+      };
+    });
+    check(
+      `shincheonji-treatise-en ${w}px: /treatise/ (lang=en, 6 chapters, witnesses, no ES chrome)`,
+      resScjtEnIdx?.status() < 400 &&
+        scjtEnIdx.htmlLang === 'en' &&
+        scjtEnIdx.caps === 6 &&
+        scjtEnIdx.witnesses >= 1 &&
+        !scjtEnIdx.leak &&
+        scjtEnIdx.over <= 1,
+      `lang=${scjtEnIdx.htmlLang} · ${scjtEnIdx.caps} caps · witnesses=${scjtEnIdx.witnesses} · leak=${scjtEnIdx.leak} · ${scjtEnIdx.over}px`
+    );
+
+    const resScjtEnCap = await pScjtEn.goto(
+      `${BASE}/en/apologetics/shincheonji/treatise/pastoral-guide-and-printable-trifolds/`,
+      { waitUntil: 'networkidle2', timeout: 60000 }
+    );
+    await pScjtEn.waitForSelector('.scjt-print-btn', { timeout: 30000 });
+    const scjtEnCap = await pScjtEn.evaluate(() => ({
+      htmlLang: document.documentElement.lang,
+      brefs: document.querySelectorAll('button.tr-bref').length,
+      quotes: document.querySelectorAll('.witness-quote-card').length,
+      panels: document.querySelectorAll('.scjt-screen-preview .scjt-panel').length,
+      qrCount: document.querySelectorAll('.scjt-qr-svg').length,
+      printBtn: Boolean(document.querySelector('.scjt-print-btn')),
+      over: document.documentElement.scrollWidth - window.innerWidth
+    }));
+    check(
+      `shincheonji-treatise-en ${w}px: Ch. VI (trifolds, QR SVGs, .tr-bref, witness cards)`,
+      resScjtEnCap?.status() < 400 &&
+        scjtEnCap.htmlLang === 'en' &&
+        scjtEnCap.printBtn &&
+        scjtEnCap.panels === 3 &&
+        scjtEnCap.qrCount >= 1 &&
+        scjtEnCap.brefs >= 5 &&
+        scjtEnCap.quotes >= 1 &&
+        scjtEnCap.over <= 1,
+      `panels=${scjtEnCap.panels} · qr=${scjtEnCap.qrCount} · brefs=${scjtEnCap.brefs} · witnessCards=${scjtEnCap.quotes} · ${scjtEnCap.over}px`
+    );
+
+    const resEnGuide = await pScjtEn.goto(`${BASE}/en/apologetics/shincheonji/guide/`, {
+      waitUntil: 'networkidle2',
+      timeout: 60000
+    });
+    await pScjtEn.waitForSelector('.study-card-section', { timeout: 30000 });
+    const enGuide = await pScjtEn.evaluate(() => ({
+      htmlLang: document.documentElement.lang,
+      tocItems: document.querySelectorAll('.study-side__list .study-side__item').length,
+      cards: document.querySelectorAll('.study-card-section').length,
+      brefs: document.querySelectorAll('button.study-bref').length,
+      over: document.documentElement.scrollWidth - window.innerWidth
+    }));
+    check(
+      `shincheonji-guide-en ${w}px: /guide/ (lang=en, cards >= 6, .study-bref >= 10)`,
+      resEnGuide?.status() < 400 &&
+        enGuide.htmlLang === 'en' &&
+        enGuide.tocItems >= 6 &&
+        enGuide.cards >= 6 &&
+        enGuide.brefs >= 10 &&
+        enGuide.over <= 1 &&
+        scjtEnErr.length === 0,
+      `lang=${enGuide.htmlLang} · toc=${enGuide.tocItems} · cards=${enGuide.cards} · brefs=${enGuide.brefs} · err=${scjtEnErr.length} · ${enGuide.over}px`
+    );
+    await pScjtEn.close();
   }
 } finally {
   await browser.close();

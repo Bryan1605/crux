@@ -1,68 +1,117 @@
 import { ALL_BOOKS, BOOK_BY_ID } from '../data/exegesis.js';
+import { assetUrl } from './assets.js';
 import { loadWitnessBook } from './exegesisTexts.js';
 import { foldGreek, foldText, tokenizeGreek } from './greek.js';
 import { loadHebreoBook } from './hebreoTexts.js';
 
+const WEB_CACHE = new Map();
+
+async function loadWebBook(bookId) {
+  if (WEB_CACHE.has(bookId)) return WEB_CACHE.get(bookId);
+  const res = await fetch(assetUrl(`/textos/web/${bookId}.json`));
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const data = await res.json();
+  WEB_CACHE.set(bookId, data);
+  return data;
+}
+
+export const EN_BOOK_NAMES = {
+  genesis: 'Genesis', exodo: 'Exodus', levitico: 'Leviticus', numeros: 'Numbers',
+  deuteronomio: 'Deuteronomy', josue: 'Joshua', jueces: 'Judges', rut: 'Ruth',
+  '1-samuel': '1 Samuel', '2-samuel': '2 Samuel', '1-reyes': '1 Kings', '2-reyes': '2 Kings',
+  '1-cronicas': '1 Chronicles', '2-cronicas': '2 Chronicles', esdras: 'Ezra', nehemias: 'Nehemiah',
+  ester: 'Esther', job: 'Job', salmos: 'Psalms', proverbios: 'Proverbs',
+  eclesiastes: 'Ecclesiastes', cantares: 'Song of Solomon', isaias: 'Isaiah', jeremias: 'Jeremiah',
+  lamentaciones: 'Lamentations', ezequiel: 'Ezekiel', daniel: 'Daniel', oseas: 'Hosea',
+  joel: 'Joel', amos: 'Amos', abdias: 'Obadiah', jonas: 'Jonah', miqueas: 'Micah',
+  nahum: 'Nahum', habacuc: 'Habakkuk', sofonias: 'Zephaniah', hageo: 'Haggai',
+  zacarias: 'Zechariah', malaquias: 'Malachi', mateo: 'Matthew', marcos: 'Mark',
+  lucas: 'Luke', juan: 'John', hechos: 'Acts', romanos: 'Romans',
+  '1-corintios': '1 Corinthians', '2-corintios': '2 Corinthians', galatas: 'Galatians',
+  efesios: 'Ephesians', filipenses: 'Philippians', colosenses: 'Colossians',
+  '1-tesalonicenses': '1 Thessalonians', '2-tesalonicenses': '2 Thessalonians',
+  '1-timoteo': '1 Timothy', '2-timoteo': '2 Timothy', tito: 'Titus', filemon: 'Philemon',
+  hebreos: 'Hebrews', santiago: 'James', '1-pedro': '1 Peter', '2-pedro': '2 Peter',
+  '1-juan': '1 John', '2-juan': '2 John', '3-juan': '3 John', judas: 'Jude',
+  apocalipsis: 'Revelation'
+};
+
 /**
- * Mapa de alias comunes (abreviaturas y nombres completos) → id canónico en `ALL_BOOKS`.
+ * Mapa de alias comunes (abreviaturas y nombres completos ES/EN) → id canónico en `ALL_BOOKS`.
  */
 const EXTRA_ALIASES = {
-  gen: 'genesis', gn: 'genesis',
-  ex: 'exodo', exo: 'exodo', exod: 'exodo',
-  lv: 'levitico', lev: 'levitico',
-  nm: 'numeros', num: 'numeros',
-  dt: 'deuteronomio', deut: 'deuteronomio',
-  jos: 'josue',
-  jue: 'jueces', jz: 'jueces', jc: 'jueces',
-  rt: 'rut', rut: 'rut',
+  gen: 'genesis', gn: 'genesis', genesis: 'genesis',
+  ex: 'exodo', exo: 'exodo', exod: 'exodo', exodus: 'exodo',
+  lv: 'levitico', lev: 'levitico', leviticus: 'levitico',
+  nm: 'numeros', num: 'numeros', numbers: 'numeros',
+  dt: 'deuteronomio', deut: 'deuteronomio', deuteronomy: 'deuteronomio',
+  jos: 'josue', josh: 'josue', joshua: 'josue',
+  jue: 'jueces', jz: 'jueces', jc: 'jueces', judg: 'jueces', judges: 'jueces',
+  rt: 'rut', rut: 'rut', ruth: 'rut',
   '1 s': '1-samuel', '1 sam': '1-samuel', '1sm': '1-samuel', '1s': '1-samuel', '1 samuel': '1-samuel',
   '2 s': '2-samuel', '2 sam': '2-samuel', '2sm': '2-samuel', '2s': '2-samuel', '2 samuel': '2-samuel',
   '1 r': '1-reyes', '1 re': '1-reyes', '1 rey': '1-reyes', '1r': '1-reyes', '1 reyes': '1-reyes',
+  '1 kgs': '1-reyes', '1 k': '1-reyes', '1 kings': '1-reyes',
   '2 r': '2-reyes', '2 re': '2-reyes', '2 rey': '2-reyes', '2r': '2-reyes', '2 reyes': '2-reyes',
+  '2 kgs': '2-reyes', '2 k': '2-reyes', '2 kings': '2-reyes',
   '1 cr': '1-cronicas', '1 cro': '1-cronicas', '1 cron': '1-cronicas', '1cr': '1-cronicas',
+  '1 chr': '1-cronicas', '1 chron': '1-cronicas', '1 chronicles': '1-cronicas',
   '2 cr': '2-cronicas', '2 cro': '2-cronicas', '2 cron': '2-cronicas', '2cr': '2-cronicas',
-  esd: 'esdras', neh: 'nehemias', est: 'ester',
+  '2 chr': '2-cronicas', '2 chron': '2-cronicas', '2 chronicles': '2-cronicas',
+  esd: 'esdras', ezra: 'esdras',
+  neh: 'nehemias', nehemiah: 'nehemias',
+  est: 'ester', esth: 'ester', esther: 'ester',
   job: 'job', jb: 'job',
-  sal: 'salmos', sl: 'salmos', salmo: 'salmos', salm: 'salmos',
-  pr: 'proverbios', prov: 'proverbios', pv: 'proverbios',
-  ec: 'eclesiastes', ecl: 'eclesiastes', qoh: 'eclesiastes',
-  cnt: 'cantares', cant: 'cantares', ct: 'cantares', cantar: 'cantares',
-  is: 'isaias', isa: 'isaias',
-  jer: 'jeremias', jr: 'jeremias',
-  lm: 'lamentaciones', lam: 'lamentaciones',
-  ez: 'ezequiel', eze: 'ezequiel', ezeq: 'ezequiel',
-  dn: 'daniel', dan: 'daniel',
-  os: 'oseas', jl: 'joel', joe: 'joel', am: 'amos', abd: 'abdias', jon: 'jonas',
-  miq: 'miqueas', mi: 'miqueas', nah: 'nahum', na: 'nahum',
-  hab: 'habacuc', sof: 'sofonias', hag: 'hageo', ageo: 'hageo',
-  zac: 'zacarias', zc: 'zacarias', mal: 'malaquias', ml: 'malaquias',
-  mt: 'mateo', mat: 'mateo',
-  mc: 'marcos', mr: 'marcos', mar: 'marcos', marc: 'marcos',
-  lc: 'lucas', luc: 'lucas',
-  jn: 'juan', jua: 'juan',
-  hch: 'hechos', hchh: 'hechos', hech: 'hechos',
-  ro: 'romanos', rom: 'romanos', rm: 'romanos',
-  '1 co': '1-corintios', '1 cor': '1-corintios', '1 corin': '1-corintios', '1co': '1-corintios', '1cor': '1-corintios',
-  '2 co': '2-corintios', '2 cor': '2-corintios', '2 corin': '2-corintios', '2co': '2-corintios', '2cor': '2-corintios',
-  ga: 'galatas', gal: 'galatas',
-  ef: 'efesios', efes: 'efesios',
-  fil: 'filipenses', flp: 'filipenses', filip: 'filipenses',
-  col: 'colosenses', colos: 'colosenses',
+  sal: 'salmos', sl: 'salmos', salmo: 'salmos', salm: 'salmos', ps: 'salmos', psa: 'salmos', psalm: 'salmos', psalms: 'salmos',
+  pr: 'proverbios', prov: 'proverbios', pv: 'proverbios', proverbs: 'proverbios',
+  ec: 'eclesiastes', ecl: 'eclesiastes', qoh: 'eclesiastes', eccl: 'eclesiastes', ecclesiastes: 'eclesiastes',
+  cnt: 'cantares', cant: 'cantares', ct: 'cantares', cantar: 'cantares', song: 'cantares',
+  is: 'isaias', isa: 'isaias', isaiah: 'isaias',
+  jer: 'jeremias', jr: 'jeremias', jeremiah: 'jeremias',
+  lm: 'lamentaciones', lam: 'lamentaciones', lamentations: 'lamentaciones',
+  ez: 'ezequiel', eze: 'ezequiel', ezeq: 'ezequiel', ezek: 'ezequiel', ezekiel: 'ezequiel',
+  dn: 'daniel', dan: 'daniel', daniel: 'daniel',
+  os: 'oseas', hos: 'oseas', hosea: 'oseas',
+  jl: 'joel', joe: 'joel', joel: 'joel',
+  am: 'amos', amos: 'amos',
+  abd: 'abdias', obad: 'abdias', obadiah: 'abdias',
+  jon: 'jonas', jonah: 'jonas',
+  miq: 'miqueas', mi: 'miqueas', mic: 'miqueas', micah: 'miqueas',
+  nah: 'nahum', na: 'nahum', nahum: 'nahum',
+  hab: 'habacuc', habakkuk: 'habacuc',
+  sof: 'sofonias', zeph: 'sofonias', zephaniah: 'sofonias',
+  hag: 'hageo', ageo: 'hageo', haggai: 'hageo',
+  zac: 'zacarias', zc: 'zacarias', zech: 'zacarias', zechariah: 'zacarias',
+  mal: 'malaquias', ml: 'malaquias', malachi: 'malaquias',
+  mt: 'mateo', mat: 'mateo', matt: 'mateo', matthew: 'mateo',
+  mc: 'marcos', mr: 'marcos', mk: 'marcos', mar: 'marcos', marc: 'marcos', mark: 'marcos',
+  lc: 'lucas', luc: 'lucas', lk: 'lucas', luke: 'lucas',
+  jn: 'juan', jua: 'juan', john: 'juan',
+  hch: 'hechos', hchh: 'hechos', hech: 'hechos', acts: 'hechos', act: 'hechos',
+  ro: 'romanos', rom: 'romanos', rm: 'romanos', romans: 'romanos',
+  '1 co': '1-corintios', '1 cor': '1-corintios', '1 corin': '1-corintios', '1co': '1-corintios', '1cor': '1-corintios', '1 corinthians': '1-corintios',
+  '2 co': '2-corintios', '2 cor': '2-corintios', '2 corin': '2-corintios', '2co': '2-corintios', '2cor': '2-corintios', '2 corinthians': '2-corintios',
+  ga: 'galatas', gal: 'galatas', galatians: 'galatas',
+  ef: 'efesios', efes: 'efesios', eph: 'efesios', ephesians: 'efesios',
+  fil: 'filipenses', flp: 'filipenses', filip: 'filipenses', phil: 'filipenses', philippians: 'filipenses',
+  col: 'colosenses', colos: 'colosenses', colossians: 'colosenses',
   '1 ts': '1-tesalonicenses', '1 tes': '1-tesalonicenses', '1 tesal': '1-tesalonicenses', '1ts': '1-tesalonicenses',
+  '1 thess': '1-tesalonicenses', '1 th': '1-tesalonicenses', '1 thessalonians': '1-tesalonicenses',
   '2 ts': '2-tesalonicenses', '2 tes': '2-tesalonicenses', '2 tesal': '2-tesalonicenses', '2ts': '2-tesalonicenses',
-  '1 ti': '1-timoteo', '1 tim': '1-timoteo', '1 timot': '1-timoteo', '1ti': '1-timoteo',
-  '2 ti': '2-timoteo', '2 tim': '2-timoteo', '2 timot': '2-timoteo', '2ti': '2-timoteo',
-  tit: 'tito', tt: 'tito',
-  flm: 'filemon',
-  he: 'hebreos', heb: 'hebreos', hebr: 'hebreos',
-  stg: 'santiago', stgo: 'santiago', sant: 'santiago', st: 'santiago',
-  '1 p': '1-pedro', '1 pe': '1-pedro', '1 ped': '1-pedro', '1 pedr': '1-pedro', '1p': '1-pedro',
-  '2 p': '2-pedro', '2 pe': '2-pedro', '2 ped': '2-pedro', '2 pedr': '2-pedro', '2p': '2-pedro',
-  '1 jn': '1-juan', '1jn': '1-juan',
-  '2 jn': '2-juan', '2jn': '2-juan',
-  '3 jn': '3-juan', '3jn': '3-juan',
-  jud: 'judas',
-  ap: 'apocalipsis', apoc: 'apocalipsis', rev: 'apocalipsis'
+  '2 thess': '2-tesalonicenses', '2 th': '2-tesalonicenses', '2 thessalonians': '2-tesalonicenses',
+  '1 ti': '1-timoteo', '1 tim': '1-timoteo', '1 timot': '1-timoteo', '1ti': '1-timoteo', '1 timothy': '1-timoteo',
+  '2 ti': '2-timoteo', '2 tim': '2-timoteo', '2 timot': '2-timoteo', '2ti': '2-timoteo', '2 timothy': '2-timoteo',
+  tit: 'tito', tt: 'tito', titus: 'tito',
+  flm: 'filemon', phlm: 'filemon', philemon: 'filemon',
+  he: 'hebreos', heb: 'hebreos', hebr: 'hebreos', hebrews: 'hebreos',
+  stg: 'santiago', stgo: 'santiago', sant: 'santiago', st: 'santiago', jas: 'santiago', james: 'santiago',
+  '1 p': '1-pedro', '1 pe': '1-pedro', '1 ped': '1-pedro', '1 pedr': '1-pedro', '1p': '1-pedro', '1 pet': '1-pedro', '1pt': '1-pedro', '1 peter': '1-pedro',
+  '2 p': '2-pedro', '2 pe': '2-pedro', '2 ped': '2-pedro', '2 pedr': '2-pedro', '2p': '2-pedro', '2 pet': '2-pedro', '2pt': '2-pedro', '2 peter': '2-pedro',
+  '1 jn': '1-juan', '1jn': '1-juan', '1 john': '1-juan',
+  '2 jn': '2-juan', '2jn': '2-juan', '2 john': '2-juan',
+  '3 jn': '3-juan', '3jn': '3-juan', '3 john': '3-juan',
+  jud: 'judas', jude: 'judas',
+  ap: 'apocalipsis', apoc: 'apocalipsis', rev: 'apocalipsis', revelation: 'apocalipsis'
 };
 
 const ALIAS_MAP = new Map(Object.entries(EXTRA_ALIASES));
@@ -349,7 +398,7 @@ const PLAIN_REF_COMMA_RE =
   /(?<![A-Za-zÁÉÍÓÚáéíóúñÑ0-9])((?:[1-3]\s)?[A-ZÁÉÍÓÚÑ][A-Za-zÁÉÍÓÚáéíóúñÑ]{1,22}\.?\s+\d{1,3}(?:[:,]\d{1,3}(?:[a-d]|ss\.?)?(?:(?:\s*[-–]\s*|\.)\d{1,3}(?:[:,]\d{1,3})?(?:[a-d]|ss\.?)?)*|\s*[–-]\s*\d{1,3})?(?:\s*;\s*\d{1,3}[:,]\d{1,3}(?:[a-d]|ss\.?)?(?:(?:\s*[-–]\s*|\.)\d{1,3}(?:[:,]\d{1,3})?(?:[a-d]|ss\.?)?)*)*)/g;
 
 const NUMBERED_BOOK_TAIL_RE =
-  /^\s+(?:Timoteo|Tim|Ti|Corintios|Cor|Co|Tesalonicenses|Tes|Ts|Pedro|Ped|Pe|P|Juan|Jn|Samuel|Sam|S|Reyes|Rey|Re|R|Cr[oó]nicas|Cr[oó]n|Cro|Cr|Esdras|Macabeos|Mac)\b/i;
+  /^\s+(?:Timoteo|Timothy|Tim|Ti|Corintios|Corinthians|Cor|Co|Tesalonicenses|Thessalonians|Thess|Tes|Ts|Pedro|Peter|Ped|Pet|Pe|P|Juan|John|Jn|Samuel|Sam|S|Reyes|Kings|Kgs|Rey|Re|R|Cr[oó]nicas|Chronicles|Cr[oó]n|Chron|Chr|Cro|Cr|Esdras|Macabeos|Maccabees|Mac)\b/i;
 
 export function findPlainBibleRefs(text, context = {}) {
   const src = String(text || '');
@@ -471,16 +520,17 @@ export function formatHebrewTokens(tokens = []) {
 }
 
 /**
- * Carga el pasaje en español NTV y en el idioma original disponible (Codex Sinaiticus
- * griego o WLC hebreo/arameo para el AT), incluyendo rangos intercapítulo.
+ * Carga el pasaje en español (NTV) o inglés (WEB) y en el idioma original disponible
+ * (Codex Sinaiticus griego o WLC hebreo/arameo para el AT), incluyendo rangos intercapítulo.
  */
-export async function loadPassageData(ref) {
+export async function loadPassageData(ref, { lang = 'es' } = {}) {
   const book = BOOK_BY_ID.get(ref.bookId);
-  if (!book) throw new Error('Libro no encontrado');
+  if (!book) throw new Error(lang === 'en' ? 'Book not found' : 'Libro no encontrado');
 
-  const ntvPromise = book.ntv !== false
-    ? loadWitnessBook('ntv', book.id).catch(() => null)
-    : Promise.resolve(null);
+  const isEn = lang === 'en';
+  const transPromise = isEn
+    ? (!book.codexOnly ? loadWebBook(book.id).catch(() => null) : Promise.resolve(null))
+    : (book.ntv !== false ? loadWitnessBook('ntv', book.id).catch(() => null) : Promise.resolve(null));
 
   const codexPromise = book.codexNo
     ? loadWitnessBook('codex', book.id).catch(() => null)
@@ -490,25 +540,25 @@ export async function loadPassageData(ref) {
     ? loadHebreoBook(book.id).catch(() => null)
     : Promise.resolve(null);
 
-  const [ntvBook, codexBook, hebrewBook] = await Promise.all([ntvPromise, codexPromise, hebrewPromise]);
+  const [transBook, codexBook, hebrewBook] = await Promise.all([transPromise, codexPromise, hebrewPromise]);
 
   const buildItems = (chNum, verseList, includeChapterPrefix) => {
-    const ntvCh = ntvBook?.chapters?.find(c => c.num === chNum) || null;
+    const transCh = transBook?.chapters?.find(c => c.num === chNum) || null;
     const codexCh = codexBook?.chapters?.find(c => c.num === chNum) || null;
     const hebrewCh = hebrewBook?.chapters?.find(c => c.num === chNum) || null;
     const nums = verseList && verseList.length
       ? verseList
-      : (ntvCh?.verses || codexCh?.verses || hebrewCh?.verses || []).map(v => v.n);
+      : (transCh?.verses || codexCh?.verses || hebrewCh?.verses || []).map(v => v.n);
 
     return nums
       .map(num => {
-        const nv = ntvCh?.verses?.find(v => v.n === num);
+        const tv = transCh?.verses?.find(v => v.n === num);
         const cv = codexCh?.verses?.find(v => v.n === num);
         const hv = hebrewCh?.verses?.find(v => v.n === num);
         return {
           n: num,
           label: includeChapterPrefix ? `${chNum}:${num}` : String(num),
-          ntv: nv ? cleanNtvText(nv.text) : '',
+          ntv: tv ? cleanNtvText(tv.text) : '',
           grc: cv ? cleanCodexText(cv.grc) : '',
           heb: hv ? formatHebrewTokens(hv.t) : ''
         };
@@ -520,7 +570,7 @@ export async function loadPassageData(ref) {
   if (ref.endChapter && ref.endVerse) {
     // Rango de versículos cruzado entre capítulos (p. ej. Mt 24:36-25:46)
     const startV = ref.verses?.[0] || 1;
-    const ch1Ref = ntvBook?.chapters?.find(c => c.num === ref.chapter)
+    const ch1Ref = transBook?.chapters?.find(c => c.num === ref.chapter)
       || codexBook?.chapters?.find(c => c.num === ref.chapter)
       || hebrewBook?.chapters?.find(c => c.num === ref.chapter);
     const ch1Verses = (ch1Ref?.verses || [])
@@ -538,7 +588,9 @@ export async function loadPassageData(ref) {
 
   return {
     book,
+    bookEnName: transBook?.enName || EN_BOOK_NAMES[book.id] || book.name,
     chapter: ref.chapter,
+    lang,
     hasNtv: items.some(i => i.ntv),
     hasGreek: items.some(i => i.grc),
     hasHebrew: items.some(i => i.heb),

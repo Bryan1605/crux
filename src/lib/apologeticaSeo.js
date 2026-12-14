@@ -278,6 +278,9 @@ export const APOLOGETICA_FASCICULOS_EN = [
     path: SHINCHEONJI_EN_PATH,
     questionsSegment: 'questions',
     doctrineSegment: 'doctrine',
+    tratadoSegment: 'treatise',
+    guideSegment: 'guide',
+    tratadoMonografiaDir: 'textos/apologetica/shincheonji-en',
     splitMode: true,
     movementName: 'Shincheonji',
     movementPreposition: 'for Shincheonji',
@@ -310,6 +313,16 @@ export const APOLOGETICA_FASCICULOS_EN = [
       title: 'What Does Shincheonji Believe? Lee Man-hee & the Bible | Crux',
       description:
         'Documentary analysis of Shincheonji teachings: 9 topics and 63 verbatim quotes from Lee Man-hee’s The Creation of Heaven and Earth compared with Scripture.'
+    },
+    tratadoSeo: {
+      title: 'Apologetic Treatise on Shincheonji (6 Chapters) | Crux',
+      description:
+        '6-chapter refutation of Shincheonji: Korean origins, Isaiah 34:16, John 14, Revelation 1:1–4, patristic witnesses, Turrettini, and 2 printable trifolds.'
+    },
+    guideSeo: {
+      title: 'What Is Shincheonji? Plain-Language Bible Guide | Crux',
+      description:
+        'Plain-English guide to Shincheonji: how covert courses recruit, why Isaiah 34:16 and Lee Man-hee’s Paraclete claims fail, and 5 clear Berean Bible checks.'
     }
   }
 ];
@@ -408,6 +421,10 @@ export const shincheonjiSeo = brand => FASCICULO_BY_SLUG.get('shincheonji').seo(
 export const shincheonjiBloqueSeo = bloque => fasciculoBloqueSeo('shincheonji', bloque);
 export const shincheonjiDoctrinaSeo = () => fasciculoDoctrinaSeo('shincheonji');
 export const shincheonjiEnSeo = brand => FASCICULO_BY_SLUG.get('shincheonji-en').seo(brand);
+export const shincheonjiGuideEnSeo = () => ({
+  ...FASCICULO_BY_SLUG.get('shincheonji-en').guideSeo,
+  path: `${SHINCHEONJI_EN_PATH}/guide`
+});
 
 export const apologeticaSeo = (slug, brand) => {
   const f = FASCICULO_BY_SLUG.get(slug);

@@ -4,14 +4,24 @@ import { assetUrl } from '../../lib/assets';
 
 import './ConcilioWitnessChamber.css';
 
-const ERA_FILTERS = [
-  { id: 'all', label: 'Todos' },
-  { id: 'siglo-1', label: 'Siglo I' },
-  { id: 'apostolicos', label: 'Padres Apostólicos' },
-  { id: 'siglos-2-3', label: 'Siglos II–III' },
-  { id: 'siglos-4-5', label: 'Siglos IV–V' },
-  { id: 'reforma', label: 'Reforma' }
-];
+const ERA_FILTERS = {
+  es: [
+    { id: 'all', label: 'Todos' },
+    { id: 'siglo-1', label: 'Siglo I' },
+    { id: 'apostolicos', label: 'Padres Apostólicos' },
+    { id: 'siglos-2-3', label: 'Siglos II–III' },
+    { id: 'siglos-4-5', label: 'Siglos IV–V' },
+    { id: 'reforma', label: 'Reforma' }
+  ],
+  en: [
+    { id: 'all', label: 'All' },
+    { id: 'siglo-1', label: '1st Century' },
+    { id: 'apostolicos', label: 'Apostolic Fathers' },
+    { id: 'siglos-2-3', label: '2nd–3rd c.' },
+    { id: 'siglos-4-5', label: '4th–5th c.' },
+    { id: 'reforma', label: 'Reformation' }
+  ]
+};
 
 const SESSION_INTERVAL_MS = 7000;
 
@@ -22,9 +32,11 @@ const SESSION_INTERVAL_MS = 7000;
  */
 export default function ConcilioWitnessChamber({
   witnesses = [],
+  lang = 'es',
   title = 'Cámara de Testigos en Sesión',
   subtitle = 'Recorre en orden cronológico las voces históricas, patrísticas y reformadas que atestiguan la libertad gentil de Hechos 15.'
 }) {
+  const isEn = lang === 'en';
   const titleId = useId();
   const [era, setEra] = useState('all');
   const [activeId, setActiveId] = useState(() => witnesses[0]?.id || '');
@@ -32,8 +44,8 @@ export default function ConcilioWitnessChamber({
 
   const availableEras = useMemo(() => {
     const groups = new Set(witnesses.map(w => w.eraGroup).filter(Boolean));
-    return ERA_FILTERS.filter(f => f.id === 'all' || groups.has(f.id));
-  }, [witnesses]);
+    return (ERA_FILTERS[lang] || ERA_FILTERS.es).filter(f => f.id === 'all' || groups.has(f.id));
+  }, [witnesses, lang]);
 
   const filtered = useMemo(() => {
     if (era === 'all') return witnesses;
@@ -91,7 +103,9 @@ export default function ConcilioWitnessChamber({
         <div>
           <p className="chamber__eyebrow">
             <span className="chamber__pulse" aria-hidden="true" />
-            Concilio en sesión · {filtered.length} {filtered.length === 1 ? 'testigo' : 'testigos'}
+            {isEn
+              ? `Council in session · ${filtered.length} ${filtered.length === 1 ? 'witness' : 'witnesses'}`
+              : `Concilio en sesión · ${filtered.length} ${filtered.length === 1 ? 'testigo' : 'testigos'}`}
           </p>
           <h2 id={titleId} className="chamber__title">
             {title}
@@ -99,15 +113,15 @@ export default function ConcilioWitnessChamber({
           <p className="chamber__subtitle">{subtitle}</p>
         </div>
 
-        <div className="chamber__controls" role="group" aria-label="Controles de sesión de testigos">
+        <div className="chamber__controls" role="group" aria-label={isEn ? 'Witness session controls' : 'Controles de sesión de testigos'}>
           <button
             type="button"
             className="chamber__btn"
             onClick={() => stepSeat(-1)}
             disabled={filtered.length < 2}
-            aria-label="Testigo anterior"
+            aria-label={isEn ? 'Previous witness' : 'Testigo anterior'}
           >
-            ← Anterior
+            {isEn ? '← Previous' : '← Anterior'}
           </button>
           <button
             type="button"
@@ -116,22 +130,24 @@ export default function ConcilioWitnessChamber({
             disabled={filtered.length < 2}
             aria-pressed={playing}
           >
-            {playing ? '⏸ Pausar sesión' : '▶ Recorrer sesión'}
+            {playing
+              ? (isEn ? '⏸ Pause tour' : '⏸ Pausar sesión')
+              : (isEn ? '▶ Auto-tour' : '▶ Recorrer sesión')}
           </button>
           <button
             type="button"
             className="chamber__btn"
             onClick={() => stepSeat(1)}
             disabled={filtered.length < 2}
-            aria-label="Siguiente testigo"
+            aria-label={isEn ? 'Next witness' : 'Siguiente testigo'}
           >
-            Siguiente →
+            {isEn ? 'Next →' : 'Siguiente →'}
           </button>
         </div>
       </header>
 
       {availableEras.length > 2 && (
-        <div className="chamber__eras" role="group" aria-label="Filtrar testigos por época">
+        <div className="chamber__eras" role="group" aria-label={isEn ? 'Filter witnesses by era' : 'Filtrar testigos por época'}>
           {availableEras.map(item => (
             <button
               key={item.id}
@@ -146,7 +162,7 @@ export default function ConcilioWitnessChamber({
         </div>
       )}
 
-      <div className="chamber__hemicycle" role="tablist" aria-label="Escaños de testigos">
+      <div className="chamber__hemicycle" role="tablist" aria-label={isEn ? 'Witness seats' : 'Escaños de testigos'}>
         {filtered.map((w, idx) => {
           const isActive = w.id === current.id;
           const total = filtered.length;
@@ -210,7 +226,9 @@ export default function ConcilioWitnessChamber({
         <div className="chamber__speech">
           <div className="chamber__speech-top">
             <span className="chamber__turn">
-              Intervención {activeIdx + 1} de {filtered.length}
+              {isEn
+                ? `Witness ${activeIdx + 1} of ${filtered.length}`
+                : `Intervención ${activeIdx + 1} de ${filtered.length}`}
               {current.era ? ` · ${current.era}` : ''}
             </span>
             <span className="chamber__dates">{current.dates}</span>
@@ -226,7 +244,7 @@ export default function ConcilioWitnessChamber({
 
           {current.verdict && (
             <p className="chamber__verdict">
-              <strong>Dictamen ante el Concilio:</strong> {current.verdict}
+              <strong>{isEn ? 'Testimony before Scripture:' : 'Dictamen ante el Concilio:'}</strong> {current.verdict}
             </p>
           )}
           <p className="chamber__note">{current.note}</p>

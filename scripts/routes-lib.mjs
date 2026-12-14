@@ -25,7 +25,8 @@ import {
   fasciculoDoctrinaCapSeo,
   fasciculoDoctrinaSeo,
   fasciculoTratadoCapSeo,
-  fasciculoTratadoSeo
+  fasciculoTratadoSeo,
+  shincheonjiGuideEnSeo
 } from '../src/lib/apologeticaSeo.js';
 import { APOLOGETICA_EXAMS } from '../src/data/apologetica.js';
 import { autorSeo } from '../src/lib/autorSeo.js';
@@ -577,6 +578,15 @@ export function siteRoutes() {
         { label: 'Estudio', to: '/estudio/' },
         { label: s.categoryLabel, to: `/estudio/?cat=${s.category}` }
       ],
+      ...(s.slug === '06-apologetica--shincheonji'
+        ? {
+            alternates: [
+              { hreflang: 'es', path: `/estudio/${s.slug}` },
+              { hreflang: 'en', path: '/en/apologetics/shincheonji/guide' },
+              { hreflang: 'x-default', path: `/estudio/${s.slug}` }
+            ]
+          }
+        : {}),
       prerenderFn: () => renderStudyPrerender(s, CONTENT),
       indexable: true
     });
@@ -738,6 +748,18 @@ export function siteRoutes() {
             const tratSeg = f.tratadoSegment || 'tratado';
             const tratPath = `${f.path}/${tratSeg}`;
             const tratSeo = fasciculoTratadoSeo(f);
+            const tratLabel = isEn ? 'Apologetic Treatise' : 'Tratado apologético';
+            const altTratIdxPath = alt?.tratadoMonografiaDir
+              ? path.join(PUBLIC, alt.tratadoMonografiaDir, 'index.json')
+              : '';
+            const altTratJson =
+              altTratIdxPath && fs.existsSync(altTratIdxPath)
+                ? JSON.parse(fs.readFileSync(altTratIdxPath, 'utf8'))
+                : null;
+            const altChapters = altTratJson?.monograph?.chapters || [];
+            const tratAlternates = alt?.tratadoMonografiaDir
+              ? pairAlternates(f, fasc => `/${fasc.tratadoSegment || 'tratado'}`)
+              : undefined;
             routes.push({
               path: tratPath,
               ...tratSeo,
@@ -745,7 +767,8 @@ export function siteRoutes() {
               type: 'article',
               published: monograph.published || f.published,
               lastmod: monograph.updated || lastmod,
-              breadcrumbs: [...rootCrumbs, { label: 'Tratado apologético', to: `${tratPath}/` }],
+              breadcrumbs: [...rootCrumbs, { label: tratLabel, to: `${tratPath}/` }],
+              ...(tratAlternates ? { alternates: tratAlternates } : {}),
               prerenderFn: () => renderFasciculoDoctrinaMonografiaIndexPrerender(f, monograph, tratSeo, tratSeg),
               indexable: true
             });
@@ -753,6 +776,28 @@ export function siteRoutes() {
             for (const cap of monograph.chapters || []) {
               const capPath = `${tratPath}/${cap.urlSlug}`;
               const capSeo = fasciculoTratadoCapSeo(f, cap, brand);
+              const matchAltCap = altChapters.length
+                ? isEn
+                  ? altChapters.find(ac => ac.urlSlug === cap.esSlug)
+                  : altChapters.find(ac => ac.esSlug === cap.urlSlug)
+                : null;
+              const capAlternates = matchAltCap
+                ? (() => {
+                    const esFasc = isEn ? alt : f;
+                    const enFasc = isEn ? f : alt;
+                    const esCapPath = `${esFasc.path}/${esFasc.tratadoSegment || 'tratado'}/${
+                      isEn ? matchAltCap.urlSlug : cap.urlSlug
+                    }`;
+                    const enCapPath = `${enFasc.path}/${enFasc.tratadoSegment || 'tratado'}/${
+                      isEn ? cap.urlSlug : matchAltCap.urlSlug
+                    }`;
+                    return [
+                      { hreflang: 'es', path: esCapPath },
+                      { hreflang: 'en', path: enCapPath },
+                      { hreflang: 'x-default', path: esCapPath }
+                    ];
+                  })()
+                : undefined;
               routes.push({
                 path: capPath,
                 title: capSeo.title,
@@ -763,9 +808,10 @@ export function siteRoutes() {
                 lastmod: cap.updated || monograph.updated || lastmod,
                 breadcrumbs: [
                   ...rootCrumbs,
-                  { label: 'Tratado apologético', to: `${tratPath}/` },
+                  { label: tratLabel, to: `${tratPath}/` },
                   { label: cap.shortTitle || cap.title, to: `${capPath}/` }
                 ],
+                ...(capAlternates ? { alternates: capAlternates } : {}),
                 prerenderFile: cap.file,
                 prerenderTitle: cap.title,
                 indexable: true
@@ -773,6 +819,29 @@ export function siteRoutes() {
             }
           }
         }
+      }
+
+      if (f.guideSegment) {
+        const guideSeo = shincheonjiGuideEnSeo();
+        const guidePath = `${f.path}/${f.guideSegment}`;
+        routes.push({
+          path: guidePath,
+          title: guideSeo.title,
+          description: guideSeo.description,
+          lang: f.lang || 'en',
+          type: 'article',
+          published: '2026-12-14',
+          lastmod: '2026-12-14',
+          alternates: [
+            { hreflang: 'es', path: '/estudio/06-apologetica--shincheonji' },
+            { hreflang: 'en', path: guidePath },
+            { hreflang: 'x-default', path: '/estudio/06-apologetica--shincheonji' }
+          ],
+          breadcrumbs: [...rootCrumbs, { label: 'Plain-Language Guide', to: `${guidePath}/` }],
+          prerenderFile: '/textos/apologetica/shincheonji-en/guide.md',
+          prerenderTitle: 'What Is Shincheonji, How It Recruits, and How to Answer With an Open Bible',
+          indexable: true
+        });
       }
     }
   }

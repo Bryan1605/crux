@@ -1,4 +1,4 @@
-import { CONCILIOS_WITNESSES } from '../data/conciliosWitnesses';
+import { CONCILIOS_WITNESSES, CONCILIOS_WITNESSES_EN } from '../data/conciliosWitnesses';
 import { assetUrl } from './assets';
 
 /**
@@ -17,55 +17,56 @@ const AUTHOR_RULES = [
   },
   {
     id: 'ignacio',
-    match: /\b(?:ignacio(?:\s+de\s+antioqu[ií]a)?|a\s+los\s+magnesios|a\s+los\s+filadelfios|magn\.|filad\.|philad\.)\b/i
+    match: /\b(?:ignacio(?:\s+de\s+antioqu[ií]a)?|ignatius(?:\s+of\s+antioch)?|a\s+los\s+magnesios|to\s+the\s+magnesians|to\s+the\s+smyrnaeans|to\s+polycarp|a\s+los\s+filadelfios|a\s+los\s+esmirnios|carta\s+a\s+policarpo|magn\.|filad\.|philad\.)\b/i
   },
   {
     id: 'bernabe',
-    match: /\b(?:ep[ií]stola\s+de\s+bernab[eé]|bernab[eé]\s+\d)\b/i
+    match: /\b(?:ep[ií]stola\s+de\s+bernab[eé]|bernab[eé]\s+\d|epistle\s+of\s+barnabas)\b/i
   },
   {
     id: 'diogneto',
-    match: /\b(?:diogneto)\b/i
+    match: /\b(?:diogneto|diognetus)\b/i
   },
   {
     id: 'justino',
-    match: /\b(?:justino(?:\s+m[aá]rtir)?|primera\s+apolog[ií]a|1\s*apol\.|di[aá]logo\s+con\s+trif[oó]n)\b/i
+    match: /\b(?:justino(?:\s+m[aá]rtir)?|justin(?:\s+martyr)?|primera\s+apolog[ií]a|first\s+apology|1\s*apol\.|di[aá]logo\s+con\s+trif[oó]n|dialogue\s+with\s+trypho)\b/i
   },
   {
     id: 'ireneo',
-    match: /\b(?:ireneo(?:\s+de\s+lyon)?|contra\s+(?:las\s+)?herej[ií]as|adversus\s+haereses|adv\.\s*haer\.)\b/i
+    match: /\b(?:ireneo(?:\s+de\s+lyon)?|irenaeus(?:\s+of\s+lyons)?|contra\s+(?:las\s+)?herej[ií]as|against\s+heresies|adversus\s+haereses|adv\.\s*haer\.)\b/i
   },
   {
     id: 'tertuliano',
-    match: /\b(?:tertuliano|apologeticum|de\s+pudicitia|adversus\s+judaeos|adv\.\s*jud\.|de\s+praescriptione|prescripci[oó]n)\b/i
+    match: /\b(?:tertuliano|tertullian|apologeticum|de\s+pudicitia|adversus\s+judaeos|adv\.\s*jud\.|de\s+praescriptione|prescripci[oó]n|prescription\s+against)\b/i
   },
   {
     id: 'eusebio',
-    match: /\b(?:eusebio(?:\s+de\s+cesarea)?|viena\s+y\s+lyon|m[aá]rtir\s+b[ií]blis|historia\s+eclesi[aá]stica)\b/i
+    match: /\b(?:eusebio(?:\s+de\s+cesarea)?|eusebius(?:\s+of\s+caesarea)?|viena\s+y\s+lyon|m[aá]rtir\s+b[ií]blis|historia\s+eclesi[aá]stica|ecclesiastical\s+history)\b/i
   },
   {
     id: 'crisostomo',
-    match: /\b(?:cris[oó]stomo|homil[ií]as\s+sobre\s+(?:los\s+)?hechos)\b/i
+    match: /\b(?:cris[oó]stomo|chrysostom|homil[ií]as\s+sobre|homilies\s+on)\b/i
   },
   {
     id: 'agustin',
-    match: /\b(?:agust[ií]n(?:\s+de\s+hipona)?|contra\s+fausto|de\s+civitate\s+dei|in\s+psal\.)\b/i
+    match: /\b(?:agust[ií]n(?:\s+de\s+hipona)?|augustine(?:\s+of\s+hippo)?|contra\s+fausto|against\s+faustus|de\s+civitate\s+dei|city\s+of\s+god|in\s+psal\.)\b/i
   },
   {
     id: 'josefo',
-    match: /\b(?:flavio\s+josefo|antig[üu]edades\s+jud[ií]as)\b/i
+    match: /\b(?:flavio\s+josefo|flavius\s+josephus|josephus|antig[üu]edades\s+jud[ií]as|antiquities)\b/i
   },
   {
     id: 'filon',
-    match: /\b(?:fil[oó]n\s+de\s+alejandr[ií]a|specialibus\s+legibus)\b/i
+    match: /\b(?:fil[oó]n\s+de\s+alejandr[ií]a|philo(?:\s+of\s+alexandria)?|specialibus\s+legibus)\b/i
   }
 ];
 
-function detectWitness(text) {
+function detectWitness(text, lang = 'es') {
   if (!text) return null;
+  const map = lang === 'en' ? CONCILIOS_WITNESSES_EN : CONCILIOS_WITNESSES;
   for (const rule of AUTHOR_RULES) {
     if (rule.match.test(text)) {
-      return CONCILIOS_WITNESSES[rule.id] || null;
+      return map[rule.id] || CONCILIOS_WITNESSES[rule.id] || null;
     }
   }
   return null;
@@ -78,8 +79,9 @@ function detectWitness(text) {
  * original ni el round-trip de `/admin`.
  *
  * @param {ParentNode} rootElement
+ * @param {{ lang?: 'es'|'en' }} [options]
  */
-export function enhanceAuthorQuotes(rootElement) {
+export function enhanceAuthorQuotes(rootElement, { lang = 'es' } = {}) {
   if (!rootElement || typeof rootElement.querySelectorAll !== 'function') return;
   const doc = rootElement.ownerDocument;
   if (!doc) return;
@@ -94,11 +96,15 @@ export function enhanceAuthorQuotes(rootElement) {
     // evita capturar notas editoriales breves que solo mencionen a muchos autores juntos.
     const tail = rawText.slice(-160);
     const head = rawText.slice(0, 90);
-    const witness = detectWitness(tail) || detectWitness(head);
+    const witness = detectWitness(tail, lang) || detectWitness(head, lang);
     if (!witness) continue;
 
-    // No envolver bloques que sean citas bíblicas directas tipo "**Gálatas 1:6-9 (NTV)**"
-    if (/^\s*(?:Hechos|G[aá]latas|Romanos|Marcos|Mateo|Lucas|Juan|Hebreos|Colosenses|Deuteronomio|Lev[ií]tico|Isa[ií]as|Ezequiel)\s+\d/i.test(head)) {
+    // No envolver bloques que sean citas bíblicas directas tipo "**Gálatas 1:6-9 (NTV)**" o "**2 Corinthians 4:2 (WEB)**"
+    if (
+      /^\s*(?:[1-3]\s+)?(?:Hechos|Acts|G[aá]latas|Galatians|Romanos|Romans|Corintios|Corinthians|Efesios|Ephesians|Colosenses|Colossians|Marcos|Mark|Mateo|Matthew|Lucas|Luke|Juan|John|Hebreos|Hebrews|Deuteronomio|Deuteronomy|Lev[ií]tico|Leviticus|Isa[ií]as|Isaiah|Ezequiel|Ezekiel|Timoteo|Timothy|Pedro|Peter|Judas|Jude|Apocalipsis|Revelation)\s+\d/i.test(
+        head
+      )
+    ) {
       continue;
     }
 

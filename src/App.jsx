@@ -68,7 +68,9 @@ const EN_NAV = [
     textColor: '#f4f4f5',
     links: [
       { label: '100 Questions (Shincheonji)', href: '/en/apologetics/shincheonji/', ariaLabel: '100 questions for Shincheonji, only with the Bible' },
-      { label: 'What Does Shincheonji Believe?', href: '/en/apologetics/shincheonji/doctrine/', ariaLabel: 'Documentary analysis of Shincheonji teachings' }
+      { label: 'What Does Shincheonji Believe?', href: '/en/apologetics/shincheonji/doctrine/', ariaLabel: 'Documentary analysis of Shincheonji teachings' },
+      { label: 'Apologetic Treatise (6 Chapters)', href: '/en/apologetics/shincheonji/treatise/', ariaLabel: 'Full 6-chapter apologetic treatise and printable trifolds' },
+      { label: 'Plain-Language Guide', href: '/en/apologetics/shincheonji/guide/', ariaLabel: 'Plain-English study guide on Shincheonji' }
     ]
   },
   {
@@ -94,6 +96,8 @@ const EN_NAV = [
 const EN_FOOTER_LINKS = [
   { label: '100 Questions', href: '/en/apologetics/shincheonji/' },
   { label: 'Doctrine Analysis', href: '/en/apologetics/shincheonji/doctrine/' },
+  { label: 'Apologetic Treatise', href: '/en/apologetics/shincheonji/treatise/' },
+  { label: 'Plain-Language Guide', href: '/en/apologetics/shincheonji/guide/' },
   { label: 'Bible (WEB)', href: '/en/bible/' },
   { label: 'Author', href: '/autor/' },
   { label: 'Español (Inicio)', href: '/' },
@@ -252,6 +256,18 @@ function AppShell({ site }) {
           <Route
             path="/en/apologetics/:fasciculo/doctrine"
             element={<ApologeticaRuta lang="en" routeMode="doctrina" />}
+          />
+          <Route
+            path="/en/apologetics/:fasciculo/treatise"
+            element={<ApologeticaRuta lang="en" routeMode="tratado" />}
+          />
+          <Route
+            path="/en/apologetics/:fasciculo/treatise/:capSlug"
+            element={<ApologeticaRuta lang="en" routeMode="tratado" />}
+          />
+          <Route
+            path="/en/apologetics/:fasciculo/guide"
+            element={<ApologeticaRuta lang="en" routeMode="guide" />}
           />
           <Route path="/en/bible" element={<BibliaWeb />} />
           {import.meta.env.DEV && <Route path="/admin" element={<Admin />} />}

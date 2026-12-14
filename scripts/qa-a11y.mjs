@@ -111,6 +111,11 @@ const ROUTES = [
   { label: 'apologetics (Shincheonji EN · Block I, mobile)', path: '/en/apologetics/shincheonji/questions/i', mobile: true },
   { label: 'apologetics (Shincheonji EN · Doctrine)', path: '/en/apologetics/shincheonji/doctrine' },
   { label: 'apologetics (Shincheonji EN · Doctrine, mobile)', path: '/en/apologetics/shincheonji/doctrine', mobile: true },
+  { label: 'apologetics (Shincheonji EN · Treatise)', path: '/en/apologetics/shincheonji/treatise' },
+  { label: 'apologetics (Shincheonji EN · Treatise, mobile)', path: '/en/apologetics/shincheonji/treatise', mobile: true },
+  { label: 'apologetics (Shincheonji EN · Trifolds)', path: '/en/apologetics/shincheonji/treatise/pastoral-guide-and-printable-trifolds' },
+  { label: 'apologetics (Shincheonji EN · Plain Guide)', path: '/en/apologetics/shincheonji/guide' },
+  { label: 'apologetics (Shincheonji EN · Plain Guide, mobile)', path: '/en/apologetics/shincheonji/guide', mobile: true },
   { label: 'buscar (vacío)', path: '/buscar' },
   { label: 'buscar (resultados)', path: '/buscar?q=nicea' },
   { label: '404', path: '/ruta-no-existe' }

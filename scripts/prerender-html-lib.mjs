@@ -124,9 +124,17 @@ export function renderFasciculoHubPrerender(f, fData, hubSeo) {
   const hasDoc = Boolean(f.doctrinaFile || f.doctrinaMonografiaDir);
   const tratSeg = f.tratadoSegment || 'tratado';
   const tratUrl = f.tratadoMonografiaDir ? `${f.path}/${tratSeg}/` : '';
+  const guideUrl = f.guideSegment ? `${f.path}/${f.guideSegment}/` : '';
   const extraLinks = [
     hasDoc ? `<a href="${escapeHtml(`${f.path}/${f.doctrineSegment}/`)}">${escapeHtml(f.doctrinaTitle)}</a>` : '',
-    tratUrl ? `<a href="${escapeHtml(tratUrl)}">Tratado apologético integral (6 capítulos y 2 trípticos)</a>` : '',
+    tratUrl
+      ? `<a href="${escapeHtml(tratUrl)}">${
+          isEn
+            ? 'Full Apologetic Treatise (6 chapters &amp; 2 trifolds)'
+            : 'Tratado apologético integral (6 capítulos y 2 trípticos)'
+        }</a>`
+      : '',
+    guideUrl ? `<a href="${escapeHtml(guideUrl)}">Plain-Language Study Guide</a>` : '',
     altPath ? `<a href="${escapeHtml(altPath)}">${isEn ? 'Leer en español' : 'Read in English'}</a>` : ''
   ].filter(Boolean);
   const docLink = extraLinks.length ? `<p>${extraLinks.join(' · ')}</p>` : '';
@@ -168,7 +176,9 @@ export function renderFasciculoBloquePrerender(f, fData, b, bloqueSeo) {
 
   const tratSeg = f.tratadoSegment || 'tratado';
   const tratLink = f.tratadoMonografiaDir
-    ? `<a href="${escapeHtml(`${f.path}/${tratSeg}/`)}">Tratado apologético integral</a>`
+    ? `<a href="${escapeHtml(`${f.path}/${tratSeg}/`)}">${
+        isEn ? 'Full Apologetic Treatise' : 'Tratado apologético integral'
+      }</a>`
     : '';
 
   const navLinks = [
@@ -260,7 +270,11 @@ export function renderFasciculoDoctrinaPrerender(f, docData, docSeo) {
 
   const tratSeg = f.tratadoSegment || 'tratado';
   const tratDocLink = f.tratadoMonografiaDir
-    ? ` · <a href="${escapeHtml(`${f.path}/${tratSeg}/`)}">Tratado apologético integral (6 capítulos y 2 trípticos)</a>`
+    ? ` · <a href="${escapeHtml(`${f.path}/${tratSeg}/`)}">${
+        isEn
+          ? 'Full Apologetic Treatise (6 chapters &amp; 2 trifolds)'
+          : 'Tratado apologético integral (6 capítulos y 2 trípticos)'
+      }</a>`
     : '';
 
   return `<main id="main" class="scj-page scj-page--folio" lang="${escapeHtml(
@@ -275,6 +289,8 @@ export function renderFasciculoDoctrinaPrerender(f, docData, docSeo) {
 }
 
 export function renderFasciculoDoctrinaMonografiaIndexPrerender(f, monograph, docSeo, segment = f.doctrineSegment) {
+  const isEn = f.lang === 'en';
+  const lang = f.lang || 'es';
   const chaptersHtml = (monograph?.chapters || [])
     .map(
       c =>
@@ -283,11 +299,20 @@ export function renderFasciculoDoctrinaMonografiaIndexPrerender(f, monograph, do
         )}</a> — ${escapeHtml(c.thesis || c.subtitle || '')}</li>`
     )
     .join('');
-  return `<main id="main" class="tr-page"><article class="container"><header><h1>${escapeHtml(
+  const guideLink = f.guideSegment
+    ? ` · <a href="${escapeHtml(`${f.path}/${f.guideSegment}/`)}">Plain-Language Study Guide</a>`
+    : '';
+  return `<main id="main" class="tr-page" lang="${escapeHtml(lang)}"><article class="container"><header><h1>${escapeHtml(
     monograph?.nombre || docSeo.title
   )}</h1><p class="lead">${escapeHtml(monograph?.summary || docSeo.description || '')}</p><p><a href="${escapeHtml(
     `${f.path}/`
-  )}">Abrir las ${escapeHtml(f.expectedCount || 100)} preguntas con la Biblia</a></p></header><nav aria-label="Capítulos del tratado doctrinal"><ol>${chaptersHtml}</ol></nav></article></main>`;
+  )}">${
+    isEn
+      ? `Open the ${escapeHtml(f.expectedCount || 100)} Bible questions`
+      : `Abrir las ${escapeHtml(f.expectedCount || 100)} preguntas con la Biblia`
+  }</a>${guideLink}</p></header><nav aria-label="${
+    isEn ? 'Treatise chapters' : 'Capítulos del tratado doctrinal'
+  }"><ol>${chaptersHtml}</ol></nav></article></main>`;
 }
 
 export function renderStudyPrerender(study, contentDir) {

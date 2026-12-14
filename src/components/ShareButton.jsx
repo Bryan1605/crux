@@ -9,8 +9,9 @@ function shareUrlForPath(path) {
   return `${SITE_URL}${norm}`;
 }
 
-export default function ShareButton({ path, title, label = 'Compartir', className = '' }) {
+export default function ShareButton({ path, title, label = 'Compartir', lang = 'es', className = '' }) {
   const [status, setStatus] = useState('');
+  const isEn = lang === 'en';
 
   useEffect(() => {
     if (!status) return undefined;
@@ -25,7 +26,7 @@ export default function ShareButton({ path, title, label = 'Compartir', classNam
     if (typeof navigator !== 'undefined' && typeof navigator.share === 'function') {
       try {
         await navigator.share({ title: shareTitle, url });
-        setStatus('Enlace compartido');
+        setStatus(isEn ? 'Link shared' : 'Enlace copiado');
         return;
       } catch (err) {
         if (err && err.name === 'AbortError') return;
@@ -58,7 +59,7 @@ export default function ShareButton({ path, title, label = 'Compartir', classNam
       }
     }
 
-    setStatus(copied ? 'Enlace copiado' : url);
+    setStatus(copied ? (isEn ? 'Link copied' : 'Enlace copiado') : url);
   };
 
   return (
