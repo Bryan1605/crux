@@ -12,7 +12,9 @@
       "Carta a los gentiles: abstenerse de lo sacrificado a ídolos, de sangre, de lo ahogado y de la fornicación (Hechos 15, 28-29)"
     ],
     "herejias": ["judaizantes"],
-    "estudio": null
+    "estudio": null,
+    "monografia": "/concilios/jerusalen/",
+    "imagen": "/img/concilios/jerusalen.webp"
   },
   {
     "id": "nicea",
@@ -29,7 +31,8 @@
       "Cómputo común de la fecha de la Pascua"
     ],
     "herejias": ["arrianismo"],
-    "estudio": null
+    "estudio": null,
+    "imagen": "/img/concilios/nicea.webp"
   },
   {
     "id": "constantinopla-i",
@@ -46,7 +49,8 @@
       "Condena del arrianismo tardío, del macedonianismo y del apolinarismo"
     ],
     "herejias": ["macedonianismo", "apolinarismo"],
-    "estudio": null
+    "estudio": null,
+    "imagen": "/img/concilios/constantinopla-i.webp"
   },
   {
     "id": "efeso",
@@ -63,7 +67,8 @@
       "Confirmación de la condena del pelagianismo"
     ],
     "herejias": ["nestorianismo", "pelagianismo"],
-    "estudio": null
+    "estudio": null,
+    "imagen": "/img/concilios/efeso.webp"
   },
   {
     "id": "calcedonia",
@@ -79,7 +84,8 @@
       "Condena del monofisismo"
     ],
     "herejias": ["monofisismo"],
-    "estudio": null
+    "estudio": null,
+    "imagen": "/img/concilios/calcedonia.webp"
   },
   {
     "id": "constantinopla-ii",
@@ -95,7 +101,8 @@
       "Reafirmación de Éfeso y Calcedonia"
     ],
     "herejias": [],
-    "estudio": null
+    "estudio": null,
+    "imagen": "/img/concilios/constantinopla-ii.webp"
   },
   {
     "id": "constantinopla-iii",
@@ -111,7 +118,8 @@
       "Cristo tiene dos voluntades: divina y humana"
     ],
     "herejias": ["monotelismo"],
-    "estudio": null
+    "estudio": null,
+    "imagen": "/img/concilios/constantinopla-iii.webp"
   },
   {
     "id": "nicea-ii",
@@ -127,7 +135,8 @@
       "Condena de la iconoclasia (su recepción occidental vivió controversias posteriores)"
     ],
     "herejias": ["iconoclasia"],
-    "estudio": null
+    "estudio": null,
+    "imagen": "/img/concilios/nicea-ii.webp"
   },
   {
     "id": "gnosticismo",

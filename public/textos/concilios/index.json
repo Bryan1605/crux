@@ -1,0 +1,256 @@
+{
+  "updated": "Diciembre de 2026",
+  "monographs": [
+    {
+      "id": "jerusalen",
+      "nombre": "Concilio de Jerusalén",
+      "anio": 49,
+      "anio_label": "c. 48–49 d. C.",
+      "pasajeClave": "Hechos 15:1-35 · Gálatas 2:1-14",
+      "subtitle": "Monografía exegética, histórica, textual, apologética y patrística sobre el Primer Concilio Apostólico",
+      "summary": "Seis capítulos de exégesis griega sobre el Codex Sinaiticus, hebreo WLC de Levítico 17–18 y Amós 9, fuentes del Segundo Templo (Filón, Josefo, Jubileos, Qumrán, Bockmuehl, Bauckham), apologética frente a Raíces Hebreas, recepción patrística (I–IV) y eclesiología paulina.",
+      "cover": "/img/concilios/jerusalen.webp",
+      "chapterCount": 6,
+      "words": 15831,
+      "minutes": 75,
+      "published": "2026-12-13",
+      "updated": "2026-12-13",
+      "chapters": [
+        {
+          "id": "jerusalen/01-contexto-historico-y-cronologia",
+          "urlSlug": "01-contexto-historico-y-cronologia",
+          "code": "Cap. I",
+          "title": "Contexto Histórico, Antioquía y Armonización Cronológica",
+          "shortTitle": "Contexto y Cronología",
+          "subtitle": "Cornelio, el partido de los fariseos creyentes y la relación entre Hechos 9, 11, 15 y Gálatas 1–2",
+          "thesis": "El conflicto de Antioquía y el Concilio de Jerusalén surgieron al integrarse creyentes gentiles incircuncisos cerca de Judea; tanto el modelo de Gálatas del Sur como el clásico preservan la unidad apostólica frente a los agitadores.",
+          "words": 1837,
+          "minutes": 9,
+          "aidType": "cronologia",
+          "witnesses": [
+            "josefo"
+          ],
+          "published": "2026-12-13",
+          "updated": "2026-12-13",
+          "file": "/textos/concilios/jerusalen/01-contexto-historico-y-cronologia.md",
+          "sections": [
+            {
+              "id": "1-de-jerusalen-a-antioquia-la-crisis-que-origino-el-primer-concilio",
+              "title": "1. De Jerusalén a Antioquía: la crisis que originó el primer concilio"
+            },
+            {
+              "id": "2-el-partido-de-los-fariseos-creyentes-y-los-agitadores-de-judea",
+              "title": "2. El partido de los fariseos creyentes y los agitadores de Judea"
+            },
+            {
+              "id": "3-armonizacion-cronologica-hechos-9-11-y-15-frente-a-galatas-1-y-2",
+              "title": "3. Armonización cronológica: Hechos 9, 11 y 15 frente a Gálatas 1 y 2"
+            }
+          ]
+        },
+        {
+          "id": "jerusalen/02-exegesis-textual-y-lexica",
+          "urlSlug": "02-exegesis-textual-y-lexica",
+          "code": "Cap. II",
+          "title": "Exégesis Textual, Léxica y Manuscrita de Hechos 15:1–35",
+          "shortTitle": "Exégesis Griega y Sinaiticus",
+          "subtitle": "Análisis griego koiné con A. T. Robertson, variantes del Codex Sinaiticus y cita de Amós 9:11–12",
+          "thesis": "El testimonio diplomático del Codex Sinaiticus y el léxico griego prueban que Pedro y Jacobo declararon abolida la exigencia mosaica («yugo» y «carga») para los gentiles sobre la base profética de Amós 9:11–12.",
+          "words": 2177,
+          "minutes": 10,
+          "aidType": "sinaiticus",
+          "witnesses": [
+            "josefo"
+          ],
+          "published": "2026-12-13",
+          "updated": "2026-12-13",
+          "file": "/textos/concilios/jerusalen/02-exegesis-textual-y-lexica.md",
+          "sections": [
+            {
+              "id": "1-arquitectura-discursiva-del-concilio-y-testimonios-textuales",
+              "title": "1. Arquitectura discursiva del Concilio y testimonios textuales"
+            },
+            {
+              "id": "2-exegesis-versiculo-a-versiculo-y-estudio-lexico-griego",
+              "title": "2. Exégesis versículo a versículo y estudio léxico griego"
+            },
+            {
+              "id": "3-el-uso-de-amos-9-11-12-en-hechos-15-16-18-tm-vs-lxx-y-sinaiticus",
+              "title": "3. El uso de Amós 9:11–12 en Hechos 15:16–18: TM vs. LXX y Sinaiticus"
+            }
+          ]
+        },
+        {
+          "id": "jerusalen/03-trasfondo-judaico-y-decreto-apostolico",
+          "urlSlug": "03-trasfondo-judaico-y-decreto-apostolico",
+          "code": "Cap. III",
+          "title": "Trasfondo Judaico del Siglo I, Levítico 17–18 y el Decreto",
+          "shortTitle": "Levítico 17–18 y Gerim",
+          "subtitle": "Extranjeros residentes (gerim), Filón, Josefo, Jubileos, leyes noájidas y comunión de mesa según Bockmuehl y Bauckham",
+          "thesis": "Las cuatro abstenciones de Hechos 15:20, 29 reproducen en paralelo jurídico el bloque unitario de Levítico 17–18 para el extranjero residente («en medio de ellos»), permitiendo la comunión eclesial sin prosélitización.",
+          "words": 2285,
+          "minutes": 11,
+          "aidType": "levitico",
+          "witnesses": [
+            "filon",
+            "josefo"
+          ],
+          "published": "2026-12-13",
+          "updated": "2026-12-13",
+          "file": "/textos/concilios/jerusalen/03-trasfondo-judaico-y-decreto-apostolico.md",
+          "sections": [
+            {
+              "id": "1-taxonomia-juridica-y-social-de-los-gentiles-en-el-segundo-templo",
+              "title": "1. Taxonomía jurídica y social de los gentiles en el Segundo Templo"
+            },
+            {
+              "id": "2-el-vinculo-estructural-1-1-con-levitico-17-18",
+              "title": "2. El vínculo estructural 1:1 con Levítico 17–18 (הַגֵּר הַגָּר בְּתוֹכָם)"
+            },
+            {
+              "id": "3-evidencia-de-fuentes-primarias-del-judaismo-del-siglo-i-filon-josefo-jubileos-qumran-y-literatura-rabinica",
+              "title": "3. Evidencia de fuentes primarias del judaísmo del siglo I (Filón, Josefo, Jubileos, Qumrán y literatura rabínica)"
+            },
+            {
+              "id": "4-comunion-de-mesa-y-vida-compartida-en-antioquia-y-la-diaspora",
+              "title": "4. Comunión de mesa y vida compartida en Antioquía y la diáspora"
+            }
+          ]
+        },
+        {
+          "id": "jerusalen/04-apologetica-contra-raices-hebreas",
+          "urlSlug": "04-apologetica-contra-raices-hebreas",
+          "code": "Cap. IV",
+          "title": "Apologética frente al Movimiento de Raíces Hebreas",
+          "shortTitle": "Refutación a Raíces Hebreas",
+          "subtitle": "Refutación exegética de Hechos 15, Efesios 2:15, Levítico 24:22 vs Dt 14:21, Marcos 7, 1 Ti 4:3, Génesis 26:5 y el Shabat",
+          "thesis": "Ni el γάρ de Hechos 15:21, ni Efesios 2 sin el v. 15, ni Marcos 7 ni Génesis 26:5 permiten reimponer la Torá mosaica a los gentiles bajo la Ley de Cristo.",
+          "words": 3622,
+          "minutes": 17,
+          "aidType": "raices",
+          "witnesses": [
+            "ignacio",
+            "justino"
+          ],
+          "published": "2026-12-13",
+          "updated": "2026-12-13",
+          "file": "/textos/concilios/jerusalen/04-apologetica-contra-raices-hebreas.md",
+          "sections": [
+            {
+              "id": "1-planteamiento-moderno-frente-al-testimonio-apostolico",
+              "title": "1. Planteamiento moderno frente al testimonio apostólico"
+            },
+            {
+              "id": "2-refutacion-sistematica-de-las-tres-objeciones-sobre-hechos-15",
+              "title": "2. Refutación sistemática de las tres objeciones sobre Hechos 15"
+            },
+            {
+              "id": "3-analisis-detallado-de-las-tres-objeciones-conciliares",
+              "title": "3. Análisis detallado de las tres objeciones conciliares"
+            },
+            {
+              "id": "4-identidad-israel-y-la-supuesta-misma-ley-efesios-2-y-levitico-24-22",
+              "title": "4. Identidad, «Israel» y la supuesta «misma ley» (Efesios 2 y Levítico 24:22)"
+            },
+            {
+              "id": "5-si-jesus-nunca-comio-cerdo-marcos-7-1-timoteo-4-3-deuteronomio-13-y-galatas-5-11",
+              "title": "5. «Si Jesús nunca comió cerdo»: Marcos 7, 1 Timoteo 4:3, Deuteronomio 13 y Gálatas 5:11"
+            },
+            {
+              "id": "6-abraham-genesis-26-5-antinomianismo-olam-perpetuo-y-el-sabado-hechos-20-7",
+              "title": "6. Abraham (Génesis 26:5), «Antinomianismo», olam («perpetuo») y el Sábado (Hechos 20:7)"
+            },
+            {
+              "id": "7-disciplina-de-honestidad-exegetica-argumentos-que-no-conviene-forzar",
+              "title": "7. Disciplina de honestidad exegética: argumentos que NO conviene forzar"
+            }
+          ]
+        },
+        {
+          "id": "jerusalen/05-recepcion-patristica",
+          "urlSlug": "05-recepcion-patristica",
+          "code": "Cap. V",
+          "title": "Recepción del Concilio en los Padres de la Iglesia (Siglos I–IV)",
+          "shortTitle": "Recepción Patrística (I–IV)",
+          "subtitle": "De Apocalipsis 2, la Didajé, Ignacio, Bernabé y Diogneto hasta Justino, Ireneo, Tertuliano, Orígenes, Crisóstomo, Agustín y Turrettini",
+          "thesis": "Durante cuatro siglos continuos y en la síntesis reformada posterior, la Iglesia interpretó el Decreto de Hechos 15 como exención definitiva del yugo ceremonial mosaico combinada con rechazo estricto de idolatría, porneia y sangre.",
+          "words": 3652,
+          "minutes": 17,
+          "aidType": "patristica",
+          "witnesses": [
+            "didaje",
+            "ignacio",
+            "bernabe",
+            "diogneto",
+            "justino",
+            "eusebio",
+            "ireneo",
+            "tertuliano",
+            "crisostomo",
+            "agustin",
+            "turrettini"
+          ],
+          "published": "2026-12-13",
+          "updated": "2026-12-13",
+          "file": "/textos/concilios/jerusalen/05-recepcion-patristica.md",
+          "sections": [
+            {
+              "id": "1-continuidad-historica-desde-el-siglo-i-al-siglo-iv",
+              "title": "1. Continuidad histórica desde el siglo I al siglo IV"
+            },
+            {
+              "id": "2-recepcion-intra-canonica-y-padres-apostolicos-apologistas-siglos-i-ii",
+              "title": "2. Recepción intra-canónica y Padres Apostólicos / Apologistas (Siglos I–II)"
+            },
+            {
+              "id": "3-interpretacion-teologica-y-critica-en-los-siglos-ii-al-iv-ireneo-tertuliano-origenes-crisostomo-y-agustin",
+              "title": "3. Interpretación teológica y crítica en los siglos II al IV: Ireneo, Tertuliano, Orígenes, Crisóstomo y Agustín"
+            },
+            {
+              "id": "sintesis-comparativa-de-la-recepcion-historica-siglos-i-xvii",
+              "title": "Síntesis comparativa de la recepción histórica (Siglos I–XVII)"
+            }
+          ]
+        },
+        {
+          "id": "jerusalen/06-eclesiologia-pablo-y-vigencia",
+          "urlSlug": "06-eclesiologia-pablo-y-vigencia",
+          "code": "Cap. VI",
+          "title": "Eclesiología Conciliar, Pablo ante la Ley y Vigencia Actual",
+          "shortTitle": "Eclesiología y Vigencia",
+          "subtitle": "Discernimiento sinodal (Hch 15:28), Timoteo y Tito, el voto de Hch 21:20–26, postura hoy ante sangre y estrangulado y bibliografía formal",
+          "thesis": "Hechos 15 consagra un gobierno sinodal colegiado sometido a la Escritura, armoniza la libertad gentil con la misión cultural paulina (Timoteo y Hch 21) y distingue la moral permanente de las concesiones dietéticas históricas.",
+          "words": 2130,
+          "minutes": 10,
+          "aidType": "eclesiologia",
+          "witnesses": [
+            "agustin",
+            "crisostomo",
+            "justino"
+          ],
+          "published": "2026-12-13",
+          "updated": "2026-12-13",
+          "file": "/textos/concilios/jerusalen/06-eclesiologia-pablo-y-vigencia.md",
+          "sections": [
+            {
+              "id": "1-eclesiologia-del-concilio-discernimiento-comunitario-sinodalidad-y-autoridad",
+              "title": "1. Eclesiología del Concilio: discernimiento comunitario, sinodalidad y autoridad"
+            },
+            {
+              "id": "2-la-gran-tension-paulina-timoteo-hch-16-3-tito-gal-2-3-hch-21-y-1-corintios-8-10",
+              "title": "2. La gran tensión paulina: Timoteo (Hch 16:3), Tito (Gál 2:3), Hch 21 y 1 Corintios 8–10"
+            },
+            {
+              "id": "3-siguen-vigentes-hoy-las-cuatro-prohibiciones-sangre-y-animales-ahogados",
+              "title": "3. ¿Siguen vigentes hoy las cuatro prohibiciones (sangre y animales ahogados)?"
+            },
+            {
+              "id": "4-fuentes-primarias-y-bibliografia-formal",
+              "title": "4. Fuentes Primarias y Bibliografía Formal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

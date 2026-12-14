@@ -332,7 +332,8 @@ export function searchBiblia(book, rawQuery, limit = 30) {
 
   for (const block of book.blocks) {
     if (block.type === 'part') continue;
-    const at = block.folded.indexOf(q);
+    const hay = block.folded || (block.folded = fold(block.text));
+    const at = hay.indexOf(q);
     if (at < 0) continue;
 
     // Evita 20 resultados de la misma página de cabecera.
@@ -367,20 +368,86 @@ export function searchBiblia(book, rawQuery, limit = 30) {
 /* -------------------------------------------------------------------------- */
 
 let cache = null;
+const indexCache = new Map();
+const partCache = new Map();
+
+/**
+ * Descarga y cachea el índice precompilado (`/textos/biblia-patristica/index.json`).
+ */
+export function loadBibliaIndex(baseDirUrl) {
+  const base = String(baseDirUrl || '').replace(/\/+$/, '').replace(/\.md$/i, '');
+  if (indexCache.has(base)) return indexCache.get(base);
+  const promise = (async () => {
+    const res = await fetch(`${base}/index.json`);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return res.json();
+  })();
+  promise.catch(() => indexCache.delete(base));
+  indexCache.set(base, promise);
+  return promise;
+}
+
+/**
+ * Descarga y cachea los bloques con HTML precompilado de una Parte concreta.
+ */
+export function loadBibliaPart(baseDirUrl, partId, fileName) {
+  const base = String(baseDirUrl || '').replace(/\/+$/, '').replace(/\.md$/i, '');
+  const key = `${base}|${partId}`;
+  if (partCache.has(key)) return partCache.get(key);
+  const promise = (async () => {
+    const file = fileName || `part-${partId}.json`;
+    const res = await fetch(`${base}/${file}`);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return res.json();
+  })();
+  promise.catch(() => partCache.delete(key));
+  partCache.set(key, promise);
+  return promise;
+}
 
 /**
  * Descarga el documento una sola vez y lo convierte en el modelo navegable.
+ * Prefiere el JSON precompilado por Partes (`<base>/index.json` + `part-*.json`)
+ * para evitar parsear 5,4 MB y miles de bloques Markdown en el navegador; si no
+ * existe, cae al Markdown monolítico original.
  *
- * @param {string} url ruta ya resuelta con `assetUrl()` (la resuelve quien
- *        llama, para que este módulo siga siendo puro y testeable con Node).
+ * @param {string} url ruta base o `.md` ya resuelta con `assetUrl()` (la resuelve
+ *        quien llama, para que este módulo siga siendo puro y testeable con Node).
+ * @param {string} [fallbackMdUrl] ruta explícita de respaldo al `.md` completo.
  */
-export function loadBiblia(url) {
+export function loadBiblia(url, fallbackMdUrl) {
   if (cache) return cache;
 
+  const base = String(url || '').replace(/\/+$/, '').replace(/\.md$/i, '');
+  const mdUrl = fallbackMdUrl || (/\.md$/i.test(String(url || '')) ? url : `${base}.md`);
+
   cache = (async () => {
-    const res = await fetch(url);
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    return parseBook(await res.text());
+    try {
+      const index = await loadBibliaIndex(base);
+      const partPayloads = await Promise.all(
+        index.parts.map(p => loadBibliaPart(base, p.id, index.partFiles?.[p.id]))
+      );
+      const blocks = new Array(index.stats?.blocks || 0);
+      for (const payload of partPayloads) {
+        for (const b of payload.blocks || []) {
+          blocks[b.i] = b;
+        }
+      }
+      const cleanBlocks = blocks.filter(Boolean);
+      return {
+        title: index.title || TITLE_FALLBACK,
+        parts: index.parts,
+        sections: index.sections,
+        blocks: cleanBlocks,
+        partById: new Map(index.parts.map(p => [p.id, p])),
+        sectionById: new Map(index.sections.map(s => [s.id, s])),
+        stats: index.stats
+      };
+    } catch {
+      const res = await fetch(mdUrl);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return parseBook(await res.text());
+    }
   })();
 
   cache.catch(() => {

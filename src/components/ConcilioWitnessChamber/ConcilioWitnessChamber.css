@@ -1,0 +1,417 @@
+/* Cámara interactiva del Concilio en sesión en tiempo real */
+
+.chamber {
+  --ch-bg: var(--folio-panel, var(--panel, #121216));
+  --ch-surface: var(--folio-bg, var(--bg, #0b0c10));
+  --ch-border: var(--folio-border, var(--border, rgba(255, 255, 255, 0.14)));
+  --ch-accent: var(--teo-accent, #c9a96a);
+  --ch-text: var(--folio-text, var(--text, #f4f4f5));
+  --ch-muted: var(--folio-muted, var(--muted, #a6abb2));
+  margin-top: var(--sp-7);
+  padding: clamp(1.2rem, 3vw, 2rem);
+  border: 1px solid var(--ch-border);
+  border-radius: var(--r-lg, 18px);
+  background:
+    radial-gradient(900px 340px at 50% 0%, color-mix(in srgb, var(--ch-accent) 10%, transparent), transparent 68%),
+    var(--ch-bg);
+}
+
+.chamber__head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: var(--sp-4);
+}
+
+.chamber__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 0.35rem;
+  font-size: 0.76rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--ch-accent);
+}
+
+.chamber__pulse {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--ch-accent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--ch-accent) 22%, transparent);
+  animation: chamber-pulse 2.2s ease-in-out infinite;
+}
+
+@keyframes chamber-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.95;
+  }
+  50% {
+    transform: scale(1.22);
+    opacity: 0.55;
+  }
+}
+
+.chamber__title {
+  margin: 0;
+  font-size: clamp(1.35rem, 2.5vw, 1.8rem);
+  color: var(--ch-text);
+}
+
+.chamber__subtitle {
+  margin: 0.35rem 0 0;
+  max-width: 64ch;
+  font-size: 0.94rem;
+  color: var(--ch-muted);
+}
+
+.chamber__controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.chamber__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.55rem 0.95rem;
+  border-radius: 999px;
+  border: 1px solid var(--ch-border);
+  background: color-mix(in srgb, var(--ch-surface) 72%, transparent);
+  color: var(--ch-text);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.chamber__btn:hover:not(:disabled),
+.chamber__btn:focus-visible {
+  border-color: var(--ch-accent);
+  background: color-mix(in srgb, var(--ch-accent) 14%, transparent);
+}
+
+.chamber__btn--play.is-playing {
+  border-color: var(--ch-accent);
+  background: color-mix(in srgb, var(--ch-accent) 20%, transparent);
+  color: var(--ch-accent);
+}
+
+.chamber__btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.chamber__eras {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: var(--sp-4);
+}
+
+.chamber__era {
+  min-height: 40px;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--ch-border);
+  background: transparent;
+  color: var(--ch-muted);
+  font: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: border-color 0.18s ease, color 0.18s ease, background-color 0.18s ease;
+}
+
+.chamber__era:hover,
+.chamber__era:focus-visible {
+  color: var(--ch-text);
+  border-color: var(--ch-accent);
+}
+
+.chamber__era.is-active {
+  color: #111115;
+  background: var(--ch-accent);
+  border-color: var(--ch-accent);
+  font-weight: 600;
+}
+
+/* Hemiciclo de escaños */
+
+.chamber__hemicycle {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(84px, 1fr));
+  gap: 0.75rem 0.5rem;
+  align-items: end;
+  margin-top: var(--sp-5);
+  padding: 2.2rem 0.75rem 0.9rem;
+  border-bottom: 1px solid var(--ch-border);
+  background:
+    radial-gradient(60% 90% at 50% 100%, color-mix(in srgb, var(--ch-accent) 9%, transparent), transparent 72%);
+}
+
+.chamber__seat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.42rem;
+  min-height: 44px;
+  padding: 0.35rem 0.25rem;
+  border: 0;
+  background: transparent;
+  color: var(--ch-muted);
+  font: inherit;
+  cursor: pointer;
+  transform: translateY(calc(var(--seat-lift, 0px) * -1));
+  transition: transform 0.24s ease, color 0.2s ease, opacity 0.2s ease;
+}
+
+.chamber__seat:focus-visible {
+  outline: 2px solid var(--ch-accent);
+  outline-offset: 4px;
+  border-radius: 10px;
+}
+
+.chamber__avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid var(--ch-border);
+  background: #0b0c10;
+  transition: transform 0.24s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.chamber__avatar img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  filter: grayscale(0.28) brightness(0.9);
+  transition: filter 0.22s ease;
+}
+
+.chamber__avatar-mono {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--ch-accent);
+  background: radial-gradient(circle at 50% 35%, rgba(201, 169, 106, 0.22), #101116 80%);
+}
+
+.chamber__seat-label {
+  font-size: 0.72rem;
+  line-height: 1.25;
+  text-align: center;
+  max-width: 11ch;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.chamber__seat:hover .chamber__avatar,
+.chamber__seat.is-active .chamber__avatar {
+  border-color: var(--ch-accent);
+  transform: scale(1.1);
+}
+
+.chamber__seat.is-active {
+  color: var(--ch-text);
+}
+
+.chamber__seat.is-active .chamber__avatar {
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--ch-accent) 24%, transparent);
+}
+
+.chamber__seat.is-active .chamber__avatar img {
+  filter: grayscale(0) brightness(1.04);
+}
+
+.chamber__seat.is-active .chamber__seat-label {
+  color: var(--ch-accent);
+  font-weight: 600;
+}
+
+/* Atril del orador activo */
+
+.chamber__rostrum {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: clamp(1rem, 3vw, 2rem);
+  align-items: start;
+  margin-top: var(--sp-5);
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+  border: 1px solid var(--ch-border);
+  border-radius: var(--r-md, 14px);
+  background: color-mix(in srgb, var(--ch-surface) 80%, transparent);
+}
+
+.chamber__portrait {
+  aspect-ratio: 3 / 4;
+  border-radius: var(--r-sm, 10px);
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--ch-accent) 45%, transparent);
+  background: #0b0c10;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+}
+
+.chamber__portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.chamber__monogram {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 50% 35%, rgba(201, 169, 106, 0.2), #101116 80%);
+  color: var(--ch-accent);
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+
+.chamber__speech {
+  min-width: 0;
+}
+
+.chamber__speech-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.35rem 1rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ch-accent);
+}
+
+.chamber__dates {
+  color: var(--ch-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.chamber__speaker {
+  margin: 0.35rem 0 0;
+  font-size: clamp(1.3rem, 2.2vw, 1.65rem);
+  color: var(--ch-text);
+}
+
+.chamber__role {
+  margin: 0.2rem 0 0;
+  font-size: 0.92rem;
+  color: var(--ch-muted);
+}
+
+.chamber__quote {
+  margin: var(--sp-3) 0 0;
+  padding: var(--sp-3) var(--sp-4);
+  border-left: 3px solid var(--ch-accent);
+  border-radius: 0 var(--r-sm, 10px) var(--r-sm, 10px) 0;
+  background: color-mix(in srgb, var(--ch-accent) 7%, transparent);
+}
+
+.chamber__quote p {
+  margin: 0;
+  font-style: italic;
+  line-height: 1.65;
+  color: var(--ch-text);
+}
+
+.chamber__work {
+  margin-top: 0.5rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ch-accent);
+}
+
+.chamber__verdict {
+  margin: var(--sp-3) 0 0;
+  padding: 0.55rem 0.8rem;
+  border-radius: var(--r-sm, 8px);
+  border: 1px solid color-mix(in srgb, var(--ch-accent) 28%, transparent);
+  background: color-mix(in srgb, var(--ch-accent) 9%, transparent);
+  font-size: 0.88rem;
+  color: var(--ch-text);
+}
+
+.chamber__note {
+  margin: 0.65rem 0 0;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--ch-muted);
+}
+
+/* Temas de papel claro para lectura en ConcilioMonografia */
+
+.teo-papel--crema .chamber {
+  --ch-bg: #f3ede0;
+  --ch-surface: #fbf8f1;
+  --ch-border: rgba(43, 39, 35, 0.16);
+  --ch-accent: #8c5e14;
+  --ch-text: #2b2723;
+  --ch-muted: #5d5245;
+}
+
+.teo-papel--sepia .chamber {
+  --ch-bg: #e7d8bc;
+  --ch-surface: #f1e4cc;
+  --ch-border: rgba(58, 47, 34, 0.22);
+  --ch-accent: #7b4f10;
+  --ch-text: #3a2f22;
+  --ch-muted: #695842;
+}
+
+.teo-papel--crema .chamber__era.is-active,
+.teo-papel--sepia .chamber__era.is-active {
+  color: #fbf8f1;
+}
+
+@media (max-width: 780px) {
+  .chamber__hemicycle {
+    display: flex;
+    overflow-x: auto;
+    padding: 0.8rem 0.25rem 0.9rem;
+    gap: 0.55rem;
+    scrollbar-width: thin;
+  }
+
+  .chamber__seat {
+    flex: 0 0 auto;
+    transform: none;
+    min-width: 78px;
+  }
+
+  .chamber__rostrum {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .chamber__portrait {
+    max-width: 150px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chamber__pulse,
+  .chamber__seat,
+  .chamber__avatar {
+    animation: none;
+    transition: none;
+  }
+}

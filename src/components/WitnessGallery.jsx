@@ -22,13 +22,19 @@ export default function WitnessGallery({ witnesses }) {
         {witnesses.map(w => (
           <article key={w.id} className="teo-witness">
             <div className="teo-witness__portrait">
-              <img
-                src={assetUrl(w.portrait)}
-                alt={w.alt}
-                loading="lazy"
-                width="300"
-                height="400"
-              />
+              {w.portrait ? (
+                <img
+                  src={assetUrl(w.portrait)}
+                  alt={w.alt}
+                  loading="lazy"
+                  width="300"
+                  height="400"
+                />
+              ) : (
+                <div className="teo-witness__monogram" aria-label={w.alt}>
+                  <span>{w.monogram || w.name.slice(0, 2).toUpperCase()}</span>
+                </div>
+              )}
             </div>
             <div className="teo-witness__body">
               <div className="teo-witness__top">

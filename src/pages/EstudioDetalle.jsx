@@ -12,13 +12,17 @@ import JsonLd from '../components/JsonLd';
 import ScrapbookGallery from '../components/ScrapbookGallery/ScrapbookGallery';
 import ScriptureDrawer from '../components/ScriptureDrawer';
 import ShareButton from '../components/ShareButton';
+import ConcilioWitnessChamber from '../components/ConcilioWitnessChamber/ConcilioWitnessChamber';
+import '../components/WitnessQuoteCard.css';
 import {
   resolveTwoAgesPhase,
   TurrettiniSyllogismTree,
   TwoAgesMap
 } from '../components/StudyVisualMaps/StudyVisualMaps';
 import BibleCta from '../components/BibleCta';
+import { witnessesForIds } from '../data/conciliosWitnesses';
 import { studyBySlug, STUDIES, STUDY_CATEGORIES } from '../data/estudios';
+import { enhanceAuthorQuotes } from '../lib/witnessQuotes';
 import { seriesForStudy } from '../data/series';
 import { FUNDAMENTOS_SLUG } from '../data/fundamentosDoctrina';
 import { PERSONAJES } from '../data/personajes';
@@ -37,21 +41,44 @@ const contentModules = import.meta.glob('../../content/estudios/*.md', {
 });
 
 const SUBCATEGORY_COVER_MAP = {
-  Salvación: '/img/estudios/fundamentos/bloque-1-posicion.webp',
-  Santificación: '/img/estudios/fundamentos/bloque-3-crecimiento.webp',
-  'Identidad y servicio': '/img/estudios/fundamentos/bloque-4-vocacion.webp',
-  'La Escritura': '/img/estudios/fundamentos/bloque-2-gracia.webp',
-  Cristo: '/img/estudios/fundamentos/bloque-1-posicion.webp',
-  'Dios y la Trinidad': '/img/estudios/fundamentos/bloque-1-posicion.webp',
-  'Espíritu Santo': '/img/estudios/fundamentos/bloque-2-gracia.webp',
-  'El ser humano': '/img/estudios/fundamentos/bloque-3-crecimiento.webp',
-  'La Iglesia': '/img/estudios/fundamentos/bloque-4-vocacion.webp',
-  'Últimos tiempos': '/img/estudios/fundamentos/bloque-4-vocacion.webp',
-  'Vida cristiana': '/img/estudios/fundamentos/bloque-3-crecimiento.webp',
-  'Mundo espiritual': '/img/estudios/fundamentos/bloque-2-gracia.webp',
-  'Soberanía y misión': '/img/estudios/fundamentos/bloque-4-vocacion.webp',
-  'Refutaciones bíblicas': '/img/estudios/fundamentos/bloque-2-gracia.webp'
+  Salvación: '/img/estudios/fundamentos/sub-la-escritura.webp',
+  Santificación: '/img/estudios/fundamentos/sub-espiritu-santo.webp',
+  'Identidad y servicio': '/img/estudios/fundamentos/sub-soberania-mision.webp',
+  'La Escritura': '/img/estudios/fundamentos/sub-la-escritura.webp',
+  Cristo: '/img/estudios/fundamentos/sub-cristo.webp',
+  'Dios y la Trinidad': '/img/estudios/fundamentos/sub-dios-trinidad.webp',
+  'Espíritu Santo': '/img/estudios/fundamentos/sub-espiritu-santo.webp',
+  'El ser humano': '/img/estudios/fundamentos/sub-ser-humano.webp',
+  'La Iglesia': '/img/estudios/fundamentos/sub-la-iglesia.webp',
+  'Últimos tiempos': '/img/estudios/fundamentos/sub-ultimos-tiempos.webp',
+  'Vida cristiana': '/img/estudios/fundamentos/sub-espiritu-santo.webp',
+  'Mundo espiritual': '/img/estudios/fundamentos/sub-mundo-espiritual.webp',
+  'Soberanía y misión': '/img/estudios/fundamentos/sub-soberania-mision.webp',
+  'Refutaciones bíblicas': '/img/estudios/fundamentos/sub-cristo.webp'
 };
+
+const CATEGORY_BANNER_MAP = {
+  '10-apocalipsis': '/img/estudios/categorias/apocalipsis-banner.webp',
+  '09-parabolas': '/img/estudios/categorias/parabolas-banner.webp',
+  '07-herramientas': '/img/estudios/categorias/herramientas-banner.webp'
+};
+
+const SECTION_KIND_LABELS = {
+  memorize: 'Para memorizar',
+  conclusion: 'Conclusión',
+  method: 'Cómo llegamos',
+  views: 'Lecturas comparadas'
+};
+
+const pad2 = n => String(n).padStart(2, '0');
+
+function extractStudyNumeral(study) {
+  if (!study?.slug) return '01';
+  const tailNum = /--(\d{1,2})-[^/]+$/.exec(study.slug);
+  if (tailNum) return tailNum[1].padStart(2, '0');
+  const catNum = /^(\d{2})-/.exec(study.category || '');
+  return catNum ? catNum[1] : '01';
+}
 
 const TAG_LABELS = {
   fundamento: 'Fundamentos',
@@ -94,8 +121,8 @@ function slugifyHeading(text) {
 function resolveHeroImage(study) {
   if (!study) return null;
   if (study.portada) return assetUrl(study.portada);
-  if (study.category === '10-apocalipsis') {
-    return assetUrl('/img/teologia/tomo-2-apocalipsis.webp');
+  if (CATEGORY_BANNER_MAP[study.category]) {
+    return assetUrl(CATEGORY_BANNER_MAP[study.category]);
   }
   if (study.category === '01-fundamentos' || study.slug?.startsWith('01-fundamentos--')) {
     return assetUrl(SUBCATEGORY_COVER_MAP[study.subcategory] || '/img/estudios/fundamentos/portada.webp');
@@ -111,7 +138,7 @@ const _normHeading = t =>
 
 function processStudyHtml(rawHtml, study) {
   if (!rawHtml || !study || typeof DOMParser === 'undefined') {
-    return { html: rawHtml || '', toc: [] };
+    return { introHtml: rawHtml || '', sections: [], toc: [] };
   }
   const doc = new DOMParser().parseFromString(rawHtml, 'text/html');
   const firstH2 = doc.body.firstElementChild;
@@ -134,13 +161,15 @@ function processStudyHtml(rawHtml, study) {
     }
     usedIds.add(id);
     h2.id = id;
-    toc.push({ id, text: label });
 
     const norm = _normHeading(label);
-    if (norm.includes('para memorizar')) h2.dataset.sectionKind = 'memorize';
-    else if (norm.includes('conclusión en una frase')) h2.dataset.sectionKind = 'conclusion';
-    else if (norm.includes('cómo llegamos')) h2.dataset.sectionKind = 'method';
-    else if (norm.includes('otras lecturas')) h2.dataset.sectionKind = 'views';
+    let kind = '';
+    if (norm.includes('para memorizar')) kind = 'memorize';
+    else if (norm.includes('conclusión en una frase')) kind = 'conclusion';
+    else if (norm.includes('cómo llegamos')) kind = 'method';
+    else if (norm.includes('otras lecturas')) kind = 'views';
+    if (kind) h2.dataset.sectionKind = kind;
+    toc.push({ id, num: toc.length + 1, text: label, kind });
   }
 
   const walker = doc.createTreeWalker(doc.body, NodeFilter.SHOW_TEXT);
@@ -180,14 +209,74 @@ function processStudyHtml(rawHtml, study) {
     textNode.replaceWith(frag);
   }
 
-  return { html: doc.body.innerHTML, toc };
+  enhanceAuthorQuotes(doc.body);
+
+  for (const table of [...doc.body.querySelectorAll('table')]) {
+    const headerCells = [...table.querySelectorAll('thead th')];
+    const headers = headerCells.length
+      ? headerCells.map(th => th.textContent.replace(/\s+/g, ' ').trim())
+      : [...(table.querySelector('tr')?.querySelectorAll('th') || [])].map(th =>
+          th.textContent.replace(/\s+/g, ' ').trim()
+        );
+
+    if (headers.length >= 2) {
+      table.dataset.responsiveCards = 'true';
+      for (const row of table.querySelectorAll('tbody tr')) {
+        const cells = [...row.children].filter(el => el.tagName === 'TD');
+        cells.forEach((td, idx) => {
+          if (headers[idx]) td.dataset.label = headers[idx];
+        });
+      }
+    }
+
+    if (!table.parentElement?.classList.contains('study-table-wrap')) {
+      const wrap = doc.createElement('div');
+      wrap.className = 'study-table-wrap';
+      wrap.setAttribute('role', 'region');
+      wrap.setAttribute('aria-label', 'Tabla comparativa');
+      wrap.tabIndex = 0;
+      table.parentNode.insertBefore(wrap, table);
+      wrap.appendChild(table);
+    }
+  }
+
+  // Dividir en bloque introductorio + tarjetas editoriales por cada <h2>
+  const introBox = doc.createElement('div');
+  const sections = [];
+  let current = null;
+
+  for (const child of [...doc.body.childNodes]) {
+    if (child.nodeType === 1 && child.tagName === 'H2') {
+      const label = child.textContent.replace(/\s+/g, ' ').trim();
+      const box = doc.createElement('div');
+      current = {
+        id: child.id || slugifyHeading(label),
+        num: sections.length + 1,
+        title: label,
+        kind: child.dataset.sectionKind || '',
+        box
+      };
+      sections.push(current);
+    } else if (current) {
+      current.box.appendChild(child);
+    } else {
+      introBox.appendChild(child);
+    }
+  }
+
+  return {
+    introHtml: introBox.innerHTML.trim(),
+    sections: sections.map(({ box, ...rest }) => ({ ...rest, html: box.innerHTML.trim() })),
+    toc
+  };
 }
 
 export default function EstudioDetalle() {
   const { slug } = useParams();
   const site = useSite();
   const study = studyBySlug(slug);
-  const [doc, setDoc] = useState({ status: 'idle', html: '', toc: [] });
+  const [doc, setDoc] = useState({ status: 'idle', introHtml: '', sections: [], toc: [] });
+  const [activeSection, setActiveSection] = useState('');
   const [activeRef, setActiveRef] = useState(null);
   const [readProgress, setReadProgress] = useState(0);
   const articleRef = useRef(null);
@@ -238,17 +327,18 @@ export default function EstudioDetalle() {
 
   useEffect(() => {
     setActiveRef(null);
+    setActiveSection('');
     if (!study) return undefined;
     markStudyRead(study.slug);
     if (slug === FUNDAMENTOS_SLUG) {
-      setDoc({ status: 'idle', html: '', toc: [] });
+      setDoc({ status: 'idle', introHtml: '', sections: [], toc: [] });
       return undefined;
     }
     let alive = true;
-    setDoc({ status: 'loading', html: '', toc: [] });
+    setDoc({ status: 'loading', introHtml: '', sections: [], toc: [] });
     const load = contentModules[`../../content/estudios/${slug}.md`];
     if (!load) {
-      setDoc({ status: 'missing', html: '', toc: [] });
+      setDoc({ status: 'missing', introHtml: '', sections: [], toc: [] });
       return undefined;
     }
     load()
@@ -256,15 +346,41 @@ export default function EstudioDetalle() {
         if (!alive) return;
         const { body } = parseFrontmatter(raw);
         const processed = processStudyHtml(renderProse(body), study);
-        setDoc({ status: 'ok', html: processed.html, toc: processed.toc });
+        setDoc({
+          status: 'ok',
+          introHtml: processed.introHtml,
+          sections: processed.sections,
+          toc: processed.toc
+        });
+        if (processed.toc[0]?.id) setActiveSection(processed.toc[0].id);
       })
       .catch(() => {
-        if (alive) setDoc({ status: 'missing', html: '', toc: [] });
+        if (alive) setDoc({ status: 'missing', introHtml: '', sections: [], toc: [] });
       });
     return () => {
       alive = false;
     };
   }, [slug, study]);
+
+  useEffect(() => {
+    if (slug === FUNDAMENTOS_SLUG || doc.status !== 'ok' || doc.sections.length === 0) return undefined;
+    if (typeof IntersectionObserver === 'undefined') return undefined;
+    const nodes = [...document.querySelectorAll('[data-section-anchor]')];
+    if (!nodes.length) return undefined;
+    const obs = new IntersectionObserver(
+      entries => {
+        const visible = entries
+          .filter(e => e.isIntersecting)
+          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visible[0]?.target?.id) {
+          setActiveSection(visible[0].target.id);
+        }
+      },
+      { rootMargin: '-18% 0px -65% 0px', threshold: 0 }
+    );
+    nodes.forEach(n => obs.observe(n));
+    return () => obs.disconnect();
+  }, [slug, doc.status, doc.sections.length]);
 
   useEffect(() => {
     if (slug === FUNDAMENTOS_SLUG) return undefined;
@@ -332,7 +448,18 @@ export default function EstudioDetalle() {
     () => (study.passage ? findPlainBibleRefs(study.passage, { allowCommaChapterVerse: true })[0]?.ref || null : null),
     [study.passage]
   );
-  const showToc = doc.status === 'ok' && doc.toc.length >= 4;
+  const showToc = doc.status === 'ok' && doc.toc.length >= 2;
+  const studyNumeral = extractStudyNumeral(study);
+
+  const jumpToSection = id => event => {
+    event.preventDefault();
+    const target = document.getElementById(id);
+    if (!target) return;
+    setActiveSection(id);
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    target.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
+    target.focus?.({ preventScroll: true });
+  };
 
   const onProseClick = event => {
     const btn = event.target.closest('.study-bref');
@@ -371,166 +498,255 @@ export default function EstudioDetalle() {
             <FundamentosShowcase study={study} />
           </Suspense>
         ) : (
-          <>
-            {heroImage && (
-              <figure className="study-detail__hero">
-                <img src={heroImage} alt={`Ilustración de ${study.title}`.slice(0, 125)} />
-              </figure>
-            )}
-
-            <header className="study-detail__head">
-              <p className="eyebrow">
-                {study.subcategory ? `${study.categoryLabel} · ${study.subcategory}` : study.categoryLabel}
-              </p>
-              <h1>{study.h1Busqueda || study.title}</h1>
-              {study.h1Busqueda && (
-                <p className="study-detail__subtitle">{study.title}</p>
-              )}
-              <p className="lead">{study.description}</p>
-
-              <div className="study-detail__facts">
-                {study.passage &&
-                  (passageRef ? (
-                    <button
-                      type="button"
-                      className="fact fact--btn"
-                      onClick={() => setActiveRef(passageRef)}
-                      title={`Abrir ${study.passage} en NTV y texto original`}
-                    >
-                      Pasaje clave <strong>{study.passage}</strong>
-                      <span className="fact__hint" aria-hidden="true">
-                        ↗
-                      </span>
-                    </button>
-                  ) : (
-                    <span className="fact">
-                      Pasaje clave <strong>{study.passage}</strong>
-                    </span>
-                  ))}
-                <span className="fact">
-                  Categoría <strong>{category?.label || study.categoryLabel}</strong>
-                </span>
-                <span className="fact">
-                  Actualizado <strong>{study.updated || '—'}</strong>
-                </span>
-              </div>
-              <AuthorByline published={study.published} updated={study.updated} />
-              <ShareButton
-                path={`/estudio/${study.slug}/`}
-                title={study.h1Busqueda || study.title}
-                label="Compartir estudio"
-              />
-            </header>
-
-            {(study.aliases.length > 0 || study.tags.length > 0) && (
-              <div className="study-detail__meta">
-                {study.aliases.length > 0 && (
-                  <div className="study-detail__meta-group">
-                    <h2>También conocido como</h2>
-                    <ul className="tag-list">
-                      {study.aliases.map(a => (
-                        <li key={a}>
-                          <span className="tag">{a}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                )}
-
-                {study.tags.length > 0 && (
-                  <div className="study-detail__meta-group">
-                    <h2>Etiquetas</h2>
-                    <ul className="tag-list">
-                      {study.tags.map(t => (
-                        <li key={t}>
-                          <span className="tag">{formatTag(t)}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                )}
-              </div>
-            )}
-
-            {isTurrettiniSummary && <TurrettiniSyllogismTree />}
-            {isEschatologyStudy && !isTurrettiniSummary && (
-              <TwoAgesMap activePhase={twoAgesPhase} compact />
-            )}
-
-            <div className={`study-detail__body${showToc ? ' study-detail__body--with-toc' : ''}`}>
-              <div className="study-detail__main">
-                {showToc && (
-                  <details className="study-toc-mobile">
-                    <summary>Contenido de este estudio ({doc.toc.length} secciones)</summary>
-                    <ol className="study-toc__list">
+          <div className={`study-layout${showToc ? '' : ' study-layout--single'}`}>
+            {showToc && (
+              <aside className="study-side" aria-label="Índice del estudio">
+                <div className="study-side__inner">
+                  <p className="study-side__heading">Índice del estudio</p>
+                  <div className="study-side__group">
+                    <div className="study-side__act">
+                      <span>{study.subcategory || study.categoryLabel}</span>
+                      <span className="study-side__count">{doc.toc.length}</span>
+                    </div>
+                    <ul className="study-side__list">
                       {doc.toc.map(item => (
                         <li key={item.id}>
-                          <a href={`#${item.id}`}>{item.text}</a>
+                          <a
+                            href={`#${item.id}`}
+                            className="study-side__item"
+                            aria-current={activeSection === item.id ? 'true' : undefined}
+                            onClick={jumpToSection(item.id)}
+                          >
+                            <span className="study-side__num">{pad2(item.num)}</span>
+                            <span className="study-side__label">{item.text}</span>
+                          </a>
                         </li>
                       ))}
-                    </ol>
-                  </details>
-                )}
-
-                {doc.status === 'loading' && (
-                  <div className="study-detail__loading">
-                    <div className="loader-pulse" role="status" aria-label="Cargando">
-                      <span />
-                      <span />
-                      <span />
-                    </div>
-                    <p className="muted">Cargando el contenido del estudio…</p>
+                    </ul>
                   </div>
-                )}
+                  <a className="study-side__note-link" href="#nota-metodo" onClick={jumpToSection('nota-metodo')}>
+                    <span>Nota y método</span>
+                    <span aria-hidden="true">↓</span>
+                  </a>
+                </div>
+              </aside>
+            )}
 
-                {doc.status === 'missing' && (
-                  <div className="empty-state">
-                    <h2>Este estudio aún no tiene contenido</h2>
-                    <p className="muted">
-                      La ficha existe, pero falta el archivo Markdown. Añádelo en el panel de edición o vuelve
-                      a sincronizar desde el wiki.
+            <div className="study-stream">
+              <header className="study-head">
+                <div className="study-head__title-row">
+                  <span className="study-head__roman" aria-hidden="true">
+                    {studyNumeral}
+                  </span>
+                  <div className="study-head__titles">
+                    <p className="study-head__eyebrow">
+                      {study.subcategory
+                        ? `${study.categoryLabel} · ${study.subcategory}`
+                        : study.categoryLabel}
                     </p>
+                    <h1>{study.h1Busqueda || study.title}</h1>
+                  </div>
+                </div>
+                {study.h1Busqueda && <p className="study-detail__subtitle">{study.title}</p>}
+                <p className="study-head__summary">{study.description}</p>
+
+                <div className="study-detail__facts">
+                  {study.passage &&
+                    (passageRef ? (
+                      <button
+                        type="button"
+                        className="fact fact--btn"
+                        onClick={() => setActiveRef(passageRef)}
+                        title={`Abrir ${study.passage} en NTV y texto original`}
+                      >
+                        Pasaje clave <strong>{study.passage}</strong>
+                        <span className="fact__hint" aria-hidden="true">
+                          ↗
+                        </span>
+                      </button>
+                    ) : (
+                      <span className="fact">
+                        Pasaje clave <strong>{study.passage}</strong>
+                      </span>
+                    ))}
+                  <span className="fact">
+                    Categoría <strong>{category?.label || study.categoryLabel}</strong>
+                  </span>
+                  <span className="fact">
+                    Actualizado <strong>{study.updated || '—'}</strong>
+                  </span>
+                </div>
+
+                <div className="study-head__byline-row">
+                  <AuthorByline published={study.published} updated={study.updated} />
+                  <ShareButton
+                    path={`/estudio/${study.slug}/`}
+                    title={study.h1Busqueda || study.title}
+                    label="Compartir estudio"
+                  />
+                </div>
+
+                {(study.aliases.length > 0 || study.tags.length > 0) && (
+                  <div className="study-detail__meta">
+                    {study.aliases.length > 0 && (
+                      <div className="study-detail__meta-group">
+                        <h2>También conocido como</h2>
+                        <ul className="tag-list">
+                          {study.aliases.map(a => (
+                            <li key={a}>
+                              <span className="tag">{a}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
+
+                    {study.tags.length > 0 && (
+                      <div className="study-detail__meta-group">
+                        <h2>Etiquetas</h2>
+                        <ul className="tag-list">
+                          {study.tags.map(t => (
+                            <li key={t}>
+                              <span className="tag">{formatTag(t)}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
                   </div>
                 )}
 
-                {doc.status === 'ok' && (
-                  <>
-                    <div
-                      className="study-prose"
-                      onClick={onProseClick}
-                      dangerouslySetInnerHTML={{ __html: doc.html }}
-                    />
-                    <details className="study-method">
-                      <summary>Nota editorial y método de Crux</summary>
-                      <p>
-                        Todas las citas bíblicas en español siguen la Nueva Traducción Viviente (NTV),
-                        contrastada mediante análisis histórico-gramatical con los manuscritos originales
-                        (hebreo masorético / griego del <em>Codex Sinaiticus</em>) y testigos tempranos
-                        de la Biblia Patrística. Crux expone sus conclusiones desde una teología evangélica
-                        reformada y resume abiertamente las posturas históricas en debate cuando existen.
-                      </p>
-                    </details>
-                  </>
+                {heroImage && (
+                  <figure className="study-art">
+                    <img src={heroImage} alt={`Ilustración de ${study.h1Busqueda || study.title}`.slice(0, 125)} />
+                  </figure>
                 )}
-              </div>
+              </header>
+
+              {isTurrettiniSummary && <TurrettiniSyllogismTree />}
+              {isEschatologyStudy && !isTurrettiniSummary && (
+                <TwoAgesMap activePhase={twoAgesPhase} compact />
+              )}
 
               {showToc && (
-                <aside className="study-toc" aria-label="Índice del estudio">
-                  <p className="study-toc__title">En esta ficha</p>
-                  <ol className="study-toc__list">
+                <details className="study-toc-mobile">
+                  <summary>Índice del estudio ({doc.toc.length} secciones)</summary>
+                  <ul className="study-side__list">
                     {doc.toc.map(item => (
                       <li key={item.id}>
-                        <a href={`#${item.id}`}>{item.text}</a>
+                        <a
+                          href={`#${item.id}`}
+                          className="study-side__item"
+                          onClick={jumpToSection(item.id)}
+                        >
+                          <span className="study-side__num">{pad2(item.num)}</span>
+                          <span className="study-side__label">{item.text}</span>
+                        </a>
                       </li>
                     ))}
-                  </ol>
-                  <p className="study-toc__hint">
-                    Pulsa cualquier cita bíblica del texto para abrirla en NTV y original.
+                  </ul>
+                </details>
+              )}
+
+              {doc.status === 'loading' && (
+                <div className="study-detail__loading">
+                  <div className="loader-pulse" role="status" aria-label="Cargando">
+                    <span />
+                    <span />
+                    <span />
+                  </div>
+                  <p className="muted">Cargando el contenido del estudio…</p>
+                </div>
+              )}
+
+              {doc.status === 'missing' && (
+                <div className="empty-state">
+                  <h2>Este estudio aún no tiene contenido</h2>
+                  <p className="muted">
+                    La ficha existe, pero falta el archivo Markdown. Añádelo en el panel de edición o vuelve
+                    a sincronizar desde el wiki.
                   </p>
-                </aside>
+                </div>
+              )}
+
+              {doc.status === 'ok' && (
+                <div className="study-cards">
+                  {doc.introHtml && (
+                    <section className="study-card-section" aria-label="Introducción">
+                      <div
+                        className="study-prose"
+                        onClick={onProseClick}
+                        dangerouslySetInnerHTML={{ __html: doc.introHtml }}
+                      />
+                    </section>
+                  )}
+
+                  {doc.sections.map(sec => {
+                    const isAccent = sec.kind === 'conclusion' || sec.kind === 'memorize';
+                    return (
+                      <section
+                        key={sec.id}
+                        id={sec.id}
+                        data-section-anchor={sec.id}
+                        tabIndex={-1}
+                        className={`study-card-section${isAccent ? ' study-card-section--accent' : ''}`}
+                        aria-labelledby={`${sec.id}-title`}
+                      >
+                        <div className="study-card-section__top">
+                          <span className="study-card-section__num">{pad2(sec.num)}</span>
+                          <span className="study-card-section__tag">
+                            {SECTION_KIND_LABELS[sec.kind] || study.subcategory || study.categoryLabel}
+                          </span>
+                        </div>
+                        <h2 id={`${sec.id}-title`} className="study-card-section__title">
+                          {sec.title}
+                        </h2>
+                        {sec.html && (
+                          <div
+                            className="study-prose"
+                            onClick={onProseClick}
+                            dangerouslySetInnerHTML={{ __html: sec.html }}
+                          />
+                        )}
+                      </section>
+                    );
+                  })}
+
+                  <details id="nota-metodo" className="study-method" tabIndex={-1}>
+                    <summary>Nota editorial y método de Crux</summary>
+                    <p>
+                      Todas las citas bíblicas en español siguen la Nueva Traducción Viviente (NTV),
+                      contrastada mediante análisis histórico-gramatical con los manuscritos originales
+                      (hebreo masorético / griego del <em>Codex Sinaiticus</em>) y testigos tempranos
+                      de la Biblia Patrística. Crux expone sus conclusiones desde una teología evangélica
+                      reformada y resume abiertamente las posturas históricas en debate cuando existen.
+                    </p>
+                  </details>
+
+                  {slug === '06-apologetica--judaizantes' && (
+                    <ConcilioWitnessChamber
+                      witnesses={witnessesForIds([
+                        'josefo',
+                        'filon',
+                        'didaje',
+                        'ignacio',
+                        'bernabe',
+                        'diogneto',
+                        'justino',
+                        'ireneo',
+                        'tertuliano',
+                        'crisostomo',
+                        'agustin',
+                        'turrettini'
+                      ])}
+                      title="Testigos históricos, patrísticos y reformados"
+                      subtitle="Recorre en orden cronológico las voces judías del siglo I, los Padres de la Iglesia y la ortodoxia reformada que respaldan la libertad gentil frente al judaísmo legalista."
+                    />
+                  )}
+                </div>
               )}
             </div>
-          </>
+          </div>
         )}
 
         {memberSeries.map(({ serie, index, total, prev, next }) => (

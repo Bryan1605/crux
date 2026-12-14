@@ -109,7 +109,7 @@ El movimiento mesiánico y las raíces hebreas no son lo mismo, aunque en el ima
 - **Judaísmo mesiánico**: nació en **Londres en 1813** con la congregación hebreo-cristiana "Ben Abraham", parte de las misiones hebreo-cristianas de los siglos XIX-XX; su rostro más conocido es *Judíos para Jesús* (Nueva York). Sus miembros suelen ser **judíos étnicos** que conservan identidad y observancias judías mientras creen en Yeshúa como Mesías.
 - **Raíces hebreas**: son mayoritariamente **gentiles** que adoptan prácticas judías (sábado, fiestas, tzitzit) y que, a diferencia del judaísmo mesiánico, **rechazan el judaísmo rabínico y el Talmud de Babilonia** (Wikipedia ES, "Movimiento de las raíces hebreas"). Es un movimiento **sincrético, no monolítico**, sin centro organizativo; muchos prefieren llamarse "mesiánicos" o "cristianos observantes de la Torá".
 
-Distinguirlos importa en la conversación: un judío étnico que cree en el Mesías merece comprensión respecto a su identidad, mientras que un gentil que se impone a sí mismo (y a otros) el yugo de la Torá está volviendo atrás *por voluntad propia* (Gálatas 5:1, NTV), en un caso que el Concilio de Jerusalén ya resolvió para todos los gentiles (Hechos 15:28-29, NTV).
+Distinguirlos importa en la conversación: un judío étnico que cree en el Mesías merece comprensión respecto a su identidad, mientras que un gentil que se impone a sí mismo (y a otros) el yugo de la Torá está volviendo atrás *por voluntad propia* (Gálatas 5:1, NTV), en un caso que el [Concilio de Jerusalén (Hechos 15)](/concilios/jerusalen/) ya resolvió para todos los gentiles (Hechos 15:28-29, NTV).
 
 ## 8. Cómo detectar y responder
 

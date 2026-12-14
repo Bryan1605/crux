@@ -6,8 +6,9 @@
 .teo-drawer-backdrop {
   position: fixed;
   inset: 0;
-  z-index: 900;
-  background: rgba(8, 9, 13, 0.72);
+  z-index: 1200;
+  background: rgba(6, 7, 10, 0.78);
+  backdrop-filter: blur(3px);
   display: flex;
   justify-content: flex-end;
 }
@@ -15,12 +16,13 @@
 .teo-drawer {
   width: min(620px, 100vw);
   height: 100%;
-  background: var(--folio-bg, var(--tur-surface, #14141a));
+  background-color: var(--folio-bg, var(--tur-surface, #121218));
   color: var(--folio-text, var(--tur-ink, #ebeae6));
   border-left: 1px solid var(--folio-border, var(--tur-border, rgba(255, 255, 255, 0.12)));
   display: flex;
   flex-direction: column;
-  box-shadow: -12px 0 36px rgba(0, 0, 0, 0.45);
+  isolation: isolate;
+  box-shadow: -12px 0 36px rgba(0, 0, 0, 0.55);
 }
 
 .teo-drawer__head {
@@ -229,4 +231,23 @@
   margin: 0;
   font-size: 0.76rem;
   color: var(--folio-muted, var(--tur-muted, #a6a5b0));
+}
+
+@media (max-width: 640px) {
+  .teo-drawer__tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 0.65rem;
+  }
+
+  .teo-drawer__tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .teo-drawer__tab {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
 }

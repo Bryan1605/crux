@@ -221,13 +221,17 @@ export default function Biblia() {
   const readerRef = useRef(null);
   const bookApiRef = useRef(null);
   const searchInputRef = useRef(null);
+  const modeRef = useRef(mode);
+  modeRef.current = mode;
+  const lastWinWRef = useRef(typeof window !== 'undefined' ? window.innerWidth : 0);
+  const pendingScrollAnchorRef = useRef(null);
 
   /* ------------------------------- datos ---------------------------------- */
 
   useEffect(() => {
     let alive = true;
     setDoc(prev => (prev.status === 'ok' ? prev : { status: 'loading', book: null }));
-    loadBiblia(assetUrl('/textos/biblia-patristica.md'))
+    loadBiblia(assetUrl('/textos/biblia-patristica'), assetUrl('/textos/biblia-patristica.md'))
       .then(book => alive && setDoc({ status: 'ok', book }))
       .catch(() => alive && setDoc({ status: 'error', book: null }));
     return () => {
@@ -264,10 +268,27 @@ export default function Biblia() {
   }, [rulerEl]);
 
   useEffect(() => {
-    const onResize = () => setViewportH(availableHeight());
+    const onResize = () => {
+      const nextW = window.innerWidth;
+      const widthChanged = nextW !== lastWinWRef.current;
+      // En modo scroll móvil, ocultar/mostrar la barra de direcciones dispara resize
+      // solo en vertical: ignorarlo evita recalcular la paginación ni alterar el scroll.
+      if (!widthChanged && modeRef.current === 'scroll') return;
+      const nextH = availableHeight();
+      if (!widthChanged) {
+        setViewportH(prev => (Math.abs(nextH - prev) >= 120 ? nextH : prev));
+      } else {
+        lastWinWRef.current = nextW;
+        setViewportH(nextH);
+      }
+    };
+    const onMarquee = () => {
+      if (modeRef.current === 'scroll') return;
+      setViewportH(availableHeight());
+    };
     window.addEventListener('resize', onResize);
     // La barra de versículos publica `--marquee-h` en <html> al montarse o cerrarse.
-    const observer = new MutationObserver(onResize);
+    const observer = new MutationObserver(onMarquee);
     observer.observe(document.documentElement, { attributes: true, attributeFilter: ['style'] });
     onResize();
     return () => {
@@ -323,11 +344,19 @@ export default function Biblia() {
     (id, push = true) => {
       if (!pagination) return;
       const index = resolvePage(pagination, id);
-      gotoPage(index >= 0 ? index : 0, push);
-      const el = readerRef.current;
-      if (el) el.scrollIntoView({ behavior: prefersReduced() ? 'auto' : 'smooth', block: 'start' });
+      const targetIndex = index >= 0 ? index : 0;
+      const targetPage = pagination.pages[targetIndex];
+      if (modeRef.current === 'scroll' && targetPage) {
+        const sectionBlock = book?.sectionById?.get(id)?.blockIndex;
+        pendingScrollAnchorRef.current = sectionBlock ?? targetPage.blocks[0];
+      }
+      gotoPage(targetIndex, push);
+      if (modeRef.current !== 'scroll') {
+        const el = readerRef.current;
+        if (el) el.scrollIntoView({ behavior: prefersReduced() ? 'auto' : 'smooth', block: 'start' });
+      }
     },
-    [pagination, gotoPage]
+    [pagination, gotoPage, book]
   );
 
   useEffect(() => {
@@ -347,6 +376,9 @@ export default function Biblia() {
 
   const openResult = result => {
     const index = pagination ? pagination.pageOfBlock.get(result.block.i) : -1;
+    if (modeRef.current === 'scroll') {
+      pendingScrollAnchorRef.current = result.block.i;
+    }
     if (index !== undefined && index >= 0) gotoPage(index, true);
     setSearchOpen(false);
     setQuery('');
@@ -405,12 +437,19 @@ export default function Biblia() {
     window.scrollTo(0, Math.max(0, Math.round(y)));
   }, [page, mode]);
 
-  /* --------------------- modo scroll: llevar al ancla --------------------- */
+  /* --------------------- modo scroll: llevar al ancla solo bajo demanda --- */
 
   useEffect(() => {
     if (mode !== 'scroll' || !page) return undefined;
-    const el = document.getElementById(`b${page.blocks[0]}`);
-    if (el) el.scrollIntoView({ behavior: prefersReduced() ? 'auto' : 'smooth', block: 'start' });
+    const anchorIdx = pendingScrollAnchorRef.current;
+    if (anchorIdx === null || anchorIdx === undefined) return undefined;
+    pendingScrollAnchorRef.current = null;
+    const el = document.getElementById(`b${anchorIdx}`);
+    if (el) {
+      el.scrollIntoView({ behavior: prefersReduced() ? 'auto' : 'smooth', block: 'start' });
+    } else {
+      window.scrollTo({ top: 0, behavior: prefersReduced() ? 'auto' : 'smooth' });
+    }
     return undefined;
   }, [mode, page]);
 
@@ -509,6 +548,43 @@ export default function Biblia() {
       onPacked={handlePacked}
     />
   ) : null;
+
+  const switchMode = useCallback(
+    nextMode => {
+      if (nextMode === 'scroll' && page) {
+        pendingScrollAnchorRef.current = page.blocks[0];
+      }
+      setMode(nextMode);
+    },
+    [page]
+  );
+
+  const readableParts = useMemo(() => {
+    if (!book) return [];
+    const hasContent = new Set(book.blocks.filter(b => b.type === 'md').map(b => b.partId));
+    return book.parts.filter(p => hasContent.has(p.id) || p.id === page?.partId);
+  }, [book, page?.partId]);
+
+  const activePartBlocks = useMemo(() => {
+    if (!book || !page) return [];
+    return book.blocks.filter(b => b.partId === page.partId);
+  }, [book, page?.partId]);
+
+  const activePartPos = page ? readableParts.findIndex(p => p.id === page.partId) : -1;
+  const prevScrollPart = activePartPos > 0 ? readableParts[activePartPos - 1] : null;
+  const nextScrollPart =
+    activePartPos >= 0 && activePartPos + 1 < readableParts.length ? readableParts[activePartPos + 1] : null;
+
+  const gotoScrollPart = useCallback(
+    partObj => {
+      if (!partObj || !pagination) return;
+      const idx = resolvePage(pagination, partObj.id);
+      if (idx < 0) return;
+      pendingScrollAnchorRef.current = partObj.firstBlock;
+      gotoPage(idx, true);
+    },
+    [pagination, gotoPage]
+  );
 
   /* ------------------------------- estados -------------------------------- */
 
@@ -638,7 +714,7 @@ export default function Biblia() {
                   type="button"
                   className="reader__mode"
                   aria-pressed={mode === id}
-                  onClick={() => setMode(id)}
+                  onClick={() => switchMode(id)}
                 >
                   {label}
                 </button>
@@ -866,8 +942,34 @@ export default function Biblia() {
               </p>
             </div>
           ) : (
-            <div className="reader__scroll">
-              {book.blocks.map(block => (
+            <div
+              className="reader__scroll"
+              data-theme={theme}
+              style={{ '--reader-fs': `${fontSize}px` }}
+            >
+              <nav className="reader__scroll-nav reader__scroll-nav--top" aria-label="Navegación de partes">
+                <button
+                  type="button"
+                  className="rb-btn reader__scroll-step"
+                  disabled={!prevScrollPart}
+                  onClick={() => gotoScrollPart(prevScrollPart)}
+                >
+                  ← Parte anterior
+                </button>
+                <span className="reader__scroll-pos">
+                  Parte {activePartPos + 1} de {readableParts.length}
+                </span>
+                <button
+                  type="button"
+                  className="rb-btn reader__scroll-step"
+                  disabled={!nextScrollPart}
+                  onClick={() => gotoScrollPart(nextScrollPart)}
+                >
+                  Siguiente parte →
+                </button>
+              </nav>
+
+              {activePartBlocks.map(block => (
                 <div
                   key={block.i}
                   id={`b${block.i}`}
@@ -876,6 +978,31 @@ export default function Biblia() {
                   <BlockView block={block} />
                 </div>
               ))}
+
+              <nav className="reader__scroll-nav reader__scroll-nav--bottom" aria-label="Navegación entre partes">
+                {prevScrollPart ? (
+                  <button
+                    type="button"
+                    className="btn btn--ghost reader__scroll-card"
+                    onClick={() => gotoScrollPart(prevScrollPart)}
+                  >
+                    <span>← Parte anterior</span>
+                    <strong>{plainLabel(prevScrollPart.label)}</strong>
+                  </button>
+                ) : (
+                  <span />
+                )}
+                {nextScrollPart && (
+                  <button
+                    type="button"
+                    className="btn btn--primary reader__scroll-card reader__scroll-card--next"
+                    onClick={() => gotoScrollPart(nextScrollPart)}
+                  >
+                    <span>Siguiente parte →</span>
+                    <strong>{plainLabel(nextScrollPart.label)}</strong>
+                  </button>
+                )}
+              </nav>
             </div>
           )}
         </div>

@@ -819,6 +819,22 @@
   gap: var(--sp-3);
 }
 
+.linea__panel-media {
+  margin: 0 0 var(--sp-1);
+  border-radius: var(--r-md);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  aspect-ratio: 16 / 9;
+  background: var(--bg);
+}
+
+.linea__panel-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
 .linea__panel-kicker {
   display: flex;
   flex-wrap: wrap;

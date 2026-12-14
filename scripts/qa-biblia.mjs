@@ -460,24 +460,35 @@ if (WITH_BROWSER) {
   }
   await page.screenshot({ path: join(OUT, 'biblia-antiguas.png') });
 
-  // Scroll continuo.
+  // Scroll por Parte activa.
   await page.click('.reader__mode[aria-pressed="false"]');
   await page.waitForSelector('.reader__scroll .book-block', { timeout: 20000 });
   await new Promise(r => setTimeout(r, 700));
   const scrollChars = await page.$eval('.reader__scroll', n => n.textContent.length);
-  check('El modo scroll muestra la obra completa', scrollChars > 100000, `${scrollChars} caracteres`);
+  const hasScrollNav = Boolean(await page.$('.reader__scroll-nav'));
+  check('El modo scroll muestra la Parte activa completa', scrollChars > 100000 && hasScrollNav, `${scrollChars} caracteres`);
 
-  // Tablas, citas y listas (el scroll muestra toda la obra de una vez).
+  // Tablas y listas en la Parte activa, más citas en Parte con citas (Didaché / Cipriano).
   const structure = await page.$$eval('.reader__scroll', root => ({
     tables: root[0].querySelectorAll('table').length,
-    quotes: root[0].querySelectorAll('blockquote').length,
     lists: root[0].querySelectorAll('ul, ol').length,
     wide: document.documentElement.scrollWidth - document.documentElement.clientWidth
   }));
   check('Las tablas de la obra se renderizan como tablas', structure.tables > 1, `${structure.tables} tablas`);
-  check('Hay citas en bloque', structure.quotes > 1, `${structure.quotes} citas`);
   check('Hay listas', structure.lists > 1, `${structure.lists} listas`);
   check('El documento no desborda a lo ancho', structure.wide <= 1, `${structure.wide}px`);
+
+  // Navegación entre partes en modo scroll y verificación de citas en bloque (Atenágoras p2-4).
+  await page.goto(`${BASE}/biblia?pag=p2-4`, { waitUntil: 'networkidle2', timeout: 60000 });
+  await page.waitForSelector('.reader__scroll .book-block', { timeout: 20000 });
+  await new Promise(r => setTimeout(r, 500));
+  const quoteCount = await page.$$eval('.reader__scroll blockquote', els => els.length);
+  check('Hay citas en bloque en las partes con citas', quoteCount > 1, `${quoteCount} citas en p2-4`);
+  const beforePartText = await page.$eval('.reader__scroll-pos', el => el.textContent.trim());
+  await page.click('.reader__scroll-card--next');
+  await new Promise(r => setTimeout(r, 600));
+  const afterPartText = await page.$eval('.reader__scroll-pos', el => el.textContent.trim());
+  check('Cambiar de parte en modo scroll avanza a la siguiente parte', beforePartText !== afterPartText, `${beforePartText} → ${afterPartText}`);
   await page.screenshot({ path: join(OUT, 'biblia-scroll.png') });
 
   // Volvemos al modo libro con el propio mando del lector.
@@ -546,6 +557,21 @@ if (WITH_BROWSER) {
   check('En móvil no hay scroll horizontal', mobile.over <= 1, `${mobile.over}px`);
   check('En móvil la página no recorta texto', mobile.overflow <= 1, `${mobile.overflow}px`);
   await page.screenshot({ path: join(OUT, 'biblia-movil.png') });
+
+  // Regresión móvil en modo scroll: el resize vertical (barra del navegador) no devuelve el scroll arriba.
+  await page.goto(`${BASE}/biblia?pag=p3-1`, { waitUntil: 'networkidle2', timeout: 60000 });
+  await page.waitForSelector('.rmenu__toggle', { timeout: 20000 });
+  await page.click('.rmenu__toggle');
+  await page.click('.rmenu__panel .reader__mode[aria-pressed="false"]');
+  await page.waitForSelector('.reader__scroll .book-block', { timeout: 20000 });
+  await new Promise(r => setTimeout(r, 500));
+  await page.evaluate(() => window.scrollTo(0, 600));
+  await new Promise(r => setTimeout(r, 200));
+  await page.setViewport({ width: 390, height: 700 });
+  await new Promise(r => setTimeout(r, 500));
+  const scrollAfterResize = await page.evaluate(() => window.scrollY);
+  check('En móvil modo scroll, cambiar alto de ventana no devuelve arriba', scrollAfterResize >= 480, `scrollY=${scrollAfterResize}px`);
+  await page.evaluate(() => localStorage.setItem('crux.biblia.modo', 'libro'));
 
   const realErrors = errors.filter(error => !(docs404.length && error.includes('404')));
   check(

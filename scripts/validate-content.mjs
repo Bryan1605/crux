@@ -381,6 +381,8 @@ export function validateConcilios(obj) {
       optional(c, 'anio_label', 'string', label, '');
       optional(c, 'convocante', 'string', label, '');
       optional(c, 'ordinal', 'number', label, null);
+      if ('imagen' in c && c.imagen !== null) optional(c, 'imagen', 'string', label, null);
+      if ('monografia' in c && c.monografia !== null) optional(c, 'monografia', 'string', label, null);
       optional(c, 'decisiones', 'array', label, []);
       optional(c, 'herejias', 'array', label, []);
       for (const h of c.herejias) {

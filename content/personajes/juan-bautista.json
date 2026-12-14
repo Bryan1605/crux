@@ -11,8 +11,12 @@
   ],
   "portada": "/img/personajes/JuanBautista/JuanBautistaPortada.webp",
   "escenas": [
-    "/img/personajes/JuanBautista/JuanBautistaNace.webp",
-    "/img/personajes/JuanBautista/JuanPredicaenelDesierto.webp"
+    "/img/personajes/JuanBautista/Escenas_de_Vida/JuanBautistaNacimiento.webp",
+    "/img/personajes/JuanBautista/Escenas_de_Vida/JuanBautistaPredicacion.webp",
+    "/img/personajes/JuanBautista/Escenas_de_Vida/JuanBautistaBautismo.webp",
+    "/img/personajes/JuanBautista/Escenas_de_Vida/JuanBautistaMenguar.webp",
+    "/img/personajes/JuanBautista/Escenas_de_Vida/JuanBautistaMaqueronte.webp",
+    "/img/personajes/JuanBautista/Escenas_de_Vida/JuanBautistaMartirio.webp"
   ],
   "bio": [
     "Juan fue hijo de Zacarías y Elisabet, sacerdote y profeta que vivió en las cuevas del desierto de Judea. Su nacimiento, anunciado por el ángel, marcó el punto de inflexión entre el Antiguo y el Nuevo Testamento: el último de los profetas de Israel se adelantó a preparar el camino al Mesías.",
@@ -33,7 +37,7 @@
     },
     {
       "anio": "28-29 d. C.",
-      "evento": "Declara que él debe crecer y Jesús menguar (Jn 3, 30)."
+      "evento": "Declara que Jesús debe crecer y él menguar (Jn 3, 30)."
     },
     {
       "anio": "29-30 d. C.",
@@ -46,5 +50,5 @@
   ],
   "estudio": "03-personajes--juan-el-bautista",
   "published": "2026-09-28",
-  "updated": "2026-10-12"
+  "updated": "2026-12-12"
 }

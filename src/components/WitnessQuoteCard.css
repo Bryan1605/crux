@@ -1,0 +1,254 @@
+/* Tarjetas editoriales con retrato para citas patrísticas, históricas y reformadas */
+
+.witness-quote-card {
+  --wq-bg: var(--folio-panel, var(--panel, rgba(255, 255, 255, 0.03)));
+  --wq-border: var(--folio-border, var(--border, rgba(255, 255, 255, 0.14)));
+  --wq-accent: var(--teo-accent, #c9a96a);
+  --wq-text: var(--folio-text, var(--text, #f4f4f5));
+  --wq-muted: var(--folio-muted, var(--muted, #a6abb2));
+  display: grid;
+  grid-template-columns: 78px minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
+  margin: 1.5rem 0;
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--wq-border);
+  border-left: 3px solid var(--wq-accent);
+  border-radius: var(--r-md, 14px);
+  background: var(--wq-bg);
+}
+
+.witness-quote-card__media {
+  width: 78px;
+  aspect-ratio: 3 / 4;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--wq-accent) 42%, transparent);
+  background: #0b0c10;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+}
+
+.witness-quote-card__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.witness-quote-card__monogram {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  color: var(--wq-accent);
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 600;
+  background: radial-gradient(circle at 50% 35%, rgba(201, 169, 106, 0.18), #101116 80%);
+}
+
+.witness-quote-card__body {
+  min-width: 0;
+}
+
+.witness-quote-card__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 0.75rem;
+  margin-bottom: 0.55rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--wq-border);
+}
+
+.witness-quote-card__name {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--wq-accent);
+}
+
+.witness-quote-card__meta {
+  font-size: 0.76rem;
+  letter-spacing: 0.04em;
+  color: var(--wq-muted);
+}
+
+.witness-quote-card__quote,
+.con-prose .witness-quote-card__quote,
+.study-prose .witness-quote-card__quote {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--wq-text);
+  font-style: italic;
+  line-height: 1.65;
+}
+
+.witness-quote-card__quote p:last-child {
+  margin-bottom: 0;
+}
+
+/* Temas claros de lectura (ConcilioMonografia) */
+
+.teo-papel--crema .witness-quote-card {
+  --wq-bg: #f3ede0;
+  --wq-border: rgba(43, 39, 35, 0.16);
+  --wq-accent: #8c5e14;
+  --wq-text: #2b2723;
+  --wq-muted: #62574a;
+}
+
+.teo-papel--sepia .witness-quote-card {
+  --wq-bg: #e7d8bc;
+  --wq-border: rgba(58, 47, 34, 0.2);
+  --wq-accent: #7b4f10;
+  --wq-text: #3a2f22;
+  --wq-muted: #6c5b46;
+}
+
+/* Estilos compartidos de WitnessGallery cuando se monta fuera de Teologia/Concilios (p. ej. Estudios) */
+
+.study-detail .teo-witnesses {
+  margin-top: var(--sp-7);
+  padding-top: var(--sp-5);
+  border-top: 1px solid var(--border);
+  --folio-bg: var(--bg, #0b0c10);
+  --folio-panel: var(--panel, #121216);
+  --folio-border: var(--border, rgba(255, 255, 255, 0.14));
+  --folio-muted: var(--muted, #a6abb2);
+  --teo-accent: #c9a96a;
+}
+
+.study-detail .teo-witnesses__title {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.study-detail .teo-witnesses__subtitle {
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.study-detail .teo-witnesses__grid {
+  margin-top: var(--sp-4);
+  display: grid;
+  gap: var(--sp-4);
+}
+
+.study-detail .teo-witness {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: var(--sp-4);
+  padding: var(--sp-4);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--panel);
+  align-items: start;
+}
+
+.study-detail .teo-witness__portrait {
+  aspect-ratio: 3 / 4;
+  border-radius: var(--r-sm);
+  overflow: hidden;
+  background: #0b0c10;
+  border: 1px solid var(--border);
+}
+
+.study-detail .teo-witness__portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+.study-detail .teo-witness__monogram {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 50% 35%, rgba(201, 169, 106, 0.18), #101116 80%);
+  color: #c9a96a;
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.study-detail .teo-witness__top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.4rem var(--sp-3);
+}
+
+.study-detail .teo-witness__name {
+  margin: 0;
+  font-size: 1.12rem;
+}
+
+.study-detail .teo-witness__dates {
+  font-size: 0.84rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.study-detail .teo-witness__role {
+  margin: 0.2rem 0 0;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.study-detail .teo-witness__quote {
+  margin: var(--sp-3) 0 0;
+  padding: var(--sp-3) var(--sp-4);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  background: rgba(11, 12, 16, 0.55);
+}
+
+.study-detail .teo-witness__quote p {
+  margin: 0;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+.study-detail .teo-witness__work {
+  margin-top: 0.45rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #c9a96a;
+}
+
+.study-detail .teo-witness__note {
+  margin: 0.7rem 0 0;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+@media (max-width: 640px) {
+  .witness-quote-card {
+    grid-template-columns: 58px minmax(0, 1fr);
+    gap: 0.75rem;
+    padding: 0.85rem 0.9rem;
+  }
+
+  .witness-quote-card__media {
+    width: 58px;
+  }
+
+  .study-detail .teo-witness {
+    grid-template-columns: 76px minmax(0, 1fr);
+    gap: var(--sp-3);
+    padding: var(--sp-3);
+  }
+
+  .study-detail .teo-witness__portrait {
+    width: 76px;
+  }
+}

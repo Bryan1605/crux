@@ -1,3 +1,5 @@
+import { memo } from 'react';
+
 import { headingGlyph } from '../../lib/bibliaGlyphs';
 import { renderProse } from '../../lib/markdown';
 
@@ -18,7 +20,7 @@ function htmlOf(text) {
   return html;
 }
 
-export default function BlockView({ block }) {
+const BlockView = memo(function BlockView({ block }) {
   if (block.type === 'part') {
     return <h2 className="book-block book-block--part">{block.text}</h2>;
   }
@@ -38,10 +40,13 @@ export default function BlockView({ block }) {
     );
   }
 
+  const html = block.html || htmlOf(block.text);
   return (
     <div
       className="book-block book-block--md"
-      dangerouslySetInnerHTML={{ __html: htmlOf(block.text) }}
+      dangerouslySetInnerHTML={{ __html: html }}
     />
   );
-}
+});
+
+export default BlockView;

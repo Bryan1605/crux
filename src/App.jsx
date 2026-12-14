@@ -14,6 +14,7 @@ const GuiaLectura = lazy(() => import('./pages/GuiaLectura'));
 const BibliaHebreo = lazy(() => import('./pages/BibliaHebreo'));
 const TeologiaSistematica = lazy(() => import('./pages/TeologiaSistematica'));
 const Turrettini = lazy(() => import('./pages/Turrettini'));
+const ConcilioMonografia = lazy(() => import('./pages/ConcilioMonografia'));
 const BibliaWeb = lazy(() => import('./pages/BibliaWeb'));
 const Contacto = lazy(() => import('./pages/Contacto'));
 
@@ -232,6 +233,22 @@ function AppShell({ site }) {
         />
         <Route path="/videos" element={<Videos />} />
         <Route path="/concilios" element={<Concilios />} />
+        <Route
+          path="/concilios/:concilioId"
+          element={
+            <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
+              <ConcilioMonografia />
+            </Suspense>
+          }
+        />
+        <Route
+          path="/concilios/:concilioId/:capSlug"
+          element={
+            <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
+              <ConcilioMonografia />
+            </Suspense>
+          }
+        />
         <Route path="/buscar" element={<Buscar />} />
         <Route path="/temas" element={<Temas />} />
         <Route path="/series/:slug" element={<SerieDetalle />} />

@@ -8,51 +8,26 @@ Catálogo completo de todas las ilustraciones pendientes de generar para la web,
 
 ## Resumen cuantitativo
 
-| Prioridad | Bloque | Cantidad | Aspecto recomendado |
-|---|---|---:|---|
-| **P1** | Subcategorías de Fundamentos | **9** | `16:9` (`1600×900`) |
-| **P2** | Escenas de vida faltantes de Personajes (13 fichas) | **46** | `16:9` (`1600×900`) |
-| **P3** | Concilios Ecuménicos (`content/concilios.json`) | **8** | `16:9` (`1600×900`) |
-| **P4** | Fascículos de Apologética (`3` activos + `6` próximos) | **9** | `16:9` (`1600×900`) |
-| **P5** | Cabeceras de categorías, Turrettini y portada Tomo IV | **6** | `16:9` (`1600×900`) |
-| **Total** | | **78** | |
+| Prioridad | Bloque | Cantidad | Aspecto recomendado | Estado |
+|---|---|---:|---|---|
+| **P1** | Subcategorías de Fundamentos | **0** *(9/9)* | `16:9` (`1600×900`) | Completado (`v8`) |
+| **P2** | Escenas de vida faltantes de Personajes (12 fichas) | **42** | `16:9` (`1600×900`) | Pendiente |
+| **P3** | Concilios Ecuménicos (`content/concilios.json`) | **0** *(8/8)* | `16:9` (`1600×900`) | Completado (`v8`) |
+| **P4** | Fascículos de Apologética (`3` activos + `6` próximos) | **9** | `16:9` (`1600×900`) | Pendiente |
+| **P5** | Categoría Doctrinas, Turrettini y portada Tomo IV | **3** *(3/6)* | `16:9` (`1600×900`) | Parcial (`v8`) |
+| **Total** | | **54** | | |
 
 ---
 
-## Prioridad 1 — Subcategorías de Fundamentos (9 imágenes)
+## Prioridad 1 — Subcategorías de Fundamentos *(Completado 9/9 en v8)*
 
-Actualmente [EstudioDetalle.jsx](file:///c:/Users/PC/Downloads/Portafolio/Web%20Crux/src/pages/EstudioDetalle.jsx) mapea estas 9 subcategorías a los 4 banners existentes (`bloque-1` a `bloque-4`) para evitar errores 404. Al generar cada archivo, se actualiza `SUBCATEGORY_COVER_MAP` con su ruta dedicada.
-
-1. **`sub-cristo.webp`** → `src/assets/imgs/Fundamentos/sub-cristo.jpg` → `public/img/estudios/fundamentos/sub-cristo.webp`
-   - **Concepto:** Cordero vencedor junto a un rollo abierto con el monograma griego `ΧΡ` en relieve dorado sobre piedra antigua, luz cenital rompiendo la penumbra.
-2. **`sub-dios-trinidad.webp`** → `src/assets/imgs/Fundamentos/sub-dios-trinidad.jpg` → `public/img/estudios/fundamentos/sub-dios-trinidad.webp`
-   - **Concepto:** Arquitectura sagrada monumental bañada por tres haces convergentes de luz cálida sobre altar de piedra y códice abierto, solemnidad trinitaria sin antropomorfismo directo del Padre.
-3. **`sub-espiritu-santo.webp`** → `src/assets/imgs/Fundamentos/sub-espiritu-santo.jpg` → `public/img/estudios/fundamentos/sub-espiritu-santo.webp`
-   - **Concepto:** Lámpara de aceite encendida junto a una corriente de agua cristalina y brasas vivas sobre mesa de madera tallada en aposento oscuro.
-4. **`sub-la-escritura.webp`** → `src/assets/imgs/Fundamentos/sub-la-escritura.jpg` → `public/img/estudios/fundamentos/sub-la-escritura.webp`
-   - **Concepto:** Antiguo scriptorium con rollos de pergamino hebreos abiertos, tintero de bronce y pluma bajo lámpara de aceite cálida.
-5. **`sub-la-iglesia.webp`** → `src/assets/imgs/Fundamentos/sub-la-iglesia.jpg` → `public/img/estudios/fundamentos/sub-la-iglesia.webp`
-   - **Concepto:** Mesa sencilla de comunión con pan partido y copa de vino rodeada de piedras vivas iluminadas dentro de una asamblea antigua del siglo I.
-6. **`sub-ultimos-tiempos.webp`** → `src/assets/imgs/Fundamentos/sub-ultimos-tiempos.jpg` → `public/img/estudios/fundamentos/sub-ultimos-tiempos.webp`
-   - **Concepto:** Horizonte amaneciendo sobre la Nueva Jerusalén dorada descendiendo tras un cielo tormentoso que se despeja, corona de victoria y trompeta en primer plano.
-7. **`sub-ser-humano.webp`** → `src/assets/imgs/Fundamentos/sub-ser-humano.jpg` → `public/img/estudios/fundamentos/sub-ser-humano.webp`
-   - **Concepto:** Escultura clásica inacabada en barro y luz dorada reflejando la *Imago Dei*, junto a cadenas rotas y pergamino de la conciencia moral.
-8. **`sub-mundo-espiritual.webp`** → `src/assets/imgs/Fundamentos/sub-mundo-espiritual.jpg` → `public/img/estudios/fundamentos/sub-mundo-espiritual.webp`
-   - **Concepto:** Contraste dramático claroscuro entre espada envuelta en luz dorada y sombras abismales derrotadas al pie de una columna de piedra.
-9. **`sub-soberania-mision.webp`** → `src/assets/imgs/Fundamentos/sub-soberania-mision.jpg` → `public/img/estudios/fundamentos/sub-soberania-mision.webp`
-   - **Concepto:** Antiguo astrolabio de latón, mapa marítimo del Mediterráneo sobre escritorio oscuro y cayado de peregrino apuntando hacia el horizonte.
+Todas las subcategorías tienen ahora su `.webp` dedicado en `public/img/estudios/fundamentos/` y están conectadas en [EstudioDetalle.jsx](file:///c:/Users/PC/Downloads/Portafolio/Web%20Crux/src/pages/EstudioDetalle.jsx).
 
 ---
 
-## Prioridad 2 — Escenas de vida faltantes de Personajes (46 imágenes)
+## Prioridad 2 — Escenas de vida faltantes de Personajes (42 imágenes)
 
-Las 4 fichas completas (`apostol-pablo`, `apostol-pedro`, `juan-crisostomo`, `san-jeronimo`) ya cuentan con todas sus escenas. A continuación se listan únicamente los **13 personajes incompletos** con cada escena derivada exactamente de su `timeline[]` oficial en `content/personajes/*.json` (`public/img/personajes/<Carpeta>/Escenas_de_Vida/`).
-
-### A. Juan el Bautista (`JuanBautista` — faltan 4 de 6; ya existen Nacimiento y Predicación)
-1. `JuanBautistaBautismo.jpg` (`28 d. C.`): Bautismo de Jesús en el río Jordán con el cielo abriéndose en luz vertical (`Mt 3, 16-17`).
-2. `JuanBautistaMenguar.jpg` (`28-29 d. C.`): Juan señalando humildemente hacia Jesús entre discípulos junto al agua (`Jn 3, 30`).
-3. `JuanBautistaMaqueronte.jpg` (`29-30 d. C.`): En la celda de piedra de la fortaleza de Maqueronte ante la denuncia del pecado de Herodes (`Mt 14, 3-4`).
-4. `JuanBautistaMartirio.jpg` (`≈30 d. C.`): Discípulos de Juan recogiendo con reverencia su cuerpo al amanecer junto a los muros de la fortaleza (`Mt 14, 10-12`).
+Las 5 fichas completas (`apostol-pablo`, `apostol-pedro`, `juan-bautista`, `juan-crisostomo`, `san-jeronimo`) ya cuentan con todas sus escenas y las 17 portadas principales fueron actualizadas. A continuación se listan únicamente los **12 personajes incompletos** con cada escena derivada exactamente de su `timeline[]` oficial en `content/personajes/*.json` (`public/img/personajes/<Carpeta>/Escenas_de_Vida/`).
 
 ### B. Andrés (`Andres` — faltan 4)
 1. `AndresLlevaAPedro.jpg` (`≈27 d. C.`): Andrés junto al Jordán llamando y guiando a su hermano Simón Pedro hacia Jesús (`Jn 1, 35-42`).
@@ -122,18 +97,9 @@ Las 4 fichas completas (`apostol-pablo`, `apostol-pedro`, `juan-crisostomo`, `sa
 
 ---
 
-## Prioridad 3 — Concilios Ecuménicos (`8` imágenes)
+## Prioridad 3 — Concilios Ecuménicos *(Completado 8/8 en v8)*
 
-Guardar en `src/assets/imgs/Concilios/` → `public/img/concilios/` (`16:9`, `1600×900`) para ilustrar las tarjetas y modales de `/concilios/`.
-
-1. **`jerusalen.webp`** (`c. 48–50 d. C.`): Apóstoles y ancianos reunidos en casa sencilla de Jerusalén redactando una carta sobre pergamino abierto sin templo suntuoso (`Hch 15`).
-2. **`nicea.webp`** (`325 d. C.`): Asamblea solemne de obispos en sala basilical imperial con códice evangélico abierto en el centro frente a obispos orientales debatiendo el *homoousios*.
-3. **`constantinopla-i.webp`** (`381 d. C.`): Basílica bizantina temprana bajo luz dorada vertical simbolizando la confesión del Espíritu Santo «Señor y dador de vida».
-4. **`efeso.webp`** (`431 d. C.`): Asamblea nocturna iluminada por antorchas y cirios en iglesia de Éfeso defendiendo la unidad de la Persona de Cristo.
-5. **`calcedonia.webp`** (`451 d. C.`): Interior pétreo junto al Bósforo con doble lámpara encendida y manuscrito abierto simbolizando las dos naturalezas sin confusión ni división.
-6. **`constantinopla-ii.webp`** (`553 d. C.`): Concilio bajo cúpulas justinianeas tempranas examinando legajos doctrinales del siglo V sobre mosaicos oscuros.
-7. **`constantinopla-iii.webp`** (`680–681 d. C.`): Salón abovedado con clero leyendo manuscritos griegos y latinos sobre la doble voluntad de Cristo en el palacio imperial.
-8. **`nicea-ii.webp`** (`787 d. C.`): Concilio presidido ante la nave basilical debatiendo un códice abierto junto a un icono de Cristo bajo luz tenue.
+Publicadas las 8 ilustraciones `.webp` en `public/img/concilios/` y conectadas en `content/concilios.json`, `/concilios/` y la portada (`Home.jsx`).
 
 ---
 
@@ -156,13 +122,16 @@ Guardar en `src/assets/imgs/Apologetica/` → `public/img/apologetica/` (`16:9`,
 
 ---
 
-## Prioridad 5 — Categorías, Turrettini y Portada Tomo IV (`6` imágenes)
+## Prioridad 5 — Categorías, Turrettini y Portada Tomo IV (3 imágenes pendientes)
 
-Guardar en `src/assets/imgs/Categorias/` → `public/img/estudios/categorias/` (`16:9`, `1600×900`):
+Ya publicados en `public/img/estudios/categorias/`: `apocalipsis-banner.webp`, `parabolas-banner.webp` y `herramientas-banner.webp`. Quedan pendientes (`16:9`, `1600×900`):
 
-1. **`apocalipsis-banner.webp`**: Rollos sellados abiertos junto al león y cordero de bronce esculpido en relieve dorado sobre fondo nocturno editorial.
-2. **`doctrinas-banner.webp`**: Columnata clásica sobria y tratados teológicos encuadernados en cuero oscuro iluminados por luz lateral dorada.
-3. **`parabolas-banner.webp`**: Semillas de trigo doradas cayendo sobre tierra fértil y lámpara de barro encendida al atardecer en Galilea.
-4. **`herramientas-banner.webp`**: Compás antiguo de bronce, léxico griego-hebreo abierto y pluma sobre escritorio de estudio oscuro.
-5. **`turrettini-resumen-banner.webp`**: Escritorio académico del siglo XVII en Ginebra con infolio abierto en latín junto a Biblia griega y reloj de péndulo en penumbra cálida (`16:9` panorámica para complementar la portada vertical `3:4` en `/estudio/06-apologetica--resumen-disputacion-septima-turrettini/`).
-6. **`public/img/teologia/tomo-4-critica-apologetica.webp`** (fuente `src/assets/imgs/Teologia/tomo-4-critica-apologetica.jpg`): Balanza de bronce clásico junto a cuatro pergaminos proféticos sellados y códice griego abierto bajo luz cenital dorada sobre mesa de piedra oscura (portada dedicada para el Tomo IV en `/teologia/`).
+1. **`doctrinas-banner.webp`** → `public/img/estudios/categorias/doctrinas-banner.webp`: Columnata clásica sobria y tratados teológicos encuadernados en cuero oscuro iluminados por luz lateral dorada.
+2. **`turrettini-resumen-banner.webp`** → `public/img/estudios/categorias/turrettini-resumen-banner.webp`: Escritorio académico del siglo XVII en Ginebra con infolio abierto en latín junto a Biblia griega y reloj de péndulo en penumbra cálida (`16:9` panorámica para complementar la portada vertical `3:4` en `/estudio/06-apologetica--resumen-disputacion-septima-turrettini/`).
+3. **`public/img/teologia/tomo-4-critica-apologetica.webp`** (fuente `src/assets/imgs/Teologia/tomo-4-critica-apologetica.jpg`): Balanza de bronce clásico junto a cuatro pergaminos proféticos sellados y códice griego abierto bajo luz cenital dorada sobre mesa de piedra oscura (portada dedicada para el Tomo IV en `/teologia/`).
+
+---
+
+## Prioridad 6 — Testigos en Monografías de Concilios (`1` retrato opcional)
+
+1. **`filon.webp`** → `public/img/testigos/filon.webp` (`3:4`, `900×1200`): Retrato clásico de Filón de Alejandría como erudito judío helenístico del siglo I con rollo de la Septuaginta bajo luz de biblioteca alejandrina. *(Opcional: mientras no exista, la monografía del Concilio de Jerusalén muestra automáticamente el monograma tipográfico `ΦΑ`.)*

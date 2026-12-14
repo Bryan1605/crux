@@ -25,6 +25,11 @@ import {
   fasciculoDoctrinaSeo
 } from '../src/lib/apologeticaSeo.js';
 import { autorSeo } from '../src/lib/autorSeo.js';
+import {
+  CONCILIOS_DEFAULT_DATES,
+  concilioCapituloSeo,
+  concilioMonografiaSeo
+} from '../src/lib/conciliosSeo.js';
 import { CONTACTO_DATES, contactoSeo } from '../src/lib/contactoSeo.js';
 import { GUIA_DATES, guiaLecturaSeo } from '../src/lib/guiaSeo.js';
 import { hebreoSeo } from '../src/lib/hebreoSeo.js';
@@ -103,6 +108,15 @@ export function teologiaIndex() {
     return JSON.parse(fs.readFileSync(path.join(PUBLIC, 'textos', 'teologia', 'index.json'), 'utf8'));
   } catch {
     return { tomos: [] };
+  }
+}
+
+/** Catálogo de Monografías de Concilios (`public/textos/concilios/index.json`). */
+export function conciliosMonografiasIndex() {
+  try {
+    return JSON.parse(fs.readFileSync(path.join(PUBLIC, 'textos', 'concilios', 'index.json'), 'utf8'));
+  } catch {
+    return { monographs: [] };
   }
 }
 
@@ -524,6 +538,50 @@ export function siteRoutes() {
           { label: 'Teología Sistemática', to: '/teologia/' },
           { label: tomo.shortLabel || `Tomo ${tomo.num}`, to: `/teologia/?tomo=${tomo.id}` },
           { label: cap.title, to: `${capPath}/` }
+        ],
+        prerenderFile: cap.file,
+        prerenderTitle: cap.title,
+        indexable: true
+      });
+    }
+  }
+
+  for (const concilio of conciliosMonografiasIndex().monographs || []) {
+    const basePath = `/concilios/${concilio.id}`;
+    const listItems = (concilio.chapters || [])
+      .map(
+        cap =>
+          `<li><a href="${basePath}/${escapeHtml(cap.urlSlug)}/">${escapeHtml(cap.label)} — ${escapeHtml(cap.shortTitle || cap.title)}</a></li>`
+      )
+      .join('');
+    routes.push({
+      path: basePath,
+      ...concilioMonografiaSeo(concilio, brand),
+      type: 'article',
+      published: concilio.published || CONCILIOS_DEFAULT_DATES.published,
+      lastmod: concilio.updated || CONCILIOS_DEFAULT_DATES.updated,
+      breadcrumbs: [
+        { label: 'Inicio', to: '/' },
+        { label: 'Concilios', to: '/concilios/' },
+        { label: concilio.nombre, to: `${basePath}/` }
+      ],
+      prerenderHtml: `<main id="main" class="conc-reader"><article class="container conc-folio"><header class="conc-folio__head"><h1>${escapeHtml(concilio.nombre)}</h1><p>${escapeHtml(concilio.summary || '')}</p></header><nav aria-label="Capítulos de la monografía"><ul>${listItems}</ul></nav></article></main>`,
+      indexable: true
+    });
+
+    for (const cap of concilio.chapters || []) {
+      const capPath = `${basePath}/${cap.urlSlug}`;
+      routes.push({
+        path: capPath,
+        ...concilioCapituloSeo(concilio, cap, brand),
+        type: 'article',
+        published: cap.published || CONCILIOS_DEFAULT_DATES.published,
+        lastmod: cap.updated || CONCILIOS_DEFAULT_DATES.updated,
+        breadcrumbs: [
+          { label: 'Inicio', to: '/' },
+          { label: 'Concilios', to: '/concilios/' },
+          { label: concilio.nombre, to: `${basePath}/` },
+          { label: cap.shortTitle || cap.title, to: `${capPath}/` }
         ],
         prerenderFile: cap.file,
         prerenderTitle: cap.title,

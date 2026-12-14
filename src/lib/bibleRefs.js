@@ -348,6 +348,9 @@ const PLAIN_REF_RE =
 const PLAIN_REF_COMMA_RE =
   /(?<![A-Za-zÁÉÍÓÚáéíóúñÑ0-9])((?:[1-3]\s)?[A-ZÁÉÍÓÚÑ][A-Za-zÁÉÍÓÚáéíóúñÑ]{1,22}\.?\s+\d{1,3}(?:[:,]\d{1,3}(?:[a-d]|ss\.?)?(?:(?:\s*[-–]\s*|\.)\d{1,3}(?:[:,]\d{1,3})?(?:[a-d]|ss\.?)?)*|\s*[–-]\s*\d{1,3})?(?:\s*;\s*\d{1,3}[:,]\d{1,3}(?:[a-d]|ss\.?)?(?:(?:\s*[-–]\s*|\.)\d{1,3}(?:[:,]\d{1,3})?(?:[a-d]|ss\.?)?)*)*)/g;
 
+const NUMBERED_BOOK_TAIL_RE =
+  /^\s+(?:Timoteo|Tim|Ti|Corintios|Cor|Co|Tesalonicenses|Tes|Ts|Pedro|Ped|Pe|P|Juan|Jn|Samuel|Sam|S|Reyes|Rey|Re|R|Cr[oó]nicas|Cr[oó]n|Cro|Cr|Esdras|Macabeos|Mac)\b/i;
+
 export function findPlainBibleRefs(text, context = {}) {
   const src = String(text || '');
   if (!src || !/\d/.test(src)) return [];
@@ -372,6 +375,36 @@ export function findPlainBibleRefs(text, context = {}) {
         ? { ...context, bookId: lastBook.bookId, bookName: lastBook.bookName }
         : context;
       const parsed = parseBibleRef(trimmed, ctx);
+
+      if (i === 0 && parsed) {
+        // Guard 1: un punto tras el nombre completo de un libro (ej. «del Levítico. 1 Timoteo 4»)
+        // cierra la oración y no debe enlazar el número de la cita siguiente.
+        const dotFull = /^([1-3]?\s?[A-Za-zÁÉÍÓÚáéíóúñÑ]+)\./.exec(trimmed);
+        if (dotFull) {
+          const bookObj = BOOK_BY_ID.get(parsed.bookId);
+          const bareToken = dotFull[1].replace(/^[1-3]\s+/, '');
+          if (bookObj && bareToken.length > 4 && foldText(dotFull[1]) === foldText(bookObj.name)) {
+            re.lastIndex = startIdx + dotFull[0].length;
+            break;
+          }
+        }
+        // Guard 2: no absorber el «1/2/3» de «1 Timoteo», «2 Pedro», etc. como capítulo solo del libro previo.
+        if (
+          chunks.length === 1 &&
+          !parsed.verses &&
+          !parsed.endChapter &&
+          parsed.chapter >= 1 &&
+          parsed.chapter <= 3 &&
+          NUMBERED_BOOK_TAIL_RE.test(src.slice(startIdx + rawGroup.length))
+        ) {
+          const digitAt = /\d+$/.exec(trimmed)?.index;
+          if (digitAt != null && digitAt > 0) {
+            re.lastIndex = startIdx + leadingWs + digitAt;
+            break;
+          }
+        }
+      }
+
       if (parsed) {
         lastBook = parsed;
         groupHits.push({

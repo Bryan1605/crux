@@ -427,6 +427,15 @@ export default function Home() {
           {activeCouncil && (
             <article className="linea__panel" aria-live="polite" aria-label={activeCouncil.nombre}>
               <div className="linea__panel-main">
+                {activeCouncil.imagen && (
+                  <figure className="linea__panel-media">
+                    <img
+                      src={assetUrl(activeCouncil.imagen)}
+                      alt={`Ilustración histórica del ${activeCouncil.nombre} (${activeCouncil.anio_label})`.slice(0, 125)}
+                      loading="lazy"
+                    />
+                  </figure>
+                )}
                 <p className="linea__panel-kicker">
                   <span>{activeCouncil.anio_label}</span>
                   <span aria-hidden="true">·</span>
@@ -457,12 +466,25 @@ export default function Home() {
                   </>
                 )}
                 <div className="linea__panel-actions">
-                  <Link className="btn btn--ghost linea__panel-cta" to={`/concilios/#${activeCouncil.id}`}>
-                    Ver ficha del concilio <Flecha />
-                  </Link>
-                  <Link className="home-link" to="/concilios/">
-                    Todos los concilios <Flecha />
-                  </Link>
+                  {activeCouncil.monografia ? (
+                    <>
+                      <Link className="btn btn--ghost linea__panel-cta" to={activeCouncil.monografia}>
+                        Abrir monografía completa <Flecha />
+                      </Link>
+                      <Link className="home-link" to={`/concilios/#${activeCouncil.id}`}>
+                        Ver en Concilios <Flecha />
+                      </Link>
+                    </>
+                  ) : (
+                    <>
+                      <Link className="btn btn--ghost linea__panel-cta" to={`/concilios/#${activeCouncil.id}`}>
+                        Ver ficha del concilio <Flecha />
+                      </Link>
+                      <Link className="home-link" to="/concilios/">
+                        Todos los concilios <Flecha />
+                      </Link>
+                    </>
+                  )}
                 </div>
               </div>
             </article>

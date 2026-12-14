@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 
 import { CONCILIOS_LIST, HEREJIAS_LIST, concilioById } from '../data/concilios';
+import { assetUrl } from '../lib/assets';
 import { useSeo, useSite } from '../lib/site';
 
 import './Concilios.css';
@@ -42,6 +43,15 @@ export default function Concilios() {
           <ol className="concilios__list">
             {CONCILIOS_LIST.map(c => (
               <li key={c.id} id={c.id} className="concilios__card">
+                {c.imagen && (
+                  <figure className="concilios__media">
+                    <img
+                      src={assetUrl(c.imagen)}
+                      alt={`Ilustración histórica del ${c.nombre} (${c.anio_label})`.slice(0, 125)}
+                      loading="lazy"
+                    />
+                  </figure>
+                )}
                 <div className="concilios__card-top">
                   <span className="concilios__date">{c.anio_label}</span>
                   {c.ordinal ? <span className="concilios__ordinal">{ORDINALES[c.ordinal]}</span> : null}
@@ -69,8 +79,12 @@ export default function Concilios() {
                   </div>
                 )}
                 <footer className="concilios__foot">
-                  {c.estudio ? (
-                    <Link className="concilios__estudio" to={`/estudio/${c.estudio}`}>
+                  {c.monografia ? (
+                    <Link className="concilios__estudio" to={c.monografia}>
+                      Abrir monografía completa →
+                    </Link>
+                  ) : c.estudio ? (
+                    <Link className="concilios__estudio" to={`/estudio/${c.estudio}/`}>
                       Abrir el estudio →
                     </Link>
                   ) : (
