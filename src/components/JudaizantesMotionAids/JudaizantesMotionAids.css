@@ -1,0 +1,49 @@
+/* Complemento de línea prenicena para JudaizantesMotionAids */
+
+.jd-timeline {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--sp-3);
+  margin-top: var(--sp-4);
+}
+
+.jd-timeline__item {
+  padding: 0.75rem 0.9rem;
+  border: 1px solid var(--folio-border, var(--border, rgba(255, 255, 255, 0.14)));
+  border-radius: var(--r-sm, 10px);
+  background: color-mix(in srgb, var(--teo-accent, #c9a96a) 6%, transparent);
+}
+
+.jd-timeline__year {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--teo-accent, var(--gold, #c9a96a));
+  margin-bottom: 0.25rem;
+}
+
+.jd-timeline__item strong {
+  display: block;
+  font-size: 0.9rem;
+  margin-bottom: 0.25rem;
+}
+
+.jd-timeline__item p {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--folio-muted, var(--muted, #a1a1aa));
+}
+
+@media (max-width: 900px) {
+  .jd-timeline {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .jd-timeline {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

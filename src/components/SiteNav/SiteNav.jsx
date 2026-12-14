@@ -166,7 +166,14 @@ export default function SiteNav({
     >
       <div className="snav__inner">
         <Link className="snav__brand" to={homeHref} aria-label={homeAria}>
-          <img src={logo} alt={logoAlt} className="snav__logo" />
+          <img
+            src={logo}
+            alt={logoAlt}
+            className="snav__logo"
+            width="163"
+            height="46"
+            decoding="async"
+          />
         </Link>
 
         <nav

@@ -1,13 +1,13 @@
 {
   "v": 1,
   "tipos": {
-    "estudio": 186,
+    "estudio": 187,
     "personaje": 17,
     "concilio": 8,
     "herejia": 11,
     "video": 1,
     "libro": 73,
-    "apologetica": 3
+    "apologetica": 4
   },
   "items": [
     {
@@ -1369,6 +1369,22 @@
     },
     {
       "tipo": "estudio",
+      "id": "04-doctrinas--la-ley-de-cristo",
+      "href": "/estudio/04-doctrinas--la-ley-de-cristo",
+      "title": "La Ley de Cristo en Palabras Claras",
+      "sub": "Doctrinas · Gálatas 6:2",
+      "desc": "Explicación clara y cotidiana de qué es la Ley de Cristo: en qué se diferencia de la Ley de Moisés, el amor como regla del Nuevo Pacto y dudas de hoy.",
+      "tags": [
+        "ley-de-cristo",
+        "nuevo-pacto",
+        "etica-cristiana",
+        "galatas",
+        "evangelio"
+      ],
+      "fold": "la ley de cristo en palabras claras doctrinas galatas 6:2 explicacion clara y cotidiana de que es la ley de cristo: en que se diferencia de la ley de moises, el amor como regla del nuevo pacto y dudas de hoy. ley-de-cristo nuevo-pacto etica-cristiana galatas evangelio ley de jesus etica cristiana libertad en cristo"
+    },
+    {
+      "tipo": "estudio",
       "id": "04-doctrinas--la-muerte-que-produce-el-pecado",
       "href": "/estudio/04-doctrinas--la-muerte-que-produce-el-pecado",
       "title": "La muerte que produce el pecado (Santiago 1:14-16)",
@@ -1664,15 +1680,17 @@
       "tipo": "estudio",
       "id": "06-apologetica--shincheonji",
       "href": "/estudio/06-apologetica--shincheonji",
-      "title": "Shincheonji — Historia, Herencia Doctrinal y Guía de Estudio",
-      "sub": "Apologética · Mateo 24:23-27",
-      "desc": "Qué es Shincheonji, quién es Lee Man-hee, su origen coreano de 1984 y guía completa hacia las 100 preguntas bíblicas y análisis doctrinales.",
+      "title": "Shincheonji Explicado en Palabras Claras",
+      "sub": "Apologética · Juan 14:16-26",
+      "desc": "Guía clara y bíblica sobre Shincheonji y Lee Man-hee: siete señales de alerta, Isaías 34:16, el Consolador, Apocalipsis y enlaces al tratado y 100 preguntas.",
       "tags": [
         "apologetica/secta",
         "doctrina/herejia",
-        "shincheonji/indice"
+        "shincheonji/indice",
+        "parabolas",
+        "apocalipsis"
       ],
-      "fold": "shincheonji — historia, herencia doctrinal y guia de estudio apologetica mateo 24:23-27 que es shincheonji, quien es lee man-hee, su origen coreano de 1984 y guia completa hacia las 100 preguntas biblicas y analisis doctrinales. apologetica/secta doctrina/herejia shincheonji/indice shincheonji iglesia de jesus el templo del tabernaculo del testimonio lee man-hee nuevo cielo y nueva tierra"
+      "fold": "shincheonji explicado en palabras claras apologetica refutaciones biblicas juan 14:16-26 guia clara y biblica sobre shincheonji y lee man-hee: siete senales de alerta, isaias 34:16, el consolador, apocalipsis y enlaces al tratado y 100 preguntas. apologetica/secta doctrina/herejia shincheonji/indice parabolas apocalipsis shincheonji iglesia de jesus el templo del tabernaculo del testimonio lee man-hee nuevo cielo y nueva tierra"
     },
     {
       "tipo": "estudio",
@@ -4018,7 +4036,7 @@
       "id": "shincheonji",
       "href": "/apologetica/shincheonji",
       "title": "Shincheonji — 100 preguntas, solo con la Biblia",
-      "sub": "100 preguntas · 10 bloques · 9 secciones doctrinales",
+      "sub": "100 preguntas · 10 bloques · 9 secciones doctrinales · tratado de 6 capítulos",
       "desc": "100 preguntas con el texto griego del Codex Sinaiticus frente a la NTV y contraste doctrinal con «The Creation of Heaven and Earth» de Lee Man-hee.",
       "tags": [
         "shincheonji",
@@ -4027,7 +4045,7 @@
         "lee man-hee",
         "codex sinaiticus"
       ],
-      "fold": "shincheonji — 100 preguntas, solo con la biblia 100 preguntas con el texto griego del codex sinaiticus frente a la ntv y contraste doctrinal con «the creation of heaven and earth» de lee man-hee. scj nuevo cielo nueva tierra pastor prometido vencedor parabolas shincheonji apologetica sectas lee man-hee codex sinaiticus dios y la trinidad cristo: su persona y su obra el espiritu santo gracia y salvacion la escritura y las parabolas apocalipsis por su propio texto la segunda venida y la resurreccion la iglesia, israel y los 144.000 el \"pastor prometido\" y la prueba del profeta practica y etica lee man-hee the creation of heaven and earth dios y la trinidad cristo el espiritu santo la salvacion la revelacion y la escritura la iglesia y las ultimas cosas creacion, adan pre-adamita y el sabado quebrantado los tres tipos de israel y el fin de la iglesia historica polemica contra las iglesias historicas, el calvinismo y el hades"
+      "fold": "shincheonji — 100 preguntas, solo con la biblia 100 preguntas con el texto griego del codex sinaiticus frente a la ntv y contraste doctrinal con «the creation of heaven and earth» de lee man-hee. scj nuevo cielo nueva tierra pastor prometido vencedor parabolas shincheonji apologetica sectas lee man-hee codex sinaiticus dios y la trinidad cristo: su persona y su obra el espiritu santo gracia y salvacion la escritura y las parabolas apocalipsis por su propio texto la segunda venida y la resurreccion la iglesia, israel y los 144.000 el \"pastor prometido\" y la prueba del profeta practica y etica lee man-hee the creation of heaven and earth dios y la trinidad cristo el espiritu santo la salvacion la revelacion y la escritura la iglesia y las ultimas cosas creacion, adan pre-adamita y el sabado quebrantado los tres tipos de israel y el fin de la iglesia historica polemica contra las iglesias historicas, el calvinismo y el hades historia real, doctrina moryak y apologetica del liderazgo genealogia coreana (1957–1984), embudo de captacion encubierta e historial judicial lee man-hee sintetizo doctrinas de tres sectas coreanas previas antes de 1984 y el metodo encubierto moryak contradice la transparencia apostolica de 2 corintios 4:2. desmontaje hermeneutico: parabolas, teoria del par y sola scriptura isaias 34:16 en hebreo, proposito de las parabolas en marcos 4 y claridad en turrettini isaias 34:16 describe animales habitando las ruinas de edom, no versiculos secretos emparejados; cristo ya revelo las parabolas en el siglo i (mc 4:34; ef 3:5). cristologia, usurpacion del paraclito y herejias del siglo ii analisis de juan 14:16–26, hebreos 7:24 y paralelos con montano y cerinto en la patristica juan 14:17–26 define al paraclito como el espiritu invisible eterno y hebreos 7:24 declara intransferible el sacerdocio de cristo, exponiendo el eco de montano. apocalipsis, preterismo parcial, turrettini y profecias fallidas audiencia del siglo i (en tachei), 144.000, disputatio septima y cambios de 1985 a 2023 apocalipsis se envio abierto a siete iglesias de asia menor con cumplimiento cercano (ap 1:1–3), refutando tanto la clave coreana de 1984 como sus cambios internos. soteriologia, regla de tertuliano, patristica y matriz comparativa sola fide vs. sellado, de praescriptione 20–36, eusebio he iii.32 y los cinco sistemas la salvacion gratuita en cristo y la continuidad apostolica testificada por tertuliano y eusebio desmienten el mito de una iglesia muerta hasta corea en 1984. guia pastoral practica y 2 tripticos imprimibles de prevencion dialogo socratico con familiares, restauracion de exmiembros e impresion carta/a4 horizontal el dialogo sereno con preguntas bereanas desactiva el bloqueo mental sectario mejor que la discusion frontal; los dos tripticos facilitan prevencion clara."
     },
     {
       "tipo": "apologetica",
@@ -4064,6 +4082,25 @@
         "codex sinaiticus"
       ],
       "fold": "dispensacionalismo — 60 preguntas, solo con la biblia 60 preguntas con el texto griego del codex sinaiticus frente a la ntv y contraste doctrinal (43 citas) con «eventos del porvenir» de j. dwight pentecost sobre el milenio, la teocracia, el templo y los gentiles. israel y la iglesia nuevo pacto pentecost eventos del porvenir pretribulacional esta generacion monte de los olivos trono de david sacrificios mileniales teocracia teocracia milenaria supremacia de israel gentiles siervos david regente vara de hierro porcion santa nueva jerusalen templo milenario hijos de sadoc sacerdocio milenario vida diaria milenio reverso del pentecostes dispensacionalismo apologetica escatologia rapto milenio teocracia codex sinaiticus un solo pueblo y el nuevo pacto el reino presente y el trono de david «esta generacion», el monte de los olivos y el lenguaje cosmico una sola venida, no un rapto secreto una sola resurreccion y un solo juicio final sacrificios, templo y la plenitud del sacrificio de cristo la teocracia milenaria y la supremacia sobre los gentiles j. dwight pentecost eventos del porvenir: estudios de escatologia biblica dos pueblos y pactos separados (israel frente a la iglesia) la iglesia como «parentesis» y la oferta contingente del reino dos regresos, el rapto pretribulacional y el vacio en daniel 9 «esta generacion», pentecostes y el trono de david la teocracia milenaria: gobierno, jerarquia y vida diaria en el milenio la supremacia de israel y la subordinacion de los gentiles el templo, el sacerdocio milenario, los sacrificios y la rebelion final"
+    },
+    {
+      "tipo": "apologetica",
+      "id": "judaizantes",
+      "href": "/apologetica/judaizantes",
+      "title": "Judaizantes y Raíces Hebreas — 100 preguntas y tratado doctrinal",
+      "sub": "100 preguntas · 10 bloques · tratado de 6 capítulos",
+      "desc": "100 preguntas en 10 bloques con el Codex Sinaiticus y la NTV más tratado doctrinal en 6 capítulos sobre Torá y Ley de Cristo, Hechos 15, sábado, fiestas, kashrut, Nombre Sagrado, Dos Casas y Romanos 14.",
+      "tags": [
+        "judaizantes",
+        "raíces hebreas",
+        "apologética",
+        "hechos 15",
+        "gálatas",
+        "nombre sagrado",
+        "ley de cristo",
+        "codex sinaiticus"
+      ],
+      "fold": "judaizantes y raices hebreas — 100 preguntas y tratado doctrinal 100 preguntas en 10 bloques con el codex sinaiticus y la ntv mas tratado doctrinal en 6 capitulos sobre tora y ley de cristo, hechos 15, sabado, fiestas, kashrut, nombre sagrado, dos casas y romanos 14. hebrew roots torah observante dos casas efrain kashrut shabat moadim yeshua yahshua dan ben avraham sefer hashub derej hashem cabala guematria pablo observante hebreos 7 12 judaizantes raices hebreas apologetica hechos 15 galatas nombre sagrado ley de cristo codex sinaiticus tora, sinai y el cambio de pacto la ley de cristo y hebreos 7:12 galatas 1–5, justificacion y «obras de la ley» el concilio de jerusalen y hechos 15 el sabado del sinai y el dia del senor leyes dieteticas, pureza y kashrut fiestas de levitico 23, lunas nuevas y calendario el «nombre sagrado» y la inspiracion del nuevo testamento en griego «dos casas», efrain, israel y la iglesia como un solo pueblo el «pablo observante», libertad cristiana y el peligro del misticismo/cabala anatomia historica y doctrinal de raices hebreas mapa de corrientes modernas y refutacion documental del mito constantiniano (70–220 d. c.) el restauracionismo de raices hebreas reproduce el error combatido en galatas y hechos 15, mientras los padres prenicenos demuelen el mito de constantino. tora mosaica, mateo 5:17, hebreos 7:12 y ley de cristo exegesis griega de plēroō, nomos, 2 corintios 3 y sintesis reformada de turrettini cristo consumo la tora mosaica como pacto y promulgo la ley de cristo bajo un sacerdocio superior (he 7:12), abrogando incluso lo grabado en piedra como jurisdiccion. galatas 1–5, hechos 15 y el «pablo observante» sintaxis de gar en hch 15:21, levitico 17–18 (gerim), tito vs. timoteo y hch 21:20–26 hechos 15 fija el estatuto permanente del extranjero residente y desautoriza el mito del «kit inicial», armonizando la libertad de galatas con 1 corintios 9:20. sabado, fiestas de levitico 23 y leyes dieteticas colosenses 2:16–17 (skia vs. sōma), marcos 7:19, hechos 10, romanos 14 y dia del senor sabado, lunas nuevas, fiestas de levitico 23 y kashrut fueron sombras nacionales del sinai cumplidas en cristo, quien declaro limpios todos los alimentos (mc 7:19). el fraude del «nombre sagrado» y el griego del nt refutacion filologica de los ataques contra iēsous, theos, kyrios y pneuma en codex y lxx iēsous, theos, kyrios y pneuma pertenecen al griego judio legitimo de la septuaginta e inspirado por dios en el nt; acusarlos de paganismo carece de base filologica. «dos casas», deriva cabalistica y libertad en romanos 14 reunificacion de las doce tribus, efesios 2–3, rechazo de cabala/guematria y sintesis pastoral ni existen diez tribus perdidas de «efrain» fuera del unico nuevo hombre en cristo, ni el misticismo cabalistico tiene cabida junto a la libertad pastoral de romanos 14."
     }
   ]
 }

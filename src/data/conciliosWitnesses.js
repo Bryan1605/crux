@@ -16,9 +16,9 @@ export const CONCILIOS_WITNESSES = {
     eraGroup: 'siglo-1',
     seatLabel: 'Filón · c. 40',
     role: 'Filósofo y exegeta judío alejandrino',
-    portrait: null,
+    portrait: '/img/testigos/filon.webp',
     monogram: 'ΦΑ',
-    alt: 'Emblema editorial de Filón de Alejandría',
+    alt: 'Retrato editorial de Filón de Alejandría',
     work: 'De Specialibus Legibus IV.122 · De Virtutibus 102–104',
     quote:
       '«Rechaza la carne estrangulada sin desangrar porque el alma vital habita en la sangre, y enseña que el extranjero que abandona los ídolos alcanza la ciudadanía moral del pueblo de Dios.»',

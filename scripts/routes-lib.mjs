@@ -22,8 +22,12 @@ import {
   ALL_APOLOGETICA_FASCICULOS,
   FASCICULO_BY_SLUG,
   fasciculoBloqueSeo,
-  fasciculoDoctrinaSeo
+  fasciculoDoctrinaCapSeo,
+  fasciculoDoctrinaSeo,
+  fasciculoTratadoCapSeo,
+  fasciculoTratadoSeo
 } from '../src/lib/apologeticaSeo.js';
+import { APOLOGETICA_EXAMS } from '../src/data/apologetica.js';
 import { autorSeo } from '../src/lib/autorSeo.js';
 import {
   CONCILIOS_DEFAULT_DATES,
@@ -37,8 +41,24 @@ import { libroSeo, librosIndexSeo } from '../src/lib/librosSeo.js';
 import { ogImageForRoute } from '../src/lib/og.js';
 import { seriesSeo } from '../src/lib/seriesSeo.js';
 import { TEOLOGIA_DEFAULT_DATES, teologiaCapituloSeo, teologiaSeo } from '../src/lib/teologiaSeo.js';
+import {
+  TRATADOS_DEFAULT_DATES,
+  tratadoCapituloSeo,
+  tratadoMonografiaSeo
+} from '../src/lib/tratadosSeo.js';
 import { TURRETTINI_DATES, turrettiniSeo } from '../src/lib/turrettiniSeo.js';
 import { WEB_BIBLE_DATES, webBibleSeo } from '../src/lib/webBibleSeo.js';
+import {
+  renderFasciculoBloquePrerender,
+  renderFasciculoDoctrinaMonografiaIndexPrerender,
+  renderFasciculoDoctrinaPrerender,
+  renderFasciculoHubPrerender,
+  renderHomePrerender,
+  renderIndexPrerender,
+  renderLibroPrerender,
+  renderPersonajePrerender,
+  renderStudyPrerender
+} from './prerender-html-lib.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CONTENT = path.join(ROOT, 'content');
@@ -120,6 +140,15 @@ export function conciliosMonografiasIndex() {
   }
 }
 
+/** Catálogo de Tratados Exegéticos (`public/textos/tratados/index.json`). */
+export function tratadosIndex() {
+  try {
+    return JSON.parse(fs.readFileSync(path.join(PUBLIC, 'textos', 'tratados', 'index.json'), 'utf8'));
+  } catch {
+    return { treatises: [] };
+  }
+}
+
 /**
  * Imagen de previsualización al compartir (1200×630, JPEG).
  * Se genera con `npm run og` y se publica desde `public/`.
@@ -161,32 +190,21 @@ export function siteRoutes() {
       return d > max ? d : max;
     }, '2026-12-06') || '2026-12-06';
   const destacado = studies.find(s => s.destacado) || null;
-  const origen = site.home?.origen || null;
-  const homeBlocks = [];
-  if (origen) {
-    const oriP = (origen.parrafos || []).map(p => `<p>${escapeHtml(p)}</p>`).join('');
-    homeBlocks.push(
-      `<section class="section section--alt home-origen" aria-labelledby="origen-title"><div class="container home-origen__inner"><div class="home-origen__head"><p class="eyebrow home-kicker">${escapeHtml(origen.eyebrow || '')}</p><h2 id="origen-title">${escapeHtml(origen.titulo || '')}</h2></div><div class="home-origen__body">${oriP}<a class="home-link" href="/autor/">Sobre el autor y el método</a></div></div></section>`
-    );
-  }
-  if (destacado) {
-    const tituloDest = destacado.h1Busqueda || destacado.title;
-    homeBlocks.push(
-      `<section class="section section--alt home-destacado" aria-labelledby="destacado-title"><div class="container home-destacado__inner"><div class="home-destacado__copy"><p class="eyebrow home-kicker">Lectura destacada de la semana</p><h2 id="destacado-title">${escapeHtml(tituloDest)}</h2><p class="lead">${escapeHtml(destacado.description || '')}</p></div><a class="btn btn--ghost home-destacado__cta" href="/estudio/${escapeHtml(destacado.slug)}/">Leer estudio: ${escapeHtml(tituloDest)}</a></div></section>`
-    );
-  }
   const teoIdx = teologiaIndex();
-  if (teoIdx.tomos?.length) {
-    const tomoLinks = teoIdx.tomos
-      .map(t => `<a href="/teologia/?tomo=${escapeHtml(t.id)}">${escapeHtml(t.shortLabel || t.title)} (${t.chapterCount} capítulos)</a>`)
-      .join(' · ');
-    homeBlocks.push(
-      `<section class="section teo-home" aria-labelledby="teologia-home-title"><div class="container"><div><h2 id="teologia-home-title">Teología Sistemática del Preterismo Parcial</h2><p class="lead">${teoIdx.totals?.volumes || 4} tomos y ${teoIdx.totals?.chapters || 47} capítulos de exégesis pactual.</p></div><p>${tomoLinks}</p><a class="btn btn--ghost" href="/teologia/">Explorar los 4 tomos de Teología Sistemática</a></div></section>`
-    );
-  }
-  const homePrerenderHtml = homeBlocks.length
-    ? `<main id="main" class="home">${homeBlocks.join('')}</main>`
-    : '';
+  const conciliosMon = conciliosMonografiasIndex();
+  const tratadosIdx = tratadosIndex();
+  const autor = autorData();
+  const libros = librosFichas();
+
+  const homePrerenderFn = () =>
+    renderHomePrerender({
+      site,
+      destacado,
+      teoIdx,
+      apologetica: APOLOGETICA_EXAMS,
+      tratados: tratadosIdx.treatises || [],
+      concilios: concilios
+    });
 
   /** @type {ReturnType<typeof siteRoutes>} */
   const routes = [
@@ -196,7 +214,7 @@ export function siteRoutes() {
       description: seo.description || '',
       type: 'website',
       lastmod: latestStudyDate,
-      ...(homePrerenderHtml ? { prerenderHtml: homePrerenderHtml } : {}),
+      prerenderFn: homePrerenderFn,
       indexable: true
     },
     {
@@ -205,6 +223,17 @@ export function siteRoutes() {
       description: `${studies.length} fichas en ${categories.length} categorías: ${etiquetas}.`,
       type: 'website',
       lastmod: latestStudyDate,
+      prerenderFn: () =>
+        renderIndexPrerender({
+          heading: 'Estudio bíblico — Todas las fichas por categoría',
+          description: `${studies.length} fichas en ${categories.length} categorías: ${etiquetas}.`,
+          sections: categories.map(cat => ({
+            title: `${cat.label} — ${cat.short || ''}`,
+            links: studies
+              .filter(s => s.category === cat.id)
+              .map(s => ({ to: `/estudio/${s.slug}/`, label: s.h1Busqueda || s.title }))
+          }))
+        }),
       indexable: true
     },
     {
@@ -217,6 +246,18 @@ export function siteRoutes() {
         { label: 'Inicio', to: '/' },
         { label: 'Teología Sistemática', to: '/teologia/' }
       ],
+      prerenderFn: () =>
+        renderIndexPrerender({
+          heading: 'Teología Sistemática del Preterismo Parcial',
+          description: teologiaSeo(brand).description,
+          sections: (teoIdx.tomos || []).map(tomo => ({
+            title: `${tomo.shortLabel || tomo.title} (${tomo.chapterCount} capítulos)`,
+            links: (tomo.chapters || []).map(c => ({
+              to: `/teologia/${tomo.id}/${c.urlSlug}/`,
+              label: c.title
+            }))
+          }))
+        }),
       indexable: true
     },
     {
@@ -225,6 +266,22 @@ export function siteRoutes() {
       description: 'Los Padres de la Iglesia: sus cartas, homilías y tratados, del siglo I al VIII.',
       type: 'website',
       lastmod: '2026-11-15',
+      prerenderFn: () =>
+        renderIndexPrerender({
+          heading: 'Biblia Patrística — Padres de la Iglesia (siglos I–VIII)',
+          description: 'Los Padres de la Iglesia: sus cartas, homilías y tratados, del siglo I al VIII.',
+          sections: [
+            {
+              title: 'Lectores bíblicos y exegéticos en Crux',
+              links: [
+                { to: '/biblia/ntv/', label: 'Biblia NTV completa (66 libros)' },
+                { to: '/biblia/hebreo/', label: 'Biblia Hebrea (WLC / OSHB)' },
+                { to: '/exegesis/', label: 'Lectura paralela: Codex Sinaiticus y NTV' },
+                { to: '/biblia/libros/', label: 'Fichas introductorias de los 73 libros bíblicos' }
+              ]
+            }
+          ]
+        }),
       indexable: true
     },
     {
@@ -234,6 +291,18 @@ export function siteRoutes() {
         'La Nueva Traducción Viviente completa, versículo a versículo: 39 libros del Antiguo Testamento y 27 del Nuevo, en rejilla o en pliego de dos páginas, con sus notas del traductor y un buscador por palabras.',
       type: 'website',
       lastmod: '2026-11-29',
+      prerenderFn: () =>
+        renderIndexPrerender({
+          heading: 'Biblia NTV completa — Antiguo y Nuevo Testamento',
+          description:
+            'La Nueva Traducción Viviente completa, versículo a versículo: 39 libros del Antiguo Testamento y 27 del Nuevo.',
+          sections: [
+            {
+              title: 'Fichas históricas de cada libro',
+              links: libros.map(l => ({ to: `/biblia/libros/${l.id}/`, label: `${l.title} (${l.abbr})` }))
+            }
+          ]
+        }),
       indexable: true
     },
     {
@@ -242,6 +311,21 @@ export function siteRoutes() {
       type: 'website',
       lastmod: '2026-11-20',
       ogImage: OG_IMAGE,
+      prerenderFn: () =>
+        renderIndexPrerender({
+          heading: 'Biblia Hebrea y Aramea — WLC / OSHB',
+          description: hebreoSeo(brand).description,
+          sections: [
+            {
+              title: 'Explorar el texto bíblico en Crux',
+              links: [
+                { to: '/biblia/ntv/', label: 'Biblia NTV en español' },
+                { to: '/exegesis/', label: 'Lectura paralela: Codex Sinaiticus y NTV' },
+                { to: '/biblia/libros/', label: 'Los 73 libros de la Biblia y fuentes' }
+              ]
+            }
+          ]
+        }),
       indexable: true
     },
     {
@@ -251,6 +335,22 @@ export function siteRoutes() {
         'Lectura paralela de la Biblia, versículo a versículo: la transcripción del Codex Sinaiticus con su aparato crítico frente a la Nueva Traducción Viviente.',
       type: 'website',
       lastmod: '2026-12-05',
+      prerenderFn: () =>
+        renderIndexPrerender({
+          heading: 'Lectura Paralela: Codex Sinaiticus y NTV',
+          description:
+            'Lectura paralela de la Biblia, versículo a versículo: la transcripción del Codex Sinaiticus con su aparato crítico frente a la Nueva Traducción Viviente.',
+          sections: [
+            {
+              title: 'Guía y herramientas asociadas',
+              links: [
+                { to: '/exegesis/guia/', label: 'Guía de lectura para griego y hebreo' },
+                { to: '/apologetica/shincheonji/', label: '100 preguntas a Shincheonji con el Codex Sinaiticus' },
+                { to: '/biblia/libros/', label: 'Fichas históricas y textuales de los 73 libros' }
+              ]
+            }
+          ]
+        }),
       indexable: true
     },
     {
@@ -266,6 +366,20 @@ export function siteRoutes() {
         { label: 'Lectura Paralela: Sinaiticus y NTV', to: '/exegesis/' },
         { label: 'Guía de lectura', to: '/exegesis/guia/' }
       ],
+      prerenderFn: () =>
+        renderIndexPrerender({
+          heading: 'Guía de lectura del griego del Codex Sinaiticus y del hebreo',
+          description: guiaLecturaSeo(brand).description,
+          sections: [
+            {
+              title: 'Accesos directos',
+              links: [
+                { to: '/exegesis/', label: 'Abrir Lectura Paralela: Sinaiticus y NTV' },
+                { to: '/biblia/hebreo/', label: 'Abrir Biblia Hebrea WLC / OSHB' }
+              ]
+            }
+          ]
+        }),
       indexable: true
     },
     {
@@ -280,6 +394,23 @@ export function siteRoutes() {
         { label: 'Biblioteca', to: '/#biblia-title' },
         { label: 'Disputatio Septima', to: '/biblioteca/turrettini/' }
       ],
+      prerenderFn: () =>
+        renderIndexPrerender({
+          heading: 'François Turrettini — Disputatio Septima (bilingüe latín-español)',
+          description: turrettiniSeo(brand).description,
+          sections: [
+            {
+              title: 'Estudios relacionados',
+              links: [
+                {
+                  to: '/estudio/06-apologetica--resumen-disputacion-septima-turrettini/',
+                  label: 'Resumen pedagógico de la Disputación Séptima de Turrettini'
+                },
+                { to: '/teologia/', label: 'Teología Sistemática del Preterismo Parcial' }
+              ]
+            }
+          ]
+        }),
       indexable: true
     },
     {
@@ -293,6 +424,21 @@ export function siteRoutes() {
         { label: 'Home', to: '/en/apologetics/shincheonji/' },
         { label: 'World English Bible', to: '/en/bible/' }
       ],
+      prerenderFn: () =>
+        renderIndexPrerender({
+          heading: 'World English Bible (WEB) — Full 66 Books',
+          description: webBibleSeo(brand).description,
+          lang: 'en',
+          sections: [
+            {
+              title: 'Related English resources on Crux',
+              links: [
+                { to: '/en/apologetics/shincheonji/', label: '100 Questions for Shincheonji Answered Only with the Bible' },
+                { to: '/en/apologetics/shincheonji/doctrine/', label: 'What Does Shincheonji Believe? (63 Lee Man-hee quotes)' }
+              ]
+            }
+          ]
+        }),
       indexable: true
     },
     {
@@ -301,6 +447,29 @@ export function siteRoutes() {
       description: `${nConcilios} concilios y ${nHerejias} herejías de la historia de la Iglesia: año, decisiones y a quién condenaron.`,
       type: 'website',
       lastmod: '2026-11-01',
+      prerenderFn: () =>
+        renderIndexPrerender({
+          heading: 'Concilios ecuménicos y herejías de la historia de la Iglesia',
+          description: `${nConcilios} concilios y ${nHerejias} herejías de la historia de la Iglesia: año, decisiones y a quién condenaron.`,
+          sections: [
+            {
+              title: 'Monografías disponibles',
+              links: (conciliosMon.monographs || []).map(m => ({
+                to: `/concilios/${m.id}/`,
+                label: m.nombre,
+                desc: m.summary
+              }))
+            },
+            {
+              title: 'Cronología histórica',
+              links: concilios.map(c => ({
+                to: '/concilios/',
+                label: `${c.nombre} (${c.anio_label || c.anio || ''})`,
+                desc: c.resumen
+              }))
+            }
+          ]
+        }),
       indexable: true
     },
     {
@@ -309,11 +478,22 @@ export function siteRoutes() {
       description: 'Todas las categorías y las etiquetas del estudio bíblico, para entrar por donde prefieras.',
       type: 'website',
       lastmod: latestStudyDate,
+      prerenderFn: () =>
+        renderIndexPrerender({
+          heading: 'Temas y categorías del estudio bíblico',
+          description: 'Todas las categorías y las etiquetas del estudio bíblico, para entrar por donde prefieras.',
+          sections: [
+            {
+              title: 'Categorías principales',
+              links: categories.map(c => ({ to: `/estudio/?cat=${c.id}`, label: `${c.label} (${c.count})`, desc: c.short }))
+            }
+          ]
+        }),
       indexable: true
     },
     {
       path: '/autor',
-      ...autorSeo(autorData(), brand),
+      ...autorSeo(autor, brand),
       type: 'website',
       lastmod: '2026-12-05',
       ogImage: OG_IMAGE,
@@ -321,6 +501,23 @@ export function siteRoutes() {
         { label: 'Inicio', to: '/' },
         { label: 'Autor', to: '/autor/' }
       ],
+      prerenderFn: () =>
+        renderIndexPrerender({
+          heading: `${autor.nombre || 'Bryan Colmenares'} — ${autor.rol || 'Autor y editor de Crux'}`,
+          description: autorSeo(autor, brand).description,
+          paragraphs: [...(autor.biografia || []), autor.formacion || '', autor.motivo || ''].filter(Boolean),
+          sections: [
+            {
+              title: 'Obras principales en Crux',
+              links: [
+                { to: '/teologia/', label: 'Teología Sistemática del Preterismo Parcial' },
+                { to: '/tratados/ley-de-cristo/', label: 'Tratado Exegético: La Ley de Cristo' },
+                { to: '/concilios/jerusalen/', label: 'Monografía del Concilio de Jerusalén' },
+                { to: '/apologetica/shincheonji/', label: '100 preguntas a Shincheonji respondidas solo con la Biblia' }
+              ]
+            }
+          ]
+        }),
       indexable: true
     },
     {
@@ -333,6 +530,20 @@ export function siteRoutes() {
         { label: 'Inicio', to: '/' },
         { label: 'Contacto', to: '/contacto/' }
       ],
+      prerenderFn: () =>
+        renderIndexPrerender({
+          heading: 'Contacto — Crux Estudios',
+          description: contactoSeo(brand).description,
+          sections: [
+            {
+              title: 'Sobre el proyecto',
+              links: [
+                { to: '/autor/', label: 'Sobre Bryan Colmenares y el método histórico-gramatical' },
+                { to: '/estudio/', label: 'Explorar fichas de estudio bíblico' }
+              ]
+            }
+          ]
+        }),
       indexable: true
     },
     {
@@ -366,6 +577,7 @@ export function siteRoutes() {
         { label: 'Estudio', to: '/estudio/' },
         { label: s.categoryLabel, to: `/estudio/?cat=${s.category}` }
       ],
+      prerenderFn: () => renderStudyPrerender(s, CONTENT),
       indexable: true
     });
   }
@@ -400,24 +612,6 @@ export function siteRoutes() {
     const hubSeo = f.seo(brand);
     const lastmod = fData.fuente?.actualizado || f.updated;
 
-    const hubBlocksHtml = (fData.bloques || [])
-      .map(b => {
-        const bSlug = String(b.id || '').toLowerCase();
-        const bPath = `${f.path}/${f.questionsSegment}/${bSlug}/`;
-        const hook = b.preguntas?.[0]?.texto ? `<p>${escapeHtml(b.preguntas[0].texto)}</p>` : '';
-        return `<li><a href="${escapeHtml(bPath)}"><strong>${escapeHtml(b.id)}. ${escapeHtml(b.titulo)}</strong> (${escapeHtml(b.desde)}–${escapeHtml(b.hasta)})</a>${hook}</li>`;
-      })
-      .join('');
-    const specimenQ = fData.bloques?.[0]?.preguntas?.[0];
-    const specimenHtml = specimenQ
-      ? `<aside class="scj-specimen"><h2>${escapeHtml(specimenQ.texto)}</h2><p>${escapeHtml(specimenQ.clave || '')}</p></aside>`
-      : '';
-    const hasDocRoute = Boolean(f.doctrinaFile && fs.existsSync(path.join(CONTENT, 'apologetica', f.doctrinaFile)));
-    const docLinkHtml = hasDocRoute
-      ? `<p><a href="${escapeHtml(`${f.path}/${f.doctrineSegment}/`)}">${escapeHtml(f.doctrinaTitle)}</a></p>`
-      : '';
-    const hubPrerenderHtml = `<main id="main" class="scj-page scj-page--folio" lang="${escapeHtml(f.lang || 'es')}"><header class="scj-head scj-head--hub"><div class="container"><h1>${escapeHtml(hubSeo.title.replace(/\s+[—-]\s+Crux$/i, ''))}</h1><p class="lead">${escapeHtml(hubSeo.description)}</p>${docLinkHtml}</div></header><div class="container">${specimenHtml}<section aria-labelledby="scj-index-t"><h2 id="scj-index-t">${isEn ? 'Question Blocks' : 'Bloques de preguntas'}</h2><ol>${hubBlocksHtml}</ol></section></div></main>`;
-
     routes.push({
       path: f.path,
       ...hubSeo,
@@ -428,7 +622,7 @@ export function siteRoutes() {
       lastmod,
       breadcrumbs: rootCrumbs,
       ...(hubAlternates ? { alternates: hubAlternates } : {}),
-      prerenderHtml: hubPrerenderHtml,
+      prerenderFn: () => renderFasciculoHubPrerender(f, fData, hubSeo),
       indexable: true
     });
 
@@ -448,9 +642,10 @@ export function siteRoutes() {
         const blockAlternates = hasAltBlock
           ? pairAlternates(f, fasc => `/${fasc.questionsSegment}/${bSlug}`)
           : undefined;
+        const bloqueSeo = fasciculoBloqueSeo(f, b);
         routes.push({
           path: bPath,
-          ...fasciculoBloqueSeo(f, b),
+          ...bloqueSeo,
           lang: f.lang || 'es',
           type: 'article',
           published: f.published,
@@ -458,6 +653,7 @@ export function siteRoutes() {
           breadcrumbs: [...rootCrumbs, { label: `${b.id}. ${b.titulo}`, to: `${bPath}/` }],
           ...(blockAlternates ? { alternates: blockAlternates } : {}),
           faqItems: b.preguntas || [],
+          prerenderFn: () => renderFasciculoBloquePrerender(f, fData, b, bloqueSeo),
           indexable: true
         });
       }
@@ -470,24 +666,136 @@ export function siteRoutes() {
         const docAlternates = hasAltDoc
           ? pairAlternates(f, fasc => `/${fasc.doctrineSegment}`)
           : undefined;
+        const docSeo = fasciculoDoctrinaSeo(f);
         routes.push({
           path: docPath,
-          ...fasciculoDoctrinaSeo(f),
+          ...docSeo,
           lang: f.lang || 'es',
           type: 'article',
           published: f.published,
           lastmod,
           breadcrumbs: [...rootCrumbs, { label: f.doctrinaTitle, to: `${docPath}/` }],
           ...(docAlternates ? { alternates: docAlternates } : {}),
+          prerenderFn: () => {
+            const docData = readJson(`apologetica/${f.doctrinaFile}`, { partes: [] });
+            return renderFasciculoDoctrinaPrerender(f, docData, docSeo);
+          },
           indexable: true
         });
+      }
+
+      if (f.doctrinaMonografiaDir) {
+        const monIdxPath = path.join(PUBLIC, f.doctrinaMonografiaDir, 'index.json');
+        if (fs.existsSync(monIdxPath)) {
+          const monJson = JSON.parse(fs.readFileSync(monIdxPath, 'utf8'));
+          const monograph = monJson?.monograph || null;
+          if (monograph) {
+            const docPath = `${f.path}/${f.doctrineSegment}`;
+            const docSeo = fasciculoDoctrinaSeo(f);
+            routes.push({
+              path: docPath,
+              ...docSeo,
+              lang: f.lang || 'es',
+              type: 'article',
+              published: monograph.published || f.published,
+              lastmod: monograph.updated || lastmod,
+              breadcrumbs: [...rootCrumbs, { label: f.doctrinaTitle, to: `${docPath}/` }],
+              prerenderFn: () => renderFasciculoDoctrinaMonografiaIndexPrerender(f, monograph, docSeo),
+              indexable: true
+            });
+
+            for (const cap of monograph.chapters || []) {
+              const capPath = `${docPath}/${cap.urlSlug}`;
+              const capSeo = fasciculoDoctrinaCapSeo(f, cap, brand);
+              routes.push({
+                path: capPath,
+                title: capSeo.title,
+                description: capSeo.description,
+                lang: f.lang || 'es',
+                type: 'article',
+                published: cap.published || monograph.published || f.published,
+                lastmod: cap.updated || monograph.updated || lastmod,
+                breadcrumbs: [
+                  ...rootCrumbs,
+                  { label: f.doctrinaTitle, to: `${docPath}/` },
+                  { label: cap.shortTitle || cap.title, to: `${capPath}/` }
+                ],
+                prerenderFile: cap.file,
+                prerenderTitle: cap.title,
+                indexable: true
+              });
+            }
+          }
+        }
+      }
+
+      if (f.tratadoMonografiaDir) {
+        const tratIdxPath = path.join(PUBLIC, f.tratadoMonografiaDir, 'index.json');
+        if (fs.existsSync(tratIdxPath)) {
+          const tratJson = JSON.parse(fs.readFileSync(tratIdxPath, 'utf8'));
+          const monograph = tratJson?.monograph || null;
+          if (monograph) {
+            const tratSeg = f.tratadoSegment || 'tratado';
+            const tratPath = `${f.path}/${tratSeg}`;
+            const tratSeo = fasciculoTratadoSeo(f);
+            routes.push({
+              path: tratPath,
+              ...tratSeo,
+              lang: f.lang || 'es',
+              type: 'article',
+              published: monograph.published || f.published,
+              lastmod: monograph.updated || lastmod,
+              breadcrumbs: [...rootCrumbs, { label: 'Tratado apologético', to: `${tratPath}/` }],
+              prerenderFn: () => renderFasciculoDoctrinaMonografiaIndexPrerender(f, monograph, tratSeo, tratSeg),
+              indexable: true
+            });
+
+            for (const cap of monograph.chapters || []) {
+              const capPath = `${tratPath}/${cap.urlSlug}`;
+              const capSeo = fasciculoTratadoCapSeo(f, cap, brand);
+              routes.push({
+                path: capPath,
+                title: capSeo.title,
+                description: capSeo.description,
+                lang: f.lang || 'es',
+                type: 'article',
+                published: cap.published || monograph.published || f.published,
+                lastmod: cap.updated || monograph.updated || lastmod,
+                breadcrumbs: [
+                  ...rootCrumbs,
+                  { label: 'Tratado apologético', to: `${tratPath}/` },
+                  { label: cap.shortTitle || cap.title, to: `${capPath}/` }
+                ],
+                prerenderFile: cap.file,
+                prerenderTitle: cap.title,
+                indexable: true
+              });
+            }
+          }
+        }
       }
     }
   }
 
   // Índice de libros y una ruta por ficha que exista (no se publican fichas vacías).
-  routes.push({ path: '/biblia/libros', ...librosIndexSeo(brand), type: 'website', indexable: true });
-  for (const l of librosFichas()) {
+  routes.push({
+    path: '/biblia/libros',
+    ...librosIndexSeo(brand),
+    type: 'website',
+    prerenderFn: () =>
+      renderIndexPrerender({
+        heading: 'Los 73 libros de la Biblia — Contexto, historia y fuentes',
+        description: librosIndexSeo(brand).description,
+        sections: [
+          {
+            title: 'Fichas de libros publicadas',
+            links: libros.map(l => ({ to: `/biblia/libros/${l.id}/`, label: `${l.title} (${l.abbr})`, desc: l.summary }))
+          }
+        ]
+      }),
+    indexable: true
+  });
+  for (const l of libros) {
     routes.push({
       path: `/biblia/libros/${l.id}`,
       ...libroSeo(l, brand),
@@ -500,6 +808,7 @@ export function siteRoutes() {
         { label: 'Libros', to: '/biblia/libros/' },
         { label: l.title, to: `/biblia/libros/${l.id}/` }
       ],
+      prerenderFn: () => renderLibroPrerender(l),
       indexable: true
     });
   }
@@ -520,6 +829,7 @@ export function siteRoutes() {
         { label: 'Personajes', to: `/estudio/?cat=${personajesCat}` },
         { label: p.nombre, to: `/estudio/personajes/${p.slug}/` }
       ],
+      prerenderFn: () => renderPersonajePrerender(p),
       indexable: true
     });
   }
@@ -590,6 +900,50 @@ export function siteRoutes() {
     }
   }
 
+  for (const tratado of tratadosIndex().treatises || []) {
+    const basePath = `/tratados/${tratado.id}`;
+    const listItems = (tratado.chapters || [])
+      .map(
+        cap =>
+          `<li><a href="${basePath}/${escapeHtml(cap.urlSlug)}/">${escapeHtml(cap.code)} — ${escapeHtml(cap.shortTitle || cap.title)}</a></li>`
+      )
+      .join('');
+    routes.push({
+      path: basePath,
+      ...tratadoMonografiaSeo(tratado, brand),
+      type: 'article',
+      published: tratado.published || TRATADOS_DEFAULT_DATES.published,
+      lastmod: tratado.updated || TRATADOS_DEFAULT_DATES.updated,
+      breadcrumbs: [
+        { label: 'Inicio', to: '/' },
+        { label: 'Estudio', to: '/estudio/' },
+        { label: tratado.nombre, to: `${basePath}/` }
+      ],
+      prerenderHtml: `<main id="main" class="tr-reader"><article class="container tr-folio"><header class="tr-folio__head"><h1>${escapeHtml(tratado.nombre)}</h1><p>${escapeHtml(tratado.summary || '')}</p></header><nav aria-label="Capítulos del tratado"><ul>${listItems}</ul></nav></article></main>`,
+      indexable: true
+    });
+
+    for (const cap of tratado.chapters || []) {
+      const capPath = `${basePath}/${cap.urlSlug}`;
+      routes.push({
+        path: capPath,
+        ...tratadoCapituloSeo(tratado, cap, brand),
+        type: 'article',
+        published: cap.published || TRATADOS_DEFAULT_DATES.published,
+        lastmod: cap.updated || TRATADOS_DEFAULT_DATES.updated,
+        breadcrumbs: [
+          { label: 'Inicio', to: '/' },
+          { label: 'Estudio', to: '/estudio/' },
+          { label: tratado.nombre, to: `${basePath}/` },
+          { label: cap.shortTitle || cap.title, to: `${capPath}/` }
+        ],
+        prerenderFile: cap.file,
+        prerenderTitle: cap.title,
+        indexable: true
+      });
+    }
+  }
+
   const studyMap = new Map(studies.map(s => [s.slug, s]));
   for (const sr of readJson('series.json', [])) {
     if (!sr?.slug) continue;
@@ -606,6 +960,21 @@ export function siteRoutes() {
         { label: sr.title, to: `/series/${sr.slug}/` }
       ],
       seriesItems: items,
+      prerenderFn: () =>
+        renderIndexPrerender({
+          heading: sr.title,
+          description: sr.intro || sr.description || '',
+          sections: [
+            {
+              title: 'Estudios de la serie',
+              links: items.map(s => ({
+                to: `/estudio/${s.slug}/`,
+                label: s.h1Busqueda || s.title,
+                desc: s.description
+              }))
+            }
+          ]
+        }),
       indexable: true
     });
   }

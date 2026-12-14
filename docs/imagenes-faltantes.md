@@ -13,9 +13,10 @@ Catálogo completo de todas las ilustraciones pendientes de generar para la web,
 | **P1** | Subcategorías de Fundamentos | **0** *(9/9)* | `16:9` (`1600×900`) | Completado (`v8`) |
 | **P2** | Escenas de vida faltantes de Personajes (12 fichas) | **42** | `16:9` (`1600×900`) | Pendiente |
 | **P3** | Concilios Ecuménicos (`content/concilios.json`) | **0** *(8/8)* | `16:9` (`1600×900`) | Completado (`v8`) |
-| **P4** | Fascículos de Apologética (`3` activos + `6` próximos) | **9** | `16:9` (`1600×900`) | Pendiente |
-| **P5** | Categoría Doctrinas, Turrettini y portada Tomo IV | **3** *(3/6)* | `16:9` (`1600×900`) | Parcial (`v8`) |
-| **Total** | | **54** | | |
+| **P4** | Fascículos de Apologética (`3` activos + `6` próximos) | **5** *(4/9)* | `16:9` (`1600×900`) | Parcial (`v16`: 3 activos + `judaizantes.webp`) |
+| **P5** | Categoría Doctrinas, Turrettini, Tratado Ley de Cristo y Tomo IV | **0** *(7/7)* | `16:9` (`1600×900`) | Completado (`v16`) |
+| **P6** | Testigos en Monografías (`filon.webp`) | **0** *(1/1)* | `3:4` (`900×1200`) | Completado (`v16`) |
+| **Total** | | **47** | | |
 
 ---
 
@@ -103,35 +104,28 @@ Publicadas las 8 ilustraciones `.webp` en `public/img/concilios/` y conectadas e
 
 ---
 
-## Prioridad 4 — Fascículos de Apologética (`9` imágenes)
+## Prioridad 4 — Fascículos de Apologética (`5` imágenes pendientes de `9`)
 
 Guardar en `src/assets/imgs/Apologetica/` → `public/img/apologetica/` (`16:9`, `1600×900`).
 
-### Activos hoy (3)
-1. **`shincheonji.webp`**: Códice griego abierto al lado de siete candeleros de oro y una falsa puerta cerrada por sombras oscuras (`Ap 2–3` frente a secta moderna).
-2. **`adventismo.webp`**: Santuario celestial luminoso con un único altar dorado abierto frente a reloj de arena roto y tablas de la ley en sombra (`He 9:12`).
-3. **`dispensacionalismo.webp`**: Dos pilares unidos por un mismo arco dorado (doce tribus y doce apóstoles en un muro único, `Ef 2:14–20` y `Ap 21:12–14`) sobre ruinas del templo herodiano del 70 d. C.
+### Activos hoy *(Completado 3/3 en v16)* + `judaizantes.webp` *(Completado en v16)*
+- `shincheonji.webp`, `adventismo.webp`, `dispensacionalismo.webp` y `judaizantes.webp` ya están optimizadas y conectadas en portada, hubs y fichas.
 
-### Próximos (6)
-4. **`catolicismo-romano.webp`**: Cruz desnuda de madera austera y Biblia abierta frente a tiara dorada y llaves pesadas en la penumbra (`1 Ti 2:5`).
-5. **`testigos-de-jehova.webp`**: Papiro griego de Juan 1:1 iluminado con lupa de latón y códice uncial junto a corona real de Cristo.
-6. **`mormonismo.webp`**: Canon cerrado de sesenta y seis rollos sellados en biblioteca antigua junto a lámpara solitaria frente al desierto nocturno.
-7. **`islam.webp`**: Antiguos códices cristianos de los Evangelios en pergamino intacto frente a creciente distante en cielo nocturno silencioso.
-8. **`gnosticos.webp`**: Pan y copa materiales iluminados sobre mesa de piedra en clara refutación de amuletos místicos escondidos en la sombra (Ireneo).
-9. **`judaizantes.webp`**: Carta de Gálatas desenrollada sobre ruinas del velo rasgado, luz solar revelando el cumplimiento en Cristo frente a rollos ceremoniales.
+### Próximos pendientes (5)
+1. **`catolicismo-romano.webp`**: Cruz desnuda de madera austera y Biblia abierta frente a tiara dorada y llaves pesadas en la penumbra (`1 Ti 2:5`).
+2. **`testigos-de-jehova.webp`**: Papiro griego de Juan 1:1 iluminado con lupa de latón y códice uncial junto a corona real de Cristo.
+3. **`mormonismo.webp`**: Canon cerrado de sesenta y seis rollos sellados en biblioteca antigua junto a lámpara solitaria frente al desierto nocturno.
+4. **`islam.webp`**: Antiguos códices cristianos de los Evangelios en pergamino intacto frente a creciente distante en cielo nocturno silencioso.
+5. **`gnosticos.webp`**: Pan y copa materiales iluminados sobre mesa de piedra en clara refutación de amuletos místicos escondidos en la sombra (Ireneo).
 
 ---
 
-## Prioridad 5 — Categorías, Turrettini y Portada Tomo IV (3 imágenes pendientes)
+## Prioridad 5 — Categorías, Turrettini, Tratado Ley de Cristo y Tomo IV *(Completado 7/7 en v16)*
 
-Ya publicados en `public/img/estudios/categorias/`: `apocalipsis-banner.webp`, `parabolas-banner.webp` y `herramientas-banner.webp`. Quedan pendientes (`16:9`, `1600×900`):
-
-1. **`doctrinas-banner.webp`** → `public/img/estudios/categorias/doctrinas-banner.webp`: Columnata clásica sobria y tratados teológicos encuadernados en cuero oscuro iluminados por luz lateral dorada.
-2. **`turrettini-resumen-banner.webp`** → `public/img/estudios/categorias/turrettini-resumen-banner.webp`: Escritorio académico del siglo XVII en Ginebra con infolio abierto en latín junto a Biblia griega y reloj de péndulo en penumbra cálida (`16:9` panorámica para complementar la portada vertical `3:4` en `/estudio/06-apologetica--resumen-disputacion-septima-turrettini/`).
-3. **`public/img/teologia/tomo-4-critica-apologetica.webp`** (fuente `src/assets/imgs/Teologia/tomo-4-critica-apologetica.jpg`): Balanza de bronce clásico junto a cuatro pergaminos proféticos sellados y códice griego abierto bajo luz cenital dorada sobre mesa de piedra oscura (portada dedicada para el Tomo IV en `/teologia/`).
+Todas las portadas (`apocalipsis-banner.webp`, `parabolas-banner.webp`, `herramientas-banner.webp`, `doctrinas-banner.webp`, `turrettini-resumen-banner.webp`, `public/img/tratados/ley-de-cristo.webp` y `public/img/teologia/tomo-4-critica-apologetica.webp`) están publicadas y conectadas.
 
 ---
 
-## Prioridad 6 — Testigos en Monografías de Concilios (`1` retrato opcional)
+## Prioridad 6 — Testigos en Monografías de Concilios *(Completado 1/1 en v16)*
 
-1. **`filon.webp`** → `public/img/testigos/filon.webp` (`3:4`, `900×1200`): Retrato clásico de Filón de Alejandría como erudito judío helenístico del siglo I con rollo de la Septuaginta bajo luz de biblioteca alejandrina. *(Opcional: mientras no exista, la monografía del Concilio de Jerusalén muestra automáticamente el monograma tipográfico `ΦΑ`.)*
+- **`filon.webp`** publicada en `public/img/testigos/filon.webp` y conectada en [conciliosWitnesses.js](file:///c:/Users/PC/Downloads/Portafolio/Web%20Crux/src/data/conciliosWitnesses.js).

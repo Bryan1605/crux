@@ -48,6 +48,6 @@ export const TEOLOGIA_TOMOS = [
     subtitle: 'Consumación final, Daniel 9, Romanos 9–11, 1–2 Tesalonicenses, 2 Pedro 3 y sistemas',
     chapterCount: 6,
     words: 9371,
-    cover: '/img/teologia/tomo-1-arquitectura.webp'
+    cover: '/img/teologia/tomo-4-critica-apologetica.webp'
   }
 ];

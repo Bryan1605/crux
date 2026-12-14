@@ -450,6 +450,7 @@ p {
 
 .site-footer__brand img {
   height: 34px;
+  width: auto;
 }
 
 .site-footer__links {

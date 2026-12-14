@@ -5,35 +5,37 @@ import ClickSpark from './components/ClickSpark/ClickSpark';
 import SiteNav from './components/SiteNav/SiteNav';
 import MobileNav from './components/MobileNav/MobileNav';
 import MarqueeBar from './components/MarqueeBar/MarqueeBar';
+import { assetUrl } from './lib/assets';
 import { useSite } from './lib/site';
 
 // El panel de edición solo existe en desarrollo: en el build la rama se elimina.
 const Admin = import.meta.env.DEV ? lazy(() => import('./pages/Admin/Admin')) : null;
-import ApologeticaRuta from './pages/ApologeticaRuta';
+const ApologeticaRuta = lazy(() => import('./pages/ApologeticaRuta'));
 const GuiaLectura = lazy(() => import('./pages/GuiaLectura'));
 const BibliaHebreo = lazy(() => import('./pages/BibliaHebreo'));
 const TeologiaSistematica = lazy(() => import('./pages/TeologiaSistematica'));
 const Turrettini = lazy(() => import('./pages/Turrettini'));
 const ConcilioMonografia = lazy(() => import('./pages/ConcilioMonografia'));
+const TratadoMonografia = lazy(() => import('./pages/TratadoMonografia'));
 const BibliaWeb = lazy(() => import('./pages/BibliaWeb'));
 const Contacto = lazy(() => import('./pages/Contacto'));
 
 import Home from './pages/Home';
-import Estudio from './pages/Estudio';
-import EstudioDetalle from './pages/EstudioDetalle';
-import Personaje from './pages/Personaje';
-import Biblia from './pages/Biblia';
-import BibliaNtv from './pages/BibliaNtv';
-import Libros from './pages/Libros';
-import LibroFicha from './pages/LibroFicha';
-import Exegesis from './pages/Exegesis';
-import Videos from './pages/Videos';
-import Concilios from './pages/Concilios';
-import Buscar from './pages/Buscar';
-import Temas from './pages/Temas';
-import SerieDetalle from './pages/SerieDetalle';
-import Autor from './pages/Autor';
-import NotFound from './pages/NotFound';
+const Estudio = lazy(() => import('./pages/Estudio'));
+const EstudioDetalle = lazy(() => import('./pages/EstudioDetalle'));
+const Personaje = lazy(() => import('./pages/Personaje'));
+const Biblia = lazy(() => import('./pages/Biblia'));
+const BibliaNtv = lazy(() => import('./pages/BibliaNtv'));
+const Libros = lazy(() => import('./pages/Libros'));
+const LibroFicha = lazy(() => import('./pages/LibroFicha'));
+const Exegesis = lazy(() => import('./pages/Exegesis'));
+const Videos = lazy(() => import('./pages/Videos'));
+const Concilios = lazy(() => import('./pages/Concilios'));
+const Buscar = lazy(() => import('./pages/Buscar'));
+const Temas = lazy(() => import('./pages/Temas'));
+const SerieDetalle = lazy(() => import('./pages/SerieDetalle'));
+const Autor = lazy(() => import('./pages/Autor'));
+const NotFound = lazy(() => import('./pages/NotFound'));
 
 function ScrollToTop() {
   const { pathname, hash } = useLocation();
@@ -101,12 +103,22 @@ const EN_FOOTER_LINKS = [
 function SiteFooter({ site, isEn = false }) {
   const { footer, marca, redes = [] } = site;
   const links = isEn ? EN_FOOTER_LINKS : footer.links;
+  const footerLogo = assetUrl(
+    marca.logo?.endsWith('.png') ? marca.logo.replace(/\.png$/i, '.webp') : marca.logo || '/img/cruxlogoBlanco.webp'
+  );
   return (
     <footer className="site-footer">
       <div className="container">
         <div className="site-footer__grid">
           <div className="site-footer__brand">
-            <img src={marca.logo} alt={marca.nombre} />
+            <img
+              src={footerLogo}
+              alt={marca.nombre}
+              width="163"
+              height="46"
+              loading="lazy"
+              decoding="async"
+            />
             <span className="muted">
               {isEn
                 ? 'Biblical studies, historical sources, and open scripture verification.'
@@ -144,6 +156,9 @@ function AppShell({ site }) {
   const { marca, nav, home } = site;
   const { pathname } = useLocation();
   const isEn = pathname === '/en' || pathname.startsWith('/en/');
+  const navLogo = assetUrl(
+    marca.logo?.endsWith('.png') ? marca.logo.replace(/\.png$/i, '.webp') : marca.logo || '/img/cruxlogoBlanco.webp'
+  );
 
   return (
     <>
@@ -151,7 +166,7 @@ function AppShell({ site }) {
         {isEn ? 'Skip to content' : 'Saltar al contenido'}
       </a>
       <SiteNav
-        logo={marca.logo}
+        logo={navLogo}
         logoAlt={marca.nombre}
         items={isEn ? EN_NAV : nav}
         ctaLabel={isEn ? 'Read WEB Bible' : home.hero.ctaPrimary.label}
@@ -161,144 +176,88 @@ function AppShell({ site }) {
         isEn={isEn}
       />
       <MobileNav
-        logo={marca.logo}
+        logo={navLogo}
         logoAlt={marca.nombre}
         items={isEn ? EN_NAV : nav}
         lang={isEn ? 'en' : 'es'}
       />
       <ScrollToTop />
       {!isEn && <MarqueeBar />}
-      <Routes>
-        <Route
-          path="/"
-          element={
-            <ClickSpark
-              sparkColor="#f4f4f5"
-              sparkSize={9}
-              sparkRadius={16}
-              sparkCount={8}
-              duration={380}
-            >
-              <Home />
-            </ClickSpark>
-          }
-        />
-        <Route path="/estudio" element={<Estudio />} />
-        <Route
-          path="/teologia"
-          element={
-            <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
-              <TeologiaSistematica />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/teologia/:tomo/:capitulo"
-          element={
-            <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
-              <TeologiaSistematica />
-            </Suspense>
-          }
-        />
-        <Route path="/estudio/personajes/:slug" element={<Personaje />} />
-        <Route path="/estudio/:slug" element={<EstudioDetalle />} />
-        <Route path="/biblia" element={<Biblia />} />
-        <Route path="/biblia/ntv" element={<BibliaNtv />} />
-        <Route
-          path="/biblia/hebreo"
-          element={
-            <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
-              <BibliaHebreo />
-            </Suspense>
-          }
-        />
-        <Route path="/biblia/libros" element={<Libros />} />
-        <Route path="/biblia/libros/:id" element={<LibroFicha />} />
-        <Route path="/exegesis" element={<Exegesis />} />
-        <Route
-          path="/exegesis/guia"
-          element={
-            <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
-              <GuiaLectura />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/biblioteca/turrettini"
-          element={
-            <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
-              <Turrettini />
-            </Suspense>
-          }
-        />
-        <Route path="/videos" element={<Videos />} />
-        <Route path="/concilios" element={<Concilios />} />
-        <Route
-          path="/concilios/:concilioId"
-          element={
-            <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
-              <ConcilioMonografia />
-            </Suspense>
-          }
-        />
-        <Route
-          path="/concilios/:concilioId/:capSlug"
-          element={
-            <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
-              <ConcilioMonografia />
-            </Suspense>
-          }
-        />
-        <Route path="/buscar" element={<Buscar />} />
-        <Route path="/temas" element={<Temas />} />
-        <Route path="/series/:slug" element={<SerieDetalle />} />
-        <Route path="/autor" element={<Autor />} />
-        <Route
-          path="/contacto"
-          element={
-            <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
-              <Contacto />
-            </Suspense>
-          }
-        />
-        <Route path="/apologetica/:fasciculo" element={<ApologeticaRuta lang="es" />} />
-        <Route
-          path="/apologetica/:fasciculo/preguntas/:bloque"
-          element={<ApologeticaRuta lang="es" />}
-        />
-        <Route
-          path="/apologetica/:fasciculo/doctrina"
-          element={<ApologeticaRuta lang="es" routeMode="doctrina" />}
-        />
-        <Route path="/en/apologetics/:fasciculo" element={<ApologeticaRuta lang="en" />} />
-        <Route
-          path="/en/apologetics/:fasciculo/questions/:bloque"
-          element={<ApologeticaRuta lang="en" />}
-        />
-        <Route
-          path="/en/apologetics/:fasciculo/doctrine"
-          element={<ApologeticaRuta lang="en" routeMode="doctrina" />}
-        />
-        <Route
-          path="/en/bible"
-          element={
-            <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
-              <BibliaWeb />
-            </Suspense>
-          }
-        />
-        {import.meta.env.DEV && (
+      <Suspense fallback={<main id="main" className="page-loading" aria-busy="true" />}>
+        <Routes>
           <Route
-            path="/admin"
+            path="/"
             element={
-              <Suspense fallback={null}>
-                <Admin />
-              </Suspense>
+              <ClickSpark
+                sparkColor="#f4f4f5"
+                sparkSize={9}
+                sparkRadius={16}
+                sparkCount={8}
+                duration={380}
+              >
+                <Home />
+              </ClickSpark>
             }
           />
-        )}
-        <Route path="*" element={<NotFound />} />
-      </Routes>
+          <Route path="/estudio" element={<Estudio />} />
+          <Route path="/teologia" element={<TeologiaSistematica />} />
+          <Route path="/teologia/:tomo/:capitulo" element={<TeologiaSistematica />} />
+          <Route path="/estudio/personajes/:slug" element={<Personaje />} />
+          <Route path="/estudio/:slug" element={<EstudioDetalle />} />
+          <Route path="/biblia" element={<Biblia />} />
+          <Route path="/biblia/ntv" element={<BibliaNtv />} />
+          <Route path="/biblia/hebreo" element={<BibliaHebreo />} />
+          <Route path="/biblia/libros" element={<Libros />} />
+          <Route path="/biblia/libros/:id" element={<LibroFicha />} />
+          <Route path="/exegesis" element={<Exegesis />} />
+          <Route path="/exegesis/guia" element={<GuiaLectura />} />
+          <Route path="/biblioteca/turrettini" element={<Turrettini />} />
+          <Route path="/videos" element={<Videos />} />
+          <Route path="/concilios" element={<Concilios />} />
+          <Route path="/concilios/:concilioId" element={<ConcilioMonografia />} />
+          <Route path="/concilios/:concilioId/:capSlug" element={<ConcilioMonografia />} />
+          <Route path="/tratados/:tratadoId" element={<TratadoMonografia />} />
+          <Route path="/tratados/:tratadoId/:capSlug" element={<TratadoMonografia />} />
+          <Route path="/buscar" element={<Buscar />} />
+          <Route path="/temas" element={<Temas />} />
+          <Route path="/series/:slug" element={<SerieDetalle />} />
+          <Route path="/autor" element={<Autor />} />
+          <Route path="/contacto" element={<Contacto />} />
+          <Route path="/apologetica/:fasciculo" element={<ApologeticaRuta lang="es" />} />
+          <Route
+            path="/apologetica/:fasciculo/preguntas/:bloque"
+            element={<ApologeticaRuta lang="es" />}
+          />
+          <Route
+            path="/apologetica/:fasciculo/doctrina"
+            element={<ApologeticaRuta lang="es" routeMode="doctrina" />}
+          />
+          <Route
+            path="/apologetica/:fasciculo/doctrina/:capSlug"
+            element={<ApologeticaRuta lang="es" routeMode="doctrina" />}
+          />
+          <Route
+            path="/apologetica/:fasciculo/tratado"
+            element={<ApologeticaRuta lang="es" routeMode="tratado" />}
+          />
+          <Route
+            path="/apologetica/:fasciculo/tratado/:capSlug"
+            element={<ApologeticaRuta lang="es" routeMode="tratado" />}
+          />
+          <Route path="/en/apologetics/:fasciculo" element={<ApologeticaRuta lang="en" />} />
+          <Route
+            path="/en/apologetics/:fasciculo/questions/:bloque"
+            element={<ApologeticaRuta lang="en" />}
+          />
+          <Route
+            path="/en/apologetics/:fasciculo/doctrine"
+            element={<ApologeticaRuta lang="en" routeMode="doctrina" />}
+          />
+          <Route path="/en/bible" element={<BibliaWeb />} />
+          {import.meta.env.DEV && <Route path="/admin" element={<Admin />} />}
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+      </Suspense>
       <SiteFooter site={site} isEn={isEn} />
     </>
   );

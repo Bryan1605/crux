@@ -24,7 +24,7 @@ const WRITE = args.includes('--write');
 const slugIdx = args.indexOf('--slug');
 const TARGET_SLUG = slugIdx >= 0 ? args[slugIdx + 1] : 'all';
 
-const SLUGS = TARGET_SLUG === 'all' ? ['adventismo', 'dispensacionalismo'] : [TARGET_SLUG];
+const SLUGS = TARGET_SLUG === 'all' ? ['adventismo', 'dispensacionalismo', 'judaizantes'] : [TARGET_SLUG];
 
 /* ----------------------------------------------------------- referencias */
 

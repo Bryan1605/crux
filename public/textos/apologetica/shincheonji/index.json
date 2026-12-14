@@ -1,0 +1,253 @@
+{
+  "updated": "Diciembre de 2026",
+  "monograph": {
+    "id": "shincheonji",
+    "nombre": "Tratado apologético sobre Shincheonji",
+    "subtitle": "Refutación integral en 6 capítulos con el Codex Sinaiticus, Patrística, Preterismo Parcial, Turrettini y 2 trípticos imprimibles",
+    "summary": "Seis capítulos de análisis histórico, exegético y pastoral que examinan a Shincheonji y las 63 citas de The Creation of Heaven and Earth frente al griego del siglo IV, la Iglesia antigua, la Teología Sistemática de Crux y la obra de François Turrettini.",
+    "pasajeClave": "Juan 14:16–26 · Hebreos 7:24–25 · Apocalipsis 1:1–4 · Isaías 34:16 · 2 Corintios 4:2",
+    "cover": "/img/apologetica/shincheonji.webp",
+    "coverAlt": "Códice griego abierto junto a siete candeleros de oro frente a una falsa puerta en penumbra",
+    "chapterCount": 6,
+    "words": 14786,
+    "minutes": 70,
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "chapters": [
+      {
+        "id": "shincheonji/01-historia-moryak-y-liderazgo",
+        "urlSlug": "historia-moryak-y-liderazgo",
+        "code": "Cap. I",
+        "title": "Historia Real, Doctrina Moryak y Apologética del Liderazgo",
+        "shortTitle": "Historia y Moryak",
+        "subtitle": "Genealogía coreana (1957–1984), embudo de captación encubierta e historial judicial",
+        "thesis": "Lee Man-hee sintetizó doctrinas de tres sectas coreanas previas antes de 1984 y el método encubierto Moryak contradice la transparencia apostólica de 2 Corintios 4:2.",
+        "description": "Historia real de Shincheonji (1957–1984), análisis del método encubierto Moryak e historial procesal de Lee Man-hee frente a la ética pastoral de 1 Timoteo 3.",
+        "aidType": "historia-moryak",
+        "witnesses": [
+          "ignacio",
+          "ireneo",
+          "tertuliano"
+        ],
+        "published": "2026-12-14",
+        "updated": "2026-12-14",
+        "file": "/textos/apologetica/shincheonji/01-historia-moryak-y-liderazgo.md",
+        "words": 2972,
+        "minutes": 14,
+        "sections": [
+          {
+            "id": "1-de-cheongdo-a-gwacheon-1957-1984-la-genealogia-coreana-que-el-curso-oculta",
+            "title": "De Cheongdo a Gwacheon (1957–1984): la genealogía coreana que el curso oculta"
+          },
+          {
+            "id": "2-la-doctrina-del-encubrimiento-moryak-y-el-embudo-de-captacion-paso-a-paso",
+            "title": "La doctrina del encubrimiento (Moryak) y el embudo de captación paso a paso"
+          },
+          {
+            "id": "3-historial-legal-y-organizacional-1984-2026-rigor-procesal-y-apologetica-del-liderazgo",
+            "title": "Historial legal y organizacional (1984–2026): rigor procesal y apologética del liderazgo"
+          }
+        ]
+      },
+      {
+        "id": "shincheonji/02-hermeneutica-parabolas-y-jjak",
+        "urlSlug": "hermeneutica-parabolas-y-jjak",
+        "code": "Cap. II",
+        "title": "Desmontaje Hermenéutico: Parábolas, Teoría del Par y Sola Scriptura",
+        "shortTitle": "Parábolas y Jjak",
+        "subtitle": "Isaías 34:16 en hebreo, propósito de las parábolas en Marcos 4 y claridad en Turrettini",
+        "thesis": "Isaías 34:16 describe animales habitando las ruinas de Edom, no versículos secretos emparejados; Cristo ya reveló las parábolas en el siglo I (Mc 4:34; Ef 3:5).",
+        "description": "Refutación exegética del diccionario de parábolas y la teoría del par (Isaías 34:16 en hebreo) de Shincheonji, con Marcos 4:34 y la teología de Turrettini.",
+        "aidType": "hermeneutica-jjak",
+        "witnesses": [
+          "ireneo",
+          "crisostomo",
+          "agustin",
+          "turrettini"
+        ],
+        "published": "2026-12-14",
+        "updated": "2026-12-14",
+        "file": "/textos/apologetica/shincheonji/02-hermeneutica-parabolas-y-jjak.md",
+        "words": 2506,
+        "minutes": 12,
+        "sections": [
+          {
+            "id": "1-la-llave-maestra-que-cierra-la-biblia-por-que-todo-depende-del-metodo-de-lectura",
+            "title": "La llave maestra que cierra la Biblia: por qué todo depende del método de lectura"
+          },
+          {
+            "id": "2-exegesis-hebrea-de-isaias-34-16-por-que-el-par-jjak-habla-de-aves-en-edom-no-de-versiculos",
+            "title": "Exégesis hebrea de Isaías 34:16: por qué el «par» (Jjak) habla de aves en Edom, no de versículos"
+          },
+          {
+            "id": "3-el-proposito-real-de-las-parabolas-y-el-misterio-ya-revelado",
+            "title": "El propósito real de las parábolas (παραβολή) y el misterio ya revelado"
+          },
+          {
+            "id": "4-el-mito-del-alimento-a-su-tiempo-mateo-24-45-y-la-respuesta-reformada-de-turrettini",
+            "title": "El mito del «alimento a su tiempo» (Mateo 24:45) y la respuesta reformada de Turrettini"
+          }
+        ]
+      },
+      {
+        "id": "shincheonji/03-cristologia-pneumatologia-y-herejias",
+        "urlSlug": "cristologia-pneumatologia-y-herejias",
+        "code": "Cap. III",
+        "title": "Cristología, Usurpación del Paráclito y Herejías del Siglo II",
+        "shortTitle": "Cristo y Paráclito",
+        "subtitle": "Análisis de Juan 14:16–26, Hebreos 7:24 y paralelos con Montano y Cerinto en la Patrística",
+        "thesis": "Juan 14:17–26 define al Paráclito como el Espíritu invisible eterno y Hebreos 7:24 declara intransferible el sacerdocio de Cristo, exponiendo el eco de Montano.",
+        "description": "Examen de Lee Man-hee frente a la deidad de Cristo, el Espíritu Santo en Juan 14:16–26, el sacerdocio de Hebreos 7:24 y el paralelo con Montano y Cerinto.",
+        "aidType": "cristologia-herejias",
+        "witnesses": [
+          "ignacio",
+          "justino",
+          "ireneo",
+          "eusebio",
+          "tertuliano"
+        ],
+        "published": "2026-12-14",
+        "updated": "2026-12-14",
+        "file": "/textos/apologetica/shincheonji/03-cristologia-pneumatologia-y-herejias.md",
+        "words": 2711,
+        "minutes": 13,
+        "sections": [
+          {
+            "id": "1-lo-que-ensena-lee-man-hee-sobre-dios-jesus-y-el-espiritu-documentacion-literal",
+            "title": "Lo que enseña Lee Man-hee sobre Dios, Jesús y el Espíritu (documentación literal)"
+          },
+          {
+            "id": "2-exegesis-griega-de-juan-14-16-26-hebreos-7-24-25-lucas-24-39-y-1-juan-4-2-3",
+            "title": "Exégesis griega de Juan 14:16–26, Hebreos 7:24–25, Lucas 24:39 y 1 Juan 4:2–3"
+          },
+          {
+            "id": "3-paralelo-patristico-directo-cerinto-los-gnosticos-y-montano-en-el-siglo-ii",
+            "title": "Paralelo patrístico directo: Cerinto, los gnósticos y Montano en el siglo II"
+          },
+          {
+            "id": "4-la-confesion-historica-innegociable-nicea-381-y-calcedonia-451",
+            "title": "La confesión histórica innegociable: Nicea (381) y Calcedonia (451)"
+          }
+        ]
+      },
+      {
+        "id": "shincheonji/04-apocalipsis-preterismo-parcial-y-profecias",
+        "urlSlug": "apocalipsis-preterismo-parcial-y-profecias",
+        "code": "Cap. IV",
+        "title": "Apocalipsis, Preterismo Parcial, Turrettini y Profecías Fallidas",
+        "shortTitle": "Apocalipsis y Profecías",
+        "subtitle": "Audiencia del siglo I (en táchei), 144.000, Disputatio Septima y cambios de 1985 a 2023",
+        "thesis": "Apocalipsis se envió abierto a siete iglesias de Asia Menor con cumplimiento cercano (Ap 1:1–3), refutando tanto la clave coreana de 1984 como sus cambios internos.",
+        "description": "Apocalipsis 1:1–4 y los 144.000 desde el preterismo parcial y la Disputatio Septima de Turrettini, frente a las contradicciones de Lee Man-hee de 1985 a 2023.",
+        "aidType": "apocalipsis-preterismo",
+        "witnesses": [
+          "josefo",
+          "ireneo",
+          "eusebio",
+          "turrettini"
+        ],
+        "published": "2026-12-14",
+        "updated": "2026-12-14",
+        "file": "/textos/apologetica/shincheonji/04-apocalipsis-preterismo-parcial-y-profecias.md",
+        "words": 2367,
+        "minutes": 11,
+        "sections": [
+          {
+            "id": "1-el-corazon-escatologico-de-shincheonji-y-la-medicina-directa-del-preterismo-parcial",
+            "title": "El corazón escatológico de Shincheonji y la medicina directa del Preterismo Parcial"
+          },
+          {
+            "id": "2-examen-punto-por-punto-de-las-claves-apocalipticas-de-shincheonji",
+            "title": "Examen punto por punto de las claves apocalípticas de Shincheonji"
+          },
+          {
+            "id": "3-francois-turrettini-disputatio-septima-y-los-testimonios-historicos-sobre-babilonia-y-la-usurpacion",
+            "title": "François Turrettini (Disputatio Septima) y los testimonios históricos sobre Babilonia y la usurpación"
+          },
+          {
+            "id": "4-la-prueba-biblica-del-profeta-deuteronomio-18-21-22-y-el-dilema-de-la-inmortalidad-hebreos-7-23-25",
+            "title": "La prueba bíblica del profeta (Deuteronomio 18:21-22) y el dilema de la inmortalidad (Hebreos 7:23–25)"
+          }
+        ]
+      },
+      {
+        "id": "shincheonji/05-soteriologia-eclesiologia-patristica-y-turrettini",
+        "urlSlug": "soteriologia-eclesiologia-patristica-y-turrettini",
+        "code": "Cap. V",
+        "title": "Soteriología, Regla de Tertuliano, Patrística y Matriz Comparativa",
+        "shortTitle": "Gracia y Patrística",
+        "subtitle": "Sola fide vs. sellado, De Praescriptione 20–36, Eusebio HE III.32 y los cinco sistemas",
+        "thesis": "La salvación gratuita en Cristo y la continuidad apostólica testificada por Tertuliano y Eusebio desmienten el mito de una Iglesia muerta hasta Corea en 1984.",
+        "description": "Sola fide frente al sellado y exámenes de Shincheonji, la prescripción apostólica de Tertuliano, Eusebio HE III.32 y matriz comparativa de cinco sistemas hoy.",
+        "aidType": "soteriologia-matriz",
+        "witnesses": [
+          "didaje",
+          "ignacio",
+          "ireneo",
+          "tertuliano",
+          "agustin",
+          "turrettini"
+        ],
+        "published": "2026-12-14",
+        "updated": "2026-12-14",
+        "file": "/textos/apologetica/shincheonji/05-soteriologia-eclesiologia-patristica-y-turrettini.md",
+        "words": 2096,
+        "minutes": 10,
+        "sections": [
+          {
+            "id": "1-gracia-consumada-sola-fide-frente-al-sistema-de-meritos-cuotas-y-sellado",
+            "title": "Gracia consumada (Sola Fide) frente al sistema de méritos, cuotas y «sellado»"
+          },
+          {
+            "id": "2-eclesiologia-apostolica-el-apagon-de-2-000-anos-frente-a-tertuliano-ireneo-y-eusebio",
+            "title": "Eclesiología apostólica: el «apagón de 2.000 años» frente a Tertuliano, Ireneo y Eusebio"
+          },
+          {
+            "id": "3-matriz-apologetica-comparativa-cinco-sistemas-ante-la-escritura-tomo-iv",
+            "title": "Matriz apologética comparativa: cinco sistemas ante la Escritura (Tomo IV)"
+          }
+        ]
+      },
+      {
+        "id": "shincheonji/06-guia-pastoral-y-tripticos-imprimibles",
+        "urlSlug": "guia-pastoral-y-tripticos-imprimibles",
+        "code": "Cap. VI",
+        "title": "Guía Pastoral Práctica y 2 Trípticos Imprimibles de Prevención",
+        "shortTitle": "Guía y Trípticos",
+        "subtitle": "Diálogo socrático con familiares, restauración de exmiembros e impresión Carta/A4 horizontal",
+        "thesis": "El diálogo sereno con preguntas bereanas desactiva el bloqueo mental sectario mejor que la discusión frontal; los dos trípticos facilitan prevención clara.",
+        "description": "Guía pastoral para acompañar a familiares en cursos de Shincheonji y edición imprimible de dos trípticos de evangelismo y prevención en hoja horizontal.",
+        "aidType": "guia-tripticos",
+        "witnesses": [
+          "didaje",
+          "ignacio",
+          "crisostomo",
+          "turrettini"
+        ],
+        "published": "2026-12-14",
+        "updated": "2026-12-14",
+        "file": "/textos/apologetica/shincheonji/06-guia-pastoral-y-tripticos-imprimibles.md",
+        "words": 2134,
+        "minutes": 10,
+        "sections": [
+          {
+            "id": "1-como-dialogar-sin-activar-el-escudo-mental-de-la-persecucion",
+            "title": "Cómo dialogar sin activar el escudo mental de «la persecución»"
+          },
+          {
+            "id": "2-instrucciones-tecnicas-para-imprimir-y-distribuir-los-tripticos",
+            "title": "Instrucciones técnicas para imprimir y distribuir los trípticos"
+          },
+          {
+            "id": "3-triptico-a-alerta-de-deteccion-temprana-para-estudiantes-iniciales",
+            "title": "Tríptico A — Alerta de Detección Temprana (para estudiantes iniciales)"
+          },
+          {
+            "id": "4-triptico-b-quien-es-jesucristo-segun-tu-curso-biblico-para-estudiantes-intermedios-y-avanzados",
+            "title": "Tríptico B — ¿Quién es Jesucristo según tu curso bíblico? (para estudiantes intermedios y avanzados)"
+          }
+        ]
+      }
+    ]
+  }
+}

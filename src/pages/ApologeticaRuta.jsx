@@ -12,6 +12,7 @@ const LAZY_FASCICULOS = {
   'es:shincheonji': lazy(() => import('./Shincheonji')),
   'es:adventismo': lazy(() => import('./Adventismo')),
   'es:dispensacionalismo': lazy(() => import('./Dispensacionalismo')),
+  'es:judaizantes': lazy(() => import('./Judaizantes')),
   'en:shincheonji': lazy(() => import('./ShincheonjiEn'))
 };
 

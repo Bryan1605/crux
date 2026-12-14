@@ -19,7 +19,7 @@ Los **judaizantes** (del verbo griego `ἰουδαΐζειν`, *ioudaizein*, «v
 
 > **Gálatas 1:6-9 (NTV)** — «Me extraña que tan pronto estén desertando de aquel que los llamó por la gracia de Cristo, para seguir un "otro evangelio"... si alguno les predica un evangelio diferente del que recibieron, que sea condenado.»
 
-Si además deseas recorrer capítulo por capítulo la exégesis griega de Hechos 15 sobre el *Codex Sinaiticus*, el mapa 2.5D de la crisis y la cámara completa de testigos conciliares, consulta nuestra monografía dedicada del [Concilio de Jerusalén (Hechos 15)](/concilios/jerusalen/).
+Si además deseas recorrer capítulo por capítulo la exégesis griega de Hechos 15 sobre el *Codex Sinaiticus*, el mapa 2.5D de la crisis y la cámara completa de testigos conciliares, consulta nuestra monografía dedicada del [Concilio de Jerusalén (Hechos 15)](/concilios/jerusalen/), y recorre nuestras [100 preguntas a los Judaizantes con la Biblia](/apologetica/judaizantes/) junto a su [tratado doctrinal de seis capítulos](/apologetica/judaizantes/doctrina/).
 
 En la actualidad, el error judaizante no adopta un solo rostro. Sus argumentos varían según el movimiento desde el cual se plantean:
 
@@ -101,6 +101,8 @@ De esa transición pactual brota la definición sistemática de la **Ley de Cris
 
 3. **Distinción honesta entre principio moral y mandato positivo en el Decálogo (el 4.º mandamiento):** En lugar de afirmar sin matices que «el cristiano guarda los diez mandamientos pero no el sábado» —lo que dejaría nueve mandamientos sin explicación—, la teología reformada clásica distingue dentro del Decálogo su núcleo moral perpetuo (consagrar tiempo al culto y descanso en Dios) de su determinación positiva y señal pactual mosaica (la prohibición sabatina del séptimo día como memorial de la salida de Egipto, Dt 5:15, y sombra de Cristo, Col 2:16-17). Cambiado el pacto, el reposo típico del séptimo día halla su cumplimiento en Cristo (He 4:9-10), mientras la Iglesia apostólica reúne su culto semanal en el Día del Señor.
 4. **Poder regenerador del Espíritu y ley de libertad (Jer 31:33; Stg 1:25; Stg 2:8-12; Jn 13:34; Ro 8:4):** La Ley de Cristo no es un nuevo código legalista que justifique por mérito propio, sino la norma vital escrita por el Espíritu en corazones regenerados, resumida en amar a Dios y cargar los unos las cargas de los otros (Gá 6:2).
+
+Si deseas profundizar en este tema completo, consulta nuestro [Tratado Exegético: La Ley de Cristo](/tratados/ley-de-cristo/) (6 capítulos con análisis griego sobre el *Codex Sinaiticus* y los Padres de los ss. I–III) o su ficha introductoria en lenguaje cotidiano [La Ley de Cristo en palabras claras](/estudio/04-doctrinas--la-ley-de-cristo/).
 
 ---
 

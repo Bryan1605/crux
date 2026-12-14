@@ -403,7 +403,14 @@ export default function MobileNav({ logo, logoAlt = 'Crux', items = [], lang = '
               className="mnav-top__brand"
               aria-label={isEn ? `${logoAlt} — Home` : `${logoAlt} — Inicio`}
             >
-              <img src={logo} alt={logoAlt} className="mnav-top__logo" />
+              <img
+                src={logo}
+                alt={logoAlt}
+                className="mnav-top__logo"
+                width="163"
+                height="46"
+                decoding="async"
+              />
             </Link>
             {ctx.isTeologiaDoc ? (
               <Link to="/teologia" className="mnav-top__ctx mnav-top__ctx--link" aria-label="Volver al índice de tomos">

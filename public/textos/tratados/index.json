@@ -1,0 +1,270 @@
+{
+  "updated": "Diciembre de 2026",
+  "treatises": [
+    {
+      "id": "ley-de-cristo",
+      "nombre": "La Ley de Cristo",
+      "subtitle": "Tratado exegético, morfológico, pactual y patrístico sobre la legislación del Nuevo Pacto frente a la Ley de Moisés",
+      "summary": "Seis capítulos de exégesis griega directa sobre el Codex Sinaiticus (Gálatas 6:2, 1 Corintios 9:20–21, Hebreos 7:12, Hebreos 8:13, Mateo 5 y 2 Corintios 3), teología pactual y testimonio de la Nova Lex en los Padres (ss. I–III).",
+      "pasajeClave": "Gálatas 6:2 · 1 Corintios 9:21 · Hebreos 7:12; 8:13",
+      "cover": "/img/tratados/ley-de-cristo.webp",
+      "companionStudySlug": "04-doctrinas--la-ley-de-cristo",
+      "chapterCount": 6,
+      "words": 17574,
+      "minutes": 84,
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "chapters": [
+        {
+          "id": "ley-de-cristo/01-definicion-teologica-ley-de-cristo",
+          "urlSlug": "01-definicion-teologica-ley-de-cristo",
+          "code": "Cap. I",
+          "title": "Definición Teológica de la Ley de Cristo",
+          "shortTitle": "Definición Teológica",
+          "subtitle": "Los seis sentidos de «ley de Dios» (Wellum), definición formal y contraste estructural con la Torá",
+          "thesis": "La Ley de Cristo es la norma pactual del Nuevo Pacto promulgada por el Mesías: asume la moralidad creacional, abroga el código mosaico como jurisdicción y se cumple por el Espíritu.",
+          "words": 3075,
+          "minutes": 15,
+          "aidType": "dimensiones",
+          "witnesses": [
+            "turrettini"
+          ],
+          "published": "2026-12-14",
+          "updated": "2026-12-14",
+          "file": "/textos/tratados/ley-de-cristo/01-definicion-teologica-ley-de-cristo.md",
+          "sections": [
+            {
+              "id": "1-introduccion-por-que-la-pregunta-por-la-ley-de-cristo-define-la-etica-del-nuevo-pacto",
+              "title": "1. Introducción: por qué la pregunta por la «Ley de Cristo» define la ética del Nuevo Pacto"
+            },
+            {
+              "id": "2-los-seis-sentidos-biblico-teologicos-de-la-ley-de-dios",
+              "title": "2. Los seis sentidos bíblico-teológicos de la «Ley de Dios»"
+            },
+            {
+              "id": "3-definicion-formal-de-la-ley-de-cristo",
+              "title": "3. Definición formal de la Ley de Cristo"
+            },
+            {
+              "id": "4-diferencia-estructural-entre-la-ley-de-moises-y-la-ley-de-cristo",
+              "title": "4. Diferencia estructural entre la Ley de Moisés y la Ley de Cristo"
+            }
+          ]
+        },
+        {
+          "id": "ley-de-cristo/02-exegesis-galatas-6-2",
+          "urlSlug": "02-exegesis-galatas-6-2",
+          "code": "Cap. II",
+          "title": "Exégesis de Gálatas 6:2: Morfología y Sintaxis",
+          "shortTitle": "Exégesis de Gálatas 6:2",
+          "subtitle": "Parsing completo sobre el Codex Sinaiticus, contraste báros vs. phortíon, anaplēróō y genitivo tou Christou",
+          "thesis": "Cargar el peso abrumador del hermano (báros) da pleno cumplimiento (anaplēróō) a la legislación originada y modelada por Cristo en la cruz, frente a la mochila personal (phortíon).",
+          "words": 2692,
+          "minutes": 13,
+          "aidType": "galatas",
+          "witnesses": [
+            "turrettini"
+          ],
+          "published": "2026-12-14",
+          "updated": "2026-12-14",
+          "file": "/textos/tratados/ley-de-cristo/02-exegesis-galatas-6-2.md",
+          "sections": [
+            {
+              "id": "1-contexto-literario-e-historico-en-la-epistola-a-los-galatas",
+              "title": "1. Contexto literario e histórico en la Epístola a los Gálatas"
+            },
+            {
+              "id": "2-texto-griego-codex-sinaiticus-aparato-textual-y-traduccion-literal",
+              "title": "2. Texto griego (Codex Sinaiticus), aparato textual y traducción literal"
+            },
+            {
+              "id": "3-analisis-morfologico-completo-parsing-palabra-por-palabra",
+              "title": "3. Análisis morfológico completo (parsing) palabra por palabra"
+            },
+            {
+              "id": "4-el-contraste-lexico-entre-6-2-y-6-5",
+              "title": "4. El contraste léxico entre `βάρος` (6:2) y `φορτίον` (6:5)"
+            },
+            {
+              "id": "5-el-verbo-compuesto-y-la-sintaxis-del-genitivo",
+              "title": "5. El verbo compuesto `ἀναπληρόω` y la sintaxis del genitivo `τοῦ Χριστοῦ`"
+            },
+            {
+              "id": "6-implicacion-apologetica-frente-a-los-judaizantes-en-galacia",
+              "title": "6. Implicación apologética frente a los judaizantes en Galacia"
+            }
+          ]
+        },
+        {
+          "id": "ley-de-cristo/03-exegesis-1-corintios-9-21",
+          "urlSlug": "03-exegesis-1-corintios-9-21",
+          "code": "Cap. III",
+          "title": "Exégesis de 1 Corintios 9:20–21: Énnomos Christou",
+          "shortTitle": "Exégesis de 1 Corintios 9:21",
+          "subtitle": "Los cuatro estados legales del texto griego y prueba lógica contra la identidad entre Ley de Cristo y Moisés",
+          "thesis": "Al afirmar en la misma frase que ya no está bajo la ley mosaica (hypo nomon) pero sí dentro de la ley de Cristo (énnomos Christou), Pablo demuestra que ambos códigos son jurídicamente distintos.",
+          "words": 2692,
+          "minutes": 13,
+          "aidType": "corintios",
+          "witnesses": [
+            "turrettini"
+          ],
+          "published": "2026-12-14",
+          "updated": "2026-12-14",
+          "file": "/textos/tratados/ley-de-cristo/03-exegesis-1-corintios-9-21.md",
+          "sections": [
+            {
+              "id": "1-contexto-argumentativo-la-libertad-apostolica-en-1-corintios-8-9",
+              "title": "1. Contexto argumentativo: la libertad apostólica en 1 Corintios 8–9"
+            },
+            {
+              "id": "2-texto-griego-codex-sinaiticus-variantes-y-traduccion-literal",
+              "title": "2. Texto griego (Codex Sinaiticus), variantes y traducción literal"
+            },
+            {
+              "id": "3-analisis-morfologico-y-sintactico-de-los-cuatro-estados-legales",
+              "title": "3. Análisis morfológico y sintáctico de los cuatro estados legales"
+            },
+            {
+              "id": "4-la-prueba-logico-gramatical-contra-la-identidad-entre-ley-de-cristo-y-ley-de-moises",
+              "title": "4. La prueba lógico-gramatical contra la identidad entre Ley de Cristo y Ley de Moisés"
+            },
+            {
+              "id": "5-armonizacion-practica-con-hechos-16-3-18-18-y-21-20-26-y-la-doctrina-reformada",
+              "title": "5. Armonización práctica con Hechos 16:3, 18:18 y 21:20–26 y la doctrina reformada"
+            }
+          ]
+        },
+        {
+          "id": "ley-de-cristo/04-exegesis-hebreos-7-12-y-8-13",
+          "urlSlug": "04-exegesis-hebreos-7-12-y-8-13",
+          "code": "Cap. IV",
+          "title": "Exégesis de Hebreos 7:12 y 8:13: Cambio de Ley y Caducidad",
+          "shortTitle": "Exégesis de Hebreos 7:12 y 8:13",
+          "subtitle": "Metáthesis, nenomothetētai, el perfecto pepalaiōken y el cumplimiento histórico de aphanismós (70 d. C.)",
+          "thesis": "Porque la Torá se promulgó sobre la base del sacerdocio levítico (nenomothetētai), trasladar el sacerdocio a Cristo según Melquisedec exige por necesidad la abrogación legal del Sinaí.",
+          "words": 3166,
+          "minutes": 15,
+          "aidType": "hebreos",
+          "witnesses": [
+            "justino",
+            "turrettini"
+          ],
+          "published": "2026-12-14",
+          "updated": "2026-12-14",
+          "file": "/textos/tratados/ley-de-cristo/04-exegesis-hebreos-7-12-y-8-13.md",
+          "sections": [
+            {
+              "id": "1-introduccion-la-teologia-juridica-e-indivisible-de-la-epistola-a-los-hebreos",
+              "title": "1. Introducción: la teología jurídica e indivisible de la Epístola a los Hebreos"
+            },
+            {
+              "id": "2-exegesis-profunda-de-hebreos-7-11-19-foco-central-en-el-v-12",
+              "title": "2. Exégesis profunda de Hebreos 7:11–19 (foco central en el v. 12)"
+            },
+            {
+              "id": "3-exegesis-profunda-de-hebreos-8-6-13-foco-central-en-el-v-13",
+              "title": "3. Exégesis profunda de Hebreos 8:6–13 (foco central en el v. 13)"
+            },
+            {
+              "id": "4-sintesis-juridica-por-que-hebreos-7-12-y-8-13-cierran-la-puerta-al-pacto-del-sinai",
+              "title": "4. Síntesis jurídica: por qué Hebreos 7:12 y 8:13 cierran la puerta al pacto del Sinaí"
+            }
+          ]
+        },
+        {
+          "id": "ley-de-cristo/05-refutacion-ley-de-cristo-no-es-repetir-tora",
+          "urlSlug": "05-refutacion-ley-de-cristo-no-es-repetir-tora",
+          "code": "Cap. V",
+          "title": "Refutación: Por Qué No Es Repetir la Torá de Moisés",
+          "shortTitle": "No Es Repetir la Torá",
+          "subtitle": "Las antítesis de Mateo 5:21–48, el ministerio grabado en piedra de 2 Corintios 3:6–11 y preceptos abrogados",
+          "thesis": "Cristo no repite a Moisés como comentarista rabínico: promulga su propia autoridad («Pero yo os digo»), clausura el ministerio grabado en piedra (katargeō) y abroga circuncisión, dieta y sábados.",
+          "words": 2732,
+          "minutes": 13,
+          "aidType": "antitesis",
+          "witnesses": [
+            "diogneto",
+            "ireneo"
+          ],
+          "published": "2026-12-14",
+          "updated": "2026-12-14",
+          "file": "/textos/tratados/ley-de-cristo/05-refutacion-ley-de-cristo-no-es-repetir-tora.md",
+          "sections": [
+            {
+              "id": "1-el-argumento-central-de-la-tesis-de-la-repeticion-de-la-tora",
+              "title": "1. El argumento central de la tesis de la «repetición de la Torá»"
+            },
+            {
+              "id": "2-el-argumento-de-la-fuente-de-autoridad-mateo-5-17-20-y-las-seis-antitesis-de-mateo-5-21-48",
+              "title": "2. El argumento de la fuente de autoridad: Mateo 5:17–20 y las seis antítesis de Mateo 5:21–48"
+            },
+            {
+              "id": "3-el-argumento-del-ministerio-de-muerte-grabado-en-piedras-2-corintios-3-6-11",
+              "title": "3. El argumento del «ministerio de muerte» grabado en piedras: 2 Corintios 3:6–11"
+            },
+            {
+              "id": "4-incompatibilidad-practica-y-textual-mandamientos-de-la-tora-abrogados-o-transformados-bajo-la-ley-de-cristo",
+              "title": "4. Incompatibilidad práctica y textual: mandamientos de la Torá abrogados o transformados bajo la Ley de Cristo"
+            },
+            {
+              "id": "5-como-aplicamos-hoy-el-antiguo-testamento-y-el-decalogo-en-cristo",
+              "title": "5. Cómo aplicamos hoy el Antiguo Testamento y el Decálogo «en Cristo»"
+            }
+          ]
+        },
+        {
+          "id": "ley-de-cristo/06-testimonio-patristico-temprano",
+          "urlSlug": "06-testimonio-patristico-temprano",
+          "code": "Cap. VI",
+          "title": "Testimonio Patrístico Temprano: La Nova Lex (Siglos I–III)",
+          "shortTitle": "Testimonio Patrístico (ss. I–III)",
+          "subtitle": "Epístola de Bernabé, Ignacio de Antioquía, Justino Mártir, Ireneo de Lyon, Didajé, Diogneto, Tertuliano y Turrettini",
+          "thesis": "Siglos antes de Constantino, los Padres Apostólicos y Apologistas proclamaron unánimemente la «Nueva Ley de nuestro Señor Jesucristo» libre del yugo ceremonial mosaico.",
+          "words": 3217,
+          "minutes": 15,
+          "aidType": "novalex",
+          "witnesses": [
+            "didaje",
+            "ignacio",
+            "bernabe",
+            "diogneto",
+            "justino",
+            "ireneo",
+            "tertuliano",
+            "turrettini"
+          ],
+          "published": "2026-12-14",
+          "updated": "2026-12-14",
+          "file": "/textos/tratados/ley-de-cristo/06-testimonio-patristico-temprano.md",
+          "sections": [
+            {
+              "id": "1-por-que-el-testimonio-de-los-padres-de-la-iglesia-es-decisivo-en-este-debate",
+              "title": "1. ¿Por qué el testimonio de los Padres de la Iglesia es decisivo en este debate?"
+            },
+            {
+              "id": "2-la-epistola-de-bernabe-c-70-130-d-c-la-nueva-ley-libre-del-yugo-de-la-necesidad",
+              "title": "2. La Epístola de Bernabé (c. 70–130 d. C.): «La nueva ley libre del yugo de la necesidad»"
+            },
+            {
+              "id": "3-ignacio-de-antioquia-c-35-110-d-c-incompatibilidad-entre-judaizar-y-vivir-segun-cristo",
+              "title": "3. Ignacio de Antioquía (c. 35–110 d. C.): incompatibilidad entre «judaizar» y vivir según Cristo"
+            },
+            {
+              "id": "4-justino-martir-c-100-165-d-c-cristo-como-el-nuevo-legislador-eterno-dialogo-con-trifon-11-18-43",
+              "title": "4. Justino Mártir (c. 100–165 d. C.): Cristo como el Nuevo Legislador Eterno (Diálogo con Trifón 11, 18, 43)"
+            },
+            {
+              "id": "5-ireneo-de-lyon-c-130-202-d-c-preceptos-naturales-ampliados-frente-a-leyes-de-servidumbre-adv-haer-iv-13-16",
+              "title": "5. Ireneo de Lyon (c. 130–202 d. C.): preceptos naturales ampliados frente a leyes de servidumbre (Adv. Haer. IV.13–16)"
+            },
+            {
+              "id": "6-testigos-convergentes-y-sintesis-de-la-ortodoxia-historica",
+              "title": "6. Testigos convergentes y síntesis de la ortodoxia histórica"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

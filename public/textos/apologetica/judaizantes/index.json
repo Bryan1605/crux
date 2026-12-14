@@ -1,0 +1,267 @@
+{
+  "updated": "Diciembre de 2026",
+  "monograph": {
+    "id": "judaizantes",
+    "nombre": "¿Qué enseñan los Judaizantes y Raíces Hebreas?",
+    "subtitle": "Tratado doctrinal y refutación punto por punto con el Codex Sinaiticus, la Torá, la patrística prenicena y fuentes primarias",
+    "summary": "Seis capítulos exhaustivos que examinan con citas literales las tesis de Dan Ben Avraham, Sefer haShub, Dérej Hashem, Zumárraga Novelo y R. L. Solberg frente a Hechos 15, Gálatas, Hebreos, el griego koiné y los Padres de los siglos I–III.",
+    "pasajeClave": "Hechos 15:1-29 · Gálatas 2–5 · Hebreos 7:12; 8:13 · Colosenses 2:16-17",
+    "cover": "/img/apologetica/judaizantes.webp",
+    "coverAlt": "Rollo antiguo de la Torá en sombra junto a un códice griego iluminado del Nuevo Pacto y el Decreto apostólico",
+    "chapterCount": 6,
+    "words": 15040,
+    "minutes": 72,
+    "published": "2026-12-14",
+    "updated": "2026-12-14",
+    "chapters": [
+      {
+        "id": "judaizantes/01-anatomia-raices-hebreas",
+        "urlSlug": "anatomia-raices-hebreas",
+        "code": "Cap. I",
+        "title": "Anatomía Histórica y Doctrinal de Raíces Hebreas",
+        "shortTitle": "Anatomía e Historia",
+        "subtitle": "Mapa de corrientes modernas y refutación documental del mito constantiniano (70–220 d. C.)",
+        "thesis": "El restauracionismo de Raíces Hebreas reproduce el error combatido en Gálatas y Hechos 15, mientras los Padres prenicenos demuelen el mito de Constantino.",
+        "description": "Anatomía histórica de Raíces Hebreas y el movimiento judaizante: distinción de corrientes, citas literales y refutación prenicena del mito de Constantino.",
+        "words": 2519,
+        "minutes": 12,
+        "aidType": "anatomia-raices-hebreas",
+        "witnesses": [
+          "didaje",
+          "ignacio",
+          "bernabe",
+          "justino",
+          "ireneo"
+        ],
+        "published": "2026-12-14",
+        "updated": "2026-12-14",
+        "file": "/textos/apologetica/judaizantes/01-anatomia-raices-hebreas.md",
+        "sections": [
+          {
+            "id": "1-mapa-de-corrientes-y-definiciones-necesarias",
+            "title": "Mapa de corrientes y definiciones necesarias"
+          },
+          {
+            "id": "2-origen-historico-del-conflicto-de-galacia-y-jerusalen-al-siglo-xxi",
+            "title": "Origen histórico del conflicto: de Galacia y Jerusalén al siglo XXI"
+          },
+          {
+            "id": "3-el-mito-de-la-paganizacion-constantiniana-ante-la-patristica-prenicena-70-220-d-c",
+            "title": "El mito de la «paganización constantiniana» ante la patrística prenicena (70–220 d. C.)"
+          },
+          {
+            "id": "4-dos-errores-gemelos-el-sindrome-del-evangelio-adulterado-y-la-confusion-de-pactos",
+            "title": "Dos errores gemelos: el síndrome del «evangelio adulterado» y la confusión de pactos"
+          }
+        ]
+      },
+      {
+        "id": "judaizantes/02-tora-pacto-y-ley-de-cristo",
+        "urlSlug": "tora-pacto-y-ley-de-cristo",
+        "code": "Cap. II",
+        "title": "Torá Mosaica, Mateo 5:17, Hebreos 7:12 y Ley de Cristo",
+        "shortTitle": "Torá y Ley de Cristo",
+        "subtitle": "Exégesis griega de plēróō, nómos, 2 Corintios 3 y síntesis reformada de Turrettini",
+        "thesis": "Cristo consumó la Torá mosaica como pacto y promulgó la Ley de Cristo bajo un sacerdocio superior (He 7:12), abrogando incluso lo grabado en piedra como jurisdicción.",
+        "description": "Exégesis de Mateo 5:17, 1 Corintios 9:21, 2 Corintios 3 y Hebreos 7:12 frente a la tesis judaizante de la Torá perpetua, con apoyo de François Turrettini.",
+        "words": 2802,
+        "minutes": 13,
+        "aidType": "tora-pacto-y-ley-de-cristo",
+        "witnesses": [
+          "turrettini",
+          "ireneo"
+        ],
+        "published": "2026-12-14",
+        "updated": "2026-12-14",
+        "file": "/textos/apologetica/judaizantes/02-tora-pacto-y-ley-de-cristo.md",
+        "sections": [
+          {
+            "id": "1-el-argumento-maestro-de-raices-hebreas-sobre-la-tora-perpetua",
+            "title": "El argumento maestro de Raíces Hebreas sobre la Torá perpetua"
+          },
+          {
+            "id": "2-exegesis-de-mateo-5-17-18-y-romanos-10-4-que-significa",
+            "title": "Exégesis de Mateo 5:17-18 y Romanos 10:4: qué significa πληρῶσαι"
+          },
+          {
+            "id": "3-reafirmo-pablo-el-sinai-o-enseno-un-cambio-juridico",
+            "title": "¿Reafirmó Pablo el Sinaí o enseñó un cambio jurídico (νόμου μετάθεσις)?"
+          },
+          {
+            "id": "4-lo-grabado-en-piedra-2-corintios-3-y-la-respuesta-reformada-de-turrettini",
+            "title": "Lo grabado en piedra (2 Corintios 3) y la respuesta reformada de Turrettini"
+          },
+          {
+            "id": "5-la-objecion-de-una-misma-ley-para-el-natural-y-el-extranjero-y-las-escuelas-rabinicas",
+            "title": "La objeción de «una misma ley para el natural y el extranjero» y las escuelas rabínicas"
+          }
+        ]
+      },
+      {
+        "id": "judaizantes/03-galatas-hechos-15-y-pablo",
+        "urlSlug": "galatas-hechos-15-y-pablo",
+        "code": "Cap. III",
+        "title": "Gálatas 1–5, Hechos 15 y el «Pablo Observante»",
+        "shortTitle": "Gálatas y Hechos 15",
+        "subtitle": "Sintaxis de gar en Hch 15:21, Levítico 17–18 (gerim), Tito vs. Timoteo y Hch 21:20–26",
+        "thesis": "Hechos 15 fija el estatuto permanente del extranjero residente y desautoriza el mito del «kit inicial», armonizando la libertad de Gálatas con 1 Corintios 9:20.",
+        "description": "Refutación de las lecturas judaizantes de Hechos 15:10, 15:21 y Gálatas 2–5: sintaxis griega, Levítico 17–18, Timoteo frente a Tito y recepción patrística.",
+        "words": 2019,
+        "minutes": 10,
+        "aidType": "galatas-hechos-15-y-pablo",
+        "witnesses": [
+          "filon",
+          "josefo",
+          "ireneo",
+          "crisostomo"
+        ],
+        "published": "2026-12-14",
+        "updated": "2026-12-14",
+        "file": "/textos/apologetica/judaizantes/03-galatas-hechos-15-y-pablo.md",
+        "sections": [
+          {
+            "id": "1-tres-maniobras-judaizantes-contra-hechos-15-y-galatas",
+            "title": "Tres maniobras judaizantes contra Hechos 15 y Gálatas"
+          },
+          {
+            "id": "2-desmonte-sintactico-y-juridico-de-hechos-15-5-10-20-21-y-28-29",
+            "title": "Desmonte sintáctico y jurídico de Hechos 15:5, 10, 20–21 y 28–29"
+          },
+          {
+            "id": "3-galatas-2-5-justificacion-obras-de-la-ley-y-la-prueba-de-tito",
+            "title": "Gálatas 2–5: justificación, «obras de la ley» y la prueba de Tito"
+          },
+          {
+            "id": "4-el-pablo-observante-hch-16-3-21-20-26-y-la-recepcion-patristica",
+            "title": "El «Pablo observante» (Hch 16:3; 21:20-26) y la recepción patrística"
+          }
+        ]
+      },
+      {
+        "id": "judaizantes/04-sabado-fiestas-y-dieta",
+        "urlSlug": "sabado-fiestas-y-dieta",
+        "code": "Cap. IV",
+        "title": "Sábado, Fiestas de Levítico 23 y Leyes Dietéticas",
+        "shortTitle": "Sábado, Fiestas y Dieta",
+        "subtitle": "Colosenses 2:16–17 (skía vs. sōma), Marcos 7:19, Hechos 10, Romanos 14 y Día del Señor",
+        "thesis": "Sábado, lunas nuevas, fiestas de Levítico 23 y kashrut fueron sombras nacionales del Sinaí cumplidas en Cristo, quien declaró limpios todos los alimentos (Mc 7:19).",
+        "description": "Exégesis de Colosenses 2:16–17, Marcos 7:19, Romanos 14 y Apocalipsis 1:10 sobre sábado, fiestas y kashrut, confirmada por el culto dominical del siglo I–II.",
+        "words": 2502,
+        "minutes": 12,
+        "aidType": "sabado-fiestas-y-dieta",
+        "witnesses": [
+          "didaje",
+          "ignacio",
+          "justino",
+          "diogneto",
+          "eusebio",
+          "tertuliano"
+        ],
+        "published": "2026-12-14",
+        "updated": "2026-12-14",
+        "file": "/textos/apologetica/judaizantes/04-sabado-fiestas-y-dieta.md",
+        "sections": [
+          {
+            "id": "1-la-triada-practica-de-raices-hebreas-shabat-moadim-y-kashrut",
+            "title": "La tríada práctica de Raíces Hebreas: Shabat, Moadim y Kashrut"
+          },
+          {
+            "id": "2-el-sabado-las-lunas-nuevas-y-las-fiestas-de-levitico-23-como-sombras-en-cristo",
+            "title": "El sábado, las lunas nuevas y las fiestas de Levítico 23 como «sombras» en Cristo"
+          },
+          {
+            "id": "3-leyes-dieteticas-y-pureza-kashrut-unidad-total-entre-jesus-y-pablo",
+            "title": "Leyes dietéticas y pureza (Kashrut): unidad total entre Jesús y Pablo"
+          },
+          {
+            "id": "4-tres-objeciones-profeticas-y-evangelicas-habituales-is-66-22-23-zac-14-16-y-mt-24-20",
+            "title": "Tres objeciones proféticas y evangélicas habituales (Is 66:22-23, Zac 14:16 y Mt 24:20)"
+          }
+        ]
+      },
+      {
+        "id": "judaizantes/05-nombre-sagrado-y-griego-nt",
+        "urlSlug": "nombre-sagrado-y-griego-nt",
+        "code": "Cap. V",
+        "title": "El Fraude del «Nombre Sagrado» y el Griego del NT",
+        "shortTitle": "Nombre Sagrado y Griego",
+        "subtitle": "Refutación filológica de los ataques contra Iēsous, Theós, Kýrios y Pneuma en Codex y LXX",
+        "thesis": "Iēsous, Theós, Kýrios y Pneuma pertenecen al griego judío legítimo de la Septuaginta e inspirado por Dios en el NT; acusarlos de paganismo carece de base filológica.",
+        "description": "Refutación lingüística de las falsas etimologías del Nombre Sagrado sobre Jesús, Dios y Espíritu usando Septuaginta, Codex Sinaiticus y Hechos 2.",
+        "words": 2711,
+        "minutes": 13,
+        "aidType": "nombre-sagrado-y-griego-nt",
+        "witnesses": [
+          "justino",
+          "ireneo",
+          "tertuliano"
+        ],
+        "published": "2026-12-14",
+        "updated": "2026-12-14",
+        "file": "/textos/apologetica/judaizantes/05-nombre-sagrado-y-griego-nt.md",
+        "sections": [
+          {
+            "id": "1-las-falsas-etimologias-de-raices-hebreas-contra-jesus-dios-y-espiritu",
+            "title": "Las falsas etimologías de Raíces Hebreas contra Jesús, Dios y Espíritu"
+          },
+          {
+            "id": "2-auditoria-linguistica-y-ante-la-historia-real",
+            "title": "Auditoría lingüística: Ἰησοῦς, Θεός, Κύριος y Πνεῦμα ante la historia real"
+          },
+          {
+            "id": "3-el-idioma-del-nuevo-testamento-y-la-teologia-de-la-traduccion-en-pentecostes",
+            "title": "El idioma del Nuevo Testamento y la teología de la traducción en Pentecostés"
+          },
+          {
+            "id": "4-morfologia-semitico-griega-real-y-testimonio-de-los-padres-justino-ireneo-y-tertuliano",
+            "title": "Morfología semítico-griega real y testimonio de los Padres (Justino, Ireneo y Tertuliano)"
+          },
+          {
+            "id": "5-criterio-pastoral-frente-al-vocabulario-hebreo-discernimiento-sin-supersticion",
+            "title": "Criterio pastoral frente al vocabulario hebreo: discernimiento sin superstición"
+          }
+        ]
+      },
+      {
+        "id": "judaizantes/06-dos-casas-cabala-y-libertad",
+        "urlSlug": "dos-casas-cabala-y-libertad",
+        "code": "Cap. VI",
+        "title": "«Dos Casas», Deriva Cabalística y Libertad en Romanos 14",
+        "shortTitle": "Dos Casas y Libertad",
+        "subtitle": "Reunificación de las doce tribus, Efesios 2–3, rechazo de Cábala/guematría y síntesis pastoral",
+        "thesis": "Ni existen diez tribus perdidas de «Efraín» fuera del único nuevo hombre en Cristo, ni el misticismo cabalístico tiene cabida junto a la libertad pastoral de Romanos 14.",
+        "description": "Desmonte bíblico de la doctrina de Dos Casas y la infiltración cabalística en Raíces Hebreas, con criterio pastoral de Romanos 14 y tabla apologética final.",
+        "words": 2487,
+        "minutes": 12,
+        "aidType": "dos-casas-cabala-y-libertad",
+        "witnesses": [
+          "ignacio",
+          "ireneo",
+          "agustin",
+          "turrettini"
+        ],
+        "published": "2026-12-14",
+        "updated": "2026-12-14",
+        "file": "/textos/apologetica/judaizantes/06-dos-casas-cabala-y-libertad.md",
+        "sections": [
+          {
+            "id": "1-la-doctrina-de-las-dos-casas-efrain-origen-y-reclamo-contemporaneo",
+            "title": "La doctrina de las «Dos Casas / Efraín»: origen y reclamo contemporáneo"
+          },
+          {
+            "id": "2-refutacion-biblica-de-las-dos-casas-exegesis-griega-de-efesios-2-11-16-romanos-11-y-ezequiel-40-48",
+            "title": "Refutación bíblica de las «Dos Casas»: exégesis griega de Efesios 2:11–16, Romanos 11 y Ezequiel 40–48"
+          },
+          {
+            "id": "3-el-peligro-silencioso-deriva-hacia-la-cabala-guematria-y-consecuencias-pastorales-reales",
+            "title": "El peligro silencioso: deriva hacia la Cábala, guematría y consecuencias pastorales reales"
+          },
+          {
+            "id": "4-criterio-pastoral-de-romanos-14-sintesis-patristico-reformada-y-tabla-final",
+            "title": "Criterio pastoral de Romanos 14, síntesis patrístico-reformada y tabla final"
+          }
+        ]
+      }
+    ]
+  }
+}

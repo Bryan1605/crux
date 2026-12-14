@@ -175,6 +175,21 @@ check(
   malDocNtv.slice(0, 4).join(' | ') || `${dispDoctrina.partes.length} partes · ${totalCitasDisp} citas · ${dispDoctrina.preguntas?.length || 0} preguntas`
 );
 
+const jud = readJson('../content/apologetica/judaizantes-preguntas.json');
+const judClaves = readJson('../content/apologetica/judaizantes-claves.json').claves || {};
+const judPregs = jud.bloques.flatMap(b => b.preguntas);
+const malJudClaves = checkClaves(judPregs, judClaves);
+const judDocIdx = readJson('../public/textos/apologetica/judaizantes/index.json')?.monograph;
+check(
+  'judaizantes datos: 100 preguntas en 10 bloques, 100 claves válidas y tratado de 6 capítulos',
+  jud.bloques.length === 10 &&
+    judPregs.length === 100 &&
+    malJudClaves.length === 0 &&
+    (judDocIdx?.chapters?.length || 0) === 6,
+  malJudClaves.slice(0, 4).join(' | ') ||
+    `${jud.bloques.length} bloques · ${judPregs.length} preg · ${judDocIdx?.chapters?.length || 0} cap. doctrinales`
+);
+
 // ------------------------------------------------------------------ navegador
 const userDataDir = mkdtempSync(join(tmpdir(), 'crux-apologetica-'));
 const browser = await puppeteer.launch({
@@ -198,16 +213,16 @@ try {
     }))
   );
   check(
-    'portada: tarjetas Adventismo y Dispensacionalismo activas y fascículos futuros visibles',
+    'portada: tarjetas Adventismo, Dispensacionalismo y Judaizantes activas y fascículos futuros visibles',
     homeRes?.status() < 400 &&
-      cards.some(c => c.title === 'Adventismo' && c.cta === '/apologetica/adventismo') &&
-      cards.some(c => c.title === 'Dispensacionalismo' && c.cta === '/apologetica/dispensacionalismo') &&
+      cards.some(c => c.title === 'Adventismo' && c.cta?.replace(/\/$/, '') === '/apologetica/adventismo') &&
+      cards.some(c => c.title === 'Dispensacionalismo' && c.cta?.replace(/\/$/, '') === '/apologetica/dispensacionalismo') &&
+      cards.some(c => /Judaizantes/.test(c.title || '') && c.cta?.replace(/\/$/, '') === '/apologetica/judaizantes' && !c.soon) &&
       cards.some(c => /Catolicismo/.test(c.title || '') && c.soon) &&
       cards.some(c => c.title === 'Gnósticos' && c.soon) &&
       cards.some(c => c.title === 'Islam' && c.soon) &&
       cards.some(c => /Mormonismo/.test(c.title || '') && c.soon) &&
-      cards.some(c => c.title === 'Testigos de Jehová' && c.soon) &&
-      cards.some(c => /Judaizantes/.test(c.title || '') && c.soon),
+      cards.some(c => c.title === 'Testigos de Jehová' && c.soon),
     cards.filter(c => c.title).map(c => `${c.title}:${c.cta || 'soon'}`).join(' | ')
   );
   await home.close();
@@ -443,7 +458,7 @@ try {
       cards: document.querySelectorAll('.scj-index__card').length,
       progressBar: Boolean(document.querySelector('.scj-progress-bar')),
       specimenRef: document.querySelector('.scj-specimen__top strong')?.textContent || '',
-      altHref: document.querySelector('.scj-lang-switch')?.getAttribute('href') || '',
+      altHref: document.querySelector('a.scj-lang-pill[href]')?.getAttribute('href') || '',
       doctrinaHref: document.querySelector('a[href*="/en/apologetics/shincheonji/doctrine"]')?.getAttribute('href') || '',
       mainText: document.querySelector('main#main')?.textContent || '',
       over: document.documentElement.scrollWidth - window.innerWidth
@@ -472,7 +487,7 @@ try {
       return {
         q: document.querySelectorAll('.scj-q').length,
         hasFaqEn: /"FAQPage"/.test(ld) && /"inLanguage":"en"/.test(ld),
-        altHref: document.querySelector('.scj-lang-switch')?.getAttribute('href') || '',
+        altHref: document.querySelector('a.scj-lang-pill[href]')?.getAttribute('href') || '',
         over: document.documentElement.scrollWidth - window.innerWidth
       };
     });
@@ -491,7 +506,7 @@ try {
     const enDocDom = await pEn.evaluate(() => ({
       partes: document.querySelectorAll('#scj-panel-doctrina .scj-parte').length,
       citas: document.querySelectorAll('#scj-panel-doctrina .scj-lee').length,
-      altHref: document.querySelector('.scj-lang-switch')?.getAttribute('href') || '',
+      altHref: document.querySelector('a.scj-lang-pill[href]')?.getAttribute('href') || '',
       over: document.documentElement.scrollWidth - window.innerWidth
     }));
     check(
@@ -505,6 +520,139 @@ try {
       `${enDocDom.partes} parts · ${enDocDom.citas} quotes · alt=${enDocDom.altHref} · ${enDocDom.over}px`
     );
     await pEn.close();
+
+    // -------------------- Judaizantes --------------------
+    const pJud = await browser.newPage();
+    await pJud.setViewport({ width: w, height: h, isMobile: w < 800, hasTouch: w < 800 });
+    const judErr = [];
+    pJud.on('pageerror', e => judErr.push(e.message));
+
+    const resJudHub = await pJud.goto(`${BASE}/apologetica/judaizantes/`, { waitUntil: 'networkidle2', timeout: 60000 });
+    await pJud.waitForSelector('.scj-index__card', { timeout: 30000 });
+    const judHub = await pJud.evaluate(() => ({
+      h1: document.querySelector('h1')?.textContent.replace(/\s+/g, ' ').trim(),
+      cards: document.querySelectorAll('.scj-index__card').length,
+      specimenRef: document.querySelector('.scj-specimen__top strong')?.textContent || '',
+      doctrinaHref: document.querySelector('a[href*="/apologetica/judaizantes/doctrina"]')?.getAttribute('href') || '',
+      over: document.documentElement.scrollWidth - window.innerWidth
+    }));
+    check(
+      `judaizantes ${w}px: hub Folio (10 bloques, muestra Hebreos 8:6-13, enlace tratado)`,
+      resJudHub?.status() < 400 &&
+        /Judaizantes/.test(judHub.h1 || '') &&
+        judHub.cards === 10 &&
+        /Hebreos 8:6-13/.test(judHub.specimenRef) &&
+        judHub.doctrinaHref.includes('/apologetica/judaizantes/doctrina') &&
+        judHub.over <= 1,
+      `${judHub.cards} bloques · ${judHub.specimenRef} · ${judHub.over}px`
+    );
+
+    const resJudB1 = await pJud.goto(`${BASE}/apologetica/judaizantes/preguntas/i/`, { waitUntil: 'networkidle2', timeout: 60000 });
+    await pJud.waitForSelector('.scj-q', { timeout: 30000 });
+    const judB1 = await pJud.evaluate(() => {
+      const ld = [...document.querySelectorAll('script[type="application/ld+json"]')].map(s => s.textContent).join('\n');
+      return {
+        q: document.querySelectorAll('.scj-q').length,
+        marks: document.querySelectorAll('.scj-q mark').length,
+        hasFaq: /"FAQPage"/.test(ld),
+        over: document.documentElement.scrollWidth - window.innerWidth
+      };
+    });
+    check(
+      `judaizantes ${w}px: /preguntas/i/ (10 preguntas, claves resaltadas, FAQPage)`,
+      resJudB1?.status() < 400 &&
+        judB1.q === 10 &&
+        judB1.marks >= 10 &&
+        judB1.hasFaq &&
+        judB1.over <= 1,
+      `${judB1.q} preg · ${judB1.marks} marcas · FAQPage=${judB1.hasFaq} · ${judB1.over}px`
+    );
+
+    const resJudDoc = await pJud.goto(`${BASE}/apologetica/judaizantes/doctrina/`, { waitUntil: 'networkidle2', timeout: 60000 });
+    await pJud.waitForSelector('.tr-cap-card', { timeout: 30000 });
+    const judDoc = await pJud.evaluate(() => ({
+      caps: document.querySelectorAll('.tr-cap-card').length,
+      witnesses: document.querySelectorAll('.chamber__seat').length,
+      over: document.documentElement.scrollWidth - window.innerWidth
+    }));
+    check(
+      `judaizantes ${w}px: /doctrina/ (portada tratado 6 capítulos + testigos)`,
+      resJudDoc?.status() < 400 &&
+        judDoc.caps === 6 &&
+        judDoc.witnesses >= 1 &&
+        judDoc.over <= 1,
+      `${judDoc.caps} capítulos · testigos=${judDoc.witnesses} · ${judDoc.over}px`
+    );
+
+    const resJudCap = await pJud.goto(`${BASE}/apologetica/judaizantes/doctrina/anatomia-raices-hebreas/`, {
+      waitUntil: 'networkidle2',
+      timeout: 60000
+    });
+    await pJud.waitForSelector('.tr-aid', { timeout: 30000 });
+    const judCap = await pJud.evaluate(() => ({
+      brefs: document.querySelectorAll('button.tr-bref').length,
+      quotes: document.querySelectorAll('.witness-quote-card').length,
+      aid: Boolean(document.querySelector('.tr-aid')),
+      over: document.documentElement.scrollWidth - window.innerWidth
+    }));
+    check(
+      `judaizantes ${w}px: capítulo Folio (diagrama Motion, citas .tr-bref, tarjetas testigo)`,
+      resJudCap?.status() < 400 &&
+        judCap.aid &&
+        judCap.brefs >= 5 &&
+        judCap.quotes >= 1 &&
+        judCap.over <= 1 &&
+        judErr.length === 0,
+      `brefs=${judCap.brefs} · witnessCards=${judCap.quotes} · err=${judErr.length} · ${judCap.over}px`
+    );
+    await pJud.close();
+
+    // -------------------- Tratado Shincheonji (6 capítulos + trípticos) --------------------
+    const pScjt = await browser.newPage();
+    await pScjt.setViewport({ width: w, height: h, isMobile: w < 800, hasTouch: w < 800 });
+    const scjtErr = [];
+    pScjt.on('pageerror', e => scjtErr.push(e.message));
+
+    const resScjtIdx = await pScjt.goto(`${BASE}/apologetica/shincheonji/tratado/`, {
+      waitUntil: 'networkidle2',
+      timeout: 60000
+    });
+    await pScjt.waitForSelector('.tr-cap-card', { timeout: 30000 });
+    const scjtIdx = await pScjt.evaluate(() => ({
+      caps: document.querySelectorAll('.tr-cap-card').length,
+      witnesses: document.querySelectorAll('.chamber__seat').length,
+      over: document.documentElement.scrollWidth - window.innerWidth
+    }));
+    check(
+      `shincheonji-tratado ${w}px: /tratado/ (portada Folio 6 capítulos + testigos)`,
+      resScjtIdx?.status() < 400 && scjtIdx.caps === 6 && scjtIdx.witnesses >= 1 && scjtIdx.over <= 1,
+      `${scjtIdx.caps} capítulos · testigos=${scjtIdx.witnesses} · ${scjtIdx.over}px`
+    );
+
+    const resScjtCap = await pScjt.goto(`${BASE}/apologetica/shincheonji/tratado/guia-pastoral-y-tripticos-imprimibles/`, {
+      waitUntil: 'networkidle2',
+      timeout: 60000
+    });
+    await pScjt.waitForSelector('.scjt-print-btn', { timeout: 30000 });
+    const scjtCap = await pScjt.evaluate(() => ({
+      brefs: document.querySelectorAll('button.tr-bref').length,
+      quotes: document.querySelectorAll('.witness-quote-card').length,
+      panels: document.querySelectorAll('.scjt-screen-preview .scjt-panel').length,
+      printBtn: Boolean(document.querySelector('.scjt-print-btn')),
+      over: document.documentElement.scrollWidth - window.innerWidth
+    }));
+    check(
+      `shincheonji-tratado ${w}px: Cap. VI (estación de trípticos, citas .tr-bref, tarjetas testigo)`,
+      resScjtCap?.status() < 400 &&
+        scjtCap.printBtn &&
+        scjtCap.panels === 3 &&
+        scjtCap.brefs >= 5 &&
+        scjtCap.quotes >= 1 &&
+        scjtCap.over <= 1 &&
+        scjtErr.length === 0,
+      `panels=${scjtCap.panels} · brefs=${scjtCap.brefs} · witnessCards=${scjtCap.quotes} · err=${scjtErr.length} · ${scjtCap.over}px`
+    );
+    await pScjt.close();
   }
 } finally {
   await browser.close();

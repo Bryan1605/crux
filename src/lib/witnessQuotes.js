@@ -33,11 +33,11 @@ const AUTHOR_RULES = [
   },
   {
     id: 'ireneo',
-    match: /\b(?:ireneo(?:\s+de\s+lyon)?|contra\s+las\s+herej[ií]as|adversus\s+haereses|adv\.\s*haer\.)\b/i
+    match: /\b(?:ireneo(?:\s+de\s+lyon)?|contra\s+(?:las\s+)?herej[ií]as|adversus\s+haereses|adv\.\s*haer\.)\b/i
   },
   {
     id: 'tertuliano',
-    match: /\b(?:tertuliano|apologeticum|de\s+pudicitia|adversus\s+judaeos|adv\.\s*jud\.)\b/i
+    match: /\b(?:tertuliano|apologeticum|de\s+pudicitia|adversus\s+judaeos|adv\.\s*jud\.|de\s+praescriptione|prescripci[oó]n)\b/i
   },
   {
     id: 'eusebio',
@@ -49,7 +49,7 @@ const AUTHOR_RULES = [
   },
   {
     id: 'agustin',
-    match: /\b(?:agust[ií]n(?:\s+de\s+hipona)?|contra\s+fausto|in\s+psal\.)\b/i
+    match: /\b(?:agust[ií]n(?:\s+de\s+hipona)?|contra\s+fausto|de\s+civitate\s+dei|in\s+psal\.)\b/i
   },
   {
     id: 'josefo',

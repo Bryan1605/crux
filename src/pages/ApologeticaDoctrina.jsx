@@ -140,7 +140,7 @@ function Patristica({ patristica }) {
                   {c.nota && c.enBiblia ? ' ' : ''}
                   {c.enBiblia && (
                     <>
-                      Fuente: <Link to="/biblia">Biblia Patrística</Link>.
+                      Fuente: <Link to="/biblia/">Biblia Patrística</Link>.
                     </>
                   )}
                 </figcaption>

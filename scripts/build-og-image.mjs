@@ -92,6 +92,7 @@ function kickerForRoute(route) {
   if (p === '/exegesis') return 'CODEX SINAITICUS FRENTE A LA NTV';
   if (p === '/concilios') return 'HISTORIA DE LA IGLESIA';
   if (p.startsWith('/concilios/')) return 'CONCILIOS DE LA IGLESIA';
+  if (p.startsWith('/tratados/')) return 'TRATADO EXEGÉTICO';
   if (p === '/temas') return 'MAPA DE TEMAS';
   if (p.startsWith('/series/')) return 'SERIE DE ESTUDIO';
   if (p === '/videos') return 'VIDEOS';

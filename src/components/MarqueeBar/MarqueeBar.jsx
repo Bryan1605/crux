@@ -72,35 +72,33 @@ export default function MarqueeBar() {
   const run = `${phrase}${separator}`;
   const visible = enabled && !closed && phrase.length > 0;
 
-  // Reserva inmediata de altura en el DOM para evitar CLS en el primer paint.
+  // Reserva inmediata de altura en el DOM para evitar CLS y redistribución forzada.
   useLayoutEffect(() => {
     if (!visible) {
+      document.body.classList.add('marquee-closed');
+      document.body.classList.remove('has-marquee');
       document.body.style.paddingTop = '';
       document.documentElement.style.removeProperty('--marquee-h');
       return undefined;
     }
 
-    const syncHeight = () => {
-      const h = barRef.current?.offsetHeight || BAR_HEIGHT;
-      document.body.style.paddingTop = `${h}px`;
-      document.documentElement.style.setProperty('--marquee-h', `${h}px`);
-    };
-
-    syncHeight();
-    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(syncHeight) : null;
-    if (ro && barRef.current) ro.observe(barRef.current);
+    document.body.classList.remove('marquee-closed');
+    document.body.classList.add('has-marquee');
+    document.body.style.paddingTop = `${BAR_HEIGHT}px`;
+    document.documentElement.style.setProperty('--marquee-h', `${BAR_HEIGHT}px`);
 
     return () => {
-      ro?.disconnect();
+      document.body.classList.remove('has-marquee');
       document.body.style.paddingTop = '';
       document.documentElement.style.removeProperty('--marquee-h');
     };
   }, [visible]);
 
-  // Mide una única unidad e iguala ambas mitades del carril sin huecos negros.
-  useLayoutEffect(() => {
+  // Mide una única unidad fuera del commit inicial para evitar forced reflow.
+  useEffect(() => {
     if (!visible) return undefined;
 
+    let rafId = 0;
     const measure = () => {
       const vp = viewportRef.current;
       const probe = probeRef.current;
@@ -117,12 +115,20 @@ export default function MarqueeBar() {
       setDurationSec(prev => (prev === nextDuration ? prev : nextDuration));
     };
 
-    measure();
-    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(measure) : null;
-    if (ro && viewportRef.current) ro.observe(viewportRef.current);
-    if (document.fonts?.ready) document.fonts.ready.then(measure).catch(() => {});
+    const scheduleMeasure = () => {
+      if (rafId) cancelAnimationFrame(rafId);
+      rafId = requestAnimationFrame(measure);
+    };
 
-    return () => ro?.disconnect();
+    scheduleMeasure();
+    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(scheduleMeasure) : null;
+    if (ro && viewportRef.current) ro.observe(viewportRef.current);
+    if (document.fonts?.ready) document.fonts.ready.then(scheduleMeasure).catch(() => {});
+
+    return () => {
+      if (rafId) cancelAnimationFrame(rafId);
+      ro?.disconnect();
+    };
   }, [visible, run, speed]);
 
   if (!visible) return null;

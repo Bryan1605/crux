@@ -270,16 +270,36 @@ export function buildSearchIndex(contentDir, index = buildIndex(contentDir)) {
             return fs.existsSync(df) ? JSON.parse(fs.readFileSync(df, 'utf8')) : null;
           })()
         : null;
+      const monIndex = f.doctrinaMonografiaDir
+        ? (() => {
+            const mf = path.join(contentDir, '..', 'public', f.doctrinaMonografiaDir, 'index.json');
+            return fs.existsSync(mf) ? JSON.parse(fs.readFileSync(mf, 'utf8'))?.monograph || null : null;
+          })()
+        : null;
+      const tratIndex = f.tratadoMonografiaDir
+        ? (() => {
+            const tf = path.join(contentDir, '..', 'public', f.tratadoMonografiaDir, 'index.json');
+            return fs.existsSync(tf) ? JSON.parse(fs.readFileSync(tf, 'utf8'))?.monograph || null : null;
+          })()
+        : null;
       const bloques = Array.isArray(preg?.bloques) ? preg.bloques : [];
       const totalPreguntas = bloques.reduce((acc, b) => acc + (b.preguntas?.length || 0), 0);
       const partesDoctrina = Array.isArray(doctrina?.partes) ? doctrina.partes.length : 0;
+      const capsMonografia = Array.isArray(monIndex?.chapters) ? monIndex.chapters.length : 0;
+      const capsTratado = Array.isArray(tratIndex?.chapters) ? tratIndex.chapters.length : 0;
       const { title, desc, tags = [], extra = [] } = f.search;
       items.push({
         tipo: 'apologetica',
         id: f.slug,
         href: f.path,
         title,
-        sub: `${totalPreguntas} preguntas · ${bloques.length} bloques${partesDoctrina ? ` · ${partesDoctrina} secciones doctrinales` : ''}`,
+        sub: `${totalPreguntas} preguntas · ${bloques.length} bloques${
+          partesDoctrina
+            ? ` · ${partesDoctrina} secciones doctrinales`
+            : capsMonografia
+              ? ` · tratado de ${capsMonografia} capítulos`
+              : ''
+        }${capsTratado ? ` · tratado de ${capsTratado} capítulos` : ''}`,
         desc,
         tags,
         fold: haystack([
@@ -289,7 +309,9 @@ export function buildSearchIndex(contentDir, index = buildIndex(contentDir)) {
           ...tags,
           ...bloques.map(b => b.titulo),
           ...(doctrina?.libro ? [doctrina.libro.autor, doctrina.libro.titulo] : []),
-          ...(doctrina?.partes || []).map(p => p.titulo)
+          ...(doctrina?.partes || []).map(p => p.titulo),
+          ...(monIndex?.chapters || []).flatMap(c => [c.title, c.subtitle, c.thesis]),
+          ...(tratIndex?.chapters || []).flatMap(c => [c.title, c.subtitle, c.thesis])
         ])
       });
     } catch {

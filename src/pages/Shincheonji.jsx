@@ -4,15 +4,16 @@ import data from '../../content/apologetica/shincheonji-preguntas.json';
 import clavesData from '../../content/apologetica/shincheonji-claves.json';
 import doctrina from '../../content/apologetica/shincheonji-doctrina.json';
 import ApologeticaFasciculo from './ApologeticaFasciculo';
+import ShincheonjiTratado from './ShincheonjiTratado';
 
 /*
- * «100 preguntas, solo con la Biblia» (/apologetica/shincheonji).
- * Los datos salen del wiki con `scripts/import-shincheonji.mjs`.
+ * «100 preguntas, solo con la Biblia» (/apologetica/shincheonji)
+ * + Dossier de 63 citas (/doctrina/) + Tratado integral en 6 capítulos (/tratado/).
  */
 const COPY = {
   eyebrow: 'Para miembros y estudiantes de Shincheonji',
-  h1Line1: '100 preguntas a Shincheonji,',
-  h1Line2: 'solo con la Biblia',
+  h1Line1: '100 preguntas a Shincheonji',
+  h1Line2: 'respondidas solo con la Biblia',
   lead:
     'Shincheonji invita a un examen público de 100 preguntas sobre el Apocalipsis. Aquí tienes otras 100, y se responden de una sola manera: leyendo el versículo. Lo tienes delante, en el griego en que se escribió y en español, para que lo compruebes tú.',
   step1: 'Son 100, en 10 temas. No hace falta hacerlas todas: elige un tema y ve despacio.',
@@ -35,16 +36,32 @@ const COPY = {
   )
 };
 
+const TRATADO_EXTRA = {
+  to: '/apologetica/shincheonji/tratado/',
+  heroCta: 'Tratado apologético (6 capítulos + trípticos)',
+  chip: 'Tratado integral y trípticos →',
+  title: 'Tratado apologético integral y 2 trípticos imprimibles',
+  summary:
+    'Refutación sistemática en 6 capítulos con la historia coreana real (1957–1984), el desmonte hebreo de Isaías 34:16, los paralelos patrísticos con Montano y Cerinto, Apocalipsis desde el Preterismo Parcial y François Turrettini, más 2 trípticos listos para imprimir.',
+  bannerCta: 'Abrir tratado de 6 capítulos →',
+  fichaTo: '/estudio/06-apologetica--shincheonji/',
+  fichaCta: 'Leer guía clara en palabras simples →'
+};
+
 export default function Shincheonji({ routeMode = 'auto' }) {
-  const { bloque } = useParams();
+  const { bloque, capSlug } = useParams();
+  if (routeMode === 'tratado') {
+    return <ShincheonjiTratado capSlug={capSlug || ''} />;
+  }
   return (
     <ApologeticaFasciculo
       slug="shincheonji"
       data={data}
       clavesData={clavesData}
       doctrina={doctrina}
+      tratadoExtra={TRATADO_EXTRA}
       copy={COPY}
-      altLang={{ label: 'Read in English', to: '/en/apologetics/shincheonji' }}
+      altLang={{ label: 'Read in English', to: '/en/apologetics/shincheonji/' }}
       splitMode
       bloqueParam={bloque || ''}
       doctrinaRoute={routeMode === 'doctrina'}

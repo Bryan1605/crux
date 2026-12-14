@@ -1,3 +1,7 @@
+body.has-marquee:not(.marquee-closed) {
+  padding-top: var(--marquee-h, 34px);
+}
+
 .marquee-bar {
   position: fixed;
   left: 0;

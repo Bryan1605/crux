@@ -104,9 +104,10 @@ function renderApoloDesc(desc) {
     .map((part, i) => (part === 'Codex Sinaiticus' || part === 'ex cathedra' ? <em key={i}>{part}</em> : part));
 }
 
-function useCrossAnchor(heroRef, stageRef) {
+function useCrossAnchor(heroRef, stageRef, enabled = false) {
   const [anchor, setAnchor] = useState({ x: 0.45, restY: 0, z: 16 });
   useEffect(() => {
+    if (!enabled) return undefined;
     const hero = heroRef.current;
     if (!hero || typeof ResizeObserver === 'undefined') return undefined;
     const measure = () => {
@@ -122,7 +123,7 @@ function useCrossAnchor(heroRef, stageRef) {
     const ro = new ResizeObserver(measure);
     ro.observe(hero);
     return () => ro.disconnect();
-  }, [heroRef, stageRef]);
+  }, [heroRef, stageRef, enabled]);
   return anchor;
 }
 
@@ -138,7 +139,7 @@ export default function Home() {
   );
   const heroRef = useRef(null);
   const stageRef = useRef(null);
-  const cross = useCrossAnchor(heroRef, stageRef);
+  const cross = useCrossAnchor(heroRef, stageRef, showCross);
 
   useSeo({ title: site.seo.title, description: site.seo.description });
   const jsonLd = useMemo(() => pageGraphSchema({ site, autor }), [site]);
@@ -148,12 +149,14 @@ export default function Home() {
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (!isDesktop || reduced) return undefined;
 
-    if (typeof window.requestIdleCallback === 'function') {
-      const id = window.requestIdleCallback(() => setShowCross(true));
-      return () => window.cancelIdleCallback(id);
+    const activate = () => setShowCross(true);
+    const events = ['pointermove', 'pointerdown', 'keydown', 'scroll'];
+    for (const ev of events) {
+      window.addEventListener(ev, activate, { once: true, passive: true });
     }
-    const timer = window.setTimeout(() => setShowCross(true), 150);
-    return () => window.clearTimeout(timer);
+    return () => {
+      for (const ev of events) window.removeEventListener(ev, activate);
+    };
   }, []);
 
   const onBuscar = event => {
@@ -168,10 +171,15 @@ export default function Home() {
 
       {/* 1. Hero editorial + Cruz 3D interactiva */}
       <section className="hero" aria-labelledby="hero-title" ref={heroRef}>
-        <div
+        <img
           className="hero__bg"
+          src={assetUrl('/img/banners/herobanner4-nicodemo.webp')}
+          alt=""
           aria-hidden="true"
-          style={{ backgroundImage: `url(${assetUrl('/img/banners/herobanner4-nicodemo.webp')})` }}
+          width="1440"
+          height="810"
+          fetchPriority="high"
+          decoding="sync"
         />
         <div className="hero__cross" aria-hidden="true">
           {showCross && (
@@ -283,8 +291,13 @@ export default function Home() {
                 <div className="teo-vol__media">
                   <img
                     src={assetUrl(tomo.cover)}
+                    srcSet={`${assetUrl(tomo.cover.replace(/\.webp$/, '-sm.webp'))} 760w, ${assetUrl(tomo.cover)} 1100w`}
+                    sizes="(max-width: 720px) 92vw, 560px"
                     alt={`Portada de ${tomo.shortLabel}: ${tomo.title}`.slice(0, 125)}
+                    width="760"
+                    height="428"
                     loading="lazy"
+                    decoding="async"
                   />
                 </div>
                 <div className="teo-vol__body">
@@ -530,6 +543,16 @@ export default function Home() {
               {APOLOGETICA_EXAMS.map(item =>
                 item.href ? (
                   <article className="apolo-card apolo-card--active" key={item.id}>
+                    {item.cover && (
+                      <figure className="apolo-card__media">
+                        <img
+                          src={assetUrl(item.cover)}
+                          alt={(item.coverAlt || `Ilustración editorial de ${item.nombre}`).slice(0, 125)}
+                          loading="lazy"
+                          decoding="async"
+                        />
+                      </figure>
+                    )}
                     <div className="apolo-card__top">
                       <span className="apolo-card__status">
                         <span className="apolo-card__dot" aria-hidden="true" />
@@ -583,9 +606,15 @@ export default function Home() {
 
             <div className="apolo-bar">
               <p className="apolo-bar__text">
-                ¿Buscas un cotejo bíblico sobre otro movimiento?{' '}
-                <strong>Publicamos nuevos cuestionarios periódicamente.</strong>
+                ¿Buscas definir el fundamento ético del Nuevo Pacto?{' '}
+                <strong>Lee el tratado extenso sobre La Ley de Cristo (6 capítulos) o su guía práctica cotidiana.</strong>
               </p>
+              <Link className="apolo-bar__link" to="/tratados/ley-de-cristo/">
+                Abrir Tratado: La Ley de Cristo <Flecha />
+              </Link>
+              <Link className="apolo-bar__link" to="/estudio/04-doctrinas--la-ley-de-cristo/">
+                Versión fácil y cotidiana <Flecha />
+              </Link>
               <Link className="apolo-bar__link" to="/estudio/?cat=06-apologetica">
                 Explorar estudios de apologética <Flecha />
               </Link>

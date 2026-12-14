@@ -1,0 +1,142 @@
+{
+  "_nota": "Palabras clave resaltadas en cada versículo de /apologetica/judaizantes. Cada frase de «es» aparece literalmente en la NTV y cada frase de «grc» coincide con la secuencia griega del Codex Sinaiticus (salvo en pasajes del AT/NT sin texto en el manuscrito). Verificado automáticamente por build-apologetica.mjs y vite.config.js.",
+  "claves": {
+    "1": [{ "ref": "Éxodo 19:5-6", "es": ["si me obedecen y cumplen mi pacto", "transmitir a los hijos de Israel"] }],
+    "2": [{ "ref": "Deuteronomio 5:2-3", "es": ["no hizo ese pacto con nuestros antepasados sino con nosotros"] }],
+    "3": [{ "ref": "Jeremías 31:31-34", "es": ["haré un nuevo pacto", "no será como el que hice con sus antepasados"], "grc": ["διαθηκην", "ου κατα την διαθην ην διεθεμη"] }],
+    "4": [{ "ref": "Mateo 5:17-18", "es": ["vine para cumplir sus propósitos", "hasta que su propósito se cumpla"], "grc": ["πληρωϲαι", "εωϲ αν παντα γενηται"] }],
+    "5": [{ "ref": "Lucas 16:16", "es": ["Hasta el tiempo de Juan el Bautista", "ahora se predica la Buena Noticia"], "grc": ["μεχρι ϊωαννου", "η βαϲιλεια του θυ ευαγγελιζεται"] }],
+    "6": [{ "ref": "Juan 1:17", "es": ["la ley fue dada por medio de Moisés", "vinieron por medio de Jesucristo"], "grc": ["ο νομοϲ δια μωϋϲεωϲ εδοθη", "η χαριϲ και η αληθια δια ιυ εγενετο"] }],
+    "7": [{ "ref": "Romanos 10:4", "es": ["Cristo ya cumplió el propósito por el cual se entregó la ley"], "grc": ["τελοϲ γαρ νομου χϲ"] }],
+    "8": [{ "ref": "2 Corintios 3:6-11", "es": ["con leyes grabadas en piedra", "ya estaba desvaneciéndose", "ha sido reemplazado"], "grc": ["εν γραμμαϲιν εντετυπωμενη λιθοιϲ", "το καταργουμενον"] }],
+    "9": [{ "ref": "Gálatas 3:17-19", "es": ["cuatrocientos treinta años más tarde", "durara sólo hasta la llegada del Hijo prometido"], "grc": ["αχριϲ ου ελθη το ϲπερμα ω επηγγελται"] }],
+    "10": [{ "ref": "Hebreos 8:6-13", "es": ["no será como el que hice con sus antepasados", "ha hecho obsoleto al primero, el cual ha caducado y pronto desaparecerá"], "grc": ["πεπαλαιωκε την πρωτην", "εγγυϲ αφανιϲμου"] }],
+    "11": [{ "ref": "Hebreos 7:11-12", "es": ["si se cambia el sacerdocio, también es necesario cambiar la ley para permitirlo"], "grc": ["μετατιθεμενηϲ γαρ τηϲ ϊερωϲυνηϲ εξ αναγκηϲ και νομου μεταθεϲιϲ γινεται"] }],
+    "12": [{ "ref": "Hebreos 7:18-19", "es": ["el antiguo requisito del sacerdocio quedó anulado", "la ley nunca perfeccionó nada"], "grc": ["αθετηϲιϲ μεν γαρ γινεται προαγουϲηϲ εντοληϲ", "ουδεν γαρ ετελειωϲεν ο νομοϲ"] }],
+    "13": [{ "ref": "Hebreos 9:9-10", "es": ["ordenanzas externas que permanecieron vigentes sólo hasta que se estableció un sistema mejor"], "grc": ["δικαιωματα ϲαρκοϲ μεχρι καιρου διορθωϲεωϲ επικειμενα"] }],
+    "14": [{ "ref": "Hebreos 10:1-10", "es": ["Él anula el primer pacto para que el segundo entre en vigencia"], "grc": ["αναιρει το πρωτο ϊνα το δευτερον ϲτηϲη"] }],
+    "15": [{ "ref": "Gálatas 6:2", "es": ["obedezcan de esa manera la ley de Cristo"], "grc": ["αναπληρωϲατε τον νομον του χυ"] }],
+    "16": [{ "ref": "1 Corintios 9:20-21", "es": ["no estoy sujeto a la ley", "vivo independiente de esa ley", "obedezco la ley de Cristo"], "grc": ["μη ων αυτοϲ ϋπο νομον", "εννομοϲ χυ"] }],
+    "17": [{ "ref": "Juan 13:34", "es": ["un nuevo mandamiento", "Tal como yo los he amado"], "grc": ["εντολην καινην διδωμι υμιν", "καθωϲ ηγαπηϲα υμαϲ"] }],
+    "18": [{ "ref": "Romanos 8:2-4", "es": ["se cumpliera totalmente la exigencia justa de la ley"], "grc": ["το δικαιωμα του νομου πληρωθη εν ημιν"] }],
+    "19": [
+      { "ref": "Santiago 1:25", "es": ["la ley perfecta que te hace libre"], "grc": ["νομον τελειον τον τηϲ ελευθεριαϲ"] },
+      { "ref": "Santiago 2:8-12", "es": ["la ley suprema", "serán juzgados por la ley que los hace libres"], "grc": ["νομον τελιται βαϲιλικον", "δια νομου ελευθεριαϲ μελλοντεϲ κρινεϲθαι"] }
+    ],
+    "20": [{ "ref": "1 Juan 3:23-24", "es": ["creer en el nombre de su Hijo, Jesucristo, y amarnos unos a otros"], "grc": ["πιϲτευωμεν τω ονοματι του υυ αυτου ιυ χυ και αγαπωμεν αλληλουϲ"] }],
+    "21": [{ "ref": "Gálatas 1:6-9", "es": ["Están siguiendo un evangelio diferente", "que esa persona sea maldita"], "grc": ["ειϲ ετερο ευαγγελιον", "αναθεμα εϲτω"] }],
+    "22": [{ "ref": "Gálatas 2:3-5", "es": ["ni siquiera exigieron que mi compañero Tito se circuncidara", "no nos doblegamos ante ellos ni por un solo instante"], "grc": ["ουδε τιτοϲ ο ϲυν εμοι ελλην ω ηναγκαϲθη περιτμηθηναι", "ουδε προϲ ωραν ειξαμεν"] }],
+    "23": [{ "ref": "Gálatas 2:11-16", "es": ["dejaste a un lado las leyes judías y vives como un gentil", "no porque hayamos obedecido la ley"], "grc": ["εθνικωϲ και ουχ ιουδαϊκωϲ ζηϲ", "τα εθνη αναγκαζειϲ ϊουδαϊζειν", "ου δικαιουται ανθρωποϲ εξ εργων νομου"] }],
+    "24": [{ "ref": "Gálatas 2:21", "es": ["si cumplir la ley pudiera hacernos justos ante Dios, entonces no habría sido necesario que Cristo muriera"], "grc": ["ει γαρ δια νομου δικαιοϲυνη αρα χϲ δωρεαν απεθανεν"] }],
+    "25": [{ "ref": "Gálatas 3:1-5", "es": ["recibieron al Espíritu Santo por obedecer la ley de Moisés", "¿por qué ahora tratan de ser perfectos mediante sus propios esfuerzos?"], "grc": ["εξ εργων νομου το πνα ελαβετε η εξ ακοηϲ πιϲτεωϲ", "εναρξαμενοι πνι νυν ϲαρκι επιτελειϲθαι"] }],
+    "26": [{ "ref": "Gálatas 3:10-13", "es": ["Maldito es todo el que no cumple ni obedece cada uno de los mandatos", "Cristo nos ha rescatado de la maldición dictada en la ley"], "grc": ["επικαταρατοϲ παϲ οϲ ουκ εμμενει παϲιν τοιϲ γεγραμμενοιϲ εν τω βιβλιω του νομου", "χϲ ημαϲ εξηγοραϲεν εκ τηϲ καταραϲ του νομου"] }],
+    "27": [{ "ref": "Gálatas 3:23-25", "es": ["la ley fue nuestra tutora hasta que vino Cristo", "ya no necesitamos que la ley sea nuestra tutora"], "grc": ["ο νομοϲ παιδαγωγοϲ ημων γεγονεν ειϲ χν", "ουκετι υπο παιδαγωγον εϲμεν"] }],
+    "28": [{ "ref": "Gálatas 4:9-11", "es": ["convertirse otra vez en esclavos", "cumplir con ciertos días o meses, estaciones o años"], "grc": ["ημεραϲ παρατηρειϲθε και μηναϲ και καιρουϲ και ενιαυτουϲ"] }],
+    "29": [{ "ref": "Gálatas 4:21-31", "es": ["Agar, representa el monte Sinaí", "Echa fuera a la esclava y a su hijo"], "grc": ["απο ορουϲ ϲινα ειϲ δουλιαν γεννωϲα ητιϲ εϲτιν αγαρ", "εκβαλε την παιδιϲκην και τον υϊον αυτηϲ"] }],
+    "30": [{ "ref": "Gálatas 5:1-6", "es": ["si dependen de la circuncisión para hacerse justos ante Dios, entonces Cristo no les servirá de nada", "están obligados a obedecer cada una de las ordenanzas de la ley de Moisés"], "grc": ["οφιλετηϲ εϲτιν ολον τον νομον ποιηϲαι", "τηϲ χαριτοϲ εξεπεϲατε"] }],
+    "31": [{ "ref": "Hechos 15:1-2", "es": ["A menos que se circunciden como exige la ley de Moisés, no podrán ser salvos"], "grc": ["εα μη περιτμηθητε τω εθνι τω μωϋϲεωϲ ου δυναϲθαι ϲωθηναι"] }],
+    "32": [{ "ref": "Hechos 15:5", "es": ["Los convertidos gentiles deben ser circuncidados y hay que exigirles que sigan la ley de Moisés"], "grc": ["δει περιτεμνειν αυτουϲ παραγγελλιν τε τηριν τον νομο μωυϲεωϲ"] }],
+    "33": [{ "ref": "Hechos 15:7-11", "es": ["un yugo que ni nosotros ni nuestros antepasados pudimos llevar", "por la gracia no merecida que proviene del Señor Jesús"], "grc": ["ον ουτε οι πατερεϲ ημω ουτε ημιϲ ϊϲχυϲαμεν βαϲταϲαι"] }],
+    "34": [{ "ref": "Hechos 15:14-18", "es": ["para tomar de entre ellos un pueblo para sí mismo", "todos los gentiles, todos los que he llamado para que sean míos"], "grc": ["λαβιν εξ εθνων λαον τω ονοματι αυτου", "παντα τα εθνη εφ ουϲ επικεκληται το ονομα μου επ αυτουϲ"] }],
+    "35": [{ "ref": "Hechos 15:19-21", "es": ["no debemos ponerles obstáculos a los gentiles que se convierten a Dios", "Pues esas leyes de Moisés se han predicado"], "grc": ["μη παρενοχλειν τοιϲ απο των εθνων επιϲτρεφουϲιν επι τον θν", "μωυϲηϲ γαρ εκ γενεων αρχαιων"] }],
+    "36": [{ "ref": "Hechos 15:24", "es": ["nosotros no los enviamos"], "grc": ["οιϲ ου διεϲτιλαμεθα"] }],
+    "37": [{ "ref": "Hechos 15:28-29", "es": ["no imponer sobre ustedes una carga mayor que estos pocos requisitos"], "grc": ["μηδεν πλεον επιτιθεϲθαι ϋμιν βαροϲ πλην τουτων επαναγκαιϲ"] }],
+    "38": [
+      { "ref": "Hechos 16:4", "es": ["las decisiones tomadas por los apóstoles y los ancianos de Jerusalén"], "grc": ["τα δογματα τα κεκριμενα ϋπο των αποϲτολων και πρεϲβυτερων"] },
+      { "ref": "Hechos 21:25", "es": ["En cuanto a los creyentes gentiles, ellos deben hacer lo que ya les dijimos en una carta"], "grc": ["περι δε των πεπιϲτευκοτων εθνων ημειϲ επεϲτιλαμε"] }
+    ],
+    "39": [
+      { "ref": "Hechos 15:20", "es": ["alimentos ofrecidos a ídolos, de inmoralidad sexual, de comer carne de animales estrangulados y de consumir sangre"], "grc": ["των αλιϲγηματων τω ειδωλων και τηϲ πορνιαϲ και του πνικτου και του αιματοϲ"] },
+      { "ref": "Levítico 17:8-13", "es": ["israelita de nacimiento o extranjero que viva entre ustedes"] },
+      { "ref": "Levítico 18:26", "es": ["aplicable tanto para los israelitas de nacimiento como para los extranjeros que viven entre ustedes"] }
+    ],
+    "40": [
+      { "ref": "Éxodo 12:48-49", "es": ["que primero se circunciden todos sus varones", "Esta instrucción se aplica a todos, tanto a israelitas de nacimiento como a extranjeros"] },
+      { "ref": "Números 15:15-16", "es": ["están sujetos a los mismos decretos", "Las mismas instrucciones y ordenanzas se aplicarán"] }
+    ],
+    "41": [{ "ref": "Éxodo 31:13-17", "es": ["el día de descanso es una señal del pacto entre ustedes y yo de generación en generación", "señal perpetua de mi pacto con el pueblo de Israel"] }],
+    "42": [{ "ref": "Deuteronomio 5:12-15", "es": ["fuiste esclavo en Egipto", "te ordenó descansar el séptimo día"] }],
+    "43": [{ "ref": "Mateo 12:1-8", "es": ["los sacerdotes de turno en el templo pueden trabajar en el día de descanso", "el Hijo del Hombre es Señor, ¡incluso del día de descanso!"], "grc": ["το ϲαββατον βεβηλουϲιν και αναιτιοι ειϲιν", "κϲ γαρ εϲτιν του ϲαββατου ο υϲ του ανου"] }],
+    "44": [{ "ref": "Juan 5:16-18", "es": ["Mi Padre siempre trabaja, y yo también"], "grc": ["ο πατηρ μου εωϲ αρτι εργαζετε καγω εργαζομαι"] }],
+    "45": [{ "ref": "Hechos 20:7", "es": ["El primer día de la semana", "para participar de la Cena del Señor"], "grc": ["εν δε τη μια των ϲαββατων"] }],
+    "46": [{ "ref": "1 Corintios 16:1-2", "es": ["El primer día de cada semana"], "grc": ["κατα μιαν ϲαββατω"] }],
+    "47": [{ "ref": "Romanos 14:5-6", "es": ["un día es más sagrado que otro", "todos los días son iguales", "Cada uno debería estar plenamente convencido"], "grc": ["κρινει ημεραν παρ ημεραν", "κρινει παϲαν ημεραν", "πληροφοριϲθω"] }],
+    "48": [{ "ref": "Colosenses 2:16-17", "es": ["no permitan que nadie los condene", "los días de descanso", "sólo sombras de la realidad que vendrá"], "grc": ["μη ουν τιϲ ϋμαϲ κρινετω", "η ϲαββατων", "α εϲτιν ϲκια των μελλοντω το δε ϲωμα του χυ"] }],
+    "49": [{ "ref": "Hebreos 4:8-10", "es": ["hay un descanso especial en espera para el pueblo de Dios", "han descansado de su trabajo"], "grc": ["κατεπαυϲεν απο τω εργων αυτου"] }],
+    "50": [{ "ref": "Apocalipsis 1:10", "es": ["el día del Señor"], "grc": ["εν τη κυριακη ημερα"] }],
+    "51": [{ "ref": "Levítico 11:44-47", "es": ["sé santo porque yo soy santo", "lo que es impuro y lo que es puro"] }],
+    "52": [{ "ref": "Deuteronomio 14:21", "es": ["puedes dárselo a algún extranjero que viva en tu ciudad o vendérselo a un desconocido"] }],
+    "53": [
+      { "ref": "Marcos 7:15", "es": ["Lo que entra en el cuerpo no es lo que los contamina"], "grc": ["ουδεν εϲτιν εξωθεν του ανου ειϲπορευομενον"] },
+      { "ref": "Marcos 7:18-19", "es": ["declaró que toda clase de comida es aceptable a los ojos de Dios"], "grc": ["καθαριζων παντα τα βρωματα"] }
+    ],
+    "54": [{ "ref": "Hechos 10:9-16", "es": ["Levántate, Pedro; mátalos y come de ellos", "No llames a algo impuro si Dios lo ha hecho limpio"], "grc": ["αναϲταϲ πετρε θυϲον και φαγε", "α ο θϲ εκαθαριϲεν ϲυ μη κοινου"] }],
+    "55": [{ "ref": "Hechos 10:28", "es": ["ya no debo pensar que alguien es impuro o inmundo"], "grc": ["μηδενα κοινον η ακαθαρτον λεγειν αν θρωπον"] }],
+    "56": [{ "ref": "Romanos 14:2-3", "es": ["comer de todo", "no deben menospreciar", "no deben juzgar"], "grc": ["ο εϲθιων τον μη εϲθιοντα μη εξουθενιτω"] }],
+    "57": [
+      { "ref": "Romanos 14:14", "es": ["ningún alimento en sí mismo está mal"], "grc": ["ουδεν κοινον δι εαυτου"] },
+      { "ref": "Romanos 14:20", "es": ["todos los alimentos están permitidos"], "grc": ["παντα μεν καθαρα"] }
+    ],
+    "58": [
+      { "ref": "1 Corintios 8:8", "es": ["no podemos obtener la aprobación de Dios por lo que comemos"], "grc": ["βρωμα δε υμαϲ ου παραϲτηϲει τω θω"] },
+      { "ref": "1 Corintios 10:25-27", "es": ["pueden comer cualquier carne que se venda en el mercado sin preguntar nada"], "grc": ["μηδεν ανακρινοντεϲ δια την ϲυνϊδηϲιν"] }
+    ],
+    "59": [{ "ref": "Colosenses 2:20-23", "es": ["No toques esto! ¡No pruebes eso! ¡No te acerques a aquello!", "simples enseñanzas humanas"], "grc": ["μη αψη μηδε γευϲη μηδε θιγηϲ", "κατα τα ενταλματα και διδαϲκαλιαϲ τω ανθρωπων"] }],
+    "60": [{ "ref": "1 Timoteo 4:1-5", "es": ["todo lo que Dios creó es bueno, no deberíamos rechazar nada, sino recibirlo con gratitud"], "grc": ["παν κτιϲμα θυ καλον και ουδεν αποβλητον"] }],
+    "61": [{ "ref": "Levítico 23:1-4", "es": ["instrucciones al pueblo de Israel", "estos son los festivales establecidos por el SEÑOR"] }],
+    "62": [{ "ref": "Deuteronomio 16:16", "es": ["todo hombre de Israel deberá celebrar estos tres festivales", "en el lugar que él elija"] }],
+    "63": [{ "ref": "1 Corintios 5:7-8", "es": ["Cristo, nuestro Cordero Pascual, ha sido sacrificado por nosotros", "nuevo pan de sinceridad y verdad"], "grc": ["το παϲχα ημων ετυθη χϲ"] }],
+    "64": [{ "ref": "1 Corintios 11:23-26", "es": ["Esta copa es el nuevo pacto entre Dios y su pueblo", "todas las veces que la beban", "cada vez que coman este pan y beban de esta copa"], "grc": ["η καινη διαθηκη εϲτιν εν τω εμω αιματι", "οϲακιϲ εαν πινητε"] }],
+    "65": [
+      { "ref": "Isaías 66:22-23", "es": ["mis cielos nuevos y mi tierra nueva", "semana tras semana y mes tras mes"] },
+      { "ref": "Zacarías 14:16", "es": ["subirán a Jerusalén cada año", "para celebrar el Festival de las Enramadas"] }
+    ],
+    "66": [{ "ref": "Mateo 24:20", "es": ["que la huída no sea en invierno o en día de descanso"], "grc": ["η φυγη ϋμων χιμωνοϲ μηδε ϲαββατω"] }],
+    "67": [{ "ref": "Hebreos 9:1-12", "es": ["entró en el Lugar Santísimo una sola vez y para siempre, y aseguró nuestra redención eterna"], "grc": ["ειϲηλθεν ειϲ τα αγια εφαπαξ ειϲ τα αγια αιωνιαν λυτρωϲιν ευραμενοϲ"] }],
+    "68": [{ "ref": "Hebreos 10:1", "es": ["era sólo una sombra", "nunca pudieron limpiar por completo a quienes venían a adorar"], "grc": ["ϲκιαν γαρ εχων ο νομοϲ των μελλοντων αγαθω"] }],
+    "69": [{ "ref": "Juan 4:21-24", "es": ["no tendrá importancia si se adora al Padre en este monte o en Jerusalén", "adorarán al Padre en espíritu y en verdad"], "grc": ["προϲκυνηϲουϲιν τω πατρι εν πνι και αληθεια"] }],
+    "70": [{ "ref": "Isaías 1:13-14", "es": ["Odio sus celebraciones de luna nueva y sus festivales anuales; son una carga para mí"], "grc": ["ταϲ νουμινιαϲ ϋμων και τα ϲαββατα", "ταϲ εορταϲ ϋμων μιϲι η ψυχη μου"] }],
+    "71": [{ "ref": "Mateo 1:21", "es": ["lo llamarás Jesús, porque él salvará a su pueblo de sus pecados"], "grc": ["καλεϲειϲ το ονομα αυτου ιν αυτοϲ γαρ ϲωϲι τον λαον αυτου"] }],
+    "72": [{ "ref": "Lucas 1:31", "es": ["le pondrás por nombre Jesús"], "grc": ["καλεϲειϲ το ονομα αυτου ιν"] }],
+    "73": [{ "ref": "Hechos 4:10-12", "es": ["el poderoso nombre de Jesucristo de Nazaret", "Dios no ha dado ningún otro nombre bajo el cielo, mediante el cual podamos ser salvos"], "grc": ["εν τω ονοματι ιυ χυ του ναζοραιου", "ουδε γαρ ετερον ονομα εϲτιν ϋπο τον ουρανον"] }],
+    "74": [{ "ref": "Filipenses 2:9-11", "es": ["toda lengua confiese que Jesucristo es el Señor"], "grc": ["παϲα γλωϲϲα εξομολογηϲητε οτι κϲ ιϲ χϲ"] }],
+    "75": [{ "ref": "Romanos 10:9-13", "es": ["confiesas con tu boca que Jesús es el Señor", "todo el que invoque el nombre del SEÑOR será salvo"], "grc": ["ομολογηϲηϲ εν τω ϲτοματι ϲου κν ιν", "παϲ γαρ οϲ αν επικαλεϲηται το ονομα κυ ϲωθηϲεται"] }],
+    "76": [{ "ref": "Hechos 2:5-11", "es": ["hablar en nuestro propio idioma acerca de las cosas maravillosas que Dios ha hecho"], "grc": ["ακουομεν λαλουτων αυτων ταιϲ ημετεραιϲ γλωϲϲαιϲ τα μεγαλεια του θυ"] }],
+    "77": [{ "ref": "Juan 19:20", "es": ["el letrero estaba escrito en hebreo, en latín y en griego"] }],
+    "78": [{ "ref": "2 Timoteo 3:16", "es": ["Toda la Escritura es inspirada por Dios"], "grc": ["παϲα γραφη θεοπνευϲτοϲ"] }],
+    "79": [{ "ref": "1 Corintios 14:9-11", "es": ["Si hablan a la gente con palabras que no entienden", "soy un extranjero para el que lo habla"], "grc": ["εα μη ευϲημον λογο δωτε πωϲ γνωϲθηϲεται το λαλουμενον"] }],
+    "80": [
+      { "ref": "Apocalipsis 1:8", "es": ["Yo soy el Alfa y la Omega"], "grc": ["εγω ειμι το αλφα και εγω και το ω"] },
+      { "ref": "Apocalipsis 22:20", "es": ["¡Amén! ¡Ven, Señor Jesús!"], "grc": ["ερχου κε ιηυ"] }
+    ],
+    "81": [{ "ref": "Efesios 2:11-16", "es": ["unió a judíos y a gentiles en un solo pueblo", "al poner fin al sistema de leyes de mandamientos y ordenanzas"], "grc": ["ο ποιηϲαϲ τα αμφοτερα εν", "τον νομο των εντολων εν δογμαϲιν καταργηϲαϲ", "ειϲ ενα καινον ανθρωπον"] }],
+    "82": [{ "ref": "Efesios 2:19-22", "es": ["ya no son unos desconocidos ni extranjeros. Son ciudadanos junto con todo el pueblo santo", "formando un templo santo para el Señor"], "grc": ["ϲυνπολιται των αγιων και οικειοι του θυ", "ειϲ ναον αγιον ε κω"] }],
+    "83": [{ "ref": "Efesios 3:6", "es": ["Ambos pueblos forman parte del mismo cuerpo"], "grc": ["ειναι τα εθνη ϲυνκληρονομα και ϲυνϲωμα"] }],
+    "84": [{ "ref": "Romanos 2:28-29", "es": ["No, un verdadero judío es aquel que tiene el corazón recto", "La verdadera circuncisión no consiste meramente en obedecer la letra de la ley"], "grc": ["αλλ ο εν τω κρυπτω ϊουδαιοϲ και περιτομη καρδιαϲ εν πνι ου γραμματι"] }],
+    "85": [{ "ref": "Romanos 9:6-8", "es": ["no todos los que nacen en la nación de Israel son en verdad miembros del pueblo de Dios", "Sólo los hijos de la promesa son considerados hijos de Abraham"], "grc": ["ου γαρ παντεϲ οι εξ ιηλ ουτοι ιηλ", "τα τεκνα τηϲ επαγγελιαϲ λογιζεται ειϲ ϲπερμα"] }],
+    "86": [{ "ref": "Romanos 11:17-26", "es": ["ustedes, los gentiles, que eran ramas de un olivo silvestre, fueron injertados", "hasta que se complete el número de gentiles que aceptarán a Cristo"], "grc": ["ϲυ δε αγριελεοϲ ω ενεκεντριϲθηϲ εν αυτοιϲ", "αχριϲ ου το πληρωμα των εθνω ειϲελθη"] }],
+    "87": [{ "ref": "Gálatas 3:26-29", "es": ["Ya no hay judío ni gentil, esclavo ni libre", "todos ustedes son uno en Cristo Jesús", "ahora que pertenecen a Cristo, son verdaderos hijos de Abraham"], "grc": ["ουκ ενι ϊουδαιοϲ ουδε ελλην", "ει δε ϋμειϲ χυ αρα του αβρααμ ϲπερμα εϲτε"] }],
+    "88": [{ "ref": "Gálatas 6:15-16", "es": ["Lo que importa es que hayamos sido transformados en una creación nueva", "ellos son el nuevo pueblo de Dios"], "grc": ["αλλα καινη κτιϲιϲ", "επι τον ιηλ του θυ"] }],
+    "89": [{ "ref": "1 Pedro 2:9-10", "es": ["son un pueblo elegido. Son sacerdotes del Rey, una nación santa", "ahora son pueblo de Dios"], "grc": ["γενοϲ εκλεκτον βαϲιλιον ϊερατευμα εθνοϲ αγιον", "νυν δε λαοϲ θυ"] }],
+    "90": [
+      { "ref": "Ezequiel 37:15-24", "es": ["ya no estarán divididos en dos naciones o en dos reinos", "tendrán un solo pastor"] },
+      { "ref": "Esdras 6:17", "es": ["ofrenda por el pecado de las doce tribus de Israel"] }
+    ],
+    "91": [
+      { "ref": "Hechos 16:3", "es": ["Por respeto a los judíos de la región, dispuso que Timoteo se circuncidara"], "grc": ["περιετεμεν αυτον δια τουϲ ϊουδαιουϲ τουϲ ονταϲ εν τοιϲ τοποιϲ εκινοιϲ"] },
+      { "ref": "Gálatas 2:3", "es": ["ni siquiera exigieron que mi compañero Tito se circuncidara, a pesar de que era griego"], "grc": ["αλλ ουδε τιτοϲ ο ϲυν εμοι ελλην ω ηναγκαϲθη περιτμηθηναι"] }
+    ],
+    "92": [
+      { "ref": "Hechos 18:18", "es": ["se rapó la cabeza según la costumbre judía en señal de haber cumplido un voto"], "grc": ["κειραμενοϲ εν κενχραιαιϲ την κεφαλην ειχεν γαρ ευχην"] },
+      { "ref": "Hechos 21:20-26", "es": ["En cuanto a los creyentes gentiles, ellos deben hacer lo que ya les dijimos en una carta"], "grc": ["περι δε των πεπιϲτευκοτων εθνων ημειϲ επεϲτιλαμε"] }
+    ],
+    "93": [{ "ref": "1 Corintios 9:19-22", "es": ["A pesar de que no estoy sujeto a la ley, me sujetaba a ella para poder llevar a Cristo", "vivo independiente de esa ley", "obedezco la ley de Cristo"], "grc": ["μη ων αυτοϲ ϋπο νομον", "εννομοϲ χυ", "γεγονα παντα ινα παντωϲ τιναϲ ϲωϲω"] }],
+    "94": [{ "ref": "Romanos 14:1-4", "es": ["Acepten a los creyentes que son débiles en la fe y no discutan", "Dios los ha aceptado"], "grc": ["τον δε αϲθενουντα τη πιϲτι προϲλαμβανεϲθε μη ειϲ διακριϲειϲ διαλογιϲμων"] }],
+    "95": [{ "ref": "Romanos 14:22-23", "es": ["mantenlo entre tú y Dios", "Benditos son los que no se sienten culpables"], "grc": ["ϲυ πιϲτιν ην εχειϲ κατα ϲεαυτον εχε"] }],
+    "96": [{ "ref": "Colosenses 2:8", "es": ["filosofías huecas y disparates elocuentes", "y no de Cristo"], "grc": ["δια τηϲ φιλοϲοφιαϲ και κενηϲ απατηϲ", "και ου κατα χν"] }],
+    "97": [{ "ref": "Colosenses 2:18-19", "es": ["no están unidos a Cristo, la cabeza del cuerpo"], "grc": ["και ου κρατων την κεφαλην"] }],
+    "98": [{ "ref": "1 Timoteo 1:3-7", "es": ["debates interminables sobre mitos y linajes espirituales", "maestros de la ley de Moisés, pero no tienen ni idea de lo que están diciendo"], "grc": ["μηδε προϲεχειν μυθοιϲ και γενεαλογιαιϲ απεραντοιϲ", "θελοντεϲ ειναι νομοδιδαϲκαλοι"] }],
+    "99": [{ "ref": "Tito 1:10-14", "es": ["especialmente a los que insisten en que es necesario circuncidarse para ser salvo", "dejar de prestar atención a mitos judíos"], "grc": ["μαλιϲτα οι εκ τηϲ περιτομηϲ", "μη προϲεχοντεϲ ϊουδαϊκοιϲ μυθοιϲ"] }],
+    "100": [{ "ref": "Tito 3:9", "es": ["peleas acerca de la obediencia a las leyes judías. Todo esto es inútil y una pérdida de tiempo"], "grc": ["μαχαϲ νομικαϲ περιιϲταϲο ειϲιν γαρ ανωφελιϲ και ματαιοι"] }]
+  }
+}

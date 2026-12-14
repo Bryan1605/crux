@@ -81,3 +81,11 @@ Una pregunta legítima entre estudiantes de la Escritura concierne a la vigencia
 * **Robertson, Archibald Thomas:** *Word Pictures in the New Testament* (*Imágenes verbales en el Nuevo Testamento*), vol. III: *Acts* (cap. 15).
 * **Swain, Scott (Ligonier Ministries):** Estudios teológicos y expositivos sobre el Concilio de Jerusalén y Gálatas 2.
 * **Williams, Logan:** «The Stomach Purifies All Foods: Jesus’ Anatomical Argument in Mark 7.18–19», *New Testament Studies* 70 (2024), pp. 371–391.
+
+---
+
+### Recursos conectados en Crux Estudios
+
+* [100 preguntas a los Judaizantes y Raíces Hebreas solo con la Biblia](/apologetica/judaizantes/) — Diez bloques temáticos con el Codex Sinaiticus frente a la NTV.
+* [Tratado doctrinal frente a Raíces Hebreas (6 capítulos)](/apologetica/judaizantes/doctrina/) — Análisis completo de fuentes hispanas, Nombre Sagrado, Dos Casas y sábado.
+* [Tratado Exegético: La Ley de Cristo](/tratados/ley-de-cristo/) — Morfología y sintaxis de Gálatas 6:2 y 1 Corintios 9:21.

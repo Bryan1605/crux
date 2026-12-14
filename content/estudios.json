@@ -26,7 +26,7 @@
       "label": "Doctrinas",
       "short": "Sistematización bíblica",
       "orden": 4,
-      "count": 7
+      "count": 8
     },
     {
       "id": "05-estudios",
@@ -2637,6 +2637,37 @@
       "number": "82"
     },
     {
+      "slug": "04-doctrinas--la-ley-de-cristo",
+      "title": "La Ley de Cristo en Palabras Claras",
+      "h1Busqueda": "Qué es la Ley de Cristo y cómo explicarla de forma sencilla y bíblica",
+      "seoTitle": "Qué es la Ley de Cristo: explicación clara y bíblica | Crux",
+      "category": "04-doctrinas",
+      "categoryLabel": "Doctrinas",
+      "categoryShort": "Sistematización bíblica",
+      "subcategory": "",
+      "description": "Explicación clara y cotidiana de qué es la Ley de Cristo: en qué se diferencia de la Ley de Moisés, el amor como regla del Nuevo Pacto y dudas de hoy.",
+      "portada": "",
+      "passage": "Gálatas 6:2",
+      "tags": [
+        "ley-de-cristo",
+        "nuevo-pacto",
+        "etica-cristiana",
+        "galatas",
+        "evangelio"
+      ],
+      "aliases": [
+        "Ley de Jesús",
+        "Ética cristiana",
+        "Libertad en Cristo"
+      ],
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "minutes": 10,
+      "citations": 50,
+      "sections": 7,
+      "number": ""
+    },
+    {
       "slug": "04-doctrinas--la-muerte-que-produce-el-pecado",
       "title": "La muerte que produce el pecado (Santiago 1:14-16)",
       "h1Busqueda": "Qué significa que el pecado produce muerte según la Biblia",
@@ -2910,7 +2941,7 @@
       ],
       "published": "2026-08-30",
       "updated": "2026-12-14",
-      "minutes": 46,
+      "minutes": 47,
       "citations": 307,
       "sections": 14,
       "number": ""
@@ -3162,7 +3193,7 @@
       "categoryShort": "Defensa de la fe y sectas",
       "subcategory": "Refutaciones bíblicas",
       "description": "Guía explicativa y mapa de las 50 secciones de Anticristo Demostrado de Francisco Turrettini, sus 5 claves exegéticas y su valor apologético en Crux.",
-      "portada": "/img/biblioteca/portada-turrettini.webp",
+      "portada": "/img/estudios/categorias/turrettini-resumen-banner.webp",
       "passage": "2 Tesalonicenses 2:3-8",
       "tags": [
         "apologetica",
@@ -3212,20 +3243,22 @@
     },
     {
       "slug": "06-apologetica--shincheonji",
-      "title": "Shincheonji — Historia, Herencia Doctrinal y Guía de Estudio",
-      "h1Busqueda": "Shincheonji analizado con la Biblia: preguntas clave y refutación",
-      "seoTitle": "",
+      "title": "Shincheonji Explicado en Palabras Claras",
+      "h1Busqueda": "Qué es Shincheonji, cómo capta y cómo responderle con la Biblia abierta",
+      "seoTitle": "Qué es Shincheonji: guía clara, señales de alerta y Biblia | Crux",
       "category": "06-apologetica",
       "categoryLabel": "Apologética",
       "categoryShort": "Defensa de la fe y sectas",
-      "subcategory": "",
-      "description": "Qué es Shincheonji, quién es Lee Man-hee, su origen coreano de 1984 y guía completa hacia las 100 preguntas bíblicas y análisis doctrinales.",
-      "portada": "",
-      "passage": "Mateo 24:23-27",
+      "subcategory": "Refutaciones bíblicas",
+      "description": "Guía clara y bíblica sobre Shincheonji y Lee Man-hee: siete señales de alerta, Isaías 34:16, el Consolador, Apocalipsis y enlaces al tratado y 100 preguntas.",
+      "portada": "/img/apologetica/shincheonji.webp",
+      "passage": "Juan 14:16-26",
       "tags": [
         "apologetica/secta",
         "doctrina/herejia",
-        "shincheonji/indice"
+        "shincheonji/indice",
+        "parabolas",
+        "apocalipsis"
       ],
       "aliases": [
         "Shincheonji",
@@ -3234,10 +3267,10 @@
         "Nuevo Cielo y Nueva Tierra"
       ],
       "published": "2026-07-26",
-      "updated": "2026-12-06",
-      "minutes": 3,
-      "citations": 6,
-      "sections": 5,
+      "updated": "2026-12-14",
+      "minutes": 12,
+      "citations": 40,
+      "sections": 7,
       "number": ""
     },
     {

@@ -19,6 +19,7 @@ import {
   TurrettiniSyllogismTree,
   TwoAgesMap
 } from '../components/StudyVisualMaps/StudyVisualMaps';
+import { LeyDeCristoAnalogias } from '../components/TratadoMotionAids/TratadoMotionAids';
 import BibleCta from '../components/BibleCta';
 import { witnessesForIds } from '../data/conciliosWitnesses';
 import { studyBySlug, STUDIES, STUDY_CATEGORIES } from '../data/estudios';
@@ -58,9 +59,17 @@ const SUBCATEGORY_COVER_MAP = {
 };
 
 const CATEGORY_BANNER_MAP = {
+  '04-doctrinas': '/img/estudios/categorias/doctrinas-banner.webp',
   '10-apocalipsis': '/img/estudios/categorias/apocalipsis-banner.webp',
   '09-parabolas': '/img/estudios/categorias/parabolas-banner.webp',
   '07-herramientas': '/img/estudios/categorias/herramientas-banner.webp'
+};
+
+const STUDY_COVER_MAP = {
+  '04-doctrinas--la-ley-de-cristo': '/img/tratados/ley-de-cristo.webp',
+  '06-apologetica--judaizantes': '/img/apologetica/judaizantes.webp',
+  '06-apologetica--shincheonji': '/img/apologetica/shincheonji.webp',
+  '06-apologetica--resumen-disputacion-septima-turrettini': '/img/estudios/categorias/turrettini-resumen-banner.webp'
 };
 
 const SECTION_KIND_LABELS = {
@@ -121,6 +130,7 @@ function slugifyHeading(text) {
 function resolveHeroImage(study) {
   if (!study) return null;
   if (study.portada) return assetUrl(study.portada);
+  if (STUDY_COVER_MAP[study.slug]) return assetUrl(STUDY_COVER_MAP[study.slug]);
   if (CATEGORY_BANNER_MAP[study.category]) {
     return assetUrl(CATEGORY_BANNER_MAP[study.category]);
   }
@@ -624,6 +634,7 @@ export default function EstudioDetalle() {
               </header>
 
               {isTurrettiniSummary && <TurrettiniSyllogismTree />}
+              {slug === '04-doctrinas--la-ley-de-cristo' && <LeyDeCristoAnalogias />}
               {isEschatologyStudy && !isTurrettiniSummary && (
                 <TwoAgesMap activePhase={twoAgesPhase} compact />
               )}

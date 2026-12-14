@@ -44,7 +44,15 @@ function headFor(route, { origin }) {
   const lang = route.lang || 'es';
   const isMirror = Boolean(process.env.BASE_PATH && process.env.BASE_PATH !== '/');
   const robots = !isMirror && route.indexable ? 'index, follow' : 'noindex, follow';
+  const basePrefix = (process.env.BASE_PATH || '/').replace(/\/$/, '');
   const tags = [
+    ...(route.path === '/'
+      ? [
+          `<link rel="preload" as="image" href="${escapeHtml(
+            `${basePrefix}/img/banners/herobanner4-nicodemo.webp`
+          )}" fetchpriority="high" />`
+        ]
+      : []),
     `<link rel="canonical" href="${escapeHtml(url)}" />`,
     ...(route.alternates || []).map(a => {
       const href = `${origin}${a.path === '/' ? '/' : `${a.path}/`}`;
@@ -148,6 +156,7 @@ function headFor(route, { origin }) {
 
 function rootHtmlFor(route) {
   if (route.prerenderHtml) return route.prerenderHtml;
+  if (typeof route.prerenderFn === 'function') return route.prerenderFn();
   if (route.prerenderFile) {
     const file = path.join(process.cwd(), 'public', route.prerenderFile.replace(/^\//, ''));
     if (fs.existsSync(file)) {
@@ -169,8 +178,10 @@ function htmlFor(shell, route, options) {
     `<meta name="description" content="${escapeHtml(route.description)}" />`
   );
   const withHead = withDescription.replace('</head>', `  ${headFor(route, options)}\n  </head>`);
+  const withBodyClass =
+    route.lang === 'en' ? withHead : withHead.replace('<body>', '<body class="has-marquee">');
   const body = rootHtmlFor(route);
-  return body ? withHead.replace('<div id="root"></div>', `<div id="root">${body}</div>`) : withHead;
+  return body ? withBodyClass.replace('<div id="root"></div>', `<div id="root">${body}</div>`) : withBodyClass;
 }
 
 export default function prerender({ origin = SITE_URL } = {}) {
@@ -186,6 +197,7 @@ export default function prerender({ origin = SITE_URL } = {}) {
 
       const shell = fs.readFileSync(shellFile, 'utf8');
       let files = 0;
+      let withBody = 0;
 
       for (const route of siteRoutes()) {
         const html = htmlFor(shell, route, { origin });
@@ -193,10 +205,11 @@ export default function prerender({ origin = SITE_URL } = {}) {
         fs.mkdirSync(dir, { recursive: true });
         fs.writeFileSync(path.join(dir, 'index.html'), html);
         files += 1;
+        if (!html.includes('<div id="root"></div>')) withBody += 1;
       }
 
       // eslint-disable-next-line no-console
-      console.log(`\n  prerender: ${files} rutas con su propio HTML (canonical + og)\n`);
+      console.log(`\n  prerender: ${files} rutas con su propio HTML (${withBody} con contenido semántico)\n`);
     }
   };
 }

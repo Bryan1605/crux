@@ -6,7 +6,7 @@ description: "Guía explicativa y mapa de las 50 secciones de Anticristo Demostr
 category: "06-apologetica"
 subcategory: "Refutaciones bíblicas"
 passage: "2 Tesalonicenses 2:3-8"
-portada: "/img/biblioteca/portada-turrettini.webp"
+portada: "/img/estudios/categorias/turrettini-resumen-banner.webp"
 tags: ["apologetica", "reforma", "escatologia"]
 aliases: ["Antichristi demonstratio", "Disputatio Septima"]
 published: "2026-12-06"

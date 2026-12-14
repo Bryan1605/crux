@@ -40,20 +40,29 @@ export const APOLOGETICA_FASCICULOS = [
     preguntasFile: 'shincheonji-preguntas.json',
     clavesFile: 'shincheonji-claves.json',
     doctrinaFile: 'shincheonji-doctrina.json',
+    tratadoSegment: 'tratado',
+    tratadoMonografiaDir: 'textos/apologetica/shincheonji',
     bilingualDoctrina: true,
     expectedCount: 100,
     expectedBlocks: 10,
+    cover: '/img/apologetica/shincheonji.webp',
+    coverAlt: 'Códice griego abierto junto a siete candeleros de oro frente a una falsa puerta en penumbra',
     published: '2026-11-10',
-    updated: '2026-11-10',
+    updated: '2026-12-14',
     seo: () => ({
-      title: 'Shincheonji: 100 preguntas respondidas solo con la Biblia',
+      title: '100 preguntas a Shincheonji respondidas solo con la Biblia',
       description:
-        'Para miembros y estudiantes de Shincheonji: 100 preguntas que se responden leyendo el versículo, en el griego del Codex Sinaiticus y en español, sin recortes.'
+        '100 preguntas a Shincheonji respondidas solo con la Biblia: cada versículo en griego del Codex Sinaiticus y en español (NTV), sin recortes, en 10 temas.'
     }),
     doctrinaSeo: {
       title: '¿Qué cree Shincheonji? Doctrina de Lee Man-hee y la Biblia | Crux',
       description:
         'Análisis documental de lo que enseña Shincheonji: 9 temas y 63 citas literales de The Creation of Heaven and Earth de Lee Man-hee contrastadas con la Biblia.'
+    },
+    tratadoSeo: {
+      title: 'Tratado apologético sobre Shincheonji: 6 capítulos y trípticos | Crux',
+      description:
+        'Tratado apologético de 6 capítulos frente a Shincheonji: historia, Isaías 34:16, Paráclito, Apocalipsis, Patrística, Turrettini y 2 trípticos imprimibles.'
     },
     search: {
       title: 'Shincheonji — 100 preguntas, solo con la Biblia',
@@ -83,6 +92,8 @@ export const APOLOGETICA_FASCICULOS = [
     bilingualDoctrina: false,
     expectedCount: 100,
     expectedBlocks: 10,
+    cover: '/img/apologetica/adventismo.webp',
+    coverAlt: 'Santuario celestial luminoso con un único altar dorado frente a reloj de arena roto y tablas en sombra',
     published: '2026-11-22',
     updated: '2026-11-22',
     seo: () => ({
@@ -145,6 +156,8 @@ export const APOLOGETICA_FASCICULOS = [
     bilingualDoctrina: false,
     expectedCount: 60,
     expectedBlocks: 7,
+    cover: '/img/apologetica/dispensacionalismo.webp',
+    coverAlt: 'Dos pilares unidos por un único arco dorado sobre las ruinas del templo herodiano del año 70 d. C.',
     published: '2026-11-20',
     updated: '2026-11-20',
     seo: () => ({
@@ -186,6 +199,74 @@ export const APOLOGETICA_FASCICULOS = [
         'reverso del pentecostes'
       ]
     }
+  },
+  {
+    slug: 'judaizantes',
+    routeSlug: 'judaizantes',
+    lang: 'es',
+    path: '/apologetica/judaizantes',
+    questionsSegment: 'preguntas',
+    doctrineSegment: 'doctrina',
+    splitMode: true,
+    movementName: 'Judaizantes y Raíces Hebreas',
+    movementPreposition: 'a los Judaizantes',
+    transShort: 'la NTV',
+    transColShort: 'NTV',
+    doctrinaTitle: '¿Qué enseñan los Judaizantes y Raíces Hebreas?',
+    docSourceLabel: 'Fuentes HRM · Patrística · Torá',
+    specimenQuestion: 10,
+    preguntasFile: 'judaizantes-preguntas.json',
+    clavesFile: 'judaizantes-claves.json',
+    doctrinaMonografiaDir: 'textos/apologetica/judaizantes',
+    bilingualDoctrina: false,
+    expectedCount: 100,
+    expectedBlocks: 10,
+    cover: '/img/apologetica/judaizantes.webp',
+    coverAlt: 'Rollo antiguo de la Torá en sombra junto a un códice griego iluminado del Nuevo Pacto y el Decreto apostólico',
+    published: '2026-12-14',
+    updated: '2026-12-14',
+    seo: () => ({
+      title: 'Judaizantes y Raíces Hebreas: 100 preguntas con la Biblia',
+      description:
+        'Para creyentes en Raíces Hebreas y judaizantes: 100 preguntas en 10 bloques con Codex Sinaiticus y NTV, más tratado doctrinal de 6 capítulos con fuentes.'
+    }),
+    doctrinaSeo: {
+      title: '¿Qué enseñan los Judaizantes y Raíces Hebreas? | Crux',
+      description:
+        'Tratado apologético de 6 capítulos frente a Raíces Hebreas: Torá, Hechos 15, sábado, dieta, Nombre Sagrado y Dos Casas con Codex Sinaiticus y patrística.'
+    },
+    search: {
+      title: 'Judaizantes y Raíces Hebreas — 100 preguntas y tratado doctrinal',
+      desc: '100 preguntas en 10 bloques con el Codex Sinaiticus y la NTV más tratado doctrinal en 6 capítulos sobre Torá y Ley de Cristo, Hechos 15, sábado, fiestas, kashrut, Nombre Sagrado, Dos Casas y Romanos 14.',
+      tags: [
+        'judaizantes',
+        'raíces hebreas',
+        'apologética',
+        'hechos 15',
+        'gálatas',
+        'nombre sagrado',
+        'ley de cristo',
+        'codex sinaiticus'
+      ],
+      extra: [
+        'hebrew roots',
+        'torah observante',
+        'dos casas',
+        'efrain',
+        'kashrut',
+        'shabat',
+        'moadim',
+        'yeshua',
+        'yahshua',
+        'dan ben avraham',
+        'sefer hashub',
+        'derej hashem',
+        'cabala',
+        'guematria',
+        'pablo observante',
+        'hebreos 7 12'
+      ]
+    }
   }
 ];
 
@@ -211,17 +292,19 @@ export const APOLOGETICA_FASCICULOS_EN = [
     bilingualDoctrina: false,
     expectedCount: 100,
     expectedBlocks: 10,
+    cover: '/img/apologetica/shincheonji.webp',
+    coverAlt: 'Open Greek codex beside seven golden lampstands facing a false closed door in shadows',
     published: '2026-12-01',
-    updated: '2026-12-01',
+    updated: '2026-12-14',
     ogImage: '/img/og/shincheonji-en.jpg',
     seo: () => ({
-      title: 'Shincheonji: 100 questions answered only with the Bible',
+      title: '100 Questions for Shincheonji Answered Only with the Bible',
       description:
-        'For Shincheonji members and Bible students: 100 questions answered by reading the verse in Codex Sinaiticus Greek and WEB, plus 63 quotes from Lee Man-hee.',
+        '100 questions for Shincheonji answered only with the Bible: Codex Sinaiticus Greek and WEB verses side by side, plus 63 quotes from Lee Man-hee.',
       ogImage: '/img/og/shincheonji-en.jpg',
       type: 'article',
       published: '2026-12-01',
-      updated: '2026-12-01'
+      updated: '2026-12-14'
     }),
     doctrinaSeo: {
       title: 'What Does Shincheonji Believe? Lee Man-hee & the Bible | Crux',
@@ -249,8 +332,19 @@ export function fasciculoBloqueSeo(fascOrSlug, bloque) {
   const desde = bloque?.desde ?? 1;
   const hasta = bloque?.hasta ?? 10;
   const total = f.expectedCount || 100;
+  const queryPrefix =
+    f.lang === 'en' ? `${total} Questions ${f.movementPreposition}` : `${total} preguntas ${f.movementPreposition}`;
+  const prefTitle = `${queryPrefix} · ${id}. ${titulo}`;
+  const midTitle = `${id}. ${titulo} — ${queryPrefix}`;
   const rawTitle = `${f.movementName} · ${id}. ${titulo} (${desde}–${hasta})`;
-  const title = rawTitle.length <= 64 ? rawTitle : `${id}. ${titulo} (${desde}–${hasta}) — ${f.movementName}`;
+  const title =
+    prefTitle.length <= 64
+      ? prefTitle
+      : midTitle.length <= 68
+        ? midTitle
+        : rawTitle.length <= 68
+          ? rawTitle
+          : `${id}. ${titulo} (${desde}–${hasta}) — ${f.movementName}`;
 
   const candidatos =
     f.lang === 'en'
@@ -277,6 +371,36 @@ export function fasciculoDoctrinaSeo(fascOrSlug) {
   return {
     ...f.doctrinaSeo,
     path: `${f.path}/${f.doctrineSegment}`
+  };
+}
+
+export function fasciculoDoctrinaCapSeo(fascOrSlug, cap, brand = 'Crux') {
+  const f = resolveFasciculo(fascOrSlug);
+  const title = `${cap.code}: ${cap.shortTitle || cap.title} — ${f.movementName} | ${brand}`;
+  return {
+    title,
+    description: cap.description || cap.thesis || f.doctrinaSeo?.description || '',
+    path: `${f.path}/${f.doctrineSegment}/${cap.urlSlug}`
+  };
+}
+
+export function fasciculoTratadoSeo(fascOrSlug) {
+  const f = resolveFasciculo(fascOrSlug);
+  const seg = f.tratadoSegment || 'tratado';
+  return {
+    ...f.tratadoSeo,
+    path: `${f.path}/${seg}`
+  };
+}
+
+export function fasciculoTratadoCapSeo(fascOrSlug, cap, brand = 'Crux') {
+  const f = resolveFasciculo(fascOrSlug);
+  const seg = f.tratadoSegment || 'tratado';
+  const title = `${cap.code}: ${cap.shortTitle || cap.title} — ${f.movementName} | ${brand}`;
+  return {
+    title,
+    description: cap.description || cap.thesis || f.tratadoSeo?.description || '',
+    path: `${f.path}/${seg}/${cap.urlSlug}`
   };
 }
 

@@ -1,0 +1,316 @@
+/* Ayudas interactivas y estación imprimible de trípticos para ShincheonjiTratado */
+
+.scjt-flow {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--sp-3);
+  margin-top: var(--sp-4);
+}
+
+.scjt-step {
+  padding: 0.78rem 0.92rem;
+  border: 1px solid var(--folio-border, var(--border, rgba(255, 255, 255, 0.14)));
+  border-radius: var(--r-sm, 10px);
+  background: color-mix(in srgb, var(--teo-accent, #c9a96a) 6%, transparent);
+}
+
+.scjt-step__tag {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--teo-accent, var(--gold, #c9a96a));
+  margin-bottom: 0.25rem;
+}
+
+.scjt-step strong {
+  display: block;
+  font-size: 0.92rem;
+  margin-bottom: 0.28rem;
+}
+
+.scjt-step p {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.48;
+  color: var(--folio-muted, var(--muted, #a1a1aa));
+}
+
+.scjt-dual {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--sp-3);
+  margin-top: var(--sp-3);
+}
+
+.scjt-box {
+  padding: 0.85rem 1rem;
+  border-radius: var(--r-sm, 10px);
+  border: 1px solid var(--folio-border, rgba(255, 255, 255, 0.14));
+  background: color-mix(in srgb, var(--folio-bg, #111216) 70%, transparent);
+}
+
+.scjt-box--biblical {
+  border-color: color-mix(in srgb, var(--teo-accent, #c9a96a) 42%, transparent);
+  background: color-mix(in srgb, var(--teo-accent, #c9a96a) 9%, transparent);
+}
+
+.scjt-box h3 {
+  margin: 0 0 0.4rem;
+  font-size: 0.9rem;
+  color: var(--teo-accent, #c9a96a);
+}
+
+.scjt-box p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.52;
+}
+
+.scjt-greek {
+  font-family: 'Gentium Plus', 'Noto Serif', Georgia, serif;
+  font-size: 0.98rem;
+  margin-top: 0.45rem !important;
+  color: var(--folio-muted, #a1a1aa);
+}
+
+/* Estación de trípticos imprimibles */
+.scjt-trifold-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  margin-bottom: var(--sp-3);
+}
+
+.scjt-print-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  padding: 0.55rem 1.05rem;
+  border-radius: var(--r-sm, 10px);
+  border: 1px solid var(--teo-accent, #c9a96a);
+  background: color-mix(in srgb, var(--teo-accent, #c9a96a) 16%, transparent);
+  color: inherit;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s ease, transform 0.15s ease;
+}
+
+.scjt-print-btn:hover {
+  background: color-mix(in srgb, var(--teo-accent, #c9a96a) 28%, transparent);
+  transform: translateY(-1px);
+}
+
+.scjt-sheet {
+  border: 1px solid var(--folio-border, rgba(255, 255, 255, 0.16));
+  border-radius: var(--r-md, 14px);
+  padding: 0.95rem;
+  background: color-mix(in srgb, var(--folio-bg, #111216) 82%, transparent);
+}
+
+.scjt-sheet__label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--teo-accent, #c9a96a);
+  margin: 0 0 0.75rem;
+}
+
+.scjt-panels {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.scjt-panel {
+  border: 1px dashed color-mix(in srgb, var(--teo-accent, #c9a96a) 38%, transparent);
+  border-radius: 8px;
+  padding: 0.8rem 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  background: color-mix(in srgb, var(--teo-accent, #c9a96a) 4%, transparent);
+}
+
+.scjt-panel__pos {
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--folio-muted, #a1a1aa);
+}
+
+.scjt-panel h4 {
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.3;
+  color: var(--teo-accent, #c9a96a);
+}
+
+.scjt-panel p,
+.scjt-panel li {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.46;
+  overflow-wrap: anywhere;
+}
+
+.scjt-panel ul,
+.scjt-panel ol {
+  margin: 0;
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.3rem;
+}
+
+@media (max-width: 960px) {
+  .scjt-flow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .scjt-panels {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .scjt-dual {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .scjt-flow {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Impresión limpia de 2 caras en horizontal (Carta / A4) al activar print desde Cap. VI */
+.scjt-qr-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 0.35rem;
+}
+
+.scjt-qr-svg {
+  width: 68px;
+  height: 68px;
+  flex-shrink: 0;
+  background: #ffffff;
+  color: #111111;
+  border-radius: 6px;
+  padding: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.scjt-qr-caption {
+  font-size: 0.74rem;
+  line-height: 1.35;
+  color: var(--folio-muted, #a1a1aa);
+}
+
+.scjt-print-only {
+  display: none;
+}
+
+@page scjt-trifold {
+  size: landscape;
+  margin: 9mm;
+}
+
+@media print {
+  body.scjt-printing-trifold .skip-link,
+  body.scjt-printing-trifold header,
+  body.scjt-printing-trifold nav,
+  body.scjt-printing-trifold aside,
+  body.scjt-printing-trifold footer,
+  body.scjt-printing-trifold .tr-reader__bar,
+  body.scjt-printing-trifold .tr-article__head,
+  body.scjt-printing-trifold .tr-toc-mobile,
+  body.scjt-printing-trifold .tr-bridge,
+  body.scjt-printing-trifold .tr-cap-nav,
+  body.scjt-printing-trifold .tr-prose,
+  body.scjt-printing-trifold .tr-pager,
+  body.scjt-printing-trifold .tr-aid__head,
+  body.scjt-printing-trifold .scjt-trifold-toolbar,
+  body.scjt-printing-trifold .scjt-screen-preview,
+  body.scjt-printing-trifold .chamber {
+    display: none !important;
+  }
+
+  body.scjt-printing-trifold,
+  body.scjt-printing-trifold main#main,
+  body.scjt-printing-trifold .scjt-sheet {
+    background: #ffffff !important;
+    color: #111111 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: 0 !important;
+  }
+
+  body.scjt-printing-trifold .container,
+  body.scjt-printing-trifold .tr-folio-grid,
+  body.scjt-printing-trifold .tr-article,
+  body.scjt-printing-trifold .tr-aid {
+    max-width: none !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: #ffffff !important;
+    display: block !important;
+  }
+
+  body.scjt-printing-trifold .scjt-print-only {
+    display: block !important;
+    background: #ffffff !important;
+  }
+
+  body.scjt-printing-trifold .scjt-print-page {
+    page: scjt-trifold;
+    page-break-after: always;
+    break-after: page;
+    background: #ffffff !important;
+    color: #111111 !important;
+    padding: 2mm 0 !important;
+  }
+
+  body.scjt-printing-trifold .scjt-print-page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+
+  body.scjt-printing-trifold .scjt-panels {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 5mm !important;
+  }
+
+  body.scjt-printing-trifold .scjt-panel {
+    border: 0.35mm dashed #666666 !important;
+    background: #ffffff !important;
+    color: #111111 !important;
+    padding: 4mm !important;
+    min-height: 152mm;
+  }
+
+  body.scjt-printing-trifold .scjt-panel h4,
+  body.scjt-printing-trifold .scjt-sheet__label,
+  body.scjt-printing-trifold .scjt-qr-caption {
+    color: #111111 !important;
+  }
+
+  body.scjt-printing-trifold .scjt-qr-svg {
+    border: 0.25mm solid #999999 !important;
+    width: 22mm !important;
+    height: 22mm !important;
+  }
+}

@@ -73,7 +73,7 @@ const VOLUMES = [
     folder: 'Tomo-4-Textos-Criticos-y-Apologetica',
     filter: f => /^\d{2}-.*\.md$/i.test(f),
     sortKey: f => f,
-    cover: '/img/teologia/tomo-1-arquitectura.webp'
+    cover: '/img/teologia/tomo-4-critica-apologetica.webp'
   }
 ];
 

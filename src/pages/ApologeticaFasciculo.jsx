@@ -2,7 +2,8 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link, Navigate, useSearchParams } from 'react-router-dom';
 
 import autor from '../../content/autor.json';
-import { BOOK_BY_ID, WITNESS_ATTRIBUTION, exegesisPath, ntvPath, webPath } from '../data/exegesis';
+import { assetUrl } from '../lib/assets';
+import { BOOK_BY_ID, WITNESS_ATTRIBUTION, exegesisPath, hebreoPath, ntvPath, webPath } from '../data/exegesis';
 import {
   FASCICULO_BY_SLUG,
   apologeticaSeo,
@@ -49,10 +50,11 @@ const UI = {
     grcNt: 'Griego · Codex Sinaiticus',
     codexMissing: 'El Codex Sinaiticus no conserva este pasaje.',
     otNote:
-      'El Antiguo Testamento se escribió en hebreo; esto es su traducción griega antigua. El texto hebreo se añadirá cuando esté en Crux.',
+      'El Antiguo Testamento se escribió en hebreo; aquí se muestra su traducción griega antigua (Septuaginta). Puedes abrir el texto hebreo masorético (WLC / OSHB) abajo.',
     transCol: 'Español · NTV',
     readChapter: 'Leer el capítulo',
     viewExegesis: 'Ver en Exégesis',
+    viewHebrew: 'Biblia Hebrea (WLC)',
     manuscript: 'Manuscrito',
     questionPrefix: 'Pregunta',
     think: '¿Qué responderías tú, con el texto delante?',
@@ -166,10 +168,11 @@ const UI = {
     grcNt: 'Greek · Codex Sinaiticus',
     codexMissing: 'Codex Sinaiticus does not preserve this passage.',
     otNote:
-      'The Old Testament was originally written in Hebrew; this is its ancient Greek translation (the Septuagint).',
+      'The Old Testament was originally written in Hebrew; this is its ancient Greek translation (Septuagint). You can inspect the Hebrew text (WLC / OSHB) via the link below.',
     transCol: 'English · WEB',
     readChapter: 'Read chapter',
     viewExegesis: 'View in Exegesis',
+    viewHebrew: 'Hebrew Bible (WLC)',
     manuscript: 'Manuscript',
     questionPrefix: 'Question',
     think: 'What would you answer, with the text in front of you?',
@@ -384,6 +387,7 @@ function Passage({ r, clave, ui, lang }) {
         <p className="scj-mini-links">
           <Link to={lang === 'en' ? webPath(exgRef) : ntvPath(exgRef)}>{ui.readChapter}</Link>
           {lang !== 'en' && <Link to={exegesisPath(exgRef)}>{ui.viewExegesis}</Link>}
+          {ot && !book?.codexOnly && <Link to={hebreoPath(exgRef)}>{ui.viewHebrew}</Link>}
           {facsimil && (
             <a href={facsimil} target="_blank" rel="noopener noreferrer">
               {ui.manuscript} <span aria-hidden="true">↗</span>
@@ -461,6 +465,8 @@ export default function ApologeticaFasciculo({
   data,
   clavesData,
   doctrina = null,
+  doctrinaMonografia = null,
+  tratadoExtra = null,
   copy,
   lang = 'es',
   altLang = null,
@@ -549,7 +555,7 @@ export default function ApologeticaFasciculo({
     return pageGraphSchema({ site, autor, lang, extra });
   }, [invalidSplitBlock, site, lang, pagePath, seoMeta, ogImg, pubDate, updDate, crumbs, activeBlock]);
 
-  const hasDoctrina = Boolean(doctrina);
+  const hasDoctrina = Boolean(doctrina || doctrinaMonografia);
   const vista = hasDoctrina && params.get('vista') === 'doctrina' ? 'doctrina' : 'preguntas';
   const claves = clavesData.claves || {};
   const chips = copy.chips || DEFAULT_CHIPS[lang] || DEFAULT_CHIPS.es;
@@ -941,7 +947,7 @@ export default function ApologeticaFasciculo({
             <div className="scj-hero-grid">
               <div className="scj-hero-copy">
                 <h1>
-                  {copy.h1Line1}
+                  {copy.h1Line1}{' '}
                   <br />
                   {copy.h1Line2}
                 </h1>
@@ -957,7 +963,14 @@ export default function ApologeticaFasciculo({
                   )}
                   {hasDoctrina && (
                     <Link className="scj-cta-secondary" to={`${baseHubPath}/${dSeg}/`}>
-                      {docHeading} ({ui.quotesCount(totalDoctrinaCitas)})
+                      {doctrinaMonografia
+                        ? `${docHeading} (${doctrinaMonografia.label})`
+                        : `${docHeading} (${ui.quotesCount(totalDoctrinaCitas)})`}
+                    </Link>
+                  )}
+                  {tratadoExtra && (
+                    <Link className="scj-cta-secondary" to={tratadoExtra.to}>
+                      {tratadoExtra.heroCta}
                     </Link>
                   )}
                 </div>
@@ -967,43 +980,57 @@ export default function ApologeticaFasciculo({
                 </div>
               </div>
 
-              {specimenQ && specimenRef && (
-                <aside className="scj-specimen" aria-label={ui.specimenAria(specimenRef.label)}>
-                  <div className="scj-specimen__top">
-                    <span>{ui.specimenTag(specimenQ.n)}</span>
-                    <strong>{specimenRef.label}</strong>
-                  </div>
-                  <p className="scj-specimen__q">{specimenQ.texto}</p>
-                  <div className="scj-specimen__pair">
-                    {specimenGrc && (
-                      <div className="scj-specimen__col" lang="grc">
-                        <span className="scj-specimen__lab">{specimenOt ? ui.grcOt : ui.grcNt}</span>
-                        <p className="scj-specimen__grc">
-                          <Greek text={specimenGrc.grc} specs={specimenClave?.grc} />
-                        </p>
-                      </div>
-                    )}
-                    {specimenTrans && (
-                      <div className="scj-specimen__col" lang={lang}>
-                        <span className="scj-specimen__lab">{ui.transCol}</span>
-                        <p className="scj-specimen__es">
-                          <Spanish text={specimenTrans.text} specs={specimenClave?.en || specimenClave?.es} />
-                        </p>
-                      </div>
-                    )}
-                  </div>
-                  {firstBlock && (
-                    <div className="scj-specimen__foot">
-                      <Link
-                        className="scj-specimen__link"
-                        to={`${baseHubPath}/${qSeg}/${firstBlock.id.toLowerCase()}/`}
-                      >
-                        {ui.openBlock(firstBlock.id, firstBlock.desde, firstBlock.hasta)}
-                      </Link>
-                      <span>{ui.uncut}</span>
-                    </div>
+              {(fasc?.cover || (specimenQ && specimenRef)) && (
+                <div className="scj-hero-side">
+                  {fasc?.cover && (
+                    <figure className="scj-hub-art">
+                      <img
+                        src={assetUrl(fasc.cover)}
+                        alt={(fasc.coverAlt || movementName).slice(0, 125)}
+                        loading="eager"
+                        decoding="async"
+                      />
+                    </figure>
                   )}
-                </aside>
+                  {specimenQ && specimenRef && (
+                    <aside className="scj-specimen" aria-label={ui.specimenAria(specimenRef.label)}>
+                      <div className="scj-specimen__top">
+                        <span>{ui.specimenTag(specimenQ.n)}</span>
+                        <strong>{specimenRef.label}</strong>
+                      </div>
+                      <p className="scj-specimen__q">{specimenQ.texto}</p>
+                      <div className="scj-specimen__pair">
+                        {specimenGrc && (
+                          <div className="scj-specimen__col" lang="grc">
+                            <span className="scj-specimen__lab">{specimenOt ? ui.grcOt : ui.grcNt}</span>
+                            <p className="scj-specimen__grc">
+                              <Greek text={specimenGrc.grc} specs={specimenClave?.grc} />
+                            </p>
+                          </div>
+                        )}
+                        {specimenTrans && (
+                          <div className="scj-specimen__col" lang={lang}>
+                            <span className="scj-specimen__lab">{ui.transCol}</span>
+                            <p className="scj-specimen__es">
+                              <Spanish text={specimenTrans.text} specs={specimenClave?.en || specimenClave?.es} />
+                            </p>
+                          </div>
+                        )}
+                      </div>
+                      {firstBlock && (
+                        <div className="scj-specimen__foot">
+                          <Link
+                            className="scj-specimen__link"
+                            to={`${baseHubPath}/${qSeg}/${firstBlock.id.toLowerCase()}/`}
+                          >
+                            {ui.openBlock(firstBlock.id, firstBlock.desde, firstBlock.hasta)}
+                          </Link>
+                          <span>{ui.uncut}</span>
+                        </div>
+                      )}
+                    </aside>
+                  )}
+                </div>
               )}
             </div>
           ) : (
@@ -1016,7 +1043,7 @@ export default function ApologeticaFasciculo({
                 <h1>{docHeading}</h1>
               ) : (
                 <h1>
-                  {copy.h1Line1}
+                  {copy.h1Line1}{' '}
                   <br />
                   {copy.h1Line2}
                 </h1>
@@ -1046,6 +1073,11 @@ export default function ApologeticaFasciculo({
                       to={`${baseHubPath}/${qSeg}/${firstBlock.id.toLowerCase()}/`}
                     >
                       {ui.goToBlock(firstBlock.id, firstBlock.desde, firstBlock.hasta)}
+                    </Link>
+                  )}
+                  {tratadoExtra && (
+                    <Link className="scj-chip" to={tratadoExtra.to}>
+                      {tratadoExtra.chip}
                     </Link>
                   )}
                 </nav>
@@ -1160,35 +1192,71 @@ export default function ApologeticaFasciculo({
                   <h2 id="scj-doctrina-banner-t">{docHeading}</h2>
                   <p>{doctrinaSummary}</p>
                   <Link className="scj-cta-secondary" to={`${baseHubPath}/${dSeg}/`}>
-                    {ui.openDoctrinaBtn((doctrina.partes || []).length, totalDoctrinaCitas)}
+                    {doctrinaMonografia
+                      ? `${doctrinaMonografia.cta || 'Abrir tratado doctrinal'} →`
+                      : ui.openDoctrinaBtn((doctrina.partes || []).length, totalDoctrinaCitas)}
                   </Link>
                 </div>
 
-                {firstDocQuote && (() => {
-                  const primaryQuote = firstDocQuote.en || firstDocQuote.es || '';
-                  const qOpen = lang === 'en' || firstDocQuote.en ? '“' : '«';
-                  const qClose = lang === 'en' || firstDocQuote.en ? '”' : '»';
-                  return (
-                    <aside className="scj-quote-specimen" aria-label={ui.quoteSpecimenAria}>
-                      <div className="scj-quote-specimen__top">
-                        <span>{ui.partLabel(docSourceLabel, firstDocPart.id)}</span>
-                        <strong>
-                          {firstDocQuote.paginas?.length > 1
-                            ? `pp. ${firstDocQuote.paginas.join(', ')}`
-                            : `p. ${firstDocQuote.paginas?.[0] || ''}`}
-                        </strong>
-                      </div>
-                      <blockquote className="scj-quote-specimen__en">
-                        {qOpen}
-                        {primaryQuote}
-                        {qClose}
-                      </blockquote>
-                      {lang !== 'en' && firstDocQuote.en && firstDocQuote.es && (
-                        <p className="scj-quote-specimen__es">{firstDocQuote.es}</p>
-                      )}
-                    </aside>
-                  );
-                })()}
+                {doctrinaMonografia?.quote ? (
+                  <aside className="scj-quote-specimen" aria-label={ui.quoteSpecimenAria}>
+                    <div className="scj-quote-specimen__top">
+                      <span>{doctrinaMonografia.quote.fuente}</span>
+                      <strong>{doctrinaMonografia.quote.pag}</strong>
+                    </div>
+                    <blockquote className="scj-quote-specimen__en">
+                      «{doctrinaMonografia.quote.texto}»
+                    </blockquote>
+                    {doctrinaMonografia.quote.nota && (
+                      <p className="scj-quote-specimen__es">{doctrinaMonografia.quote.nota}</p>
+                    )}
+                  </aside>
+                ) : (
+                  firstDocQuote && (() => {
+                    const primaryQuote = firstDocQuote.en || firstDocQuote.es || '';
+                    const qOpen = lang === 'en' || firstDocQuote.en ? '“' : '«';
+                    const qClose = lang === 'en' || firstDocQuote.en ? '”' : '»';
+                    return (
+                      <aside className="scj-quote-specimen" aria-label={ui.quoteSpecimenAria}>
+                        <div className="scj-quote-specimen__top">
+                          <span>{ui.partLabel(docSourceLabel, firstDocPart.id)}</span>
+                          <strong>
+                            {firstDocQuote.paginas?.length > 1
+                              ? `pp. ${firstDocQuote.paginas.join(', ')}`
+                              : `p. ${firstDocQuote.paginas?.[0] || ''}`}
+                          </strong>
+                        </div>
+                        <blockquote className="scj-quote-specimen__en">
+                          {qOpen}
+                          {primaryQuote}
+                          {qClose}
+                        </blockquote>
+                        {lang !== 'en' && firstDocQuote.en && firstDocQuote.es && (
+                          <p className="scj-quote-specimen__es">{firstDocQuote.es}</p>
+                        )}
+                      </aside>
+                    );
+                  })()
+                )}
+              </section>
+            )}
+
+            {tratadoExtra && (
+              <section className="scj-doctrina-showcase" aria-labelledby="scj-tratado-banner-t">
+                <div className="scj-doctrina-showcase__copy">
+                  <h2 id="scj-tratado-banner-t">{tratadoExtra.title}</h2>
+                  <p>{tratadoExtra.summary}</p>
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.6rem' }}>
+                    <Link className="scj-cta-secondary" to={tratadoExtra.to}>
+                      {tratadoExtra.bannerCta}
+                    </Link>
+                    {tratadoExtra.fichaTo && (
+                      <Link className="scj-cta-secondary" to={tratadoExtra.fichaTo}>
+                        {tratadoExtra.fichaCta}
+                      </Link>
+                    )}
+                  </div>
+                </div>
               </section>
             )}
 
@@ -1290,9 +1358,22 @@ export default function ApologeticaFasciculo({
             </nav>
           </>
         ) : isSplitDoctrina && hasDoctrina ? (
-          <div id="scj-panel-doctrina">
-            <ApologeticaDoctrina doctrina={doctrina} lang={lang} />
-          </div>
+          <>
+            <div id="scj-panel-doctrina">
+              <ApologeticaDoctrina doctrina={doctrina} lang={lang} />
+            </div>
+            {tratadoExtra && (
+              <section className="scj-doctrina-showcase" aria-labelledby="scj-tratado-doc-banner">
+                <div className="scj-doctrina-showcase__copy">
+                  <h2 id="scj-tratado-doc-banner">{tratadoExtra.title}</h2>
+                  <p>{tratadoExtra.summary}</p>
+                  <Link className="scj-cta-secondary" to={tratadoExtra.to}>
+                    {tratadoExtra.bannerCta}
+                  </Link>
+                </div>
+              </section>
+            )}
+          </>
         ) : hasDoctrina ? (
           <>
             <div className="scj-tabs" id="scj-tabs" role="tablist" aria-label={ui.tabsAria}>

@@ -275,9 +275,13 @@ export default function LibraryBookshelf({
                             {book.coverImage ? (
                               <img
                                 className="lbs-cover__img"
-                                src={assetUrl(book.coverImage)}
+                                src={assetUrl(book.coverImage.replace(/\.webp$/, '-sm.webp'))}
+                                srcSet={`${assetUrl(book.coverImage.replace(/\.webp$/, '-sm.webp'))} 420w, ${assetUrl(book.coverImage)} 819w`}
+                                sizes="340px"
                                 alt=""
-                                loading={book.id === defaultOpenId ? 'eager' : 'lazy'}
+                                width="340"
+                                height="425"
+                                loading="lazy"
                                 decoding="async"
                               />
                             ) : (

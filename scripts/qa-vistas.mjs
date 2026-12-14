@@ -528,6 +528,8 @@ try {
 
   const pc = await makePage();
   await pc.goto(`${BASE}/`, { waitUntil: 'domcontentloaded' });
+  await pc.waitForSelector('.hero__copy h1', { timeout: 30000 });
+  await pc.mouse.move(120, 120);
   await pc.waitForSelector('.hero__cross canvas', { timeout: 30000 });
   // Primer cuadro con la cruz ya cargada (el modelo 3D tarda en llegar).
   await pc.waitForFunction(() => document.querySelector('.hero__cross .cross-lanyard-wrapper')?.dataset.cross, { timeout: 30000 });
