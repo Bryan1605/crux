@@ -32,7 +32,7 @@ Casi todas las disputas sobre el Apocalipsis no nacen de versículos oscuros ais
 
 ## 3. Historia y testimonio reformado: Turrettini y los dos errores modernos
 
-En su [Disputación Séptima (§ II, § X y § L)](/biblioteca/turrettini/), **Francisco Turrettini** expuso con lucidez histórica el origen de las desviaciones opuestas de su tiempo:
+En su [Disputación Séptima (§ II, § X y § L)](/biblioteca/turrettini/disputatio-septima/), **Francisco Turrettini** expuso con lucidez histórica el origen de las desviaciones opuestas de su tiempo:
 
 1. **Contra el futurismo contrarreformista (heredado hoy por el dispensacionalismo):** Turrettini señaló que los teólogos jesuitas (Belarmino, Suárez, Malvenda y la escuela de Ribera) desplazaron toda la manifestación del Anticristo y la tribulación a **tres años y medio literales al fin del mundo** para exonerar a la Roma papal, inventando un Anticristo judío en un templo reconstruido en Jerusalén —mito que siglos después adoptó sin advertirlo el dispensacionalismo moderno ([ver fascículo](/apologetica/dispensacionalismo/)).
 2. **Diálogo franco con el preterismo parcial (Grocio vs. Crux):** En *§ L*, Turrettini criticó el preterismo conciliador de Hugo Grocio porque aquel lo usaba para absolver institucionalmente al papado buscando sincretismo. En Crux respondemos con total honestidad: compartimos íntegramente el celo reformado de Turrettini contra el sincretismo papal y contra el tercer templo (*§ VI*), mientras demostramos desde **Teología Sistemática** que el juicio sobre Jerusalén en el 70 d. C. en Apocalipsis 6–18 coexiste con la apostasía profetizada en la Iglesia visible (2 Ts 2) sin volver al futurismo.

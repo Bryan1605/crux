@@ -914,7 +914,7 @@ function ShincheonjiTratadoIndex({ monograph, site, lang = 'es' }) {
               <Link className="btn btn--ghost" to="/teologia/">
                 {isEn ? 'Systematic Theology (in Spanish) →' : 'Teología Sistemática →'}
               </Link>
-              <Link className="btn btn--ghost" to="/biblioteca/turrettini/">
+              <Link className="btn btn--ghost" to="/biblioteca/turrettini/disputatio-septima/">
                 {isEn ? 'Turrettini (in Spanish) →' : 'Turrettini →'}
               </Link>
             </div>

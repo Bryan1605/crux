@@ -47,7 +47,13 @@ const activeApologetica = APOLOGETICA_FASCICULOS.filter(f =>
 );
 const apoloById = new Map(activeApologetica.map(f => [f.slug, f]));
 
-const TIPOS_OK = new Set(['estudio', 'libro', 'apologetica', 'personaje', 'concilio', 'herejia', 'video']);
+const turrettiniIndexFile = path.join(ROOT, 'public', 'textos', 'biblioteca', 'turrettini', 'index.json');
+const turrettiniWorks = fs.existsSync(turrettiniIndexFile)
+  ? JSON.parse(fs.readFileSync(turrettiniIndexFile, 'utf8')).works || []
+  : [];
+const turrettiniSlugs = new Set(turrettiniWorks.map(w => w.slug));
+
+const TIPOS_OK = new Set(['estudio', 'libro', 'apologetica', 'personaje', 'concilio', 'herejia', 'biblioteca', 'video']);
 const FOLD_OK = /^[^A-ZÁÀÄÂÃÅÉÈËÊÍÌÏÎÓÒÖÔÕÚÙÜÛÑÇÝŸÆŒØß]*$/;
 
 // 1 · El archivo en disco está al día (mismo contenido que una regeneración).
@@ -88,6 +94,7 @@ const expected = {
   personaje: personajes.length,
   concilio: concilios.filter(c => c.tipo === 'concilio').length,
   herejia: concilios.filter(c => c.tipo === 'herejia').length,
+  biblioteca: turrettiniWorks.length,
   video: videos.length
 };
 const coverage = Object.entries(expected)
@@ -130,6 +137,10 @@ for (const it of items) {
     if (!ok) badHref.push(`${it.id} → ${it.href}`);
   } else if (it.tipo === 'concilio' || it.tipo === 'herejia') {
     if (pathname !== '/concilios' || !concilioIds.has(hash)) badHref.push(`${it.id} → ${it.href}`);
+  } else if (it.tipo === 'biblioteca') {
+    if (pathname !== `/biblioteca/turrettini/${it.id}` || !turrettiniSlugs.has(it.id)) {
+      badHref.push(`${it.id} → ${it.href}`);
+    }
   } else if (it.tipo === 'video') {
     if (!videoIds.has(it.id)) badHref.push(`${it.id} → ${it.href}`);
   }
@@ -152,6 +163,7 @@ if (apoloById.has('adventismo')) {
 if (apoloById.has('dispensacionalismo')) {
   check('«dispensacionalismo» encuentra el fascículo de 60 preguntas', has(q('dispensacionalismo'), 'apologetica', 'dispensacionalismo'), top(q('dispensacionalismo')));
 }
+check('«turrettini» encuentra obras de la biblioteca', has(q('turrettini'), 'biblioteca', 'disputatio-septima'), top(q('turrettini')));
 check('«pablo» encuentra el personaje', has(q('pablo'), 'personaje', 'apostol-pablo'), top(q('pablo')));
 check('«perdon» encuentra el estudio Perdón', has(q('perdon'), 'estudio', '01-fundamentos--01-perdon'), top(q('perdon')));
 check(

@@ -319,6 +319,52 @@ export function buildSearchIndex(contentDir, index = buildIndex(contentDir)) {
     }
   }
 
+  // 7 · Biblioteca clásica (Francisco Turrettini en public/textos/biblioteca/turrettini/index.json).
+  const turrettiniIndexFile = path.join(
+    contentDir,
+    '..',
+    'public',
+    'textos',
+    'biblioteca',
+    'turrettini',
+    'index.json'
+  );
+  if (fs.existsSync(turrettiniIndexFile)) {
+    try {
+      const turIdx = JSON.parse(fs.readFileSync(turrettiniIndexFile, 'utf8'));
+      const seriesMap = new Map((turIdx.series || []).map(s => [s.id, s.shortLabel || s.label]));
+      for (const w of turIdx.works || []) {
+        if (!w || !w.slug) continue;
+        const seriesLabel = seriesMap.get(w.series) || '';
+        const displayTitle = w.subtitle ? `${w.title}: ${w.subtitle}` : w.title;
+        items.push({
+          tipo: 'biblioteca',
+          id: w.slug,
+          href: `/biblioteca/turrettini/${w.slug}`,
+          title: displayTitle,
+          sub: [w.author || 'Francisco Turretini', w.sectionRange || seriesLabel].filter(Boolean).join(' · '),
+          desc: w.contraportada?.hook || w.seoDescription || '',
+          tags: [w.series, 'Turrettini', 'Turretini'].filter(Boolean),
+          fold: haystack([
+            w.title,
+            w.subtitle,
+            w.shortTitle,
+            w.latinTitle,
+            w.author,
+            seriesLabel,
+            w.contraportada?.hook,
+            ...(w.contraportada?.paragraphs || []),
+            'turrettini',
+            'turretini',
+            'biblioteca'
+          ])
+        });
+      }
+    } catch {
+      // Si falla la lectura del índice generado, no rompe la regeneración de estudios.
+    }
+  }
+
   const tipos = items.reduce((acc, it) => {
     acc[it.tipo] = (acc[it.tipo] || 0) + 1;
     return acc;

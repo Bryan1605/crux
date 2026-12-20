@@ -14,6 +14,7 @@ const ApologeticaRuta = lazy(() => import('./pages/ApologeticaRuta'));
 const GuiaLectura = lazy(() => import('./pages/GuiaLectura'));
 const BibliaHebreo = lazy(() => import('./pages/BibliaHebreo'));
 const TeologiaSistematica = lazy(() => import('./pages/TeologiaSistematica'));
+const TurrettiniHub = lazy(() => import('./pages/TurrettiniHub'));
 const Turrettini = lazy(() => import('./pages/Turrettini'));
 const ConcilioMonografia = lazy(() => import('./pages/ConcilioMonografia'));
 const TratadoMonografia = lazy(() => import('./pages/TratadoMonografia'));
@@ -215,7 +216,8 @@ function AppShell({ site }) {
           <Route path="/biblia/libros/:id" element={<LibroFicha />} />
           <Route path="/exegesis" element={<Exegesis />} />
           <Route path="/exegesis/guia" element={<GuiaLectura />} />
-          <Route path="/biblioteca/turrettini" element={<Turrettini />} />
+          <Route path="/biblioteca/turrettini" element={<TurrettiniHub />} />
+          <Route path="/biblioteca/turrettini/:slug" element={<Turrettini />} />
           <Route path="/videos" element={<Videos />} />
           <Route path="/concilios" element={<Concilios />} />
           <Route path="/concilios/:concilioId" element={<ConcilioMonografia />} />

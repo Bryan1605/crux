@@ -15,7 +15,8 @@ export const TIPOS = {
   personaje: { label: 'Personajes', orden: 3 },
   concilio: { label: 'Concilios', orden: 4 },
   herejia: { label: 'Herejías', orden: 5 },
-  video: { label: 'Vídeos', orden: 6 }
+  biblioteca: { label: 'Biblioteca clásica', orden: 6 },
+  video: { label: 'Vídeos', orden: 7 }
 };
 
 export const TIPO_ORDER = Object.keys(TIPOS).sort((a, b) => TIPOS[a].orden - TIPOS[b].orden);

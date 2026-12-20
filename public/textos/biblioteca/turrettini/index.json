@@ -1,0 +1,728 @@
+{
+  "updated": "2026-12-20",
+  "totals": {
+    "works": 12,
+    "sections": 1970,
+    "questions": 84,
+    "footnotes": 1339,
+    "words": 435031
+  },
+  "series": [
+    {
+      "id": "secessione",
+      "label": "De Necessaria Secessione",
+      "shortLabel": "Secesión de Roma",
+      "description": "Disputaciones académicas ginebrinas (Tomo IV) sobre la necesaria separación de la Iglesia Romana y la imposibilidad moral y teológica del sincretismo."
+    },
+    {
+      "id": "miscelaneas",
+      "label": "Disputaciones Misceláneas y Biografía",
+      "shortLabel": "Misceláneas y Biografía",
+      "description": "Disertaciones dogmáticas y textuales selectas del Tomo IV junto con la Oración fúnebre histórica de Bénédict Pictet sobre la vida y muerte de François Turrettini."
+    },
+    {
+      "id": "institutio",
+      "label": "Institutio Theologiae Elencticae",
+      "shortLabel": "Institutio (Loci I–IV)",
+      "description": "Los cuatro primeros Loci de la obra sistemática cumbre de Turrettini (Tomo I): naturaleza de la Teología, Sagrada Escritura, Dios Uno y Trino, Decretos y Predestinación."
+    }
+  ],
+  "works": [
+    {
+      "slug": "disputatio-prima",
+      "order": 1,
+      "series": "secessione",
+      "title": "La Herejía Romana",
+      "subtitle": "Disputación Primera",
+      "latinTitle": "Disputatio Theologica Prima de necessaria secessione nostra ab Ecclesia Romana, et impossibili cum ea syncretismo",
+      "shortTitle": "Disputatio Prima",
+      "eyebrow": "Teología Escolástica Reformada · Ginebra, 1687 · 46 secciones (§ I–§ XLVI)",
+      "author": "Francisco Turretini",
+      "seoDescription": "Traducción íntegra de la Disputación Primera de Francisco Turretini (Tomo IV, 1687): 46 secciones (§ I–§ XLVI) sobre herejía romana y secesión, con 77 notas.",
+      "spine": {
+        "top": "TURRETTINI · DISP. I",
+        "title": "Disputatio Prima",
+        "bg": "#2b191c",
+        "accent": "#dfc08b",
+        "text": "#f7f1e7",
+        "heightEm": 29.2,
+        "spineEm": 4.9,
+        "coverEm": 23.4
+      },
+      "contraportada": {
+        "hook": "¿Fue la Reforma un cisma temerario, o el regreso obligado a la única Iglesia de Cristo?",
+        "paragraphs": [
+          "Con la <em>Disputatio Prima</em>, François Turrettini inaugura su gran tratado sobre la secesión de Roma enfrentando la acusación más repetida por la apologética contrarreformista y los proyectos irenistas del siglo XVII: que los reformadores habrían desgarrado la unidad visible de la cristiandad.",
+          "Mediante la célebre anatomía escolástica entre <strong>Sujeto</strong> (los creyentes y principios trinitarios conservados), <strong>Accidente</strong> (el papado como desviación doctrinal) y <strong>Compuesto</strong>, Turrettini demuestra que apartarse de la congregación papal particular no es romper con la Iglesia católica, sino poner fin a una apostasía anterior.",
+          "Apoyado en testimonios de autores católicos sobre la corrupción curial y en la tríada fundamental de la fe —Escritura, Cristo y Gracia—, el tratado desarma todo sincretismo ambiguo y plantea preguntas decisivas al lector actual:"
+        ],
+        "questions": [
+          "¿Cómo distinguir la paz verdadera de Cristo de una concordia fingida que sacrifica la Escritura?",
+          "¿En qué sentido puede subsistir un residuo cristiano bajo un sistema que añade errores al fundamento?",
+          "¿Por qué añadir requisitos humanos a Cristo Mediador y a la gracia equivale a destruir el fundamento mismo?"
+        ],
+        "closing": "El pórtico indispensable para comprender la eclesiología reformada de Ginebra y las bases dogmáticas de toda la serie polémica."
+      },
+      "colophon": {
+        "praeses": "François Turrettini (Franciscus Turrettinus, 1623–1687), profesor de teología en la Academia de Ginebra.",
+        "respondens": "Juan Jacobo Gessner, de Zúrich (Joannes Jacobus Gessnerus Tigurinus).",
+        "categoria": "Teología Escolástica Reformada / Post-Reforma (siglo XVII). Obra independiente del corpus patrístico de la Biblia Patrística.",
+        "fuenteBase": "Francisci Turrettini Opera, Tomus IV (Edimburgo: Robertus Ogle / Oliver & Boyd, 1847–1848), págs. 3–27 (§ I – § XLVI).",
+        "criterioFilologico": "Traducción académica directa e íntegra del latín escolástico original al español, sin paráfrasis ni omisiones. Las citas en griego y hebreo corrompidas en el OCR han sido restauradas cuando su lectura es textualmente verificable; las enmiendas y pasajes ilegibles se señalan entre corchetes [...] y se documentan en las 77 notas críticas."
+      },
+      "dates": {
+        "published": "2026-12-06",
+        "updated": "2026-12-06"
+      },
+      "file": "/textos/biblioteca/turrettini/disputatio-prima.md",
+      "cover": "/img/biblioteca/turrettini/disputatio-prima.webp",
+      "coverSm": "/img/biblioteca/turrettini/disputatio-prima-sm.webp",
+      "coverWidth": 819,
+      "coverHeight": 1024,
+      "words": 20574,
+      "minutes": 94,
+      "sectionsCount": 46,
+      "questionsCount": 0,
+      "footnotesCount": 77,
+      "sectionRange": "§ I–§ XLVI"
+    },
+    {
+      "slug": "disputatio-sexta",
+      "order": 2,
+      "series": "secessione",
+      "title": "De Roma Babilonia",
+      "subtitle": "Disputación Sexta",
+      "latinTitle": "Disputatio Sexta, de Roma Babylone, in qua de necessaria secessione nostra ab Ecclesia Romana agitur",
+      "shortTitle": "Disputatio Sexta",
+      "eyebrow": "Teología Escolástica Reformada · Ginebra, 1687 · 35 secciones (§ I–§ XXXV)",
+      "author": "Francisco Turretini",
+      "seoDescription": "Traducción íntegra de la Disputación Sexta de Francisco Turretini (De Roma Babylone, 1687): 35 secciones (§ I–§ XXXV) sobre Apocalipsis 18:4 y 44 notas.",
+      "spine": {
+        "top": "TURRETTINI · DISP. VI",
+        "title": "De Roma Babylone",
+        "bg": "#361e26",
+        "accent": "#e2c07d",
+        "text": "#f7f1e7",
+        "heightEm": 29,
+        "spineEm": 4.8,
+        "coverEm": 23.2
+      },
+      "contraportada": {
+        "hook": "«Salid de ella, pueblo mío»: ¿obliga un mandato profético directo a separarse de la comunión romana?",
+        "paragraphs": [
+          "En la <em>Disputatio Sexta</em>, defendida junto al zuriqués Enrique Waser, François Turrettini traslada el debate eclesiológico del terreno de la mera conveniencia al de la obediencia inmediata a la voz divina en Apocalipsis 18,4.",
+          "Tras refutar las tres lecturas contrarreformistas —la Babilonia meramente alegórica, la Roma pagana antigua y una futura Roma apóstata al fin del mundo—, el autor exhibe la contradicción hermenéutica de quienes leen Roma en 1 Pedro 5,13 pero la niegan en el Apocalipsis, y responde a la célebre objeción: <em>«¿Dónde estaba la verdadera Iglesia antes de Lutero y Calvino?»</em>",
+          "Con equilibrio pastoral y precisión escolástica frente a hipócritas y pseudonicodemitas, Turrettini distingue entre el juicio sobre las personas y el deber público de confesión ante preguntas esenciales:"
+        ],
+        "questions": [
+          "¿Cómo sobrevivió la Iglesia verdadera en el Papado como Israel cautivo en Babilonia sin identificarse con ella?",
+          "¿Por qué la salida ordenada en Apocalipsis 18,4 exige coherencia espiritual y pública frente a toda simulación?",
+          "¿Dónde traza la teología reformada la frontera entre la caridad hacia los individuos y la fidelidad doctrinal?"
+        ],
+        "closing": "Una pieza bisagra de la eclesiología protestante clásica que une exégesis apocalíptica, historia medieval y conciencia cristiana."
+      },
+      "colophon": {
+        "praeses": "François Turrettini (Franciscus Turrettinus, 1623–1687), profesor de teología en la Academia de Ginebra.",
+        "respondens": "Enrique Waser, de Zúrich (Henricus Waserus Tigurinus).",
+        "categoria": "Teología Escolástica Reformada / Post-Reforma (siglo XVII). Obra independiente del corpus patrístico de la Biblia Patrística.",
+        "fuenteBase": "Francisci Turrettini Opera, Tomus IV (Edimburgo: Robertus Ogle / Oliver & Boyd, 1847–1848), págs. 125–146 (§ I – § XXXV).",
+        "criterioFilologico": "Traducción académica directa e íntegra del latín escolástico original al español, sin paráfrasis ni omisiones. Las citas en griego corrompidas en el OCR han sido restauradas cuando su lectura es verificable; las enmiendas se señalan entre corchetes [...] y se documentan en las 44 notas críticas."
+      },
+      "dates": {
+        "published": "2026-12-06",
+        "updated": "2026-12-06"
+      },
+      "file": "/textos/biblioteca/turrettini/disputatio-sexta.md",
+      "cover": "/img/biblioteca/turrettini/disputatio-sexta.webp",
+      "coverSm": "/img/biblioteca/turrettini/disputatio-sexta-sm.webp",
+      "coverWidth": 819,
+      "coverHeight": 1024,
+      "words": 17208,
+      "minutes": 78,
+      "sectionsCount": 35,
+      "questionsCount": 0,
+      "footnotesCount": 44,
+      "sectionRange": "§ I–§ XXXV"
+    },
+    {
+      "slug": "disputatio-septima",
+      "order": 3,
+      "series": "secessione",
+      "title": "Anticristo Demostrado",
+      "subtitle": "Disputación Séptima",
+      "latinTitle": "Antichristi demonstratio, seu disputatio theologica septima de necessaria secessione nostra ab ecclesia Romana et impossibili cum ea syncretismo",
+      "shortTitle": "Disputatio Septima",
+      "eyebrow": "Teología Escolástica Reformada · Ginebra, 1687 · 50 secciones (§ I–§ L)",
+      "author": "Francisco Turretini",
+      "seoDescription": "Traducción íntegra de la Disputación Séptima de Francisco Turretini (Ginebra, 1687): 50 secciones (§ I–§ L), citas bilingües y 55 notas críticas en español.",
+      "spine": {
+        "top": "TURRETTINI · 1687",
+        "title": "Disputatio Septima",
+        "bg": "#17171a",
+        "accent": "#d6bc8b",
+        "text": "#f5f3ee",
+        "heightEm": 30.2,
+        "spineEm": 5.2,
+        "coverEm": 24
+      },
+      "contraportada": {
+        "hook": "¿Es posible la reconciliación con Roma, o la separación es un mandato bíblico ineludible?",
+        "paragraphs": [
+          "En el siglo XVII, en medio de las tensiones teológicas más decisivas de la Reforma, el célebre teólogo ginebrino <strong>Francisco Turretini</strong> abordó una de las cuestiones más controvertidas de la historia del cristianismo: la identidad profética del Anticristo y la legitimidad de la ruptura con el papado.",
+          "En esta célebre <em>Disputación Séptima</em> —extraída de su obra magna <em>Sobre nuestra necesaria secesión de la Iglesia Romana y el imposible sincretismo con ella</em>—, Turretini despliega una arquitectura lógica implacable. A través de un análisis exhaustivo de las Escrituras, la historia eclesiástica y los propios cánones romanos, el autor demuestra por qué las marcas del «hombre de pecado» anunciado por los apóstoles convergen históricamente en la institución papal.",
+          "Lejos de ser un mero panfleto polémico, <em>Anticristo Demostrado</em> es una obra maestra de la teología escolástica reformada que responde con precisión quirúrgica a las objeciones de su tiempo y confronta al lector moderno con preguntas fundamentales:"
+        ],
+        "questions": [
+          "¿Qué define realmente a la verdadera Iglesia de Cristo frente a la apostasía?",
+          "¿Por qué los reformadores consideraron que el sincretismo doctrinal era espiritualmente mortal?",
+          "¿Cómo se articula la profecía bíblica con los acontecimientos de la historia de la Iglesia?"
+        ],
+        "closing": "Una lectura indispensable para historiadores, teólogos y todo cristiano interesado en comprender las raíces profundas y las convicciones que dieron forma a la Reforma Protestante."
+      },
+      "colophon": {
+        "praeses": "François Turrettini (Franciscus Turrettinus, 1623–1687), profesor de teología en la Academia de Ginebra.",
+        "respondens": "Marco Werdmüller, de Zúrich (Marcus Werdmylerus Tigurinus).",
+        "categoria": "Teología Escolástica Reformada / Post-Reforma (siglo XVII). Obra independiente del corpus patrístico de la Biblia Patrística.",
+        "fuenteBase": "Francisci Turrettini Opera, Tomus IV (Edimburgo: Robertus Ogle / Oliver & Boyd, 1847–1848), págs. 147–177 (§ I – § L).",
+        "criterioFilologico": "Traducción académica directa e íntegra del latín escolástico original al español, sin paráfrasis ni omisiones. Las citas bíblicas y patrísticas en griego y hebreo corrompidas en el OCR de la edición de dominio público han sido restauradas únicamente cuando su lectura es textualmente verificable; los lugares genuinamente ilegibles o las enmiendas de erratas de imprenta/OCR se señalan entre corchetes [...] y se documentan en las 55 notas críticas interactivas."
+      },
+      "dates": {
+        "published": "2026-12-04",
+        "updated": "2026-12-05"
+      },
+      "file": "/textos/biblioteca/turrettini/disputatio-septima.md",
+      "cover": "/img/biblioteca/turrettini/disputatio-septima.webp",
+      "coverSm": "/img/biblioteca/turrettini/disputatio-septima-sm.webp",
+      "coverWidth": 819,
+      "coverHeight": 1024,
+      "words": 26064,
+      "minutes": 118,
+      "sectionsCount": 50,
+      "questionsCount": 0,
+      "footnotesCount": 55,
+      "sectionRange": "§ I–§ L"
+    },
+    {
+      "slug": "disputatio-octava",
+      "order": 4,
+      "series": "secessione",
+      "title": "Solución de las Objeciones",
+      "subtitle": "Disputación Octava",
+      "latinTitle": "Disputatio Octava, et Ultima, in qua Objectiones contra Secessionem et Syncretismum Solvuntur",
+      "shortTitle": "Disputatio Octava",
+      "eyebrow": "Teología Escolástica Reformada · Ginebra, 1687 · 37 secciones (§ I–§ XXXVII)",
+      "author": "Francisco Turretini",
+      "seoDescription": "Traducción íntegra de la Disputación Octava de Francisco Turretini (1687): 37 secciones (§ I–§ XXXVII) sobre sucesión, vocación y sincretismo, con 43 notas.",
+      "spine": {
+        "top": "TURRETTINI · DISP. VIII",
+        "title": "Solutio Objectionum",
+        "bg": "#23212c",
+        "accent": "#d9bd8a",
+        "text": "#f5f2eb",
+        "heightEm": 29.4,
+        "spineEm": 4.9,
+        "coverEm": 23.4
+      },
+      "contraportada": {
+        "hook": "Si Roma conservó el Bautismo y el Credo, ¿por qué no bastaba reformarla desde dentro en vez de separarse?",
+        "paragraphs": [
+          "La <em>Disputatio Octava et Ultima</em> clausura el ciclo completo de ocho disputaciones sobre la secesión de Roma. Defendida junto al bernés Emanuel Wurstemberger, recoge y responde sistemáticamente todo el repertorio de objeciones católicas y sincretistas acumuladas contra la Reforma.",
+          "En un recorrido de extraordinaria agudeza eclesiológica, Turrettini distingue entre la sucesión personal y la sucesión doctrinal, fundamenta la autoridad ministerial radical en la <em>Ecclesia collectiva</em> y demuestra que todo el litigio con Roma no versa sobre lo que los reformados afirman —confesado por toda la cristiandad antigua—, sino sobre las añadiduras impuestas bajo anatema.",
+          "Además, contrastando la búsqueda reformada de concordia con los luteranos frente al abismo tridentino, esta obra final plantea cuestiones centrales:"
+        ],
+        "questions": [
+          "¿El orden eclesiástico existe por causa de la verdad apostólica, o la verdad debe ceder ante la jerarquía?",
+          "¿En qué se diferencia la separación donatista, cismática, de la secesión necesaria de los reformadores?",
+          "¿Dónde es lícita la tolerancia fraterna sobre diferencias secundarias y dónde resulta incompatible con el Evangelio?"
+        ],
+        "closing": "El remate dialéctico imprescindible del tratado De necessaria secessione, coronado con una oración doxológica de fidelidad a Cristo."
+      },
+      "colophon": {
+        "praeses": "François Turrettini (Franciscus Turrettinus, 1623–1687), profesor de teología en la Academia de Ginebra.",
+        "respondens": "Emanuel Wurstemberger, de Berna (Emmanuele Wurstembergero Bernensi).",
+        "categoria": "Teología Escolástica Reformada / Post-Reforma (siglo XVII). Obra independiente del corpus patrístico de la Biblia Patrística.",
+        "fuenteBase": "Francisci Turrettini Opera, Tomus IV (Edimburgo: Robertus Ogle / Oliver & Boyd, 1847–1848), págs. 181–203 (§ I – § XXXVII).",
+        "criterioFilologico": "Traducción académica directa e íntegra del latín escolástico original al español, sin paráfrasis ni omisiones. Las citas en griego corrompidas en el OCR han sido restauradas cuando su lectura es verificable; las enmiendas se señalan entre corchetes [...] y se documentan en las 43 notas críticas."
+      },
+      "dates": {
+        "published": "2026-12-07",
+        "updated": "2026-12-07"
+      },
+      "file": "/textos/biblioteca/turrettini/disputatio-octava.md",
+      "cover": "/img/biblioteca/turrettini/disputatio-octava.webp",
+      "coverSm": "/img/biblioteca/turrettini/disputatio-octava-sm.webp",
+      "coverWidth": 819,
+      "coverHeight": 1024,
+      "words": 18851,
+      "minutes": 86,
+      "sectionsCount": 37,
+      "questionsCount": 0,
+      "footnotesCount": 43,
+      "sectionRange": "§ I–§ XXXVII"
+    },
+    {
+      "slug": "de-libro-vitae",
+      "order": 5,
+      "series": "miscelaneas",
+      "title": "Sobre el Libro de la Vida",
+      "subtitle": "Disputación I Miscelánea",
+      "latinTitle": "Decas Disputationum Miscellanearum — Exercitatio Theologica I: De Libro Vitae",
+      "shortTitle": "De Libro Vitae",
+      "eyebrow": "Disputaciones Misceláneas · Ginebra · 47 secciones (§ I–§ XLVII)",
+      "author": "Francisco Turretini",
+      "seoDescription": "Traducción íntegra de De Libro Vitae de Francisco Turretini (Tomo IV): 47 secciones (§ I–§ XLVII) sobre elección inmutable y certeza cristiana, con 67 notas.",
+      "spine": {
+        "top": "MISC. I · TOMO IV",
+        "title": "De Libro Vitae",
+        "bg": "#1a302b",
+        "accent": "#d9be89",
+        "text": "#f1f5f3",
+        "heightEm": 28.8,
+        "spineEm": 4.8,
+        "coverEm": 23
+      },
+      "contraportada": {
+        "hook": "¿Puede alguien ser borrado del Libro de la Vida, y cómo puede el creyente saber si su nombre está inscrito en él?",
+        "paragraphs": [
+          "Con esta <em>Exercitatio Theologica Prima</em> inaugura Turrettini su célebre ciclo de diez disputaciones misceláneas. A partir de una de las metáforas bíblicas más ricas desde Éxodo y los Salmos hasta el Apocalipsis, el teólogo ginebrino ofrece una síntesis luminosa de la soteriología reformada.",
+          "Frente al socinianismo, al arminianismo remonstrante y a la teología católica de la incertidumbre de la salvación, distingue con rigor los tres libros externos e internos de Dios, demuestra que el decreto eterno inscribe personas concretas en Cristo y resuelve pasajes difíciles como Éxodo 32,32, el Salmo 69,28 y Apocalipsis 22,19.",
+          "Lejos de fomentar una especulación fría, Turrettini culmina con la imagen del Espíritu Santo como Canciller celestial que transcribe la certeza en la conciencia y plantea preguntas vitales:"
+        ],
+        "questions": [
+          "¿Qué diferencia hay entre la posesión condicionada de los medios salvíficos y la inscripción incondicionada en el decreto?",
+          "¿En qué sentido hablan las Escrituras de ser «borrado» del libro sin contradecir la inmutabilidad divina?",
+          "¿Cómo opera el método a posteriori por el cual el creyente lee en su propia fe y amor la copia fiel del libro celestial?"
+        ],
+        "closing": "Una joya donde el rigor escolástico de la alta ortodoxia reformada se funde con la más honda consolación pastoral."
+      },
+      "colophon": {
+        "praeses": "François Turrettini (Franciscus Turrettinus, 1623–1687), profesor de teología en la Academia de Ginebra.",
+        "respondens": "Marco Miguel Michali, de Ginebra (Marco Michaele Michalio Genevensi).",
+        "categoria": "Teología Escolástica Reformada / Post-Reforma (siglo XVII). Obra independiente del corpus patrístico de la Biblia Patrística.",
+        "fuenteBase": "Francisci Turrettini Opera, Tomus IV (Edimburgo: Robertus Ogle / Oliver & Boyd, 1847–1848), págs. 207–229 (§ I – § XLVII).",
+        "criterioFilologico": "Traducción académica directa e íntegra del latín escolástico original al español, sin paráfrasis ni omisiones. Las citas en hebreo y griego corrompidas en el OCR han sido restauradas cuando su lectura es verificable; las enmiendas se señalan entre corchetes [...] y se documentan en las 67 notas críticas."
+      },
+      "dates": {
+        "published": "2026-12-07",
+        "updated": "2026-12-07"
+      },
+      "file": "/textos/biblioteca/turrettini/de-libro-vitae.md",
+      "cover": "/img/biblioteca/turrettini/de-libro-vitae.webp",
+      "coverSm": "/img/biblioteca/turrettini/de-libro-vitae-sm.webp",
+      "coverWidth": 819,
+      "coverHeight": 1024,
+      "words": 20164,
+      "minutes": 92,
+      "sectionsCount": 47,
+      "questionsCount": 0,
+      "footnotesCount": 67,
+      "sectionRange": "§ I–§ XLVII"
+    },
+    {
+      "slug": "de-scripturae-sacrae-auctoritate",
+      "order": 6,
+      "series": "miscelaneas",
+      "title": "Autoridad de la Escritura",
+      "subtitle": "Disputaciones II–III Misceláneas",
+      "latinTitle": "Disputationum Miscellanearum Disputatio II (Pars Prior) et III (Pars Posterior): De Scripturae Sacrae Authoritate adversus Pontificios",
+      "shortTitle": "De Scripturae Auctoritate",
+      "eyebrow": "Disputaciones Misceláneas · Ginebra · 61 secciones en dos partes",
+      "author": "Francisco Turretini",
+      "seoDescription": "Traducción íntegra de De Scripturae Sacrae Auctoritate de Francisco Turretini (Tomo IV): 61 secciones en dos partes sobre la autopistia bíblica, con 95 notas.",
+      "spine": {
+        "top": "MISC. II–III · TOMO IV",
+        "title": "De Scripturae Auctoritate",
+        "bg": "#1a2a3e",
+        "accent": "#e4c98c",
+        "text": "#f4f2ec",
+        "heightEm": 29.6,
+        "spineEm": 5.1,
+        "coverEm": 23.6
+      },
+      "contraportada": {
+        "hook": "¿Depende la autoridad de la Biblia del aval de la Iglesia, o posee la Palabra de Dios credibilidad por sí misma?",
+        "paragraphs": [
+          "Las <em>Disputationes II–III</em> de la serie miscelánea, defendidas por Miguel Turrettini y Juan Jeger, constituyen uno de los tratados más penetrantes de la Reforma sobre el principio cognoscitivo de la teología y el concepto clásico de la <strong>αὐτοπιστία</strong> (autoautenticación de la Escritura).",
+          "Frente a Belarmino, Stapleton, Bossuet y los teólogos de Port-Royal, Turrettini desarma la falsa disyuntiva entre Iglesia y Espíritu privado mediante una triple distinción causal —la Escritura como argumento objetivo, el Espíritu como causa eficiente y la Iglesia como instrumento ministerial—, ilustrada con la exégesis exhaustiva de 1 Timoteo 3,15 y de la célebre frase de Agustín.",
+          "En diálogo entre la razón aristotélica de los primeros principios y la experiencia espiritual de los creyentes sencillos, la obra examina preguntas capitales:"
+        ],
+        "questions": [
+          "¿Por qué la Iglesia tiene ministerio para custodiar y anunciar la Escritura, pero no magisterio para autenticarla?",
+          "¿En qué sentido es la Verdad columna de la Iglesia arquitectónicamente y la Iglesia columna de la Verdad políticamente?",
+          "¿Cómo puede el creyente sencillo alcanzar certeza salvífica mediante un examen parcial sin requerir erudición crítica plena?"
+        ],
+        "closing": "Un tratado magistral de bibliología reformada que traza la línea exacta entre la obediencia a la Palabra y el testimonio ministerial de la Iglesia."
+      },
+      "colophon": {
+        "praeses": "François Turrettini (Franciscus Turrettinus, 1623–1687), profesor de teología en la Academia de Ginebra.",
+        "respondens": "Pars Prior: Miguel Turrettini, de Ginebra; Pars Posterior: Juan Jeger, de Berna.",
+        "categoria": "Teología Escolástica Reformada / Post-Reforma (siglo XVII). Obra independiente del corpus patrístico de la Biblia Patrística.",
+        "fuenteBase": "Francisci Turrettini Opera, Tomus IV (Edimburgo: Robertus Ogle / Oliver & Boyd, 1847–1848), págs. 233–268 (Pars Prior § I–§ XXXIII y Pars Posterior § I–§ XXVIII).",
+        "criterioFilologico": "Traducción académica directa e íntegra del latín escolástico original al español, sin paráfrasis ni omisiones. Las citas en hebreo y griego corrompidas en el OCR han sido restauradas cuando su lectura es verificable; las enmiendas se señalan entre corchetes [...] y se documentan en las 95 notas críticas."
+      },
+      "dates": {
+        "published": "2026-12-07",
+        "updated": "2026-12-07"
+      },
+      "file": "/textos/biblioteca/turrettini/de-scripturae-sacrae-auctoritate.md",
+      "cover": "/img/biblioteca/turrettini/de-scripturae-sacrae-auctoritate.webp",
+      "coverSm": "/img/biblioteca/turrettini/de-scripturae-sacrae-auctoritate-sm.webp",
+      "coverWidth": 819,
+      "coverHeight": 1024,
+      "words": 26829,
+      "minutes": 122,
+      "sectionsCount": 61,
+      "questionsCount": 0,
+      "footnotesCount": 95,
+      "sectionRange": "§ I–§ XXXIII / § I–§ XXVIII"
+    },
+    {
+      "slug": "de-concordia-pauli-et-jacobi",
+      "order": 7,
+      "series": "miscelaneas",
+      "title": "Concordia de Pablo y Santiago",
+      "subtitle": "Disputación Textual XXV",
+      "latinTitle": "Disputatio Theologica Textualis XXV: De Concordia Pauli et Jacobi in Articulo Justificationis",
+      "shortTitle": "Pablo y Santiago",
+      "eyebrow": "Disputación Textual · Tomo IV · 34 secciones (§ I–§ XXXIV) y 6 Corolarios",
+      "author": "Francisco Turretini",
+      "seoDescription": "Traducción íntegra de De Concordia Pauli et Jacobi de Francisco Turretini (Tomo IV): 34 secciones y 6 corolarios sobre la justificación, con 134 notas críticas.",
+      "spine": {
+        "top": "TEXTUALIS XXV · TOMO IV",
+        "title": "Pablo y Santiago",
+        "bg": "#3b2c1d",
+        "accent": "#e3c383",
+        "text": "#f7f2e8",
+        "heightEm": 29,
+        "spineEm": 4.9,
+        "coverEm": 23.2
+      },
+      "contraportada": {
+        "hook": "¿Contradice Santiago 2:24 a Romanos 3:28, o ambos apóstoles defienden la misma justificación gratuita desde frentes opuestos?",
+        "paragraphs": [
+          "En la <em>Disputatio Textualis XXV</em>, defendida junto a Abraham Pelée, François Turrettini aborda uno de los nudos exegéticos más célebres de toda la historia de la teología: la aparente antinomia entre Pablo y Santiago acerca de la fe, las obras y el ejemplo de Abrahán.",
+          "Rechazando tanto el descarte canónico de Santiago como la teoría tridentina de una «primera» y «segunda» justificación por caridad infusa, el autor desata la dificultad mediante cuatro claves hermenéuticas maestras: el fin polémico distinto, el sentido equívoco de una «fe» muerta, el uso bíblico declarativo de «justificar» y el doble tribunal del pecador y del creyente.",
+          "Escrita con agudeza filológica sobre el texto griego de Santiago 2 y coronada por seis corolarios doctrinales, la obra responde preguntas decisivas:"
+        ],
+        "questions": [
+          "¿Por qué Pablo combate el legalismo fariseo sobre la causa de la justificación mientras Santiago refuta el libertinaje sobre sus frutos?",
+          "¿Qué significa que «la fe sola justifica, mas no la fe solitaria» frente a la distinción escolástica entre fe informe y formada?",
+          "¿Cómo muestran las obras la sinceridad de la fe delante de Dios y los hombres sin usurpar el mérito único de Cristo?"
+        ],
+        "closing": "Un clásico de la exégesis reformada que armoniza todo el canon neotestamentario en torno al artículo central de la Reforma."
+      },
+      "colophon": {
+        "praeses": "François Turrettini (Franciscus Turrettinus, 1623–1687), profesor de teología en la Academia de Ginebra.",
+        "respondens": "Abraham Pelée, de Vevey (Abrahamo Peleo, Viviacensi).",
+        "categoria": "Teología Escolástica Reformada / Post-Reforma (siglo XVII). Obra independiente del corpus patrístico de la Biblia Patrística.",
+        "fuenteBase": "Francisci Turrettini Opera, Tomus IV (Edimburgo: Robertus Ogle / Oliver & Boyd, 1847–1848), págs. 731–752 (§ I – § XXXIV y Corollaria I–VI).",
+        "criterioFilologico": "Traducción académica directa e íntegra del latín escolástico original al español, sin paráfrasis ni omisiones. Las citas en griego y hebreo corrompidas en el OCR han sido restauradas cuando su lectura es verificable; las enmiendas se señalan entre corchetes [...] y se documentan en las 134 notas críticas."
+      },
+      "dates": {
+        "published": "2026-12-07",
+        "updated": "2026-12-07"
+      },
+      "file": "/textos/biblioteca/turrettini/de-concordia-pauli-et-jacobi.md",
+      "cover": "/img/biblioteca/turrettini/de-concordia-pauli-et-jacobi.webp",
+      "coverSm": "/img/biblioteca/turrettini/de-concordia-pauli-et-jacobi-sm.webp",
+      "coverWidth": 819,
+      "coverHeight": 1024,
+      "words": 18667,
+      "minutes": 85,
+      "sectionsCount": 34,
+      "questionsCount": 0,
+      "footnotesCount": 134,
+      "sectionRange": "§ I–§ XXXIV"
+    },
+    {
+      "slug": "vita-turrettini",
+      "order": 8,
+      "series": "miscelaneas",
+      "title": "La Vida de Turretini",
+      "subtitle": "Oración fúnebre de Bénédict Pictet",
+      "latinTitle": "Benedicti Picteti Oratio Funebris de Vita atque Obitu Francisci Turrettini (1687)",
+      "shortTitle": "Oratio Funebris (Pictet)",
+      "eyebrow": "Oratoria Sagrada y Biografía · Ginebra, 1687 · Págs. xxix–xlviii · 87 notas",
+      "author": "Bénédict Pictet",
+      "seoDescription": "Traducción íntegra de la Oración fúnebre de Bénédict Pictet sobre François Turrettini (Ginebra, 1687): biografía académica y pastoral completa con 87 notas.",
+      "spine": {
+        "top": "PICTET · BIOGRAFÍA 1687",
+        "title": "Vita Turrettini",
+        "bg": "#2b292f",
+        "accent": "#cfc09e",
+        "text": "#f3f2ef",
+        "heightEm": 28,
+        "spineEm": 4.6,
+        "coverEm": 22.6
+      },
+      "contraportada": {
+        "hook": "¿Quién fue el hombre detrás de la Institutio Theologiae Elencticae y cómo vivió sus últimas horas en Ginebra?",
+        "paragraphs": [
+          "Pronunciada el 3 de noviembre de 1687 ante los magistrados, pastores y estudiantes de la Academia de Ginebra, apenas cinco semanas después del fallecimiento de <strong>François Turrettini</strong>, la <em>Oratio Funebris</em> de su sobrino y sucesor <strong>Bénédict Pictet</strong> es la fuente biográfica primaria sobre el gran maestro de la ortodoxia reformada.",
+          "Desde el exilio confesional de su abuelo en Lucca hasta la célebre profecía de su padre Bénédict en su lecho de muerte, Pictet recorre la brillante peregrinación académica de Turrettini por Leiden, Utrecht y París, su ministerio pastoral en Ginebra y Lyon, su embajada diplomática ante Holanda y su magisterio de treinta y cuatro años en la cátedra teológica.",
+          "Entre el duelo público por la persecución de los hugonotes y los valdenses y el testimonio sereno de sus últimos cánticos salmódicos, esta pieza responde a preguntas íntimas sobre el teólogo:"
+        ],
+        "questions": [
+          "¿Cómo combinaba Turrettini el rigor polémico en la cátedra con la mansedumbre pastoral y el silencio reverente ante los misterios divinos?",
+          "¿Qué figuras europeas —de Pierre Gassendi y Anna Maria van Schurman a Jean Claude— marcaron su formación y servicio?",
+          "¿Qué significado tuvieron sus últimas palabras en el lecho de muerte al recordar su postrer sermón sobre Hebreos 4:16?"
+        ],
+        "closing": "Un retrato vivo e inolvidable de piedad, erudición humanista y firmeza confesional en la Ginebra del siglo XVII."
+      },
+      "colophon": {
+        "praeses": "Bénédict Pictet (Benedictus Pictetus, 1655–1724), pastor y profesor de teología en la Academia de Ginebra, sucesor de François Turrettini.",
+        "respondens": "",
+        "categoria": "Oratoria Sagrada / Biografía Teológica Reformada (siglo XVII). Obra independiente del corpus patrístico de la Biblia Patrística.",
+        "fuenteBase": "Francisci Turrettini Opera, Tomus I (Nueva York / Edimburgo: Robert Carter / University Press, 1847), págs. xxix–xlviii.",
+        "criterioFilologico": "Traducción académica directa e íntegra del latín humanista-teológico original al español, sin paráfrasis ni omisiones. Los pasajes griegos corrompidos en el OCR han sido restituidos cuando su lectura es verificable; las enmiendas se señalan entre corchetes [...] y se documentan en las 87 notas críticas."
+      },
+      "dates": {
+        "published": "2026-12-12",
+        "updated": "2026-12-12"
+      },
+      "file": "/textos/biblioteca/turrettini/vita-turrettini.md",
+      "cover": "/img/biblioteca/turrettini/vita-turrettini.webp",
+      "coverSm": "/img/biblioteca/turrettini/vita-turrettini-sm.webp",
+      "coverWidth": 819,
+      "coverHeight": 1024,
+      "words": 11415,
+      "minutes": 52,
+      "sectionsCount": 0,
+      "questionsCount": 0,
+      "footnotesCount": 87,
+      "sectionRange": ""
+    },
+    {
+      "slug": "institutio-locus-1-de-theologia",
+      "order": 9,
+      "series": "institutio",
+      "title": "Institutio · Locus I: Sobre la Teología",
+      "subtitle": "Cuestiones I–XIV",
+      "latinTitle": "Institutio Theologiae Elencticae — Locus Primus: De Theologia (Quaestiones I–XIV)",
+      "shortTitle": "Locus I · De Theologia",
+      "eyebrow": "Institutio Theologiae Elencticae · Tomo I · 14 Cuestiones · 236 secciones",
+      "author": "Francisco Turretini",
+      "seoDescription": "Traducción íntegra del Locus I de la Institutio de Turrettini (De Theologia, 1847): 14 cuestiones y 236 secciones sobre razón, fe y teología, con 173 notas.",
+      "spine": {
+        "top": "INSTITUTIO · LOCUS I",
+        "title": "Locus I: De Theologia",
+        "bg": "#192638",
+        "accent": "#dfbf84",
+        "text": "#f3f4f6",
+        "heightEm": 29.8,
+        "spineEm": 5.1,
+        "coverEm": 23.6
+      },
+      "contraportada": {
+        "hook": "¿Puede la razón humana salvarse sin revelación, y cómo se unen el conocimiento doctrinal y la piedad viva?",
+        "paragraphs": [
+          "Con el <em>Locus Primus: De Theologia</em>, François Turrettini abre la primera parte de su monumental <em>Institutio Theologiae Elencticae</em>, sentando las bases prolegoménicas, epistemológicas y hermenéuticas de toda la dogmática reformada clásica.",
+          "A lo largo de catorce cuestiones magistrales y 236 secciones, distingue entre la teología arquetípica de Dios y la ectípica de los peregrinos, vindica la realidad pero insuficiencia salvífica de la teología natural, define el objeto formal de la teología como <em>Dios federado en Cristo</em> y fija el estatuto ministerial de la razón y la filosofía.",
+          "Frente al racionalismo sociniano, la duda cartesiana y el fideísmo ciego, este volumen inicial plantea cuestiones fundamentales para todo estudio serio de la Escritura:"
+        ],
+        "questions": [
+          "¿Cuál es el límite entre los misterios incomprensibles de la fe (Trinidad) y las proposiciones lógicamente contradictorias?",
+          "¿Por qué son legítimas y vinculantes las consecuencias necesarias deducidas fielmente del texto bíblico?",
+          "¿Cómo distinguir los artículos fundamentales de la salvación de los puntos secundarios sin caer en el reduccionismo?"
+        ],
+        "closing": "El pórtico sistemático esencial para comprender la arquitectura completa de la teología reformada escolástica."
+      },
+      "colophon": {
+        "praeses": "François Turrettini (Franciscus Turrettinus, 1623–1687), profesor de teología en la Academia de Ginebra.",
+        "respondens": "",
+        "categoria": "Teología Sistemática Reformada (Institutio Theologiae Elencticae, Pars Prima). Obra independiente de la Biblia Patrística.",
+        "fuenteBase": "Francisci Turrettini Opera, Tomus I (Nueva York / Edimburgo: Robert Carter / University Press, 1847), Locus Primus: De Theologia, Quaestiones I–XIV, págs. 3–50.",
+        "criterioFilologico": "Traducción académica directa e íntegra del latín escolástico original al español, sin paráfrasis ni omisiones. Las citas en griego y hebreo corrompidas en el OCR han sido restauradas cuando su lectura es verificable; las enmiendas se señalan entre corchetes [...] y se documentan en las 173 notas críticas."
+      },
+      "dates": {
+        "published": "2026-12-13",
+        "updated": "2026-12-13"
+      },
+      "file": "/textos/biblioteca/turrettini/institutio-locus-1-de-theologia.md",
+      "cover": "/img/biblioteca/turrettini/institutio-locus-1-de-theologia.webp",
+      "coverSm": "/img/biblioteca/turrettini/institutio-locus-1-de-theologia-sm.webp",
+      "coverWidth": 819,
+      "coverHeight": 1024,
+      "words": 34971,
+      "minutes": 159,
+      "sectionsCount": 236,
+      "questionsCount": 14,
+      "footnotesCount": 173,
+      "sectionRange": "Q. I–Q. XIV"
+    },
+    {
+      "slug": "institutio-locus-2-de-scriptura-sacra",
+      "order": 10,
+      "series": "institutio",
+      "title": "Institutio · Locus II: Sobre la Sagrada Escritura",
+      "subtitle": "Cuestiones I–XXI",
+      "latinTitle": "Institutio Theologiae Elencticae — Locus Secundus: De Scriptura Sacra (Quaestiones I–XXI)",
+      "shortTitle": "Locus II · De Scriptura Sacra",
+      "eyebrow": "Institutio Theologiae Elencticae · Tomo I · 21 Cuestiones · 411 secciones",
+      "author": "Francisco Turretini",
+      "seoDescription": "Traducción íntegra del Locus II de la Institutio de Turretini (De Scriptura Sacra): 21 cuestiones y 411 secciones sobre inspiración y canon, con 337 notas.",
+      "spine": {
+        "top": "INSTITUTIO · LOCUS II",
+        "title": "Locus II: De Scriptura",
+        "bg": "#1b2e3d",
+        "accent": "#e3c58b",
+        "text": "#f3f4f6",
+        "heightEm": 30.2,
+        "spineEm": 5.3,
+        "coverEm": 24
+      },
+      "contraportada": {
+        "hook": "¿Cómo sabemos que la Escritura es Palabra infalible de Dios, íntegra en sus fuentes y suficiente para todo creyente?",
+        "paragraphs": [
+          "El <em>Locus Secundus: De Scriptura Sacra</em> es el tratado bibliológico más amplio y celebrado de toda la <em>Institutio</em>. En veintiuna cuestiones y 411 secciones, Turrettini edifica de principio a fin la doctrina reformada sobre el principio cognoscitivo de la fe cristiana.",
+          "Desde la necesidad de la revelación escrita y la inspiración verbal plenaria hasta el canon, la pureza de los textos hebreo y griego frente a la Vulgata y a la crítica conjetural, la suficiencia frente a las tradiciones no escritas, la perspicuidad y el sentido único de la Escritura, cada cuestión dialoga con precisión milimétrica con deístas, socinianos, anabaptistas y teólogos romanos.",
+          "Culminando con un balance magistral sobre el lugar testimonial de los Padres de la Iglesia, este tratado responde interrogantes decisivos:"
+        ],
+        "questions": [
+          "¿Qué distingue los autógrafos inspirados y sus apógrafos fieles de las variantes accidentales de los manuscritos?",
+          "¿Por qué la Escritura es el juez supremo e intérprete de sí misma frente al magisterio eclesiástico o papal?",
+          "¿Qué valor real tienen los Padres de la Iglesia y las versiones bíblicas como testigos subordinados a las fuentes originales?"
+        ],
+        "closing": "Obra de referencia ineludible para el estudio de la doctrina bíblica, el canon y la hermenéutica histórico-gramatical."
+      },
+      "colophon": {
+        "praeses": "François Turrettini (Franciscus Turrettinus, 1623–1687), profesor de teología en la Academia de Ginebra.",
+        "respondens": "",
+        "categoria": "Teología Sistemática Reformada (Institutio Theologiae Elencticae, Pars Prima). Obra independiente de la Biblia Patrística.",
+        "fuenteBase": "Francisci Turrettini Opera, Tomus I (Nueva York / Edimburgo: Robert Carter / University Press, 1847), Locus Secundus: De Scriptura Sacra, Quaestiones I–XXI, págs. 53–150.",
+        "criterioFilologico": "Traducción académica directa e íntegra del latín escolástico original al español, sin paráfrasis ni omisiones. Las citas en hebreo y griego corrompidas en el OCR han sido restauradas cuando su lectura es verificable; las enmiendas se señalan entre corchetes [...] y se documentan en las 337 notas críticas."
+      },
+      "dates": {
+        "published": "2026-12-18",
+        "updated": "2026-12-18"
+      },
+      "file": "/textos/biblioteca/turrettini/institutio-locus-2-de-scriptura-sacra.md",
+      "cover": "/img/biblioteca/turrettini/institutio-locus-2-de-scriptura-sacra.webp",
+      "coverSm": "/img/biblioteca/turrettini/institutio-locus-2-de-scriptura-sacra-sm.webp",
+      "coverWidth": 819,
+      "coverHeight": 1024,
+      "words": 72275,
+      "minutes": 329,
+      "sectionsCount": 411,
+      "questionsCount": 21,
+      "footnotesCount": 337,
+      "sectionRange": "Q. I–Q. XXI"
+    },
+    {
+      "slug": "institutio-locus-3-de-deo-uno-et-trino",
+      "order": 11,
+      "series": "institutio",
+      "title": "Institutio · Locus III: Del Dios Uno y Trino",
+      "subtitle": "Cuestiones I–XXXI",
+      "latinTitle": "Institutio Theologiae Elencticae — Locus Tertius: De Deo Uno et Trino (Quaestiones I–XXXI)",
+      "shortTitle": "Locus III · De Deo Uno et Trino",
+      "eyebrow": "Institutio Theologiae Elencticae · Tomo I · 31 Cuestiones · 613 secciones",
+      "author": "Francisco Turretini",
+      "seoDescription": "Traducción íntegra del Locus III de la Institutio de Turrettini (De Deo Uno et Trino): 31 cuestiones y 613 secciones sobre atributos y Trinidad, con 150 notas.",
+      "spine": {
+        "top": "INSTITUTIO · LOCUS III",
+        "title": "Locus III: De Deo Trino",
+        "bg": "#271b30",
+        "accent": "#e4c587",
+        "text": "#f5f2f7",
+        "heightEm": 30.4,
+        "spineEm": 5.3,
+        "coverEm": 24.2
+      },
+      "contraportada": {
+        "hook": "¿Cómo se concilian la simplicidad absoluta y la eternidad de Dios con el misterio adorable de las tres Personas?",
+        "paragraphs": [
+          "El <em>Locus Tertius: De Deo Uno et Trino</em> es el corazón de la teología propia de François Turrettini. En treinta y una cuestiones y 613 secciones, despliega con reverencia y rigor metafísico la doctrina bíblica sobre la existencia de Dios, la unidad de su esencia, sus perfecciones y el misterio de la Santísima Trinidad.",
+          "Tras demostrar la existencia de Dios y refutar el politeísmo, la <em>ciencia media</em> jesuítica y las distinciones arminianas de la voluntad divina, Turrettini defiende la Trinidad en ambos Testamentos, la deidad eterna y generación del Hijo, la personalidad divina del Espíritu Santo y la procesión del <em>Filioque</em>.",
+          "Frente al ateísmo, el socinianismo y los errores antitrinitarios antiguos y modernos, este tratado responde preguntas supremas:"
+        ],
+        "questions": [
+          "¿Por qué los atributos de Dios no difieren realmente de su Esencia, sino solo virtual y eminentemente?",
+          "¿Cómo destruye la llamada «ciencia media» la soberanía de Dios sobre los actos libres y la gratuidad de la gracia?",
+          "¿En qué sentido se distinguen modalmente el Padre, el Hijo y el Espíritu Santo compartiendo una única Esencia numérica?"
+        ],
+        "closing": "Una catedral intelectual y espiritual de la ortodoxia trinitaria clásica, indispensable para conocer al Dios vivo de la Escritura."
+      },
+      "colophon": {
+        "praeses": "François Turrettini (Franciscus Turrettinus, 1623–1687), profesor de teología en la Academia de Ginebra.",
+        "respondens": "",
+        "categoria": "Teología Sistemática Reformada (Institutio Theologiae Elencticae, Pars Prima). Obra independiente de la Biblia Patrística.",
+        "fuenteBase": "Francisci Turrettini Opera, Tomus I (Nueva York / Edimburgo: Robert Carter / University Press, 1847), Locus Tertius: De Deo Uno et Trino, Quaestiones I–XXXI, págs. 154–278.",
+        "criterioFilologico": "Traducción académica directa e íntegra del latín escolástico original al español, sin paráfrasis ni omisiones. Las citas en hebreo y griego corrompidas en el OCR han sido restauradas cuando su lectura es verificable; las enmiendas se señalan entre corchetes [...] y se documentan en las 150 notas críticas."
+      },
+      "dates": {
+        "published": "2026-12-19",
+        "updated": "2026-12-19"
+      },
+      "file": "/textos/biblioteca/turrettini/institutio-locus-3-de-deo-uno-et-trino.md",
+      "cover": "/img/biblioteca/turrettini/institutio-locus-3-de-deo-uno-et-trino.webp",
+      "coverSm": "/img/biblioteca/turrettini/institutio-locus-3-de-deo-uno-et-trino-sm.webp",
+      "coverWidth": 819,
+      "coverHeight": 1024,
+      "words": 90982,
+      "minutes": 414,
+      "sectionsCount": 613,
+      "questionsCount": 31,
+      "footnotesCount": 150,
+      "sectionRange": "Q. I–Q. XXXI"
+    },
+    {
+      "slug": "institutio-locus-4-de-decretis-dei",
+      "order": 12,
+      "series": "institutio",
+      "title": "Institutio · Locus IV: Decretos de Dios y Predestinación",
+      "subtitle": "Cuestiones I–XVIII",
+      "latinTitle": "Institutio Theologiae Elencticae — Locus Quartus: De Decretis Dei in genere, et de Praedestinatione in specie (Quaestiones I–XVIII)",
+      "shortTitle": "Locus IV · De Decretis Dei",
+      "eyebrow": "Institutio Theologiae Elencticae · Tomo I · 18 Cuestiones · 400 secciones",
+      "author": "Francisco Turretini",
+      "seoDescription": "Traducción íntegra del Locus IV de la Institutio de Turrettini (De Decretis Dei): 18 cuestiones y 400 secciones sobre decretos y predestinación, con 77 notas.",
+      "spine": {
+        "top": "INSTITUTIO · LOCUS IV",
+        "title": "Locus IV: De Decretis",
+        "bg": "#1f2b22",
+        "accent": "#dfbf84",
+        "text": "#f3f5f1",
+        "heightEm": 30,
+        "spineEm": 5.2,
+        "coverEm": 23.8
+      },
+      "contraportada": {
+        "hook": "¿Destruye el decreto eterno de Dios la libertad humana, o es la fuente de toda consolación y santidad cristiana?",
+        "paragraphs": [
+          "El <em>Locus Quartus</em> de la <em>Institutio Theologiae Elencticae</em> ofrece una de las exposiciones reformadas más lúcidas y equilibradas sobre los decretos eternos de Dios en general y la doctrina bíblica de la predestinación en particular.",
+          "En dieciocho cuestiones y 400 secciones, Turrettini define la eternidad e incondicionalidad del decreto divino, examina el vocabulario bíblico de la elección, defiende la postura infralapsaria frente al supralapsarianismo y al universalismo hipotético, responde a la exégesis arminiana de Juan 3,16, 1 Timoteo 2,4 y 2 Pedro 3,9 y muestra cómo la certeza de la elección se discierne en la conciencia.",
+          "Lejos de todo fatalismo estoico o presunción carnal, la obra conduce al lector a las grandes preguntas de la gracia soberana:"
+        ],
+        "questions": [
+          "¿Por qué la necesidad hipotética del decreto divino no anula la contingencia ni la libertad responsable de las criaturas?",
+          "¿Cómo operan en perfecta armonía la voluntad de decreto y la voluntad de precepto en el llamamiento evangélico?",
+          "¿Por qué la predestinación debe enseñarse con sobriedad pastoral para consuelo de los creyentes y estímulo a la piedad?"
+        ],
+        "closing": "Cierre magistral de los cuatro primeros Loci que equilibra profundidad bíblica, rigor lógico y reverente adoración."
+      },
+      "colophon": {
+        "praeses": "François Turrettini (Franciscus Turrettinus, 1623–1687), profesor de teología en la Academia de Ginebra.",
+        "respondens": "",
+        "categoria": "Teología Sistemática Reformada (Institutio Theologiae Elencticae, Pars Prima). Obra independiente de la Biblia Patrística.",
+        "fuenteBase": "Francisci Turrettini Opera, Tomus I (Nueva York / Edimburgo: Robert Carter / University Press, 1847), Locus Quartus: De Decretis Dei in genere, et de Praedestinatione in specie, Quaestiones I–XVIII, págs. 278–382.",
+        "criterioFilologico": "Traducción académica directa e íntegra del latín escolástico original al español, sin paráfrasis ni omisiones. Las citas en hebreo y griego corrompidas en el OCR han sido restauradas cuando su lectura es verificable; las enmiendas se señalan entre corchetes [...] y se documentan en las 77 notas críticas."
+      },
+      "dates": {
+        "published": "2026-12-20",
+        "updated": "2026-12-20"
+      },
+      "file": "/textos/biblioteca/turrettini/institutio-locus-4-de-decretis-dei.md",
+      "cover": "/img/biblioteca/turrettini/institutio-locus-4-de-decretis-dei.webp",
+      "coverSm": "/img/biblioteca/turrettini/institutio-locus-4-de-decretis-dei-sm.webp",
+      "coverWidth": 819,
+      "coverHeight": 1024,
+      "words": 77031,
+      "minutes": 350,
+      "sectionsCount": 400,
+      "questionsCount": 18,
+      "footnotesCount": 77,
+      "sectionRange": "Q. I–Q. XVIII"
+    }
+  ]
+}

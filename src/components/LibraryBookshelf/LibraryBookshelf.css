@@ -30,6 +30,10 @@
   padding-top: 2.2em;
 }
 
+.lbs-row + .lbs-row {
+  margin-top: 2.2em;
+}
+
 .lbs-books {
   list-style: none;
   margin: 0;

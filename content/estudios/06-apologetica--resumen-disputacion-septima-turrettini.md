@@ -17,7 +17,7 @@ updated: "2026-12-06"
 
 La **Disputación Séptima** —titulada en latín *Antichristi demonstratio, seu disputatio theologica septima de necessaria secessione nostra ab ecclesia Romana et impossibili cum ea syncretismo*— es la culminación apologética del gran tratado eclesiológico defendido por el teólogo reformado ginebrino **Francisco Turrettini** (1623–1687) junto al respondente Marco Werdmüller (Academia de Ginebra, c. 1661 / ed. ampliada de 1687).
 
-La obra íntegra traducida del latín con sus **50 secciones y 55 notas críticas** ya puede leerse en [la edición completa de Biblioteca](/biblioteca/turrettini/). Esta ficha ofrece el mapa claro de su argumento, sus cinco llaves teológicas y su relación actual con nuestra teología en Crux.
+La obra íntegra traducida del latín con sus **50 secciones y 55 notas críticas** ya puede leerse en [la edición completa de Biblioteca](/biblioteca/turrettini/disputatio-septima/). Esta ficha ofrece el mapa claro de su argumento, sus cinco llaves teológicas y su relación actual con nuestra teología en Crux.
 
 > **2 Tesalonicenses 2:3-4** — *"No se dejen engañar... pues ese día no vendrá hasta que haya una gran rebelión contra Dios y se dé a conocer el hombre de anarquía... Se exaltará a sí mismo y se opondrá a todo lo que la gente llama Dios... Incluso se sentará en el templo de Dios y afirmará que él mismo es Dios."*
 
@@ -77,4 +77,4 @@ En Crux leemos la **Disputación Séptima** junto a [Teología Sistemática del 
 
 La *Disputación Séptima* de Turrettini enseña que la mayor amenaza para la Iglesia casi nunca viene como ateísmo declarado, sino vestida con lenguaje cristiano usurpando el oficio único del Cordero; por eso la claridad doctrinal sobre la suficiencia de Cristo vuelve imposible todo sincretismo con el error.
 
-> **Leer la obra íntegra traducida:** [Anticristo Demostrado — Disputación Séptima (§ I–§ L y 55 notas críticas)](/biblioteca/turrettini/).
+> **Leer la obra íntegra traducida:** [Anticristo Demostrado — Disputación Séptima (§ I–§ L y 55 notas críticas)](/biblioteca/turrettini/disputatio-septima/).

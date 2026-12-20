@@ -27,6 +27,7 @@
     "exegesis:lexico": "node scripts/build-lexico.mjs",
     "exegesis:trad": "node scripts/build-trad.mjs",
     "teologia:build": "node scripts/build-teologia.mjs",
+    "turrettini:build": "node scripts/build-turrettini.mjs",
     "biblia:build": "node scripts/build-biblia-patristica.mjs",
     "web:build": "node scripts/build-web-bible.mjs",
     "web:search": "node scripts/build-web-search.mjs",

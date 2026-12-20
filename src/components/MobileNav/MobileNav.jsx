@@ -46,7 +46,7 @@ function routeContext(pathname, search = '') {
   ) {
     return { label: 'Tomos', isReader: false, isLongReading: true, isTeologiaDoc: true, hasPaperPicker: true };
   }
-  if (cleanPath === '/biblioteca/turrettini') {
+  if (cleanPath.startsWith('/biblioteca/turrettini/')) {
     return { label: 'Turrettini', isReader: false, isLongReading: true, isTeologiaDoc: false, hasPaperPicker: true };
   }
   if (cleanPath === '/biblia') return { label: 'Biblia Patrística', isReader: true, isLongReading: false };

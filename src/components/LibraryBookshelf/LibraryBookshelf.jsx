@@ -151,7 +151,10 @@ function SpineEmblem() {
  */
 export default function LibraryBookshelf({
   books = BIBLIOTECA_SHELF_BOOKS,
-  defaultOpenId = DEFAULT_OPEN_BOOK_ID
+  defaultOpenId = DEFAULT_OPEN_BOOK_ID,
+  maxPerRowDesktop = 7,
+  maxPerRowMobile = 4,
+  ariaLabel = 'Estantería interactiva de la Biblioteca Crux'
 }) {
   const navigate = useNavigate();
   const [openId, setOpenId] = useState(defaultOpenId);
@@ -159,6 +162,15 @@ export default function LibraryBookshelf({
     typeof window !== 'undefined' ? window.matchMedia('(max-width: 767px)').matches : false
   );
   const btnRefs = useRef([]);
+
+  useEffect(() => {
+    if (!books.length) return;
+    if (!books.some(b => b.id === openId)) {
+      const next = books.some(b => b.id === defaultOpenId) ? defaultOpenId : books[0].id;
+      setOpenId(next);
+    }
+    btnRefs.current.length = books.length;
+  }, [books, openId, defaultOpenId]);
 
   useEffect(() => {
     if (typeof window === 'undefined') return undefined;
@@ -170,12 +182,15 @@ export default function LibraryBookshelf({
   }, []);
 
   const rows = useMemo(() => {
-    if (!isMobile) return [books];
-    return [books.slice(0, 4), books.slice(4)];
-  }, [books, isMobile]);
+    const size = Math.max(1, isMobile ? maxPerRowMobile : maxPerRowDesktop);
+    if (books.length <= size) return [books];
+    const out = [];
+    for (let i = 0; i < books.length; i += size) out.push(books.slice(i, i + size));
+    return out;
+  }, [books, isMobile, maxPerRowDesktop, maxPerRowMobile]);
 
   const activeBook = useMemo(
-    () => books.find(b => b.id === openId) || books[0],
+    () => books.find(b => b.id === openId) || books[0] || null,
     [books, openId]
   );
 
@@ -207,7 +222,7 @@ export default function LibraryBookshelf({
 
   return (
     <div className="lbs-card">
-      <div className="lbs-stage" role="region" aria-label="Estantería interactiva de la Biblioteca Crux">
+      <div className="lbs-stage" role="region" aria-label={ariaLabel}>
         {rows.map((rowBooks, rowIdx) => {
           const rowStart = runningOffset;
           runningOffset += rowBooks.length;
@@ -308,27 +323,29 @@ export default function LibraryBookshelf({
       </div>
 
       {/* Barra inferior de metadatos del tomo activo + acceso directo */}
-      <div className="lbs-footer" aria-live="polite">
-        <div className="lbs-footer__info">
-          <div className="lbs-footer__meta">
-            {activeBook.badge && <span className="lbs-badge">{activeBook.badge}</span>}
-            <span>{activeBook.author}</span>
-            <span aria-hidden="true">·</span>
-            <span>{activeBook.meta}</span>
+      {activeBook && (
+        <div className="lbs-footer" aria-live="polite">
+          <div className="lbs-footer__info">
+            <div className="lbs-footer__meta">
+              {activeBook.badge && <span className="lbs-badge">{activeBook.badge}</span>}
+              <span>{activeBook.author}</span>
+              <span aria-hidden="true">·</span>
+              <span>{activeBook.meta}</span>
+            </div>
+            <h3 className="lbs-footer__title">
+              {activeBook.title}
+              {activeBook.subtitle ? <span className="lbs-footer__sub"> — {activeBook.subtitle}</span> : null}
+            </h3>
+            <p className="lbs-footer__desc">{activeBook.desc}</p>
           </div>
-          <h3 className="lbs-footer__title">
-            {activeBook.title}
-            {activeBook.subtitle ? <span className="lbs-footer__sub"> — {activeBook.subtitle}</span> : null}
-          </h3>
-          <p className="lbs-footer__desc">{activeBook.desc}</p>
+          <div className="lbs-footer__actions">
+            <Link className="btn btn--primary lbs-footer__cta" to={activeBook.to}>
+              {activeBook.cta} <Flecha />
+            </Link>
+            <span className="lbs-footer__tip">Pulsa cualquier lomo o usa ← →</span>
+          </div>
         </div>
-        <div className="lbs-footer__actions">
-          <Link className="btn btn--primary lbs-footer__cta" to={activeBook.to}>
-            {activeBook.cta} <Flecha />
-          </Link>
-          <span className="lbs-footer__tip">Pulsa cualquier lomo o usa ← →</span>
-        </div>
-      </div>
+      )}
     </div>
   );
 }

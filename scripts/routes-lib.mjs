@@ -47,7 +47,7 @@ import {
   tratadoCapituloSeo,
   tratadoMonografiaSeo
 } from '../src/lib/tratadosSeo.js';
-import { TURRETTINI_DATES, turrettiniSeo } from '../src/lib/turrettiniSeo.js';
+import { TURRETTINI_DATES, turrettiniHubSeo, turrettiniWorkSeo } from '../src/lib/turrettiniSeo.js';
 import { WEB_BIBLE_DATES, webBibleSeo } from '../src/lib/webBibleSeo.js';
 import {
   renderFasciculoBloquePrerender,
@@ -150,6 +150,17 @@ export function tratadosIndex() {
   }
 }
 
+/** Catálogo de la Biblioteca Francisco Turrettini (`public/textos/biblioteca/turrettini/index.json`). */
+export function turrettiniIndex() {
+  try {
+    return JSON.parse(
+      fs.readFileSync(path.join(PUBLIC, 'textos', 'biblioteca', 'turrettini', 'index.json'), 'utf8')
+    );
+  } catch {
+    return { series: [], works: [] };
+  }
+}
+
 /**
  * Imagen de previsualización al compartir (1200×630, JPEG).
  * Se genera con `npm run og` y se publica desde `public/`.
@@ -194,6 +205,7 @@ export function siteRoutes() {
   const teoIdx = teologiaIndex();
   const conciliosMon = conciliosMonografiasIndex();
   const tratadosIdx = tratadosIndex();
+  const turIdx = turrettiniIndex();
   const autor = autorData();
   const libros = librosFichas();
 
@@ -385,32 +397,29 @@ export function siteRoutes() {
     },
     {
       path: '/biblioteca/turrettini',
-      ...turrettiniSeo(brand),
-      type: 'article',
+      ...turrettiniHubSeo(brand),
+      type: 'website',
       ogImage: OG_IMAGE,
-      published: TURRETTINI_DATES.published,
-      lastmod: TURRETTINI_DATES.updated,
+      lastmod: turIdx.updated || TURRETTINI_DATES.updated,
       breadcrumbs: [
         { label: 'Inicio', to: '/' },
         { label: 'Biblioteca', to: '/#biblia-title' },
-        { label: 'Disputatio Septima', to: '/biblioteca/turrettini/' }
+        { label: 'Francisco Turrettini', to: '/biblioteca/turrettini/' }
       ],
       prerenderFn: () =>
         renderIndexPrerender({
-          heading: 'François Turrettini — Disputatio Septima (bilingüe latín-español)',
-          description: turrettiniSeo(brand).description,
-          sections: [
-            {
-              title: 'Estudios relacionados',
-              links: [
-                {
-                  to: '/estudio/06-apologetica--resumen-disputacion-septima-turrettini/',
-                  label: 'Resumen pedagógico de la Disputación Séptima de Turrettini'
-                },
-                { to: '/teologia/', label: 'Teología Sistemática del Preterismo Parcial' }
-              ]
-            }
-          ]
+          heading: 'Biblioteca Francisco Turrettini — Obras Selectas y Teología Elénctica',
+          description: turrettiniHubSeo(brand).description,
+          sections: (turIdx.series || []).map(ser => ({
+            title: ser.label,
+            links: (turIdx.works || [])
+              .filter(w => w.series === ser.id)
+              .map(w => ({
+                to: `/biblioteca/turrettini/${w.slug}/`,
+                label: w.subtitle ? `${w.title}: ${w.subtitle}` : w.title,
+                desc: w.seoDescription
+              }))
+          }))
         }),
       indexable: true
     },
@@ -1044,6 +1053,27 @@ export function siteRoutes() {
             }
           ]
         }),
+      indexable: true
+    });
+  }
+
+  for (const w of turIdx.works || []) {
+    const workPath = `/biblioteca/turrettini/${w.slug}`;
+    routes.push({
+      path: workPath,
+      ...turrettiniWorkSeo(w, brand),
+      type: 'article',
+      ogImage: OG_IMAGE,
+      published: w.dates?.published || TURRETTINI_DATES.published,
+      lastmod: w.dates?.updated || TURRETTINI_DATES.updated,
+      breadcrumbs: [
+        { label: 'Inicio', to: '/' },
+        { label: 'Biblioteca', to: '/#biblia-title' },
+        { label: 'Francisco Turrettini', to: '/biblioteca/turrettini/' },
+        { label: w.shortTitle || w.title, to: `${workPath}/` }
+      ],
+      prerenderFile: w.file,
+      prerenderTitle: w.subtitle ? `${w.title}: ${w.subtitle}` : w.title,
       indexable: true
     });
   }

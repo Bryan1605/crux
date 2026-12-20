@@ -1,0 +1,374 @@
+/* ==========================================================================
+   Hub editorial de la Biblioteca Francisco Turrettini (/biblioteca/turrettini/)
+   ========================================================================== */
+
+.turhub-page {
+  min-height: 100vh;
+  padding-top: calc(var(--marquee-h, 0px) + 5.75rem);
+  background: var(--bg, #0c0c10);
+  color: var(--text, #ebeae6);
+}
+
+.turhub-hero {
+  padding: clamp(1.6rem, 3vw, 2.5rem) 0 clamp(2rem, 3.6vw, 3rem);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: radial-gradient(ellipse 75% 55% at 50% 0%, rgba(217, 190, 141, 0.07), transparent 72%);
+}
+
+.turhub-hero__wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.turhub-hero__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+}
+
+.turhub-back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 0.85rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: var(--text, #ebeae6);
+  text-decoration: none;
+  font-size: 0.86rem;
+  transition: border-color 0.18s ease, background-color 0.18s ease;
+}
+
+.turhub-back:hover {
+  border-color: #d9be8d;
+  background: rgba(217, 190, 141, 0.1);
+}
+
+.turhub-hero__head {
+  max-width: 78ch;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.turhub-eyebrow {
+  margin: 0;
+  font-size: 0.76rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #d9be8d;
+  font-weight: 600;
+}
+
+.turhub-title {
+  margin: 0;
+  font-family: var(--font-display, Georgia, serif);
+  font-size: clamp(2rem, 3.8vw, 3.1rem);
+  font-weight: 600;
+  line-height: 1.08;
+  color: #f6f4ee;
+}
+
+.turhub-title__sub {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: clamp(1.05rem, 1.8vw, 1.35rem);
+  font-weight: 400;
+  font-style: italic;
+  color: #d9be8d;
+}
+
+.turhub-lead {
+  margin: 0;
+  font-size: 1.02rem;
+  line-height: 1.65;
+  color: var(--muted, #b4b4bd);
+}
+
+.turhub-stats {
+  margin: 0.6rem 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 0.75rem;
+}
+
+.turhub-stat {
+  padding: 0.85rem 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: rgba(255, 255, 255, 0.025);
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 0.2rem;
+}
+
+.turhub-stat dt {
+  font-size: 0.76rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted, #a6a5b0);
+}
+
+.turhub-stat dd {
+  margin: 0;
+  font-family: var(--font-display, Georgia, serif);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #f5efe2;
+}
+
+/* --- Secciones ----------------------------------------------------------- */
+
+.turhub-shelf-sec {
+  padding: clamp(2rem, 4vw, 3.2rem) 0;
+}
+
+.turhub-grid-sec {
+  padding: clamp(2.2rem, 4vw, 3.4rem) 0;
+}
+
+.turhub-sec-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem 1.5rem;
+  margin-bottom: 1.4rem;
+}
+
+.turhub-h2 {
+  margin: 0.25rem 0 0;
+  font-family: var(--font-display, Georgia, serif);
+  font-size: clamp(1.45rem, 2.5vw, 2rem);
+  font-weight: 600;
+  color: #f5f3ee;
+}
+
+.turhub-count {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted, #a6a5b0);
+}
+
+.turhub-series-desc {
+  margin: -0.5rem 0 1.4rem;
+  max-width: 74ch;
+  font-size: 0.94rem;
+  line-height: 1.55;
+  color: var(--muted, #b4b4bd);
+}
+
+.turhub-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.turhub-filter {
+  min-height: 44px;
+  padding: 0 0.95rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--text, #ebeae6);
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 0.16s ease, background-color 0.16s ease, color 0.16s ease;
+}
+
+.turhub-filter:hover {
+  border-color: #d9be8d;
+  background: rgba(217, 190, 141, 0.1);
+}
+
+.turhub-filter.is-active {
+  border-color: #d9be8d;
+  background: rgba(217, 190, 141, 0.18);
+  color: #f6e7c4;
+  font-weight: 600;
+}
+
+.turhub-state {
+  padding: 2rem;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--muted, #a6a5b0);
+}
+
+.turhub-state--err {
+  border-color: rgba(220, 80, 80, 0.35);
+  color: #f0a4a4;
+}
+
+/* --- Rejilla de tarjetas ------------------------------------------------- */
+
+.turhub-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 460px), 1fr));
+  gap: 1.35rem;
+}
+
+.turhub-card {
+  display: grid;
+  grid-template-columns: 148px minmax(0, 1fr);
+  gap: 1.25rem;
+  padding: 1.2rem;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.015));
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.turhub-card:hover {
+  border-color: rgba(217, 190, 141, 0.35);
+  transform: translateY(-2px);
+}
+
+.turhub-card__cover-link {
+  display: block;
+  text-decoration: none;
+  align-self: start;
+}
+
+.turhub-card__book {
+  position: relative;
+  border-radius: 4px 10px 10px 4px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: #09090b;
+  box-shadow:
+    0 16px 32px rgba(0, 0, 0, 0.45),
+    3px 0 0 rgba(217, 190, 141, 0.16);
+}
+
+.turhub-card__book img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.turhub-card__book .tur-cover-book__hinge {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.45) 0%,
+    rgba(255, 255, 255, 0.14) 3%,
+    rgba(0, 0, 0, 0.22) 5.5%,
+    transparent 11%
+  );
+}
+
+.turhub-card__body {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.48rem;
+}
+
+.turhub-card__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.6rem;
+}
+
+.turhub-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.15rem 0.52rem;
+  border-radius: 999px;
+  border: 1px solid rgba(217, 190, 141, 0.38);
+  background: rgba(217, 190, 141, 0.12);
+  color: #e9d2a4;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.turhub-card__author {
+  font-size: 0.8rem;
+  color: var(--muted, #a6a5b0);
+}
+
+.turhub-card__title {
+  margin: 0;
+  font-family: var(--font-display, Georgia, serif);
+  font-size: 1.24rem;
+  font-weight: 600;
+  line-height: 1.22;
+}
+
+.turhub-card__title a {
+  color: #f6f4ee;
+  text-decoration: none;
+}
+
+.turhub-card__title a:hover {
+  color: #e7cfa0;
+}
+
+.turhub-card__sub {
+  font-weight: 400;
+  font-style: italic;
+  color: #d9be8d;
+}
+
+.turhub-card__latin {
+  margin: 0;
+  font-size: 0.82rem;
+  font-style: italic;
+  line-height: 1.4;
+  color: rgba(235, 234, 230, 0.65);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.turhub-card__hook {
+  margin: 0.15rem 0 0;
+  font-size: 0.92rem;
+  line-height: 1.48;
+  color: #e6d3ab;
+}
+
+.turhub-card__meta {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--muted, #a6a5b0);
+}
+
+.turhub-card__foot {
+  margin-top: auto;
+  padding-top: 0.45rem;
+}
+
+.turhub-card__btn {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+@media (max-width: 560px) {
+  .turhub-card {
+    grid-template-columns: 1fr;
+  }
+
+  .turhub-card__cover-link {
+    max-width: 190px;
+  }
+
+  .turhub-card__btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

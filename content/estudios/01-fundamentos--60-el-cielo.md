@@ -43,7 +43,7 @@ El destino último del pueblo redimido no es flotar eternamente lejos del mundo 
 
 ## 4. Cómo llegamos a esta conclusión y testimonio histórico
 
-- **Unidad bíblica del Santuario:** El templo terrenal de Jerusalén era sombra pedagógica del santuario celestial (He 8:5). Cuando la sombra cayó en el 70 d. C. (tal como también argumenta **Francisco Turrettini** en su [Disputación Séptima, § VI](/biblioteca/turrettini/)), quedó manifiesto ante todas las naciones que el acceso directo al Padre está abierto en Cristo en el santuario celestial.
+- **Unidad bíblica del Santuario:** El templo terrenal de Jerusalén era sombra pedagógica del santuario celestial (He 8:5). Cuando la sombra cayó en el 70 d. C. (tal como también argumenta **Francisco Turrettini** en su [Disputación Séptima, § VI](/biblioteca/turrettini/disputatio-septima/)), quedó manifiesto ante todas las naciones que el acceso directo al Padre está abierto en Cristo en el santuario celestial.
 - **Testimonio patrístico:** **Ignacio de Antioquía** (*Carta a los Romanos* caps. 2–6, en [la Biblia Patrística](/biblia/)) afrontaba el martirio no hacia un limbo inconsciente, sino anhelando *«llegar a Dios»* y obtener la luz pura en la presencia inmediata de Jesucristo.
 
 ---

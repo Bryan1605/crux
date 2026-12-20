@@ -167,7 +167,7 @@ export function TurrettiniSyllogismTree() {
           <p className="vis-map__eyebrow">Estructura escolástica · Ginebra, 1661 / 1687</p>
           <h2 className="vis-map__title">Árbol lógico de la demostración (§ I – § L)</h2>
         </div>
-        <Link className="vis-map__all" to="/biblioteca/turrettini/">
+        <Link className="vis-map__all" to="/biblioteca/turrettini/disputatio-septima/">
           Abrir obra completa traducida →
         </Link>
       </div>

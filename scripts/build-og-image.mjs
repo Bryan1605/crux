@@ -88,6 +88,7 @@ function kickerForRoute(route) {
   if (p.startsWith('/apologetica/')) return 'APOLOGÉTICA · PREGUNTAS CON LA BIBLIA';
   if (p.startsWith('/en/apologetics/')) return 'APOLOGETICS · ONLY WITH THE BIBLE';
   if (p.startsWith('/teologia')) return 'TEOLOGÍA SISTEMÁTICA';
+  if (p.startsWith('/biblioteca/turrettini')) return 'BIBLIOTECA · FRANCISCO TURRETTINI';
   if (p.startsWith('/biblia')) return 'BIBLIOTECA BÍBLICA';
   if (p === '/exegesis') return 'CODEX SINAITICUS FRENTE A LA NTV';
   if (p === '/concilios') return 'HISTORIA DE LA IGLESIA';

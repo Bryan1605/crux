@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useNavigate, useParams } from 'react-router-dom';
 
 import autor from '../../content/autor.json';
 import AuthorByline from '../components/AuthorByline';
@@ -7,13 +7,14 @@ import Breadcrumb from '../components/Breadcrumb';
 import JsonLd from '../components/JsonLd';
 import ScriptureDrawer from '../components/ScriptureDrawer';
 import ShareButton from '../components/ShareButton';
+import NotFound from './NotFound';
 import { assetUrl } from '../lib/assets';
 import { findPlainBibleRefs } from '../lib/bibleRefs';
 import { renderProse } from '../lib/markdown';
 import { ogImageForRoute } from '../lib/og';
 import { AUTHOR_ID, articleSchema, breadcrumbSchema, pageGraphSchema } from '../lib/schema';
 import { SITE_URL, useSeo, useSite } from '../lib/site';
-import { TURRETTINI_DATES, turrettiniSeo } from '../lib/turrettiniSeo';
+import { TURRETTINI_DATES, turrettiniWorkSeo } from '../lib/turrettiniSeo';
 
 import './Turrettini.css';
 
@@ -28,11 +29,7 @@ const PAPERS = [
   { id: 'sepia', label: 'Sepia', swatch: '#f3e7d1' }
 ];
 
-const CONTRAPORTADA_QUESTIONS = [
-  '¿Qué define realmente a la verdadera Iglesia de Cristo frente a la apostasía?',
-  '¿Por qué los reformadores consideraron que el sincretismo doctrinal era espiritualmente mortal?',
-  '¿Cómo se articula la profecía bíblica con los acontecimientos de la historia de la Iglesia?'
-];
+let cachedTurrettiniIndex = null;
 
 function slugifyHeading(text) {
   return String(text || '')
@@ -145,23 +142,29 @@ function linkifyFootnotesInContainer(doc, rootEl, footnoteMap) {
   }
 }
 
+function uniqueId(seen, base) {
+  const clean = base || 'seccion';
+  const count = (seen.get(clean) || 0) + 1;
+  seen.set(clean, count);
+  return { id: count > 1 ? `${clean}-${count}` : clean, count };
+}
+
 /**
- * Parsea el archivo Markdown íntegro de la Disputación Séptima:
- * - Extrae la ficha bibliográfica inicial (antes de `## 1.`),
- * - Extrae el diccionario completo de las 55 notas críticas (`[^1]`–`[^55]`),
- * - Compila el cuerpo principal con IDs estables en H2 y en cada sección `§ I`–`§ L`,
- * - Enlaza citas bíblicas (coma europea) y marcas de nota crítica.
+ * Parsea cualquier obra Markdown de la Biblioteca Turrettini:
+ * - Separa el aparato final de notas (`## Notas...`) y extrae `[^N]: ...`,
+ * - Toma el cuerpo a partir del primer `## ` (con o sin numeración),
+ * - Asigna IDs únicos estables a H2, H3 y H4,
+ * - Extrae píldoras de navegación por Cuestiones (`Cuestión I..N`) o secciones romanas (`§ I..N`),
+ * - Enlaza citas bíblicas (coma europea) y superíndices de notas críticas.
  */
 function parseTurrettiniMarkdown(rawMd) {
   const normalized = String(rawMd || '').replace(/\r\n/g, '\n');
 
-  // Separar aparato de notas críticas al final
-  const notesHeaderRe = /\n##\s+Notas críticas y del traductor\s*\n/;
+  const notesHeaderRe = /\n##\s+Notas[^\n]*\n/i;
   const notesMatch = notesHeaderRe.exec(normalized);
   const bodyPart = notesMatch ? normalized.slice(0, notesMatch.index) : normalized;
   const notesRaw = notesMatch ? normalized.slice(notesMatch.index + notesMatch[0].length) : '';
 
-  // Parsear definiciones [^N]: ...
   const footnotes = [];
   const footnoteMap = new Map();
   const fnLines = notesRaw.split('\n');
@@ -188,49 +191,87 @@ function parseTurrettiniMarkdown(rawMd) {
     footnoteMap.set(fn.num, entry);
   }
 
-  // Extraer el cuerpo a partir de `## 1.` (la cabecera H1 y metadatos se muestran en la portada editorial)
-  const firstH2Idx = bodyPart.search(/^##\s+1\./m);
+  const firstH2Idx = bodyPart.search(/^##\s+/m);
   const mainMd = firstH2Idx >= 0 ? bodyPart.slice(firstH2Idx) : bodyPart;
 
   const rawBodyHtml = renderProse(mainMd);
   const mainSections = [];
-  const romanSections = [];
+  const navPills = [];
 
   if (typeof DOMParser === 'undefined') {
-    return { bodyHtml: rawBodyHtml, mainSections, romanSections, footnotes, footnoteMap };
+    return { bodyHtml: rawBodyHtml, mainSections, navPills, navMode: 'none', footnotes, footnoteMap };
   }
 
   const doc = new DOMParser().parseFromString(rawBodyHtml, 'text/html');
-
-  // Limpiar emojis decorativos de H2 y asignar IDs estables
   const seen = new Map();
+
   doc.querySelectorAll('h2').forEach(h2 => {
     const clean = stripHeadingEmoji(h2.textContent);
     h2.textContent = clean;
-    const base = slugifyHeading(clean) || 'seccion';
-    const count = (seen.get(base) || 0) + 1;
-    seen.set(base, count);
-    const id = count > 1 ? `${base}-${count}` : base;
+    const { id } = uniqueId(seen, slugifyHeading(clean) || 'seccion');
     h2.id = id;
     mainSections.push({ id, title: clean });
   });
 
-  // Asignar IDs estables a cada § I – § L y a las 5 citas clave
-  doc.querySelectorAll('h3').forEach(h3 => {
+  const allH3 = [...doc.querySelectorAll('h3')];
+  const allH4 = [...doc.querySelectorAll('h4')];
+  const hasQuestions = allH3.some(h3 => /^Cuesti[oó]n\s+([IVXLCDM]+)\b/i.test((h3.textContent || '').trim()));
+  const hasH3Roman = !hasQuestions && allH3.some(h3 => /^§\s*([IVXLCDM]+)\b/.test((h3.textContent || '').trim()));
+  const hasH4Roman = !hasQuestions && !hasH3Roman && allH4.some(h4 => /^§\s*([IVXLCDM]+)\b/.test((h4.textContent || '').trim()));
+
+  let navMode = 'none';
+  if (hasQuestions) navMode = 'questions';
+  else if (hasH3Roman || hasH4Roman) navMode = 'roman';
+
+  allH3.forEach(h3 => {
     const txt = (h3.textContent || '').trim();
-    const romanMatch = /^§\s*([IVXLCDM]+)\b/.exec(txt);
-    if (romanMatch) {
-      const numeral = romanMatch[1];
-      const id = `sec-${numeral.toLowerCase()}`;
-      h3.id = id;
-      h3.classList.add('tur-roman-heading');
-      romanSections.push({ id, label: `§ ${numeral}`, numeral });
-    } else {
-      const base = slugifyHeading(txt) || 'sub';
-      const count = (seen.get(base) || 0) + 1;
-      seen.set(base, count);
-      h3.id = count > 1 ? `${base}-${count}` : base;
+    if (hasQuestions) {
+      const qMatch = /^Cuesti[oó]n\s+([IVXLCDM]+)\b/i.exec(txt);
+      if (qMatch) {
+        const numeral = qMatch[1].toUpperCase();
+        const { id } = uniqueId(seen, `q-${numeral.toLowerCase()}`);
+        h3.id = id;
+        h3.classList.add('tur-roman-heading');
+        navPills.push({ id, label: `Q. ${numeral}`, numeral: `Q. ${numeral}` });
+        return;
+      }
+    } else if (hasH3Roman) {
+      const rMatch = /^§\s*([IVXLCDM]+)\b/.exec(txt);
+      if (rMatch) {
+        const numeral = rMatch[1].toUpperCase();
+        const { id } = uniqueId(seen, `sec-${numeral.toLowerCase()}`);
+        h3.id = id;
+        h3.classList.add('tur-roman-heading');
+        navPills.push({ id, label: `§ ${numeral}`, numeral });
+        return;
+      }
     }
+    const { id } = uniqueId(seen, slugifyHeading(txt) || 'sub');
+    h3.id = id;
+  });
+
+  let h4Part = 1;
+  allH4.forEach(h4 => {
+    const txt = (h4.textContent || '').trim();
+    const rMatch = /^§\s*([IVXLCDM]+)\b/.exec(txt);
+    if (hasH4Roman && rMatch) {
+      const numeral = rMatch[1].toUpperCase();
+      const { id, count } = uniqueId(seen, `sec-${numeral.toLowerCase()}`);
+      if (count > h4Part) h4Part = count;
+      h4.id = id;
+      h4.classList.add('tur-roman-heading');
+      const pillNum = h4Part > 1 ? `II·${numeral}` : numeral;
+      navPills.push({ id, label: `§ ${numeral}`, numeral: pillNum });
+      return;
+    }
+    if (rMatch) {
+      const numeral = rMatch[1].toUpperCase();
+      const { id } = uniqueId(seen, `sec-${numeral.toLowerCase()}`);
+      h4.id = id;
+      return;
+    }
+    const { id } = uniqueId(seen, slugifyHeading(txt) || 'sub-h4');
+    h4.id = id;
   });
 
   linkifyFootnotesInContainer(doc, doc.body, footnoteMap);
@@ -243,7 +284,8 @@ function parseTurrettiniMarkdown(rawMd) {
   return {
     bodyHtml: doc.body.innerHTML,
     mainSections,
-    romanSections,
+    navPills,
+    navMode,
     footnotes: [...footnoteMap.values()],
     footnoteMap
   };
@@ -269,10 +311,21 @@ function readStoredFontSize() {
   return 18;
 }
 
+function buildCoverAlt(work, enlarged = false) {
+  const prefix = enlarged ? 'Portada ampliada de ' : 'Portada de ';
+  const base = `${prefix}${work.title} de ${work.author || 'Francisco Turretini'}`;
+  return base.length > 125 ? base.slice(0, 122).trimEnd() : base;
+}
+
 export default function Turrettini() {
+  const { slug } = useParams();
   const site = useSite();
   const navigate = useNavigate();
 
+  const [indexState, setIndexState] = useState(() => ({
+    status: cachedTurrettiniIndex ? 'ok' : 'loading',
+    data: cachedTurrettiniIndex
+  }));
   const [paper, setPaper] = useState(readStoredPaper);
   const [fontSize, setFontSize] = useState(readStoredFontSize);
   const [progress, setProgress] = useState(0);
@@ -285,7 +338,8 @@ export default function Turrettini() {
     status: 'loading',
     bodyHtml: '',
     mainSections: [],
-    romanSections: [],
+    navPills: [],
+    navMode: 'none',
     footnotes: [],
     footnoteMap: new Map()
   });
@@ -294,8 +348,39 @@ export default function Turrettini() {
   const fnCloseRef = useRef(null);
   const lightboxCloseRef = useRef(null);
 
-  const seo = useMemo(() => turrettiniSeo(site.marca.nombre), [site.marca.nombre]);
-  const ogImg = ogImageForRoute('/biblioteca/turrettini');
+  useEffect(() => {
+    if (cachedTurrettiniIndex) return undefined;
+    let alive = true;
+    fetch(assetUrl('/textos/biblioteca/turrettini/index.json'))
+      .then(res => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+      })
+      .then(json => {
+        if (!alive) return;
+        cachedTurrettiniIndex = json;
+        setIndexState({ status: 'ok', data: json });
+      })
+      .catch(() => {
+        if (alive) setIndexState({ status: 'error', data: null });
+      });
+    return () => {
+      alive = false;
+    };
+  }, []);
+
+  const works = useMemo(() => indexState.data?.works || [], [indexState.data]);
+  const workIndex = useMemo(() => works.findIndex(w => w.slug === slug), [works, slug]);
+  const work = workIndex >= 0 ? works[workIndex] : null;
+  const prevWork = workIndex > 0 ? works[workIndex - 1] : null;
+  const nextWork = workIndex >= 0 && workIndex < works.length - 1 ? works[workIndex + 1] : null;
+
+  const workPath = slug ? `/biblioteca/turrettini/${slug}` : '/biblioteca/turrettini';
+  const seo = useMemo(
+    () => (work ? turrettiniWorkSeo(work, site.marca.nombre) : { title: `Biblioteca Turrettini — ${site.marca.nombre}`, description: '' }),
+    [work, site.marca.nombre]
+  );
+  const ogImg = ogImageForRoute(workPath);
 
   useSeo({
     ...seo,
@@ -303,17 +388,26 @@ export default function Turrettini() {
     ogImage: ogImg
   });
 
-  const crumbs = useMemo(
-    () => [
+  const crumbs = useMemo(() => {
+    if (!work) {
+      return [
+        { label: 'Inicio', to: '/' },
+        { label: 'Biblioteca', to: '/#biblia-title' },
+        { label: 'Francisco Turrettini', to: '/biblioteca/turrettini/', current: true }
+      ];
+    }
+    return [
       { label: 'Inicio', to: '/' },
       { label: 'Biblioteca', to: '/#biblia-title' },
-      { label: 'Disputatio Septima', to: '/biblioteca/turrettini/', current: true }
-    ],
-    []
-  );
+      { label: 'Francisco Turrettini', to: '/biblioteca/turrettini/' },
+      { label: work.shortTitle || work.title, to: `${workPath}/`, current: true }
+    ];
+  }, [work, workPath]);
 
   const jsonLd = useMemo(() => {
-    const pageUrl = `${SITE_URL}/biblioteca/turrettini/`;
+    if (!work) return null;
+    const pageUrl = `${SITE_URL}${workPath}/`;
+    const dates = work.dates || TURRETTINI_DATES;
     return pageGraphSchema({
       site,
       autor,
@@ -323,19 +417,35 @@ export default function Turrettini() {
           descripcion: seo.description,
           url: pageUrl,
           imagen: ogImg,
-          publicado: TURRETTINI_DATES.published,
-          actualizado: TURRETTINI_DATES.updated,
+          publicado: dates.published,
+          actualizado: dates.updated,
           autorId: AUTHOR_ID
         }),
         breadcrumbSchema(crumbs, pageUrl)
       ]
     });
-  }, [site, seo, ogImg, crumbs]);
+  }, [work, site, seo, ogImg, crumbs, workPath]);
 
-  // Cargar y compilar el tratado desde /textos/biblioteca/
+  // Cargar y compilar la obra seleccionada
   useEffect(() => {
+    if (!work?.file) return undefined;
     let alive = true;
-    fetch(assetUrl('/textos/biblioteca/turrettini-disputatio-septima.md'))
+    setActiveSec('');
+    setActiveFnNum(null);
+    setActiveRef(null);
+    setSectionsExpanded(false);
+    setCoverZoomOpen(false);
+    setDocState({
+      status: 'loading',
+      bodyHtml: '',
+      mainSections: [],
+      navPills: [],
+      navMode: 'none',
+      footnotes: [],
+      footnoteMap: new Map()
+    });
+
+    fetch(assetUrl(work.file))
       .then(res => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         return res.text();
@@ -355,7 +465,7 @@ export default function Turrettini() {
     return () => {
       alive = false;
     };
-  }, []);
+  }, [work?.file, slug]);
 
   // Sincronización bidireccional del tema de papel con MobileNav
   useEffect(() => {
@@ -416,7 +526,7 @@ export default function Turrettini() {
   // Seguimiento de la sección visible en el TOC lateral
   useEffect(() => {
     if (docState.status !== 'ok' || !articleRef.current) return undefined;
-    const targets = [...articleRef.current.querySelectorAll('h2[id], h3.tur-roman-heading[id]')];
+    const targets = [...articleRef.current.querySelectorAll('h2[id], h3.tur-roman-heading[id], h4.tur-roman-heading[id]')];
     if (!targets.length) return undefined;
 
     const obs = new IntersectionObserver(
@@ -465,12 +575,12 @@ export default function Turrettini() {
   const activeLocationLabel = useMemo(() => {
     if (!activeSec) return 'Portada';
     if (activeSec === 'notas-criticas') return 'Notas críticas';
-    const roman = docState.romanSections.find(s => s.id === activeSec);
-    if (roman) return roman.label;
+    const pill = docState.navPills.find(s => s.id === activeSec);
+    if (pill) return pill.label;
     const main = docState.mainSections.find(s => s.id === activeSec);
     if (main) return main.title.replace(/^\d+\.\s*/, '');
     return 'Lectura';
-  }, [activeSec, docState.mainSections, docState.romanSections]);
+  }, [activeSec, docState.mainSections, docState.navPills]);
 
   const handleProseClick = useCallback(
     e => {
@@ -500,6 +610,7 @@ export default function Turrettini() {
   );
 
   const jumpToId = useCallback(id => {
+    if (!id) return;
     const el = document.getElementById(id);
     if (!el) return;
     const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
@@ -518,9 +629,48 @@ export default function Turrettini() {
       ? docState.footnotes[activeFnIndex + 1]
       : null;
 
+  if (indexState.status === 'ok' && !work) {
+    return <NotFound />;
+  }
+
+  if (indexState.status === 'error') {
+    return (
+      <main id="main" className="tur-page" data-paper={paper}>
+        <div className="container" style={{ paddingBlock: '3rem' }}>
+          <div className="tur-state tur-state--err" role="alert">
+            No se pudo cargar el catálogo de la Biblioteca Turrettini. Recarga la página o vuelve al{' '}
+            <Link to="/biblioteca/turrettini/">índice de obras</Link>.
+          </div>
+        </div>
+      </main>
+    );
+  }
+
+  if (!work) {
+    return (
+      <main id="main" className="tur-page" data-paper={paper}>
+        <div className="container" style={{ paddingBlock: '3rem' }}>
+          <div className="tur-state" role="status">
+            Cargando ficha editorial…
+          </div>
+        </div>
+      </main>
+    );
+  }
+
+  const dates = work.dates || TURRETTINI_DATES;
+  const pillsTitle =
+    docState.navMode === 'questions'
+      ? `Cuestiones (${work.sectionRange || `${docState.navPills.length}`})`
+      : `Secciones (${work.sectionRange || `${docState.navPills.length}`})`;
+  const textAnchorId = docState.navPills[0]?.id || docState.mainSections[2]?.id || docState.mainSections[0]?.id;
+  const textButtonLabel = work.sectionRange
+    ? `Ir al texto íntegro (${work.sectionRange})`
+    : 'Ir al texto íntegro';
+
   return (
     <main id="main" className="tur-page" data-paper={paper}>
-      <JsonLd data={jsonLd} />
+      {jsonLd && <JsonLd data={jsonLd} />}
 
       {/* Barra fija de lectura en escritorio (en móvil se integra en MobileNav) */}
       <div className="tur-reader-bar">
@@ -530,15 +680,15 @@ export default function Turrettini() {
           aria-hidden="true"
         />
         <div className="container tur-reader-bar__inner">
-          <Link className="tur-bar-ctrl tur-bar-ctrl--back" to="/#biblia-title">
+          <Link className="tur-bar-ctrl tur-bar-ctrl--back" to="/biblioteca/turrettini/">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               <path d="M15 18l-6-6 6-6" />
             </svg>
-            <span>Biblioteca</span>
+            <span>Turrettini</span>
           </Link>
 
           <div className="tur-reader-bar__crumb" aria-label="Ubicación en la obra">
-            <span>Disputatio Septima</span>
+            <span>{work.shortTitle || work.title}</span>
             <span aria-hidden="true">/</span>
             <strong>{activeLocationLabel}</strong>
           </div>
@@ -598,14 +748,14 @@ export default function Turrettini() {
                 type="button"
                 className="tur-cover-trigger"
                 onClick={() => setCoverZoomOpen(true)}
-                aria-label="Ampliar portada de Anticristo Demostrado: Disputación Séptima"
+                aria-label={`Ampliar portada de ${work.title}${work.subtitle ? `: ${work.subtitle}` : ''}`}
               >
                 <div className="tur-cover-book">
                   <img
-                    src={assetUrl('/img/biblioteca/portada-turrettini.webp')}
-                    alt="Portada de Anticristo Demostrado: Disputación Séptima de Francisco Turretini"
-                    width="819"
-                    height="1024"
+                    src={assetUrl(work.cover)}
+                    alt={buildCoverAlt(work)}
+                    width={work.coverWidth || 819}
+                    height={work.coverHeight || 1024}
                     loading="eager"
                   />
                   <span className="tur-cover-book__hinge" aria-hidden="true" />
@@ -620,136 +770,116 @@ export default function Turrettini() {
             </figure>
 
             <div className="tur-blurb">
-              <p className="tur-eyebrow">
-                Teología Escolástica Reformada · Ginebra, 1687 · 50 secciones (§ I–§ L)
-              </p>
+              {work.eyebrow && <p className="tur-eyebrow">{work.eyebrow}</p>}
               <h1 className="tur-title">
-                Anticristo Demostrado
-                <span className="tur-title__sub">Disputación Séptima</span>
+                {work.title}
+                {work.subtitle && <span className="tur-title__sub">{work.subtitle}</span>}
               </h1>
-              <p className="tur-latin" lang="la">
-                Antichristi demonstratio, seu disputatio theologica septima de necessaria secessione
-                nostra ab ecclesia Romana et impossibili cum ea syncretismo
-              </p>
+              {work.latinTitle && (
+                <p className="tur-latin" lang="la">
+                  {work.latinTitle}
+                </p>
+              )}
 
               {/* Contraportada editorial */}
-              <div className="tur-contraportada">
-                <p className="tur-contraportada__hook">
-                  ¿Es posible la reconciliación con Roma, o la separación es un mandato bíblico
-                  ineludible?
-                </p>
-                <p>
-                  En el siglo XVII, en medio de las tensiones teológicas más decisivas de la Reforma,
-                  el célebre teólogo ginebrino <strong>Francisco Turretini</strong> abordó una de las
-                  cuestiones más controvertidas de la historia del cristianismo: la identidad profética
-                  del Anticristo y la legitimidad de la ruptura con el papado.
-                </p>
-                <p>
-                  En esta célebre <em>Disputación Séptima</em> —extraída de su obra magna{' '}
-                  <em>
-                    Sobre nuestra necesaria secesión de la Iglesia Romana y el imposible sincretismo
-                    con ella
-                  </em>
-                  —, Turretini despliega una arquitectura lógica implacable. A través de un análisis
-                  exhaustivo de las Escrituras, la historia eclesiástica y los propios cánones
-                  romanos, el autor demuestra por qué las marcas del «hombre de pecado» anunciado por
-                  los apóstoles convergen históricamente en la institución papal.
-                </p>
-                <p>
-                  Lejos de ser un mero panfleto polémico, <em>Anticristo Demostrado</em> es una obra
-                  maestra de la teología escolástica reformada que responde con precisión quirúrgica a
-                  las objeciones de su tiempo y confronta al lector moderno con preguntas fundamentales:
-                </p>
-                <ul className="tur-contraportada__list">
-                  {CONTRAPORTADA_QUESTIONS.map(q => (
-                    <li key={q}>{q}</li>
+              {work.contraportada && (
+                <div className="tur-contraportada">
+                  {work.contraportada.hook && (
+                    <p className="tur-contraportada__hook">{work.contraportada.hook}</p>
+                  )}
+                  {(work.contraportada.paragraphs || []).map((para, i) => (
+                    <p key={i} dangerouslySetInnerHTML={{ __html: para }} />
                   ))}
-                </ul>
-                <p className="tur-contraportada__closing">
-                  Una lectura indispensable para historiadores, teólogos y todo cristiano interesado en
-                  comprender las raíces profundas y las convicciones que dieron forma a la Reforma
-                  Protestante.
-                </p>
-              </div>
+                  {Array.isArray(work.contraportada.questions) && work.contraportada.questions.length > 0 && (
+                    <ul className="tur-contraportada__list">
+                      {work.contraportada.questions.map(q => (
+                        <li key={q}>{q}</li>
+                      ))}
+                    </ul>
+                  )}
+                  {work.contraportada.closing && (
+                    <p className="tur-contraportada__closing">{work.contraportada.closing}</p>
+                  )}
+                </div>
+              )}
 
               <div className="tur-hero__actions">
                 <button
                   type="button"
                   className="btn btn--primary tur-hero__btn"
-                  onClick={() => jumpToId(docState.mainSections[0]?.id || '1-resumen-historico-teologico')}
+                  onClick={() => jumpToId(docState.mainSections[0]?.id)}
+                  disabled={!docState.mainSections[0]}
                 >
                   Comenzar lectura
                 </button>
-                <button
-                  type="button"
-                  className="btn btn--ghost tur-hero__btn"
-                  onClick={() => jumpToId('sec-i')}
-                >
-                  Ir al texto íntegro (§ I–§ L)
-                </button>
-                <button
-                  type="button"
-                  className="btn btn--ghost tur-hero__btn"
-                  onClick={() => jumpToId('notas-criticas')}
-                >
-                  55 notas críticas
-                </button>
+                {textAnchorId && (
+                  <button
+                    type="button"
+                    className="btn btn--ghost tur-hero__btn"
+                    onClick={() => jumpToId(textAnchorId)}
+                  >
+                    {textButtonLabel}
+                  </button>
+                )}
+                {docState.footnotes.length > 0 && (
+                  <button
+                    type="button"
+                    className="btn btn--ghost tur-hero__btn"
+                    onClick={() => jumpToId('notas-criticas')}
+                  >
+                    {docState.footnotes.length} notas críticas
+                  </button>
+                )}
               </div>
             </div>
           </div>
 
           {/* Ficha bibliográfica y criterio filológico */}
-          <details className="tur-colophon">
-            <summary className="tur-colophon__summary">
-              Ficha bibliográfica y criterio filológico de esta edición
-            </summary>
-            <dl className="tur-colophon__grid">
-              <div>
-                <dt>Autor (Praeses)</dt>
-                <dd>
-                  François Turrettini (<em>Franciscus Turrettinus</em>, 1623–1687), profesor de
-                  teología en la Academia de Ginebra.
-                </dd>
-              </div>
-              <div>
-                <dt>Respondente (Respondens)</dt>
-                <dd>
-                  Marco Werdmüller, de Zúrich (<em>Marcus Werdmylerus Tigurinus</em>).
-                </dd>
-              </div>
-              <div>
-                <dt>Categoría y alcance</dt>
-                <dd>
-                  Teología Escolástica Reformada / Post-Reforma (siglo XVII). Obra independiente del
-                  corpus patrístico de la Biblia Patrística.
-                </dd>
-              </div>
-              <div>
-                <dt>Fuente base</dt>
-                <dd>
-                  <em>Francisci Turrettini Opera</em>, Tomus IV (Edimburgo: Robertus Ogle / Oliver &amp;
-                  Boyd, 1847–1848), págs. 147–177 (§ I – § L).
-                </dd>
-              </div>
-              <div className="tur-colophon__full">
-                <dt>Criterio filológico</dt>
-                <dd>
-                  Traducción académica directa e íntegra del latín escolástico original al español,
-                  sin paráfrasis ni omisiones. Las citas bíblicas y patrísticas en griego y hebreo
-                  corrompidas en el OCR de la edición de dominio público han sido restauradas
-                  únicamente cuando su lectura es textualmente verificable; los lugares genuinamente
-                  ilegibles o las enmiendas de erratas de imprenta/OCR se señalan entre corchetes{' '}
-                  <code>[...]</code> y se documentan en las 55 notas críticas interactivas.
-                </dd>
-              </div>
-            </dl>
-          </details>
+          {work.colophon && (
+            <details className="tur-colophon">
+              <summary className="tur-colophon__summary">
+                Ficha bibliográfica y criterio filológico de esta edición
+              </summary>
+              <dl className="tur-colophon__grid">
+                {work.colophon.praeses && (
+                  <div>
+                    <dt>{work.colophon.respondens ? 'Autor (Praeses)' : 'Autor'}</dt>
+                    <dd>{work.colophon.praeses}</dd>
+                  </div>
+                )}
+                {work.colophon.respondens && (
+                  <div>
+                    <dt>Respondente (Respondens)</dt>
+                    <dd>{work.colophon.respondens}</dd>
+                  </div>
+                )}
+                {work.colophon.categoria && (
+                  <div>
+                    <dt>Categoría y alcance</dt>
+                    <dd>{work.colophon.categoria}</dd>
+                  </div>
+                )}
+                {work.colophon.fuenteBase && (
+                  <div>
+                    <dt>Fuente base</dt>
+                    <dd>{work.colophon.fuenteBase}</dd>
+                  </div>
+                )}
+                {work.colophon.criterioFilologico && (
+                  <div className="tur-colophon__full">
+                    <dt>Criterio filológico</dt>
+                    <dd>{work.colophon.criterioFilologico}</dd>
+                  </div>
+                )}
+              </dl>
+            </details>
+          )}
         </div>
       </header>
 
       {/* Cuerpo del lector: TOC lateral + folio de lectura */}
       <div className="container tur-layout">
-        <aside className="tur-sidebar" aria-label="Índice de la Disputación Séptima">
+        <aside className="tur-sidebar" aria-label={`Índice de ${work.shortTitle || work.title}`}>
           <div className="tur-sidebar__inner">
             <p className="tur-sidebar__label">Contenido</p>
             <nav className="tur-toc">
@@ -765,22 +895,24 @@ export default function Turrettini() {
                     </button>
                   </li>
                 ))}
-                <li>
-                  <button
-                    type="button"
-                    className={`tur-toc__link${activeSec === 'notas-criticas' ? ' is-active' : ''}`}
-                    onClick={() => jumpToId('notas-criticas')}
-                  >
-                    Notas críticas y del traductor ({docState.footnotes.length || 55})
-                  </button>
-                </li>
+                {docState.footnotes.length > 0 && (
+                  <li>
+                    <button
+                      type="button"
+                      className={`tur-toc__link${activeSec === 'notas-criticas' ? ' is-active' : ''}`}
+                      onClick={() => jumpToId('notas-criticas')}
+                    >
+                      Notas críticas y del traductor ({docState.footnotes.length})
+                    </button>
+                  </li>
+                )}
               </ul>
             </nav>
 
-            {docState.romanSections.length > 0 && (
+            {docState.navPills.length > 0 && (
               <div className="tur-roman-nav">
                 <div className="tur-roman-nav__head">
-                  <p className="tur-sidebar__label">Secciones (§ I – § L)</p>
+                  <p className="tur-sidebar__label">{pillsTitle}</p>
                   <button
                     type="button"
                     className="tur-roman-toggle"
@@ -791,7 +923,7 @@ export default function Turrettini() {
                   </button>
                 </div>
                 <div className={`tur-roman-grid${sectionsExpanded ? ' is-expanded' : ''}`}>
-                  {docState.romanSections.map(s => (
+                  {docState.navPills.map(s => (
                     <button
                       key={s.id}
                       type="button"
@@ -820,25 +952,25 @@ export default function Turrettini() {
         >
           {docState.status === 'loading' && (
             <div className="tur-state" role="status">
-              Cargando la Disputación Séptima y su aparato crítico…
+              Cargando «{work.title}» y su aparato crítico…
             </div>
           )}
 
           {docState.status === 'error' && (
             <div className="tur-state tur-state--err" role="alert">
-              No se pudo cargar el texto completo del tratado. Recarga la página para intentarlo de
+              No se pudo cargar el texto completo de la obra. Recarga la página para intentarlo de
               nuevo.
             </div>
           )}
 
           {docState.status === 'ok' && (
             <>
-              {/* Selector rápido de § I–§ L para pantallas compactas */}
-              {docState.romanSections.length > 0 && (
+              {/* Selector rápido de § o Cuestiones para pantallas compactas */}
+              {docState.navPills.length > 0 && (
                 <details className="tur-mobile-sections">
-                  <summary>Saltar a sección del tratado (§ I – § L)</summary>
+                  <summary>Saltar en la obra ({work.sectionRange || pillsTitle})</summary>
                   <div className="tur-roman-grid is-expanded">
-                    {docState.romanSections.map(s => (
+                    {docState.navPills.map(s => (
                       <button
                         key={s.id}
                         type="button"
@@ -883,9 +1015,38 @@ export default function Turrettini() {
 
               <footer className="tur-article-foot">
                 <AuthorByline
-                  published={TURRETTINI_DATES.published}
-                  updated={TURRETTINI_DATES.updated}
+                  published={dates.published}
+                  updated={dates.updated}
                 />
+
+                <nav className="tur-work-nav" aria-label="Navegación entre obras de Turrettini">
+                  <div className="tur-work-nav__side">
+                    {prevWork && (
+                      <Link
+                        className="tur-work-nav__link"
+                        to={`/biblioteca/turrettini/${prevWork.slug}/`}
+                      >
+                        <span className="tur-work-nav__kicker">← Obra anterior</span>
+                        <strong>{prevWork.shortTitle || prevWork.title}</strong>
+                      </Link>
+                    )}
+                  </div>
+                  <Link className="btn btn--ghost tur-work-nav__all" to="/biblioteca/turrettini/">
+                    Toda la colección
+                  </Link>
+                  <div className="tur-work-nav__side tur-work-nav__side--next">
+                    {nextWork && (
+                      <Link
+                        className="tur-work-nav__link"
+                        to={`/biblioteca/turrettini/${nextWork.slug}/`}
+                      >
+                        <span className="tur-work-nav__kicker">Siguiente obra →</span>
+                        <strong>{nextWork.shortTitle || nextWork.title}</strong>
+                      </Link>
+                    )}
+                  </div>
+                </nav>
+
                 <div className="tur-article-foot__links">
                   <Link className="btn btn--ghost" to="/biblia/">
                     Ir a la Biblia Patrística
@@ -980,7 +1141,7 @@ export default function Turrettini() {
             className="tur-lightbox"
             role="dialog"
             aria-modal="true"
-            aria-label="Portada ampliada de Anticristo Demostrado: Disputación Séptima"
+            aria-label={buildCoverAlt(work, true)}
           >
             <button
               ref={lightboxCloseRef}
@@ -993,10 +1154,10 @@ export default function Turrettini() {
             </button>
             <img
               className="tur-lightbox__img"
-              src={assetUrl('/img/biblioteca/portada-turrettini.webp')}
-              alt="Portada ampliada de Anticristo Demostrado: Disputación Séptima de Francisco Turretini"
-              width="819"
-              height="1024"
+              src={assetUrl(work.cover)}
+              alt={buildCoverAlt(work, true)}
+              width={work.coverWidth || 819}
+              height={work.coverHeight || 1024}
             />
           </div>
         </div>

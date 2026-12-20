@@ -38,7 +38,7 @@ La articulación unitaria de los Evangelios, Pablo y el Apocalipsis sigue cuatro
 
 ### A. Aporte histórico de Francisco Turrettini y postura de Crux
 
-En su [Disputación Séptima (§ X–§ XV y § XLII–§ XLIX)](/biblioteca/turrettini/), **Francisco Turrettini** refutó con maestría la invención futurista defendida por los jesuitas de la Contrarreforma (Francisco Ribera, Roberto Belarmino) según la cual el Anticristo sería un individuo judío que reconstruiría el templo de Jerusalén y reinaría exactamente tres años y medio literales antes del fin del mundo:
+En su [Disputación Séptima (§ X–§ XV y § XLII–§ XLIX)](/biblioteca/turrettini/disputatio-septima/), **Francisco Turrettini** refutó con maestría la invención futurista defendida por los jesuitas de la Contrarreforma (Francisco Ribera, Roberto Belarmino) según la cual el Anticristo sería un individuo judío que reconstruiría el templo de Jerusalén y reinaría exactamente tres años y medio literales antes del fin del mundo:
 
 > «Erróneamente se exponen estas cosas como si se tratase históricamente de días naturales según la letra... Repugna a las palabras de Cristo —quien enseña que el templo de Jerusalén nunca ha de ser edificado de nuevo—... Por consiguiente, el templo en el que se dice que se sentará el Anticristo no puede ser el templo de Jerusalén consagrado a eterna desolación, sino la Iglesia de Dios.» (*Turrettini, § XLVI–§ XLVII*)
 

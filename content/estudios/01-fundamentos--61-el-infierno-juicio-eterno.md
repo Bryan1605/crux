@@ -47,7 +47,7 @@ Se abren «los libros» (el registro verídico de las obras, pensamientos y pala
 ## 4. Cómo llegamos a esta conclusión y testimonio histórico
 
 - **Por qué existe el infierno si Dios es amor:** Porque Dios es también perfectamente santo, veraz y justo (Nah 1:2-3). Minimizar la gravedad del pecado contra un Creador infinito llevaría a considerar innecesaria la cruz de Cristo; precisamente el sacrificio infinito del Hijo revela cuán real y terrible es la ira justa que merecía el pecador (Ro 3:25-26).
-- **Testimonio patrístico:** Desde la época postapostólica, la **Didajé** (cap. 16, en [la Biblia Patrística](/biblia/)) e **Ignacio de Antioquía** (*Efesios* cap. 16) advirtieron sobre el «fuego inextinguible» reservado a quienes corrompen la fe de Dios mediante doctrinas falsas y apostasía. Asimismo, **Francisco Turrettini** ([Disputación Séptima, § I, § XLIX](/biblioteca/turrettini/)) recalca que el fin último de todo sistema apóstata que usurpa la obra de Cristo es la perdición definitiva frente al resplandor de la venida del Señor (2 Ts 2:8).
+- **Testimonio patrístico:** Desde la época postapostólica, la **Didajé** (cap. 16, en [la Biblia Patrística](/biblia/)) e **Ignacio de Antioquía** (*Efesios* cap. 16) advirtieron sobre el «fuego inextinguible» reservado a quienes corrompen la fe de Dios mediante doctrinas falsas y apostasía. Asimismo, **Francisco Turrettini** ([Disputación Séptima, § I, § XLIX](/biblioteca/turrettini/disputatio-septima/)) recalca que el fin último de todo sistema apóstata que usurpa la obra de Cristo es la perdición definitiva frente al resplandor de la venida del Señor (2 Ts 2:8).
 
 ---
 
