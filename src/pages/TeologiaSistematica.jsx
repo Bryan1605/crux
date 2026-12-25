@@ -4,6 +4,7 @@ import { gsap } from 'gsap';
 import { motion } from 'motion/react';
 
 import autor from '../../content/autor.json';
+import teologiaEnManifest from '../../scripts/teologia-en-manifest.json';
 import AuthorByline from '../components/AuthorByline';
 import Breadcrumb from '../components/Breadcrumb';
 import ChapterMediaStage from '../components/ChapterMediaStage';
@@ -21,7 +22,14 @@ import { renderProse } from '../lib/markdown';
 import { ogImageForRoute } from '../lib/og';
 import { AUTHOR_ID, articleSchema, breadcrumbSchema, pageGraphSchema } from '../lib/schema';
 import { SITE_URL, useSeo, useSite } from '../lib/site';
-import { TEOLOGIA_DEFAULT_DATES, teologiaCapituloSeo, teologiaSeo } from '../lib/teologiaSeo';
+import {
+  TEOLOGIA_DEFAULT_DATES,
+  TEOLOGIA_EN_DEFAULT_DATES,
+  teologiaCapituloSeo,
+  teologiaCapituloSeoEn,
+  teologiaSeo,
+  teologiaSeoEn
+} from '../lib/teologiaSeo';
 
 import './TeologiaSistematica.css';
 
@@ -30,11 +38,25 @@ const FONT_KEY = 'crux.teologia.letra';
 const FS_MIN = 15;
 const FS_MAX = 22;
 
-const PAPERS = [
-  { id: 'noche', label: 'Noche', swatch: '#0e0e12' },
-  { id: 'crema', label: 'Crema', swatch: '#fbf8f1' },
-  { id: 'sepia', label: 'Sepia', swatch: '#f3e7d1' }
-];
+const PAPERS = {
+  es: [
+    { id: 'noche', label: 'Noche', swatch: '#0e0e12' },
+    { id: 'crema', label: 'Crema', swatch: '#fbf8f1' },
+    { id: 'sepia', label: 'Sepia', swatch: '#f3e7d1' }
+  ],
+  en: [
+    { id: 'noche', label: 'Night', swatch: '#0e0e12' },
+    { id: 'crema', label: 'Cream', swatch: '#fbf8f1' },
+    { id: 'sepia', label: 'Sepia', swatch: '#f3e7d1' }
+  ]
+};
+
+const ES_TO_EN_MAP = new Map(
+  teologiaEnManifest.map(m => [`${m.volEs}/${m.esUrlSlug}`, `/en/theology/${m.volEn}/${m.enUrlSlug}/`])
+);
+const EN_TO_ES_MAP = new Map(
+  teologiaEnManifest.map(m => [`${m.volEn}/${m.enUrlSlug}`, `/teologia/${m.volEs}/${m.esUrlSlug}/`])
+);
 
 const prefersReduced = () =>
   typeof window !== 'undefined' &&
@@ -52,7 +74,7 @@ const writePref = (key, val) => {
   try {
     window.localStorage.setItem(key, String(val));
   } catch {
-    /* modo privado */
+    /* private mode */
   }
 };
 
@@ -106,24 +128,26 @@ function getCellContext(el, baseContext) {
   };
 }
 
-function createRefButton(doc, label, ref) {
+function createRefButton(doc, label, ref, isEn = false) {
   const btn = doc.createElement('button');
   btn.type = 'button';
   btn.className = 'teo-bref';
   btn.textContent = label;
   btn.dataset.bref = JSON.stringify(ref);
-  btn.title = `Abrir ${ref.bookName} ${ref.chapter} en NTV y original`;
+  btn.title = isEn
+    ? `Open ${ref.bookName} ${ref.chapter} in WEB and original`
+    : `Abrir ${ref.bookName} ${ref.chapter} en NTV y original`;
   return btn;
 }
 
-/** Convierte Markdown a HTML, inyecta ids en <h2> y convierte citas bíblicas (en backticks o prosa) en botones interactivos. */
-function compileChapterHtml(markdownText, baseContext = {}) {
+/** Compiles Markdown to HTML, injects IDs on <h2>, and turns Bible refs into interactive buttons. */
+function compileChapterHtml(markdownText, baseContext = {}, isEn = false) {
   const rawHtml = renderProse(markdownText);
   if (typeof DOMParser === 'undefined') return rawHtml;
   const doc = new DOMParser().parseFromString(rawHtml, 'text/html');
   const seen = new Map();
   doc.querySelectorAll('h2').forEach(h2 => {
-    const base = slugifyHeading(h2.textContent) || 'seccion';
+    const base = slugifyHeading(h2.textContent) || (isEn ? 'section' : 'seccion');
     const count = (seen.get(base) || 0) + 1;
     seen.set(base, count);
     h2.id = count > 1 ? `${base}-${count}` : base;
@@ -141,12 +165,11 @@ function compileChapterHtml(markdownText, baseContext = {}) {
     const frag = doc.createDocumentFragment();
     citations.forEach((item, idx) => {
       if (idx > 0) frag.appendChild(doc.createTextNode('; '));
-      frag.appendChild(createRefButton(doc, item.label, item.ref));
+      frag.appendChild(createRefButton(doc, item.label, item.ref, isEn));
     });
     code.replaceWith(frag);
   });
 
-  // Enlaza también citas bíblicas explícitas en texto corrido (sin modificar enlaces, títulos ni botones)
   const walker = doc.createTreeWalker(doc.body, NodeFilter.SHOW_TEXT);
   const textNodes = [];
   let node;
@@ -170,7 +193,7 @@ function compileChapterHtml(markdownText, baseContext = {}) {
       if (hit.start > cursor) {
         frag.appendChild(doc.createTextNode(text.slice(cursor, hit.start)));
       }
-      frag.appendChild(createRefButton(doc, hit.text, hit.ref));
+      frag.appendChild(createRefButton(doc, hit.text, hit.ref, isEn));
       cursor = hit.end;
     }
     if (cursor < text.length) {
@@ -206,7 +229,7 @@ function Icon({ name }) {
 }
 
 /* -------------------------------------------------------------------------- */
-/* Lector de Folio inmersivo                                                  */
+/* Immersive Folio Reader                                                     */
 /* -------------------------------------------------------------------------- */
 
 function FolioReader({
@@ -218,8 +241,12 @@ function FolioReader({
   fontSize,
   setFontSize,
   crumbs,
-  jsonLd
+  jsonLd,
+  lang = 'es'
 }) {
+  const isEn = lang === 'en';
+  const baseRoute = isEn ? '/en/theology' : '/teologia';
+  const papersList = PAPERS[lang] || PAPERS.es;
   const navigate = useNavigate();
   const [state, setState] = useState({ status: 'loading', html: '' });
   const [activeSec, setActiveSec] = useState(chapter.sections?.[0]?.id || '');
@@ -229,8 +256,8 @@ function FolioReader({
   const articleRef = useRef(null);
 
   const chapterMedia = useMemo(
-    () => getChapterMedia(volume.id, chapter.slug),
-    [volume.id, chapter.slug]
+    () => getChapterMedia(volume.id, chapter.esSlug || chapter.slug, lang),
+    [volume.id, chapter.esSlug, chapter.slug, lang]
   );
 
   const flatChapters = useMemo(
@@ -250,6 +277,14 @@ function FolioReader({
       ? flatChapters[currentIdx + 1]
       : null;
 
+  const switchLangHref = useMemo(() => {
+    const key = `${volume.id}/${chapter.urlSlug}`;
+    if (isEn) {
+      return chapter.esPath || EN_TO_ES_MAP.get(key) || '/teologia/';
+    }
+    return ES_TO_EN_MAP.get(key) || '/en/theology/';
+  }, [isEn, volume.id, chapter.urlSlug, chapter.esPath]);
+
   useEffect(() => {
     let alive = true;
     setState({ status: 'loading', html: '' });
@@ -265,21 +300,21 @@ function FolioReader({
       .then(md => {
         if (!alive) return;
         let baseCtx = { bookId: '', bookName: '', chapter: null };
-        if (volume.id === 'tomo-2') {
+        if (volume.id === 'tomo-2' || volume.id === 'volume-2') {
           const m = /^Cap-(\d+)/i.exec(chapter.slug);
           baseCtx = {
             bookId: 'apocalipsis',
-            bookName: 'Apocalipsis',
+            bookName: isEn ? 'Revelation' : 'Apocalipsis',
             chapter: m ? Number(m[1]) : null
           };
-        } else if (volume.id === 'tomo-3') {
+        } else if (volume.id === 'tomo-3' || volume.id === 'volume-3') {
           baseCtx = {
             bookId: 'mateo',
-            bookName: 'Mateo',
+            bookName: isEn ? 'Matthew' : 'Mateo',
             chapter: chapter.slug.startsWith('06') ? 25 : 24
           };
         }
-        setState({ status: 'ok', html: compileChapterHtml(md, baseCtx) });
+        setState({ status: 'ok', html: compileChapterHtml(md, baseCtx, isEn) });
         setActiveSec(chapter.sections?.[0]?.id || '');
       })
       .catch(() => {
@@ -289,9 +324,8 @@ function FolioReader({
     return () => {
       alive = false;
     };
-  }, [chapter]);
+  }, [chapter, volume.id, isEn]);
 
-  // Barra de progreso de lectura
   useEffect(() => {
     let raf = 0;
     const update = () => {
@@ -315,7 +349,6 @@ function FolioReader({
     };
   }, [state.status]);
 
-  // Seguimiento de la sección visible en el índice lateral
   useEffect(() => {
     if (state.status !== 'ok' || !articleRef.current) return undefined;
     const headings = [...articleRef.current.querySelectorAll('h2[id]')];
@@ -343,7 +376,7 @@ function FolioReader({
           const parsed = JSON.parse(brefBtn.dataset.bref);
           setActiveRef(parsed);
         } catch {
-          /* cita malformada */
+          /* malformed ref */
         }
         return;
       }
@@ -367,6 +400,9 @@ function FolioReader({
     }
   };
 
+  const defaultDates = isEn ? TEOLOGIA_EN_DEFAULT_DATES : TEOLOGIA_DEFAULT_DATES;
+  const volWord = isEn ? 'Volume' : 'Tomo';
+
   return (
     <main
       id="main"
@@ -381,27 +417,34 @@ function FolioReader({
           aria-hidden="true"
         />
         <div className="container teo-reader__bar-inner">
-          <Link className="teo-ctrl teo-ctrl--back" to={`/teologia/?tomo=${volume.id}`}>
+          <Link className="teo-ctrl teo-ctrl--back" to={`${baseRoute}/?tomo=${volume.id}`}>
             <Icon name="back" />
-            <span>Índice de tomos</span>
+            <span>{isEn ? 'Volume index' : 'Índice de tomos'}</span>
           </Link>
 
-          <div className="teo-reader__crumb" aria-label="Ubicación del capítulo">
-            <span>Tomo {volume.num}</span>
+          <div
+            className="teo-reader__crumb"
+            aria-label={isEn ? 'Chapter location' : 'Ubicación del capítulo'}
+          >
+            <span>{volWord} {volume.num}</span>
             <span aria-hidden="true">/</span>
             <strong>{chapter.code}</strong>
           </div>
 
           <div className="teo-reader__tools">
-            <div className="teo-papers" role="group" aria-label="Tema de papel">
-              {PAPERS.map(p => (
+            <div
+              className="teo-papers"
+              role="group"
+              aria-label={isEn ? 'Paper theme' : 'Tema de papel'}
+            >
+              {papersList.map(p => (
                 <button
                   key={p.id}
                   type="button"
                   className="teo-paper-btn"
                   aria-pressed={paper === p.id}
-                  aria-label={`Papel ${p.label}`}
-                  title={`Papel ${p.label}`}
+                  aria-label={isEn ? `${p.label} paper` : `Papel ${p.label}`}
+                  title={isEn ? `${p.label} paper` : `Papel ${p.label}`}
                   onClick={() => setPaper(p.id)}
                 >
                   <span
@@ -414,13 +457,17 @@ function FolioReader({
               ))}
             </div>
 
-            <div className="teo-fontsize" role="group" aria-label="Tamaño de letra">
+            <div
+              className="teo-fontsize"
+              role="group"
+              aria-label={isEn ? 'Font size' : 'Tamaño de letra'}
+            >
               <button
                 type="button"
                 className="teo-ctrl"
                 onClick={() => setFontSize(f => Math.max(FS_MIN, f - 1))}
                 disabled={fontSize <= FS_MIN}
-                aria-label="A− Reducir tamaño de letra"
+                aria-label={isEn ? 'A− Decrease font size' : 'A− Reducir tamaño de letra'}
               >
                 A−
               </button>
@@ -429,7 +476,7 @@ function FolioReader({
                 className="teo-ctrl"
                 onClick={() => setFontSize(f => Math.min(FS_MAX, f + 1))}
                 disabled={fontSize >= FS_MAX}
-                aria-label="A+ Aumentar tamaño de letra"
+                aria-label={isEn ? 'A+ Increase font size' : 'A+ Aumentar tamaño de letra'}
               >
                 A+
               </button>
@@ -439,7 +486,7 @@ function FolioReader({
       </div>
 
       <div className="container teo-reader__layout">
-        <aside className="teo-toc" aria-label="Índice del capítulo">
+        <aside className="teo-toc" aria-label={isEn ? 'Chapter contents' : 'Índice del capítulo'}>
           <button
             type="button"
             className="teo-toc__toggle"
@@ -447,11 +494,15 @@ function FolioReader({
             onClick={() => setTocOpen(o => !o)}
           >
             <Icon name="list" />
-            <span>En este capítulo ({chapter.sections.length})</span>
+            <span>
+              {isEn
+                ? `In this chapter (${chapter.sections.length})`
+                : `En este capítulo (${chapter.sections.length})`}
+            </span>
           </button>
 
           <div className={`teo-toc__panel${tocOpen ? ' is-open' : ''}`}>
-            <p className="teo-toc__head">En este capítulo</p>
+            <p className="teo-toc__head">{isEn ? 'In this chapter' : 'En este capítulo'}</p>
             <ol className="teo-toc__list">
               {chapter.sections.map(sec => (
                 <li key={sec.id}>
@@ -474,48 +525,73 @@ function FolioReader({
             <h1>{chapter.title}</h1>
             {chapter.subtitle && <p className="teo-folio__sub">{chapter.subtitle}</p>}
             <div className="teo-folio__meta">
-              <span>Tomo {volume.num}</span>
+              <span>{volWord} {volume.num}</span>
               <span aria-hidden="true">·</span>
               <span>{chapter.code}</span>
               <span aria-hidden="true">·</span>
-              <span>{chapter.minutes} min de lectura</span>
+              <span>
+                {isEn
+                  ? `${chapter.minutes} min read`
+                  : `${chapter.minutes} min de lectura`}
+              </span>
               <span aria-hidden="true">·</span>
-              <span>{chapter.words.toLocaleString('es-ES')} palabras</span>
+              <span>
+                {isEn
+                  ? `${chapter.words.toLocaleString('en-US')} words`
+                  : `${chapter.words.toLocaleString('es-ES')} palabras`}
+              </span>
             </div>
             <AuthorByline
-              published={chapter.published || TEOLOGIA_DEFAULT_DATES.published}
-              updated={chapter.updated || TEOLOGIA_DEFAULT_DATES.updated}
+              published={chapter.published || defaultDates.published}
+              updated={chapter.updated || defaultDates.updated}
+              lang={lang}
             />
-            <div style={{ marginTop: '0.75rem' }}>
+            <div
+              style={{
+                marginTop: '0.75rem',
+                display: 'flex',
+                flexWrap: 'wrap',
+                gap: '0.6rem',
+                alignItems: 'center'
+              }}
+            >
               <ShareButton
-                path={`/teologia/${volume.id}/${chapter.urlSlug}/`}
+                path={`${baseRoute}/${volume.id}/${chapter.urlSlug}/`}
                 title={chapter.title}
-                label="Compartir capítulo"
+                label={isEn ? 'Share chapter' : 'Compartir capítulo'}
+                lang={lang}
               />
+              <Link className="share-btn" to={switchLangHref}>
+                {isEn ? 'Leer en español' : 'Read in English'}
+              </Link>
             </div>
           </header>
 
-          <ChapterMediaStage media={chapterMedia} />
+          <ChapterMediaStage media={chapterMedia} lang={lang} />
 
           {chapterMedia.synoptic && (
-            <SynopticComparator chapterSlug={chapter.slug} />
+            <SynopticComparator chapterSlug={chapter.esSlug || chapter.slug} lang={lang} />
           )}
 
           {chapterMedia.aid && (
-            <ChapterMotionAid aidType={chapterMedia.aid} />
+            <ChapterMotionAid aidType={chapterMedia.aid} lang={lang} />
           )}
 
           {state.status === 'loading' && (
             <div className="teo-folio__state" aria-busy="true">
-              Abriendo folio del capítulo…
+              {isEn ? 'Opening chapter folio...' : 'Abriendo folio del capítulo…'}
             </div>
           )}
 
           {state.status === 'error' && (
             <div className="teo-folio__state">
-              <p>No se pudo cargar este capítulo. Comprueba tu conexión e inténtalo de nuevo.</p>
-              <Link className="btn btn--ghost" to={`/teologia/?tomo=${volume.id}`}>
-                Volver al índice
+              <p>
+                {isEn
+                  ? 'Could not load this chapter. Please check your connection and try again.'
+                  : 'No se pudo cargar este capítulo. Comprueba tu conexión e inténtalo de nuevo.'}
+              </p>
+              <Link className="btn btn--ghost" to={`${baseRoute}/?tomo=${volume.id}`}>
+                {isEn ? 'Back to index' : 'Volver al índice'}
               </Link>
             </div>
           )}
@@ -529,16 +605,22 @@ function FolioReader({
             />
           )}
 
-          <WitnessGallery witnesses={chapterMedia.witnesses} />
+          <WitnessGallery witnesses={chapterMedia.witnesses} lang={lang} />
 
-          <nav className="teo-pager" aria-label="Navegación entre capítulos">
+          <nav
+            className="teo-pager"
+            aria-label={isEn ? 'Chapter navigation' : 'Navegación entre capítulos'}
+          >
             {prevItem ? (
               <Link
                 className="teo-pager__btn"
-                to={`/teologia/${prevItem.tomo.id}/${prevItem.chapter.urlSlug}/`}
+                to={`${baseRoute}/${prevItem.tomo.id}/${prevItem.chapter.urlSlug}/`}
               >
                 <span className="teo-pager__dir">
-                  <Icon name="back" /> Capítulo anterior · Tomo {prevItem.tomo.num}
+                  <Icon name="back" />{' '}
+                  {isEn
+                    ? `Previous chapter · Volume ${prevItem.tomo.num}`
+                    : `Capítulo anterior · Tomo ${prevItem.tomo.num}`}
                 </span>
                 <strong>{prevItem.chapter.title}</strong>
               </Link>
@@ -549,10 +631,13 @@ function FolioReader({
             {nextItem && (
               <Link
                 className="teo-pager__btn teo-pager__btn--next"
-                to={`/teologia/${nextItem.tomo.id}/${nextItem.chapter.urlSlug}/`}
+                to={`${baseRoute}/${nextItem.tomo.id}/${nextItem.chapter.urlSlug}/`}
               >
                 <span className="teo-pager__dir">
-                  Siguiente capítulo · Tomo {nextItem.tomo.num} <Icon name="next" />
+                  {isEn
+                    ? `Next chapter · Volume ${nextItem.tomo.num}`
+                    : `Siguiente capítulo · Tomo ${nextItem.tomo.num}`}{' '}
+                  <Icon name="next" />
                 </span>
                 <strong>{nextItem.chapter.title}</strong>
               </Link>
@@ -564,16 +649,22 @@ function FolioReader({
       <ScriptureDrawer
         passageRef={activeRef}
         onClose={() => setActiveRef(null)}
+        lang={lang}
       />
     </main>
   );
 }
 
 /* -------------------------------------------------------------------------- */
-/* Página principal: Hub editorial de los III Tomos                           */
+/* Hub page: 4 Volumes of Systematic Theology                                 */
 /* -------------------------------------------------------------------------- */
 
-export default function TeologiaSistematica() {
+export default function TeologiaSistematica({ lang = 'es' }) {
+  const isEn = lang === 'en';
+  const baseRoute = isEn ? '/en/theology' : '/teologia';
+  const defaultVolId = isEn ? 'volume-1' : 'tomo-1';
+  const papersList = PAPERS[lang] || PAPERS.es;
+
   const site = useSite();
   const navigate = useNavigate();
   const { tomo: routeTomo, capitulo: routeCap } = useParams();
@@ -591,8 +682,16 @@ export default function TeologiaSistematica() {
   const heroRef = useRef(null);
   const catalogSectionRef = useRef(null);
 
-  const paramTomo = routeTomo || searchParams.get('tomo') || 'tomo-1';
+  const paramTomo = routeTomo || searchParams.get('tomo') || defaultVolId;
   const paramDoc = routeCap || searchParams.get('doc') || '';
+
+  useEffect(() => {
+    const prev = document.documentElement.lang;
+    document.documentElement.lang = lang;
+    return () => {
+      document.documentElement.lang = prev || 'es';
+    };
+  }, [lang]);
 
   useEffect(() => {
     writePref(PAPER_KEY, paper);
@@ -604,13 +703,13 @@ export default function TeologiaSistematica() {
   useEffect(() => {
     const onPaperEvent = e => {
       const next = e.detail;
-      if (next && PAPERS.some(p => p.id === next)) {
+      if (next && papersList.some(p => p.id === next)) {
         setPaper(prev => (prev === next ? prev : next));
       }
     };
     window.addEventListener('crux:teologia-paper', onPaperEvent);
     return () => window.removeEventListener('crux:teologia-paper', onPaperEvent);
-  }, []);
+  }, [papersList]);
 
   useEffect(() => {
     writePref(FONT_KEY, fontSize);
@@ -618,7 +717,10 @@ export default function TeologiaSistematica() {
 
   useEffect(() => {
     let alive = true;
-    fetch(assetUrl('/textos/teologia/index.json'))
+    setCatalog(null);
+    setLoadError(false);
+    const indexPath = isEn ? '/textos/teologia-en/index.json' : '/textos/teologia/index.json';
+    fetch(assetUrl(indexPath))
       .then(res => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         return res.json();
@@ -632,7 +734,7 @@ export default function TeologiaSistematica() {
     return () => {
       alive = false;
     };
-  }, []);
+  }, [isEn]);
 
   const activeSelection = useMemo(() => {
     if (!catalog) return { volume: null, chapter: null };
@@ -645,21 +747,27 @@ export default function TeologiaSistematica() {
     return { volume: vol, chapter: chap };
   }, [catalog, paramTomo, paramDoc]);
 
-  const baseSeo = teologiaSeo(site.marca.nombre);
+  const baseSeo = isEn
+    ? teologiaSeoEn(site.marca.nombre)
+    : teologiaSeo(site.marca.nombre);
   const capSeo = useMemo(
     () =>
       activeSelection.chapter && activeSelection.volume
-        ? teologiaCapituloSeo(activeSelection.volume, activeSelection.chapter, site.marca.nombre)
+        ? isEn
+          ? teologiaCapituloSeoEn(activeSelection.volume, activeSelection.chapter, site.marca.nombre)
+          : teologiaCapituloSeo(activeSelection.volume, activeSelection.chapter, site.marca.nombre)
         : null,
-    [activeSelection.chapter, activeSelection.volume, site.marca.nombre]
+    [activeSelection.chapter, activeSelection.volume, site.marca.nombre, isEn]
   );
 
   const chapterOgImage = useMemo(() => {
     if (activeSelection.chapter && activeSelection.volume) {
-      return ogImageForRoute(`/teologia/${activeSelection.volume.id}/${activeSelection.chapter.urlSlug}`);
+      return ogImageForRoute(
+        `${baseRoute}/${activeSelection.volume.id}/${activeSelection.chapter.urlSlug}`
+      );
     }
-    return ogImageForRoute('/teologia');
-  }, [activeSelection.chapter, activeSelection.volume]);
+    return ogImageForRoute(baseRoute);
+  }, [activeSelection.chapter, activeSelection.volume, baseRoute]);
 
   useSeo(
     capSeo
@@ -676,39 +784,45 @@ export default function TeologiaSistematica() {
   );
 
   const crumbs = useMemo(() => {
+    const homeCrumb = isEn
+      ? { label: 'Home', to: '/en/apologetics/shincheonji/' }
+      : { label: 'Inicio', to: '/' };
+    const hubLabel = isEn ? 'Systematic Theology' : 'Teología Sistemática';
+    const volWord = isEn ? 'Volume' : 'Tomo';
+
     if (activeSelection.chapter && activeSelection.volume) {
       const vol = activeSelection.volume;
       const chap = activeSelection.chapter;
       return [
-        { label: 'Inicio', to: '/' },
-        { label: 'Teología Sistemática', to: '/teologia/' },
-        { label: vol.shortLabel || `Tomo ${vol.num}`, to: `/teologia/?tomo=${vol.id}` },
-        { label: chap.title, to: `/teologia/${vol.id}/${chap.urlSlug}/`, current: true }
+        homeCrumb,
+        { label: hubLabel, to: `${baseRoute}/` },
+        { label: vol.shortLabel || `${volWord} ${vol.num}`, to: `${baseRoute}/?tomo=${vol.id}` },
+        { label: chap.title, to: `${baseRoute}/${vol.id}/${chap.urlSlug}/`, current: true }
       ];
     }
-    return [
-      { label: 'Inicio', to: '/' },
-      { label: 'Teología Sistemática', to: '/teologia/', current: true }
-    ];
-  }, [activeSelection.chapter, activeSelection.volume]);
+    return [homeCrumb, { label: hubLabel, to: `${baseRoute}/`, current: true }];
+  }, [activeSelection.chapter, activeSelection.volume, isEn, baseRoute]);
 
   const jsonLd = useMemo(() => {
+    const defaultDates = isEn ? TEOLOGIA_EN_DEFAULT_DATES : TEOLOGIA_DEFAULT_DATES;
     if (activeSelection.chapter && activeSelection.volume && capSeo) {
       const vol = activeSelection.volume;
       const chap = activeSelection.chapter;
-      const pageUrl = `${SITE_URL}/teologia/${vol.id}/${chap.urlSlug}/`;
+      const pageUrl = `${SITE_URL}${baseRoute}/${vol.id}/${chap.urlSlug}/`;
       return pageGraphSchema({
         site,
         autor,
+        lang,
         extra: [
           articleSchema({
             titulo: capSeo.title,
             descripcion: capSeo.description,
             url: pageUrl,
             imagen: chapterOgImage,
-            publicado: chap.published || TEOLOGIA_DEFAULT_DATES.published,
-            actualizado: chap.updated || TEOLOGIA_DEFAULT_DATES.updated,
-            autorId: AUTHOR_ID
+            publicado: chap.published || defaultDates.published,
+            actualizado: chap.updated || defaultDates.updated,
+            autorId: AUTHOR_ID,
+            inLanguage: lang
           }),
           breadcrumbSchema(crumbs, pageUrl)
         ]
@@ -717,11 +831,11 @@ export default function TeologiaSistematica() {
     return pageGraphSchema({
       site,
       autor,
-      extra: [breadcrumbSchema(crumbs, `${SITE_URL}/teologia/`)]
+      lang,
+      extra: [breadcrumbSchema(crumbs, `${SITE_URL}${baseRoute}/`)]
     });
-  }, [site, activeSelection.chapter, activeSelection.volume, capSeo, chapterOgImage, crumbs]);
+  }, [site, lang, isEn, baseRoute, activeSelection.chapter, activeSelection.volume, capSeo, chapterOgImage, crumbs]);
 
-  // Entrada cinética editorial del hero (solo cuando no está abierto el lector)
   useEffect(() => {
     if (!catalog || activeSelection.chapter) return undefined;
     const el = heroRef.current;
@@ -766,9 +880,9 @@ export default function TeologiaSistematica() {
       const vol = catalog?.tomos?.find(t => t.id === tomoId);
       const chap = vol?.chapters?.find(c => c.urlSlug === slugOrUrl || c.slug === slugOrUrl);
       const targetSlug = chap?.urlSlug || slugOrUrl;
-      navigate(`/teologia/${tomoId}/${targetSlug}/`);
+      navigate(`${baseRoute}/${tomoId}/${targetSlug}/`);
     },
-    [catalog, navigate]
+    [catalog, navigate, baseRoute]
   );
 
   const selectVolume = useCallback(
@@ -795,12 +909,20 @@ export default function TeologiaSistematica() {
     });
   }, [catalog, activeSelection.volume, query, searchAll]);
 
+  const workTitle = isEn
+    ? 'Systematic Theology of Partial Preterism'
+    : 'Teología Sistemática del Preterismo Parcial';
+
   if (loadError) {
     return (
       <main id="main" className="teo-page">
         <div className="container teo-state">
-          <h1>Teología Sistemática del Preterismo Parcial</h1>
-          <p className="muted">No se pudo cargar el catálogo de los cuatro tomos.</p>
+          <h1>{workTitle}</h1>
+          <p className="muted">
+            {isEn
+              ? 'Could not load the catalog of the four volumes.'
+              : 'No se pudo cargar el catálogo de los cuatro tomos.'}
+          </p>
         </div>
       </main>
     );
@@ -810,7 +932,11 @@ export default function TeologiaSistematica() {
     return (
       <main id="main" className="teo-page">
         <div className="container teo-state" aria-busy="true">
-          <p className="muted">Cargando los cuatro tomos de Teología Sistemática…</p>
+          <p className="muted">
+            {isEn
+              ? 'Loading the four volumes of Systematic Theology...'
+              : 'Cargando los cuatro tomos de Teología Sistemática…'}
+          </p>
         </div>
       </main>
     );
@@ -828,11 +954,14 @@ export default function TeologiaSistematica() {
         setFontSize={setFontSize}
         crumbs={crumbs}
         jsonLd={jsonLd}
+        lang={lang}
       />
     );
   }
 
   const activeVol = activeSelection.volume || catalog.tomos[0];
+  const volWord = isEn ? 'Volume' : 'Tomo';
+  const locale = isEn ? 'en-US' : 'es-ES';
 
   return (
     <main id="main" className="teo-page">
@@ -840,26 +969,31 @@ export default function TeologiaSistematica() {
       <header ref={heroRef} className="teo-hero">
         {catalog.heroImage && (
           <div className="teo-hero__media" aria-hidden="true">
-            <img src={assetUrl(catalog.heroImage)} alt={`Portada de ${catalog.title}`.slice(0, 125)} />
+            <img
+              src={assetUrl(catalog.heroImage)}
+              alt={(isEn ? `Cover of ${catalog.title}` : `Portada de ${catalog.title}`).slice(0, 125)}
+            />
           </div>
         )}
         <div className="container teo-hero__inner">
-          <h1 className="teo-hero__title">Teología Sistemática del Preterismo Parcial</h1>
+          <h1 className="teo-hero__title">{workTitle}</h1>
 
           <div className="teo-hero__rule" aria-hidden="true" />
 
           <div className="teo-hero__grid">
             <div className="teo-hero__copy">
               <p className="teo-hero__lead">
-                Obra doctrinal en cuatro tomos sobre el amilenialismo reformado y el preterismo parcial ortodoxo: la estructura bíblica de los Dos Siglos aplicada desde la teología sistemática hasta el Apocalipsis completo, el Discurso del Monte de los Olivos, los textos críticos epistolares y la apologética comparativa.
+                {isEn
+                  ? 'A four-volume doctrinal work on Reformed amillennialism and orthodox partial preterism: the biblical Two Ages framework applied from systematic theology to the complete Book of Revelation, the Olivet Discourse, critical epistolary texts, and comparative apologetics.'
+                  : 'Obra doctrinal en cuatro tomos sobre el amilenialismo reformado y el preterismo parcial ortodoxo: la estructura bíblica de los Dos Siglos aplicada desde la teología sistemática hasta el Apocalipsis completo, el Discurso del Monte de los Olivos, los textos críticos epistolares y la apologética comparativa.'}
               </p>
               <div className="teo-hero__actions">
                 <Link
                   className="btn btn--primary teo-btn"
-                  to={`/teologia/${catalog.tomos[0].id}/${catalog.tomos[0].chapters[0].urlSlug}/`}
+                  to={`${baseRoute}/${catalog.tomos[0].id}/${catalog.tomos[0].chapters[0].urlSlug}/`}
                 >
                   <Icon name="book" />
-                  <span>Comenzar por el Bloque I</span>
+                  <span>{isEn ? 'Begin with Block I' : 'Comenzar por el Bloque I'}</span>
                 </Link>
                 <button
                   type="button"
@@ -870,35 +1004,53 @@ export default function TeologiaSistematica() {
                     })
                   }
                 >
-                  <span>Explorar los {catalog.totals.chapters} capítulos</span>
+                  <span>
+                    {isEn
+                      ? `Explore all ${catalog.totals.chapters} chapters`
+                      : `Explorar los ${catalog.totals.chapters} capítulos`}
+                  </span>
                   <Icon name="arrowRight" />
                 </button>
+                <Link
+                  className="btn btn--ghost teo-btn"
+                  to={isEn ? '/teologia/' : '/en/theology/'}
+                >
+                  <span>{isEn ? 'Leer en español' : 'Read in English'}</span>
+                </Link>
               </div>
             </div>
 
             <dl className="teo-hero__ledger">
               <div>
-                <dt>Volúmenes</dt>
-                <dd className="tabular-nums">{catalog.totals.volumes} tomos</dd>
+                <dt>{isEn ? 'Volumes' : 'Volúmenes'}</dt>
+                <dd className="tabular-nums">
+                  {catalog.totals.volumes} {isEn ? 'volumes' : 'tomos'}
+                </dd>
               </div>
               <div>
-                <dt>Extensión total</dt>
-                <dd className="tabular-nums">{catalog.totals.chapters} capítulos</dd>
+                <dt>{isEn ? 'Total scope' : 'Extensión total'}</dt>
+                <dd className="tabular-nums">
+                  {catalog.totals.chapters} {isEn ? 'chapters' : 'capítulos'}
+                </dd>
               </div>
               <div>
-                <dt>Cuerpo escrito</dt>
-                <dd className="tabular-nums">{catalog.totals.words.toLocaleString('es-ES')} palabras</dd>
+                <dt>{isEn ? 'Written body' : 'Cuerpo escrito'}</dt>
+                <dd className="tabular-nums">
+                  {catalog.totals.words.toLocaleString(locale)} {isEn ? 'words' : 'palabras'}
+                </dd>
               </div>
               <div>
-                <dt>Lectura estimada</dt>
-                <dd className="tabular-nums">~{catalog.totals.hours} horas</dd>
+                <dt>{isEn ? 'Estimated reading' : 'Lectura estimada'}</dt>
+                <dd className="tabular-nums">
+                  ~{catalog.totals.hours} {isEn ? 'hours' : 'horas'}
+                </dd>
               </div>
             </dl>
           </div>
         </div>
       </header>
 
-      <DosSiglosDiagram onOpenChapter={openChapter} />
+      <DosSiglosDiagram onOpenChapter={openChapter} lang={lang} />
 
       <section
         ref={catalogSectionRef}
@@ -907,13 +1059,21 @@ export default function TeologiaSistematica() {
       >
         <div className="container">
           <div className="teo-catalog__head">
-            <h2 id="teo-catalog-heading">Índice de los Cuatro Tomos</h2>
+            <h2 id="teo-catalog-heading">
+              {isEn ? 'Index of the Four Volumes' : 'Índice de los Cuatro Tomos'}
+            </h2>
             <p className="muted">
-              Elige un volumen para navegar por sus capítulos o filtra por pasaje bíblico, doctrina o término teológico.
+              {isEn
+                ? 'Choose a volume to browse its chapters, or filter by biblical passage, doctrine, or theological term.'
+                : 'Elige un volumen para navegar por sus capítulos o filtra por pasaje bíblico, doctrina o término teológico.'}
             </p>
           </div>
 
-          <div className="teo-volumes" role="tablist" aria-label="Seleccionar tomo">
+          <div
+            className="teo-volumes"
+            role="tablist"
+            aria-label={isEn ? 'Select volume' : 'Seleccionar tomo'}
+          >
             {catalog.tomos.map(vol => {
               const isSelected = vol.id === activeVol.id;
               return (
@@ -936,10 +1096,11 @@ export default function TeologiaSistematica() {
                       transition={{ type: 'spring', stiffness: 380, damping: 32 }}
                     />
                   )}
-                  <span className="teo-volume-tab__num">Tomo {vol.num}</span>
+                  <span className="teo-volume-tab__num">{volWord} {vol.num}</span>
                   <strong className="teo-volume-tab__title">{vol.title}</strong>
                   <span className="teo-volume-tab__meta">
-                    {vol.chapterCount} capítulos · {vol.words.toLocaleString('es-ES')} palabras
+                    {vol.chapterCount} {isEn ? 'chapters' : 'capítulos'} ·{' '}
+                    {vol.words.toLocaleString(locale)} {isEn ? 'words' : 'palabras'}
                   </span>
                 </button>
               );
@@ -952,12 +1113,16 @@ export default function TeologiaSistematica() {
           >
             <div className="teo-plate__art" aria-hidden="true">
               {activeVol.cover ? (
-                <img src={assetUrl(activeVol.cover)} alt={`Portada de ${activeVol.title}`.slice(0, 125)} loading="lazy" />
+                <img
+                  src={assetUrl(activeVol.cover)}
+                  alt={(isEn ? `Cover of ${activeVol.title}` : `Portada de ${activeVol.title}`).slice(0, 125)}
+                  loading="lazy"
+                />
               ) : (
                 <div className="teo-plate__typographic">
                   <span className="teo-plate__roman">{activeVol.num}</span>
                   <span className="teo-plate__line" />
-                  <span className="teo-plate__cap">Tomo {activeVol.num}</span>
+                  <span className="teo-plate__cap">{volWord} {activeVol.num}</span>
                 </div>
               )}
             </div>
@@ -967,14 +1132,26 @@ export default function TeologiaSistematica() {
               <p className="teo-plate__sub">{activeVol.subtitle}</p>
               <p className="teo-plate__summary">{activeVol.summary}</p>
               <div className="teo-plate__foot">
-                <span>{activeVol.chapterCount} entregas redactadas</span>
+                <span>
+                  {isEn
+                    ? `${activeVol.chapterCount} written chapters`
+                    : `${activeVol.chapterCount} entregas redactadas`}
+                </span>
                 <span aria-hidden="true">·</span>
-                <span>~{activeVol.minutes} min de lectura completa</span>
+                <span>
+                  {isEn
+                    ? `~${activeVol.minutes} min total reading`
+                    : `~${activeVol.minutes} min de lectura completa`}
+                </span>
                 <Link
                   className="btn btn--ghost teo-btn"
-                  to={`/teologia/${activeVol.id}/${activeVol.chapters[0].urlSlug}/`}
+                  to={`${baseRoute}/${activeVol.id}/${activeVol.chapters[0].urlSlug}/`}
                 >
-                  <span>Abrir {activeVol.chapters[0].code}</span>
+                  <span>
+                    {isEn
+                      ? `Open ${activeVol.chapters[0].code}`
+                      : `Abrir ${activeVol.chapters[0].code}`}
+                  </span>
                   <Icon name="arrowRight" />
                 </Link>
               </div>
@@ -990,7 +1167,11 @@ export default function TeologiaSistematica() {
                 className="teo-search__input"
                 value={query}
                 onChange={e => setQuery(e.target.value)}
-                placeholder="Filtrar por capítulo, pasaje (ej. Mt 24, Ap 20, Dn 9) o término…"
+                placeholder={
+                  isEn
+                    ? 'Filter by chapter, passage (e.g. Matt 24, Rev 20, Dan 9) or term...'
+                    : 'Filtrar por capítulo, pasaje (ej. Mt 24, Ap 20, Dn 9) o término…'
+                }
               />
             </label>
 
@@ -1000,13 +1181,23 @@ export default function TeologiaSistematica() {
               aria-pressed={searchAll}
               onClick={() => setSearchAll(s => !s)}
             >
-              {searchAll ? 'Buscando en los 4 tomos' : `Solo en Tomo ${activeVol.num}`}
+              {searchAll
+                ? isEn
+                  ? 'Searching all 4 volumes'
+                  : 'Buscando en los 4 tomos'
+                : isEn
+                  ? `Volume ${activeVol.num} only`
+                  : `Solo en Tomo ${activeVol.num}`}
             </button>
           </div>
 
           {filteredItems.length === 0 ? (
             <div className="teo-empty">
-              <p>No hay capítulos que coincidan con «{query}».</p>
+              <p>
+                {isEn
+                  ? `No chapters match "${query}".`
+                  : `No hay capítulos que coincidan con «${query}».`}
+              </p>
               <button
                 type="button"
                 className="btn btn--ghost"
@@ -1015,7 +1206,7 @@ export default function TeologiaSistematica() {
                   setSearchAll(true);
                 }}
               >
-                Limpiar filtro
+                {isEn ? 'Clear filter' : 'Limpiar filtro'}
               </button>
             </div>
           ) : (
@@ -1028,10 +1219,10 @@ export default function TeologiaSistematica() {
                 >
                   <Link
                     className="teo-item__btn"
-                    to={`/teologia/${tomo.id}/${chapter.urlSlug}/`}
+                    to={`${baseRoute}/${tomo.id}/${chapter.urlSlug}/`}
                   >
                     <div className="teo-item__code">
-                      {searchAll && <span>Tomo {tomo.num} · </span>}
+                      {searchAll && <span>{volWord} {tomo.num} · </span>}
                       <strong>{chapter.code}</strong>
                     </div>
 
@@ -1043,7 +1234,7 @@ export default function TeologiaSistematica() {
                     <div className="teo-item__aside">
                       <span>{chapter.minutes} min</span>
                       <span className="teo-item__words">
-                        {chapter.words.toLocaleString('es-ES')} pal.
+                        {chapter.words.toLocaleString(locale)} {isEn ? 'words' : 'pal.'}
                       </span>
                       <span className="teo-item__arrow" aria-hidden="true">
                         <Icon name="arrowRight" />
@@ -1060,8 +1251,16 @@ export default function TeologiaSistematica() {
       <section className="teo-all-index" aria-labelledby="teo-all-index-heading">
         <div className="container">
           <div className="teo-all-index__head">
-            <h2 id="teo-all-index-heading">Todos los capítulos ({catalog.totals.chapters})</h2>
-            <p className="muted">Acceso directo por tomo a cada capítulo completo.</p>
+            <h2 id="teo-all-index-heading">
+              {isEn
+                ? `All Chapters (${catalog.totals.chapters})`
+                : `Todos los capítulos (${catalog.totals.chapters})`}
+            </h2>
+            <p className="muted">
+              {isEn
+                ? 'Direct access by volume to every complete chapter.'
+                : 'Acceso directo por tomo a cada capítulo completo.'}
+            </p>
           </div>
           <div className="teo-all-index__grid">
             {catalog.tomos.map(tomo => (
@@ -1071,12 +1270,12 @@ export default function TeologiaSistematica() {
                 style={{ '--vol-accent': tomo.accent }}
               >
                 <h3>
-                  Tomo {tomo.num} · {tomo.title}
+                  {volWord} {tomo.num} · {tomo.title}
                 </h3>
                 <ol>
                   {tomo.chapters.map(ch => (
                     <li key={ch.id}>
-                      <Link to={`/teologia/${tomo.id}/${ch.urlSlug}/`}>{ch.title}</Link>
+                      <Link to={`${baseRoute}/${tomo.id}/${ch.urlSlug}/`}>{ch.title}</Link>
                     </li>
                   ))}
                 </ol>
@@ -1086,19 +1285,24 @@ export default function TeologiaSistematica() {
         </div>
       </section>
 
-      <ApparatusIndices />
+      <ApparatusIndices lang={lang} />
     </main>
   );
 }
 
-function ApparatusIndices() {
+function ApparatusIndices({ lang = 'es' }) {
+  const isEn = lang === 'en';
+  const baseRoute = isEn ? '/en/theology' : '/teologia';
+  const locale = isEn ? 'en-US' : 'es-ES';
   const [data, setData] = useState(null);
   const [tab, setTab] = useState('scripture');
   const [filter, setFilter] = useState('');
 
   useEffect(() => {
     let alive = true;
-    fetch(assetUrl('/textos/teologia/indices.json'))
+    setData(null);
+    const indicesPath = isEn ? '/textos/teologia-en/indices.json' : '/textos/teologia/indices.json';
+    fetch(assetUrl(indicesPath))
       .then(r => (r.ok ? r.json() : null))
       .then(json => {
         if (alive && json) setData(json);
@@ -1107,7 +1311,7 @@ function ApparatusIndices() {
     return () => {
       alive = false;
     };
-  }, []);
+  }, [isEn]);
 
   const normFilter = useMemo(
     () =>
@@ -1132,7 +1336,6 @@ function ApparatusIndices() {
       .map(book => {
         const name = fold(book.bookName);
         const abbr = fold(book.abbr);
-        // «Daniel 9» / «Dn 9:24»: libro + referencia dentro del libro
         const prefix = [name, abbr].find(
           n => normFilter === n || normFilter.startsWith(`${n} `)
         );
@@ -1141,7 +1344,7 @@ function ApparatusIndices() {
           const passages = rest
             ? book.passages.filter(p => {
                 const ref = fold(p.label).slice(abbr.length).trim();
-                return ref === rest || ref.startsWith(`${rest}:`) || ref.startsWith(rest + '–');
+                return ref === rest || ref.startsWith(`${rest}:`) || ref.startsWith(`${rest}–`);
               })
             : book.passages;
           return passages.length ? { ...book, passages } : null;
@@ -1177,22 +1380,38 @@ function ApparatusIndices() {
       <div className="container">
         <div className="teo-indices__head">
           <div>
-            <span className="eyebrow">Aparato crítico</span>
-            <h2 id="teo-indices-heading">Índices de consulta rápida</h2>
+            <span className="eyebrow">{isEn ? 'Critical apparatus' : 'Aparato crítico'}</span>
+            <h2 id="teo-indices-heading">
+              {isEn ? 'Quick-Reference Indices' : 'Índices de consulta rápida'}
+            </h2>
             <p className="muted">
-              Localiza dónde se cita y expone cada pasaje bíblico o fuente patrística e histórica a lo largo de los cuatro tomos.
+              {isEn
+                ? 'Locate where every biblical passage or patristic and historical source is cited and expounded across the four volumes.'
+                : 'Localiza dónde se cita y expone cada pasaje bíblico o fuente patrística e histórica a lo largo de los cuatro tomos.'}
             </p>
           </div>
           {data && (
             <div className="teo-indices__stats">
-              <span>{data.scripture.length} libros · {totalPassages.toLocaleString('es-ES')} pasajes</span>
-              <span>{data.sources.length} fuentes patrísticas e históricas</span>
+              <span>
+                {isEn
+                  ? `${data.scripture.length} books · ${totalPassages.toLocaleString(locale)} passages`
+                  : `${data.scripture.length} libros · ${totalPassages.toLocaleString(locale)} pasajes`}
+              </span>
+              <span>
+                {isEn
+                  ? `${data.sources.length} patristic & historical sources`
+                  : `${data.sources.length} fuentes patrísticas e históricas`}
+              </span>
             </div>
           )}
         </div>
 
         <div className="teo-indices__controls">
-          <div className="teo-indices__tabs" role="tablist" aria-label="Tipo de índice">
+          <div
+            className="teo-indices__tabs"
+            role="tablist"
+            aria-label={isEn ? 'Index type' : 'Tipo de índice'}
+          >
             <button
               type="button"
               role="tab"
@@ -1202,7 +1421,9 @@ function ApparatusIndices() {
               className={`teo-indices__tab ${tab === 'scripture' ? 'is-active' : ''}`}
               onClick={() => setTab('scripture')}
             >
-              Pasajes bíblicos ({data ? data.scripture.length : '…'})
+              {isEn
+                ? `Biblical passages (${data ? data.scripture.length : '…'})`
+                : `Pasajes bíblicos (${data ? data.scripture.length : '…'})`}
             </button>
             <button
               type="button"
@@ -1213,12 +1434,14 @@ function ApparatusIndices() {
               className={`teo-indices__tab ${tab === 'sources' ? 'is-active' : ''}`}
               onClick={() => setTab('sources')}
             >
-              Fuentes patrísticas e históricas ({data ? data.sources.length : '…'})
+              {isEn
+                ? `Patristic & historical sources (${data ? data.sources.length : '…'})`
+                : `Fuentes patrísticas e históricas (${data ? data.sources.length : '…'})`}
             </button>
           </div>
 
           <label className="teo-indices__search">
-            <span className="visually-hidden">Filtrar índice</span>
+            <span className="visually-hidden">{isEn ? 'Filter index' : 'Filtrar índice'}</span>
             <Icon name="search" />
             <input
               type="search"
@@ -1226,15 +1449,23 @@ function ApparatusIndices() {
               onChange={e => setFilter(e.target.value)}
               placeholder={
                 tab === 'scripture'
-                  ? 'Buscar libro o cita (ej. Daniel 9, Ro 11, Apocalipsis)…'
-                  : 'Buscar autor o fuente (ej. Josefo, Eusebio, Turrettini)…'
+                  ? isEn
+                    ? 'Search book or citation (e.g. Daniel 9, Rom 11, Revelation)...'
+                    : 'Buscar libro o cita (ej. Daniel 9, Ro 11, Apocalipsis)…'
+                  : isEn
+                    ? 'Search author or source (e.g. Josephus, Eusebius, Turretin)...'
+                    : 'Buscar autor o fuente (ej. Josefo, Eusebio, Turrettini)…'
               }
             />
           </label>
         </div>
 
         {!data ? (
-          <p className="muted">Cargando índices de aparato crítico…</p>
+          <p className="muted">
+            {isEn
+              ? 'Loading critical apparatus indices...'
+              : 'Cargando índices de aparato crítico…'}
+          </p>
         ) : tab === 'scripture' ? (
           <div
             id="panel-scripture"
@@ -1243,7 +1474,11 @@ function ApparatusIndices() {
             className="teo-indices__books"
           >
             {filteredBooks.length === 0 ? (
-              <p className="muted">No hay pasajes que coincidan con «{filter}».</p>
+              <p className="muted">
+                {isEn
+                  ? `No passages match "${filter}".`
+                  : `No hay pasajes que coincidan con «${filter}».`}
+              </p>
             ) : (
               filteredBooks.map(book => (
                 <details
@@ -1257,7 +1492,14 @@ function ApparatusIndices() {
                       <strong>{book.bookName}</strong>
                     </span>
                     <span className="teo-indices__count">
-                      {book.passages.length} {book.passages.length === 1 ? 'cita' : 'citas'}
+                      {book.passages.length}{' '}
+                      {isEn
+                        ? book.passages.length === 1
+                          ? 'citation'
+                          : 'citations'
+                        : book.passages.length === 1
+                          ? 'cita'
+                          : 'citas'}
                     </span>
                   </summary>
                   <ul className="teo-indices__passages">
@@ -1271,11 +1513,11 @@ function ApparatusIndices() {
                             return (
                               <Link
                                 key={chKey}
-                                to={`/teologia/${ch.tomoId}/${ch.urlSlug}/`}
+                                to={`${baseRoute}/${ch.tomoId}/${ch.urlSlug}/`}
                                 className="teo-indices__chip"
                                 title={ch.title}
                               >
-                                T.{ch.tomoNum} · {ch.code}
+                                {isEn ? 'Vol.' : 'T.'}{ch.tomoNum} · {ch.code}
                               </Link>
                             );
                           })}
@@ -1285,7 +1527,9 @@ function ApparatusIndices() {
                   </ul>
                   {!normFilter && book.passages.length > 40 && (
                     <p className="teo-indices__more muted">
-                      Mostrando 40 de {book.passages.length} citas de {book.bookName}. Usa el filtro superior para acotar por capítulo (ej. «{book.abbr} 24»).
+                      {isEn
+                        ? `Showing 40 of ${book.passages.length} citations from ${book.bookName}. Use the filter above to narrow by chapter (e.g. "${book.abbr} 24").`
+                        : `Mostrando 40 de ${book.passages.length} citas de ${book.bookName}. Usa el filtro superior para acotar por capítulo (ej. «${book.abbr} 24»).`}
                     </p>
                   )}
                 </details>
@@ -1300,7 +1544,11 @@ function ApparatusIndices() {
             className="teo-indices__sources"
           >
             {filteredSources.length === 0 ? (
-              <p className="muted">No hay fuentes que coincidan con «{filter}».</p>
+              <p className="muted">
+                {isEn
+                  ? `No sources match "${filter}".`
+                  : `No hay fuentes que coincidan con «${filter}».`}
+              </p>
             ) : (
               filteredSources.map(src => (
                 <article key={src.id} className="teo-indices__source">
@@ -1315,10 +1563,10 @@ function ApparatusIndices() {
                       return (
                         <Link
                           key={chKey}
-                          to={`/teologia/${ch.tomoId}/${ch.urlSlug}/`}
+                          to={`${baseRoute}/${ch.tomoId}/${ch.urlSlug}/`}
                           className="teo-indices__chip"
                         >
-                          Tomo {ch.tomoNum} · {ch.title}
+                          {isEn ? 'Volume' : 'Tomo'} {ch.tomoNum} · {ch.title}
                         </Link>
                       );
                     })}

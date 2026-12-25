@@ -1,8 +1,8 @@
 import { narracionDe } from './narraciones';
 
 /**
- * Fichas verificadas de historiadores y Padres citados en los III tomos.
- * Cada retrato apunta a un activo `.webp` en `public/img/`.
+ * Verified records of historians and Church Fathers cited across the 4 volumes.
+ * Each portrait points to a `.webp` asset in `public/img/`.
  */
 export const WITNESSES_DB = {
   josefo: {
@@ -139,48 +139,186 @@ export const WITNESSES_DB = {
   }
 };
 
-const SCENES = {
-  ap1Hijo: {
-    src: '/img/teologia/escenas/ap1-hijo-del-hombre.webp',
-    caption: 'Visión de Juan en Patmos ante Cristo glorificado entre los siete candeleros (Ap 1:12–18).'
+export const WITNESSES_DB_EN = {
+  josefo: {
+    ...WITNESSES_DB.josefo,
+    name: 'Flavius Josephus',
+    dates: 'AD 37 – c. 100',
+    role: 'Jewish historian · Eyewitness to the Siege of Jerusalem',
+    alt: 'Editorial portrait of Flavius Josephus',
+    work: 'The Jewish War (BJ VI.288–300)',
+    quote:
+      '"A star resembling a sword stood over the city, and a comet that continued for a whole year... before the rebellion and commotion of the war, the people assembled for Unleavened Bread and a great light shone around the altar and the sanctuary."',
+    note: 'Primary historical record of Titus’s siege (AD 66–70) and the preceding signs at the Temple.'
   },
-  josefoGuerra: {
-    src: '/img/teologia/escenas/josefo-guerra-judios.webp',
-    caption: 'Flavio Josefo redactando «La Guerra de los Judíos» hacia el año 75 d. C., testimonio contemporáneo de la caída de Jerusalén.'
+  tacito: {
+    ...WITNESSES_DB.tacito,
+    name: 'Publius Cornelius Tacitus',
+    dates: 'c. AD 56 – c. 120',
+    role: 'Roman historian and senator',
+    alt: 'Editorial portrait of Publius Cornelius Tacitus',
+    work: 'Histories V.13 · Annals XV.44',
+    quote:
+      '"Prodigies had occurred... armies were seen clashing in the sky, arms gleaming, and the temple suddenly illuminated with fire from the clouds. Suddenly the sanctuary doors flew open and a superhuman voice cried: \'The gods are departing!\', accompanied by a mighty stir of departure."',
+    note: 'Independent Roman senatorial witness to the fall of Jerusalem and the Neronian persecution (AD 64).'
   },
-  josefoAntiguedades: {
-    src: '/img/teologia/escenas/josefo-antiguedades.webp',
-    caption: 'Flavio Josefo componiendo «Antigüedades Judías» en Roma.'
+  suetonio: {
+    ...WITNESSES_DB.suetonio,
+    name: 'Gaius Suetonius Tranquillus',
+    dates: 'c. AD 69 – c. 122',
+    role: 'Roman imperial biographer and historian',
+    alt: 'Editorial portrait of Gaius Suetonius Tranquillus',
+    work: 'Lives of the Twelve Caesars · Vespasian 4.5',
+    quote:
+      '"An ancient and constant belief had spread throughout the East that destiny had decreed that at that very time men coming forth from Judea would obtain world dominion."',
+    note: 'Confirms the messianic ferment and imperial actions under Nero and Vespasian in first-century Judea.'
   },
-  josefoAsedio: {
-    src: '/img/teologia/escenas/josefo-asedio-jerusalen.webp',
-    caption: 'El cerco romano y el incendio del Templo de Jerusalén en el año 70 d. C. contemplado desde las colinas.'
+  eusebio: {
+    ...WITNESSES_DB.eusebio,
+    name: 'Eusebius of Caesarea',
+    dates: 'c. AD 260 – 339',
+    role: 'Church historian · Bishop of Caesarea',
+    alt: 'Editorial portrait of Eusebius of Caesarea',
+    work: 'Ecclesiastical History III.5.3',
+    quote:
+      '"The people of the church in Jerusalem, by an oracle granted to approved men there before the war, were commanded to depart from the city and dwell in a certain town of Perea called Pella."',
+    note: 'Direct testimony to the fulfillment of Matthew 24:16 and Luke 21:20–21 prior to the final siege of AD 70.'
   },
-  ap12Mujer: {
-    src: '/img/teologia/escenas/ap12-mujer-vestida-sol.webp',
-    caption: 'La Mujer vestida del sol, con la luna bajo sus pies y corona de doce estrellas (Ap 12:1).'
+  crisostomo: {
+    ...WITNESSES_DB.crisostomo,
+    name: 'John Chrysostom',
+    dates: 'c. AD 347 – 407',
+    role: 'Archbishop of Constantinople · Antiochene exegete',
+    alt: 'Editorial portrait of St. John Chrysostom',
+    work: 'Homilies on Matthew, Hom. 75–77',
+    quote:
+      '"Why does He speak of the end of Jerusalem and at the same time of His coming? Because the former was a figure of the latter... and after foretelling the calamities coming upon the Jews, He passes on to that day of which no one knows the hour."',
+    note: 'Classic Antiochene representative of the hinge reading in Matthew 24.'
   },
-  ap12Sueno: {
-    src: '/img/teologia/escenas/ap12-sueno-jose.webp',
-    caption: 'Paralelo simbólico de Génesis 37:9: el sol, la luna y las once estrellas representan al Israel del pacto.'
+  agustin: {
+    ...WITNESSES_DB.agustin,
+    name: 'Augustine of Hippo',
+    dates: 'AD 354 – 430',
+    role: 'Bishop of Hippo · Western theologian',
+    alt: 'Editorial portrait of St. Augustine of Hippo',
+    work: 'The City of God XX.7–9',
+    quote:
+      '"The Church even now reigns with Christ during these thousand years... the binding of the devil means he is not permitted to seduce the nations so as to prevent the holy people from being formed."',
+    note: 'Foundation of the amillennial and recapitulation reading of Revelation 20 within the Two Ages.'
   },
-  ap12Setenta: {
-    src: '/img/teologia/escenas/ap12-los-setenta.webp',
-    caption: 'Retorno de los setenta y dos discípulos y palabra de Jesús: «Vi a Satanás caer del cielo como un rayo» (Lc 10:18).'
+  clemente: {
+    ...WITNESSES_DB.clemente,
+    name: 'Clement of Rome',
+    dates: 'fl. c. AD 95',
+    role: 'Bishop of Rome · Apostolic Father',
+    alt: 'Historical illustration of Clement of Rome',
+    work: 'First Epistle to the Corinthians 40–41',
+    quote:
+      '"Not in every place, brothers, are the daily sacrifices offered... but in Jerusalem alone; and even there it is not offered in just any spot, but before the sanctuary upon the altar."',
+    note: 'Reflects the cultic order prior to or closely tied to the apostolic transition.'
   },
-  ap12Dragon: {
-    src: '/img/teologia/escenas/ap12-derrota-dragon.webp',
-    caption: 'Derrota judicial y expulsión del acusador mediante la sangre del Cordero y el testimonio de los mártires (Ap 12:7–11).'
+  justino: {
+    ...WITNESSES_DB.justino,
+    name: 'Justin Martyr',
+    dates: 'c. AD 100 – 165',
+    role: 'Christian apologist in Rome',
+    alt: 'Illustration of Justin Martyr',
+    work: 'Dialogue with Trypho 110–113',
+    quote:
+      '"We are the true spiritual race of Israel, gathered from all the nations by Him who was crucified."',
+    note: 'Early witness to the messianic Israel reconstituted in Christ.'
   },
-  ap12Huida: {
-    src: '/img/teologia/escenas/ap12-huida-desierto.webp',
-    caption: 'Preservación providencial del remanente mesiánico en el desierto durante 1260 días (Ap 12:6, 14; Eusebio HE III.5.3).'
+  ireneo: {
+    ...WITNESSES_DB.ireneo,
+    name: 'Irenaeus of Lyons',
+    dates: 'c. AD 130 – c. 202',
+    role: 'Bishop of Lyons',
+    alt: 'Illustration of Irenaeus of Lyons',
+    work: 'Against Heresies V.30.1–3',
+    quote:
+      '"Six hundred and sixty-six is found in all the good and ancient copies... though some have altered the second digit through a scribal error (616)."',
+    note: 'Preserves both the 666/616 witness and the Domitianic dating debated in Volume II.'
+  },
+  tertuliano: {
+    ...WITNESSES_DB.tertuliano,
+    name: 'Tertullian of Carthage',
+    dates: 'c. AD 155 – c. 220',
+    role: 'Latin theologian of Carthage',
+    alt: 'Illustration of Tertullian of Carthage',
+    work: 'Apologeticus 5 · On Baptism',
+    quote:
+      '"Consult your own records: you will find that Nero was the first to draw the imperial sword against this rising doctrine in Rome."',
+    note: 'North African patristic testimony to the persecution under Nero.'
+  },
+  hipolito: {
+    ...WITNESSES_DB.hipolito,
+    name: 'Hippolytus of Rome',
+    dates: 'c. AD 170 – 235',
+    role: 'Presbyter and biblical commentator',
+    alt: 'Illustration of Hippolytus of Rome',
+    work: 'Commentary on Daniel IV',
+    quote:
+      '"The seventy weeks fix the manifestation of the Messiah, the cessation of the ancient sacrifice, and the overflowing of desolation upon the sanctuary."',
+    note: 'Early patristic key connecting Daniel 9 with the destruction of Jerusalem.'
   }
 };
 
-/** Mapa por `tomoId/slug` con narraciones, video, escenas, testigos, comparador sinóptico y animaciones. */
+const SCENES = {
+  ap1Hijo: {
+    src: '/img/teologia/escenas/ap1-hijo-del-hombre.webp',
+    caption: 'Visión de Juan en Patmos ante Cristo glorificado entre los siete candeleros (Ap 1:12–18).',
+    captionEn: "John's vision on Patmos before the glorified Christ among the seven lampstands (Rev 1:12–18)."
+  },
+  josefoGuerra: {
+    src: '/img/teologia/escenas/josefo-guerra-judios.webp',
+    caption: 'Flavio Josefo redactando «La Guerra de los Judíos» hacia el año 75 d. C., testimonio contemporáneo de la caída de Jerusalén.',
+    captionEn: 'Flavius Josephus writing "The Jewish War" around AD 75, contemporary witness to the fall of Jerusalem.'
+  },
+  josefoAntiguedades: {
+    src: '/img/teologia/escenas/josefo-antiguedades.webp',
+    caption: 'Flavio Josefo componiendo «Antigüedades Judías» en Roma.',
+    captionEn: 'Flavius Josephus composing "Antiquities of the Jews" in Rome.'
+  },
+  josefoAsedio: {
+    src: '/img/teologia/escenas/josefo-asedio-jerusalen.webp',
+    caption: 'El cerco romano y el incendio del Templo de Jerusalén en el año 70 d. C. contemplado desde las colinas.',
+    captionEn: 'The Roman siege and burning of the Jerusalem Temple in AD 70 viewed from the hills.'
+  },
+  ap12Mujer: {
+    src: '/img/teologia/escenas/ap12-mujer-vestida-sol.webp',
+    caption: 'La Mujer vestida del sol, con la luna bajo sus pies y corona de doce estrellas (Ap 12:1).',
+    captionEn: 'The Woman clothed with the sun, with the moon under her feet and a crown of twelve stars (Rev 12:1).'
+  },
+  ap12Sueno: {
+    src: '/img/teologia/escenas/ap12-sueno-jose.webp',
+    caption: 'Paralelo simbólico de Génesis 37:9: el sol, la luna y las once estrellas representan al Israel del pacto.',
+    captionEn: 'Symbolic parallel of Genesis 37:9: the sun, moon, and eleven stars represent covenant Israel.'
+  },
+  ap12Setenta: {
+    src: '/img/teologia/escenas/ap12-los-setenta.webp',
+    caption: 'Retorno de los setenta y dos discípulos y palabra de Jesús: «Vi a Satanás caer del cielo como un rayo» (Lc 10:18).',
+    captionEn: 'Return of the seventy-two disciples and Jesus’ words: "I saw Satan fall like lightning from heaven" (Luke 10:18).'
+  },
+  ap12Dragon: {
+    src: '/img/teologia/escenas/ap12-derrota-dragon.webp',
+    caption: 'Derrota judicial y expulsión del acusador mediante la sangre del Cordero y el testimonio de los mártires (Ap 12:7–11).',
+    captionEn: 'Judicial defeat and expulsion of the accuser by the blood of the Lamb and the testimony of the martyrs (Rev 12:7–11).'
+  },
+  ap12Huida: {
+    src: '/img/teologia/escenas/ap12-huida-desierto.webp',
+    caption: 'Preservación providencial del remanente mesiánico en el desierto durante 1260 días (Ap 12:6, 14; Eusebio HE III.5.3).',
+    captionEn: 'Providential preservation of the messianic remnant in the wilderness for 1,260 days (Rev 12:6, 14; Eusebius HE III.5.3).'
+  }
+};
+
+const EN_AUDIO_BOOK_LABELS = {
+  apocalipsis: 'Revelation',
+  mateo: 'Matthew',
+  marcos: 'Mark',
+  lucas: 'Luke'
+};
+
 const CHAPTER_MEDIA = {
-  // TOMO I
   'tomo-1/01-Prolegomenos-Hermeneutica-de-los-Dos-Siglos': {
     aid: 'recapitulacion',
     witnesses: ['justino', 'agustin', 'eusebio']
@@ -199,7 +337,6 @@ const CHAPTER_MEDIA = {
     witnesses: ['josefo', 'eusebio', 'agustin', 'crisostomo']
   },
 
-  // TOMO II
   'tomo-2/Cap-01-Prologo-y-Hijo-del-Hombre': {
     aid: 'recapitulacion',
     audios: [{ book: 'apocalipsis', chapter: 1, label: 'Apocalipsis 1' }],
@@ -207,7 +344,9 @@ const CHAPTER_MEDIA = {
       src: '/video/teologia/ap1-hijo-del-hombre.mp4',
       poster: '/img/teologia/escenas/ap1-hijo-del-hombre.webp',
       title: 'Visión del Hijo del Hombre en Patmos (Apocalipsis 1:12–18)',
-      caption: 'Escena animada en estudio: la presencia glorificada de Cristo entre los siete candeleros antes de dictar los oráculos a Asia.'
+      titleEn: 'Vision of the Son of Man on Patmos (Revelation 1:12–18)',
+      caption: 'Escena animada en estudio: la presencia glorificada de Cristo entre los siete candeleros antes de dictar los oráculos a Asia.',
+      captionEn: 'Animated studio scene: the glorified presence of Christ among the seven lampstands before dictating the oracles to Asia.'
     },
     witnesses: ['ireneo', 'eusebio', 'clemente']
   },
@@ -273,7 +412,6 @@ const CHAPTER_MEDIA = {
     witnesses: ['agustin', 'ireneo']
   },
 
-  // TOMO III
   'tomo-3/01-Escenario-y-Preguntas-de-los-Discipulos': {
     synoptic: true,
     audios: [
@@ -330,30 +468,50 @@ const CHAPTER_MEDIA = {
   }
 };
 
+function normalizeTomoId(volId) {
+  return String(volId || '').replace(/^volume-/, 'tomo-');
+}
+
 /**
- * Devuelve la configuración multimedia completa de un capítulo (`tomoId` + `slug`),
- * resolviendo las narraciones activas de `content/narraciones.json`.
+ * Returns full chapter media configuration (`tomoId`/`volumeId` + `slug`/`esSlug`),
+ * resolving active narrations and localizing captions/witnesses when `lang === 'en'`.
  */
-export function getChapterMedia(tomoId, slug) {
-  const key = `${tomoId}/${slug}`;
+export function getChapterMedia(tomoId, slug, lang = 'es') {
+  const isEn = lang === 'en';
+  const key = `${normalizeTomoId(tomoId)}/${slug}`;
   const raw = CHAPTER_MEDIA[key] || {};
 
   const audios = (raw.audios || [])
     .map(a => ({
       ...a,
+      label: isEn ? `${EN_AUDIO_BOOK_LABELS[a.book] || a.book} ${a.chapter}` : a.label,
       narracion: narracionDe(a.book, a.chapter)
     }))
     .filter(a => a.narracion);
 
+  const witnessDb = isEn ? WITNESSES_DB_EN : WITNESSES_DB;
   const witnesses = (raw.witnesses || [])
-    .map(id => WITNESSES_DB[id])
+    .map(id => witnessDb[id])
     .filter(Boolean);
+
+  const scenes = (raw.scenes || []).map(sc => ({
+    src: sc.src,
+    caption: isEn ? sc.captionEn || sc.caption : sc.caption
+  }));
+
+  const video = raw.video
+    ? {
+        ...raw.video,
+        title: isEn ? raw.video.titleEn || raw.video.title : raw.video.title,
+        caption: isEn ? raw.video.captionEn || raw.video.caption : raw.video.caption
+      }
+    : null;
 
   return {
     aid: raw.aid || null,
     synoptic: Boolean(raw.synoptic),
-    video: raw.video || null,
-    scenes: raw.scenes || [],
+    video,
+    scenes,
     audios,
     witnesses
   };

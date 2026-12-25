@@ -1,0 +1,2090 @@
+{
+  "title": "Systematic Theology of Partial Preterism",
+  "author": "Bryan Colmenares",
+  "updated": "December 2026",
+  "heroImage": "/img/teologia/hero-dos-siglos.webp",
+  "totals": {
+    "volumes": 4,
+    "chapters": 47,
+    "words": 143641,
+    "hours": 11
+  },
+  "tomos": [
+    {
+      "id": "volume-1",
+      "esId": "tomo-1",
+      "num": "I",
+      "shortLabel": "Volume I · Systematics",
+      "title": "Systematic Theology of Partial Preterism",
+      "subtitle": "Blocks I–XII and Technical Glossary",
+      "summary": "Reformed doctrinal architecture built on the biblical Two Ages framework: bibliology, covenants, angelology, psychosomatic anthropology, Christology, pneumatology, ecclesiology, Christian ethics, and final consummation.",
+      "accent": "#d4b47c",
+      "cover": "/img/teologia/tomo-1-arquitectura.webp",
+      "chapterCount": 13,
+      "words": 37321,
+      "minutes": 169,
+      "chapters": [
+        {
+          "id": "volume-1/01-Prolegomena-Hermeneutics-of-the-Two-Ages",
+          "slug": "01-Prolegomena-Hermeneutics-of-the-Two-Ages",
+          "urlSlug": "prolegomena-hermeneutics-of-the-two-ages",
+          "esSlug": "01-Prolegomenos-Hermeneutica-de-los-Dos-Siglos",
+          "esUrlSlug": "prolegomenos-hermeneutica-de-los-dos-siglos",
+          "esPath": "/teologia/tomo-1/prolegomenos-hermeneutica-de-los-dos-siglos/",
+          "code": "Block I",
+          "title": "Block I · Prolegomena: Hermeneutics of the Two Ages",
+          "fullTitle": "Block I · Prolegomena: Hermeneutics of the Two Ages",
+          "subtitle": "Volume I · Systematic Theology of Partial Preterism",
+          "thesis": "Hermeneutical canon of audience: It is not legitimate to draw from a prophetic text a doctrinal conclusion that the original recipients, equipped with the Old Testament and their Greek language, could never...",
+          "words": 5447,
+          "minutes": 25,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-1/01-Prolegomena-Hermeneutics-of-the-Two-Ages.md",
+          "sections": [
+            {
+              "id": "introduction-why-eschatology-is-no-longer-an-appendix",
+              "label": "Introduction: Why Eschatology Is No Longer an Appendix"
+            },
+            {
+              "id": "1-1-the-biblical-structure-of-the-two-ages-present-aion-vs-coming-aion",
+              "label": "1.1 The Biblical Structure of the Two Ages (Present Aiōn vs. Coming Aiōn)"
+            },
+            {
+              "id": "1-2-objective-rules-of-interpretation-the-hermeneutical-filter",
+              "label": "1.2 Objective Rules of Interpretation (The Hermeneutical Filter)"
+            },
+            {
+              "id": "1-3-demarcation-matrix-the-shield-against-arbitrariness",
+              "label": "1.3 Demarcation Matrix: The Shield Against Arbitrariness"
+            },
+            {
+              "id": "1-4-exegetical-fallacies-of-the-extremes-and-millennial-dialogue",
+              "label": "1.4 Exegetical Fallacies of the Extremes and Millennial Dialogue"
+            },
+            {
+              "id": "1-5-synthesis-of-block-i-and-map-of-sources",
+              "label": "1.5 Synthesis of Block I and Map of Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-1/02-Bibliology-Revelation-Covenants-and-Canon",
+          "slug": "02-Bibliology-Revelation-Covenants-and-Canon",
+          "urlSlug": "bibliology-revelation-covenants-and-canon",
+          "esSlug": "02-Bibliologia-Revelacion-Pactos-y-Canon",
+          "esUrlSlug": "bibliologia-revelacion-pactos-y-canon",
+          "esPath": "/teologia/tomo-1/bibliologia-revelacion-pactos-y-canon/",
+          "code": "Block II",
+          "title": "Block II · Bibliology: Revelation, Covenants, and Closure of the Canon",
+          "fullTitle": "Block II · Bibliology: Revelation, Covenants, and Closure of the Canon",
+          "subtitle": "Volume I · Systematic Theology of Partial Preterism",
+          "thesis": "In classical Reformed theology, the doctrine of Sacred Scripture (Bibliology) is usually treated through the formal attributes of the text: inspiration, inerrancy, authority, clarity, and sufficiency (2 Tim...",
+          "words": 3310,
+          "minutes": 15,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-1/02-Bibliology-Revelation-Covenants-and-Canon.md",
+          "sections": [
+            {
+              "id": "introduction-scripture-as-a-covenant-document",
+              "label": "Introduction: Scripture as a Covenant Document"
+            },
+            {
+              "id": "2-1-special-revelation-and-covenant-transitions",
+              "label": "2.1 Special Revelation and Covenant Transitions"
+            },
+            {
+              "id": "2-2-dating-of-the-new-testament-and-the-nero-vs-domitian-debate",
+              "label": "2.2 Dating of the New Testament and the Nero vs. Domitian Debate"
+            },
+            {
+              "id": "2-3-structural-independence-why-the-system-is-not-fragile-before-the-date-of-patmos",
+              "label": "2.3 Structural Independence: Why the System Is Not Fragile Before the Date of Patmos"
+            },
+            {
+              "id": "2-4-ad-70-the-apostolic-closure-and-the-permanent-validity-of-the-canon",
+              "label": "2.4 AD 70, the Apostolic Closure, and the Permanent Validity of the Canon"
+            },
+            {
+              "id": "2-5-synthesis-of-block-ii-and-source-map",
+              "label": "2.5 Synthesis of Block II and Source Map"
+            }
+          ]
+        },
+        {
+          "id": "volume-1/03-Theology-Proper-Sovereignty-Covenant-and-Judgment",
+          "slug": "03-Theology-Proper-Sovereignty-Covenant-and-Judgment",
+          "urlSlug": "theology-proper-sovereignty-covenant-and-judgment",
+          "esSlug": "03-Teologia-Propia-Soberania-Pacto-y-Juicio",
+          "esUrlSlug": "teologia-propia-soberania-pacto-y-juicio",
+          "esPath": "/teologia/tomo-1/teologia-propia-soberania-pacto-y-juicio/",
+          "code": "Block III",
+          "title": "Block III · Theology Proper: Sovereignty, Covenant, and Historical Judgment",
+          "fullTitle": "Block III · Theology Proper: Sovereignty, Covenant, and Historical Judgment",
+          "subtitle": "Volume I · Systematic Theology of Partial Preterism",
+          "thesis": "No eschatology is stronger than the doctrine of God that sustains it. When one asks why the fall of Jerusalem and the destruction of the Temple in AD 70 occupy such a decisive place in the Gospels and in Rev...",
+          "words": 3060,
+          "minutes": 14,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-1/03-Theology-Proper-Sovereignty-Covenant-and-Judgment.md",
+          "sections": [
+            {
+              "id": "introduction-the-character-of-god-as-the-root-of-covenantal-judgment",
+              "label": "Introduction: The Character of God as the Root of Covenantal Judgment"
+            },
+            {
+              "id": "3-1-the-triune-god-as-lord-of-the-covenants",
+              "label": "3.1 The Triune God as Lord of the Covenants"
+            },
+            {
+              "id": "3-2-the-day-of-the-lord-and-the-judicial-theophany-of-coming-on-the-clouds",
+              "label": "3.2 The \"Day of the Lord\" and the Judicial Theophany of \"Coming on the Clouds\""
+            },
+            {
+              "id": "3-3-providence-sovereignty-and-human-empires-as-a-judicial-rod",
+              "label": "3.3 Providence, Sovereignty, and Human Empires as a Judicial Rod"
+            },
+            {
+              "id": "3-4-synthesis-of-block-iii-and-source-map",
+              "label": "3.4 Synthesis of Block III and Source Map"
+            }
+          ]
+        },
+        {
+          "id": "volume-1/03B-Covenant-Theology-Federalism-and-Continuity",
+          "slug": "03B-Covenant-Theology-Federalism-and-Continuity",
+          "urlSlug": "covenant-theology-federalism-and-continuity",
+          "esSlug": "03B-Teologia-del-Pacto-Federalismo-y-Continuidad",
+          "esUrlSlug": "teologia-del-pacto-federalismo-y-continuidad",
+          "esPath": "/teologia/tomo-1/teologia-del-pacto-federalismo-y-continuidad/",
+          "code": "Block IV",
+          "title": "Block IV · Covenant Theology: Federalism and Continuity Between Israel and the Church",
+          "fullTitle": "Block IV · Covenant Theology: Federalism and Continuity Between Israel and the Church",
+          "subtitle": "The unitary structure of the biblical covenants (Adamic, Noahic, Abrahamic, Mosaic, Davidic, and New Covenant) against dispensational separation",
+          "thesis": "Scripture does not recount a series of improvised plans for disconnected peoples, but rather the organic unfolding of a single Covenant of Grace successively administered from the original promise (Gen 3:15)...",
+          "words": 1881,
+          "minutes": 9,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-1/03B-Covenant-Theology-Federalism-and-Continuity.md",
+          "sections": [
+            {
+              "id": "4-1-the-federal-framework-of-redemptive-history-berit-and-diatheke",
+              "label": "4.1 The Federal Framework of Redemptive History (Bĕrît and Diathēkē)"
+            },
+            {
+              "id": "4-2-the-progressive-unity-of-the-six-historical-administrations",
+              "label": "4.2 The Progressive Unity of the Six Historical Administrations"
+            },
+            {
+              "id": "4-3-the-status-of-the-mosaic-covenant-moral-continuity-and-typological-obsolescence",
+              "label": "4.3 The Status of the Mosaic Covenant: Moral Continuity and Typological Obsolescence"
+            },
+            {
+              "id": "4-4-continuity-and-identity-of-the-people-of-god-neither-two-peoples-nor-antisemitism",
+              "label": "4.4 Continuity and Identity of the People of God: Neither Two Peoples nor Antisemitism"
+            },
+            {
+              "id": "4-5-patristic-witnesses-to-covenantal-continuity",
+              "label": "4.5 Patristic Witnesses to Covenantal Continuity"
+            },
+            {
+              "id": "4-6-synthesis-of-block-iv-and-sources",
+              "label": "4.6 Synthesis of Block IV and Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-1/03C-Covenantal-Angelology-and-Demonology",
+          "slug": "03C-Covenantal-Angelology-and-Demonology",
+          "urlSlug": "covenantal-angelology-and-demonology",
+          "esSlug": "03C-Angelologia-y-Demonologia-Pactual",
+          "esUrlSlug": "angelologia-y-demonologia-pactual",
+          "esPath": "/teologia/tomo-1/angelologia-y-demonologia-pactual/",
+          "code": "Block V",
+          "title": "Block V · Covenantal Angelology and Demonology",
+          "fullTitle": "Block V · Covenantal Angelology and Demonology",
+          "subtitle": "Angels as administrators of the Old Covenant, the fall of Satan, disarmament at the Cross, and the judicial defeat of powers in AD 70",
+          "thesis": "In biblical revelation, angels are not decorative figures but real servants created to execute God's covenantal administration; in particular, the Old Covenant was enacted \"through angels\" (Gal 3:19; Heb 2:2...",
+          "words": 1625,
+          "minutes": 7,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-1/03C-Covenantal-Angelology-and-Demonology.md",
+          "sections": [
+            {
+              "id": "5-1-nature-creation-and-rank-of-angelic-beings",
+              "label": "5.1 Nature, Creation, and Rank of Angelic Beings"
+            },
+            {
+              "id": "5-2-angels-as-administrative-mediators-of-the-old-covenant",
+              "label": "5.2 Angels as Administrative Mediators of the Old Covenant"
+            },
+            {
+              "id": "5-3-the-fall-of-satan-and-demons-a-dual-biblical-perspective",
+              "label": "5.3 The Fall of Satan and Demons: A Dual Biblical Perspective"
+            },
+            {
+              "id": "5-4-disarmament-on-the-cross-and-binding-in-the-present-millennium-rev-20-1-3",
+              "label": "5.4 Disarmament on the Cross and Binding in the Present Millennium (Rev 20:1-3)"
+            },
+            {
+              "id": "5-5-patristic-witnesses-on-angels-and-the-defeat-of-the-accuser",
+              "label": "5.5 Patristic Witnesses on Angels and the Defeat of the Accuser"
+            },
+            {
+              "id": "5-6-synthesis-of-block-v-and-sources",
+              "label": "5.6 Synthesis of Block V and Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-1/04-Anthropology-and-Hamartiology-Creation-and-Death",
+          "slug": "04-Anthropology-and-Hamartiology-Creation-and-Death",
+          "urlSlug": "anthropology-and-hamartiology-creation-and-death",
+          "esSlug": "04-Antropologia-y-Hamartiologia-Creacion-y-Muerte",
+          "esUrlSlug": "antropologia-y-hamartiologia-creacion-y-muerte",
+          "esPath": "/teologia/tomo-1/antropologia-y-hamartiologia-creacion-y-muerte/",
+          "code": "Block VI",
+          "title": "Block VI · Anthropology and Hamartiology: Psychosomatic Unity and Death",
+          "fullTitle": "Block VI · Anthropology and Hamartiology: Psychosomatic Unity and Death",
+          "subtitle": "Volume I · Systematic Theology of Partial Preterism",
+          "thesis": "\"Then the LORD God formed man from the dust of the ground, and breathed into his nostrils the breath of life; and man became a living being (néfesh jayáh).\" (Gen 2:7)",
+          "words": 2590,
+          "minutes": 12,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-1/04-Anthropology-and-Hamartiology-Creation-and-Death.md",
+          "sections": [
+            {
+              "id": "introduction-why-the-doctrine-of-man-decides-eschatology",
+              "label": "Introduction: Why the Doctrine of Man Decides Eschatology"
+            },
+            {
+              "id": "4-1-the-human-being-as-a-psychosomatic-unity-created-good-by-god",
+              "label": "4.1 The Human Being as a Psychosomatic Unity Created Good by God"
+            },
+            {
+              "id": "4-2-adam-s-sin-and-physical-death-as-an-intruder-the-last-enemy",
+              "label": "4.2 Adam's Sin and Physical Death as an Intruder (\"The Last Enemy\")"
+            },
+            {
+              "id": "4-3-the-anti-dualist-shield-an-irreconcilable-boundary-with-full-preterism",
+              "label": "4.3 The Anti-Dualist Shield: An Irreconcilable Boundary with Full Preterism"
+            },
+            {
+              "id": "4-4-synthesis-of-block-vi-and-source-map",
+              "label": "4.4 Synthesis of Block VI and Source Map"
+            }
+          ]
+        },
+        {
+          "id": "volume-1/05-Christology-Enthroned-and-Vindicated-King",
+          "slug": "05-Christology-Enthroned-and-Vindicated-King",
+          "urlSlug": "christology-enthroned-and-vindicated-king",
+          "esSlug": "05-Cristologia-Rey-Entronizado-y-Vindicado",
+          "esUrlSlug": "cristologia-rey-entronizado-y-vindicado",
+          "esPath": "/teologia/tomo-1/cristologia-rey-entronizado-y-vindicado/",
+          "code": "Block VII",
+          "title": "Block VII · Christology: The Enthroned and Vindicated King",
+          "fullTitle": "Block VII · Christology: The Enthroned and Vindicated King",
+          "subtitle": "Volume I · Systematic Theology of Partial Preterism",
+          "thesis": "\"But now Christ has been raised from the dead. He became the firstfruits (aparchē) of those who are asleep. For since death came by man, the resurrection of the dead also came by man… Each in his own order:...",
+          "words": 2950,
+          "minutes": 13,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-1/05-Christology-Enthroned-and-Vindicated-King.md",
+          "sections": [
+            {
+              "id": "introduction-christus-victor-already-reigns",
+              "label": "Introduction: Christus Victor Already Reigns"
+            },
+            {
+              "id": "5-1-the-bodily-resurrection-of-christ-as-royal-firstfruits-1-cor-15-20-23",
+              "label": "5.1 The Bodily Resurrection of Christ as Royal Firstfruits (1 Cor 15:20–23)"
+            },
+            {
+              "id": "5-2-ascension-and-enthronement-at-the-right-hand-of-the-father",
+              "label": "5.2 Ascension and Enthronement at the Right Hand of the Father"
+            },
+            {
+              "id": "5-3-the-threefold-office-munus-triplex-vindicated-in-ad-70",
+              "label": "5.3 The Threefold Office (Munus Triplex) Vindicated in AD 70"
+            },
+            {
+              "id": "5-4-synthesis-of-block-vii-and-source-map",
+              "label": "5.4 Synthesis of Block VII and Source Map"
+            }
+          ]
+        },
+        {
+          "id": "volume-1/06-Soteriology-Already-and-Not-Yet",
+          "slug": "06-Soteriology-Already-and-Not-Yet",
+          "urlSlug": "soteriology-already-and-not-yet",
+          "esSlug": "06-Soteriologia-Ya-pero-Todavia-No",
+          "esUrlSlug": "soteriologia-ya-pero-todavia-no",
+          "esPath": "/teologia/tomo-1/soteriologia-ya-pero-todavia-no/",
+          "code": "Block VIII",
+          "title": "Block VIII · Soteriology: The \"Already, and Not Yet\"",
+          "fullTitle": "Block VIII · Soteriology: The \"Already, and Not Yet\"",
+          "subtitle": "Volume I · Systematic Theology of Partial Preterism",
+          "thesis": "\"…and they lived and reigned with Christ a thousand years. The rest of the dead didn't live until the thousand years were finished. This is the first resurrection. Blessed and holy is he who has part in the...",
+          "words": 2468,
+          "minutes": 11,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-1/06-Soteriology-Already-and-Not-Yet.md",
+          "sections": [
+            {
+              "id": "introduction-salvation-between-inauguration-and-consummation",
+              "label": "Introduction: Salvation Between Inauguration and Consummation"
+            },
+            {
+              "id": "6-1-sovereign-grace-justification-and-the-irrevocability-of-salvation",
+              "label": "6.1 Sovereign Grace, Justification, and the Irrevocability of Salvation"
+            },
+            {
+              "id": "6-2-the-two-resurrections-in-the-new-testament",
+              "label": "6.2 The Two Resurrections in the New Testament"
+            },
+            {
+              "id": "6-3-the-intermediate-state-and-the-hope-of-glorification",
+              "label": "6.3 The Intermediate State and the Hope of Glorification"
+            },
+            {
+              "id": "6-4-summary-of-block-viii-and-source-map",
+              "label": "6.4 Summary of Block VIII and Source Map"
+            }
+          ]
+        },
+        {
+          "id": "volume-1/06B-Pneumatology-Spirit-in-the-Two-Ages",
+          "slug": "06B-Pneumatology-Spirit-in-the-Two-Ages",
+          "urlSlug": "pneumatology-spirit-in-the-two-ages",
+          "esSlug": "06B-Pneumatologia-Espiritu-en-los-Dos-Siglos",
+          "esUrlSlug": "pneumatologia-espiritu-en-los-dos-siglos",
+          "esPath": "/teologia/tomo-1/pneumatologia-espiritu-en-los-dos-siglos/",
+          "code": "Block IX",
+          "title": "Block IX · Pneumatology: The Spirit in the Two Ages",
+          "fullTitle": "Block IX · Pneumatology: The Spirit in the Two Ages",
+          "subtitle": "",
+          "thesis": "Guiding Thesis of the Block: Within the amillennial framework of Partial Preterism, pneumatology forms the organic bridge between the \"already\" of Christ's resurrection and the \"not yet\" of bodily consummati...",
+          "words": 2003,
+          "minutes": 9,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-1/06B-Pneumatology-Spirit-in-the-Two-Ages.md",
+          "sections": [
+            {
+              "id": "6b-1-pentecost-and-joel-2-28-32-the-last-days-prior-to-ad-70",
+              "label": "6B.1 Pentecost and Joel 2:28–32: The \"Last Days\" Prior to AD 70"
+            },
+            {
+              "id": "6b-2-foundational-and-revelatory-gifts-ad-30-70-versus-the-ordinary-work-of-the-spirit",
+              "label": "6B.2 Foundational and Revelatory Gifts (AD 30–70) versus the Ordinary Work of the Spirit"
+            },
+            {
+              "id": "6b-3-the-spirit-as-down-payment-and-firstfruits-of-the-future-bodily-resurrection",
+              "label": "6B.3 The Spirit as Down Payment and Firstfruits of the Future Bodily Resurrection"
+            },
+            {
+              "id": "6b-4-the-spirit-in-revelation-and-the-amillennial-vs-postmillennial-dialogue",
+              "label": "6B.4 The Spirit in Revelation and the Amillennial vs. Postmillennial Dialogue"
+            },
+            {
+              "id": "6b-5-doctrinal-synthesis-self-assessment-and-verified-sources",
+              "label": "6B.5 Doctrinal Synthesis, Self-Assessment, and Verified Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-1/07-Ecclesiology-Reconstituted-Israel-and-New-Temple",
+          "slug": "07-Ecclesiology-Reconstituted-Israel-and-New-Temple",
+          "urlSlug": "ecclesiology-reconstituted-israel-and-new-temple",
+          "esSlug": "07-Eclesiologia-Israel-Reconstituido-y-Templo",
+          "esUrlSlug": "eclesiologia-israel-reconstituido-y-templo",
+          "esPath": "/teologia/tomo-1/eclesiologia-israel-reconstituido-y-templo/",
+          "code": "Block X",
+          "title": "Block X · Ecclesiology: Reconstituted Israel and the New Temple",
+          "fullTitle": "Block X · Ecclesiology: Reconstituted Israel and the New Temple",
+          "subtitle": "Volume I · Systematic Theology of Partial Preterism",
+          "thesis": "\"Having received the forgiveness of sins, and having set our hope on the name of the Lord, we became new creatures, formed again from the beginning. Therefore in our habitation God truly dwells in us… This i...",
+          "words": 3133,
+          "minutes": 14,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-1/07-Ecclesiology-Reconstituted-Israel-and-New-Temple.md",
+          "sections": [
+            {
+              "id": "introduction-neither-a-temporal-parenthesis-nor-a-racial-replacement",
+              "label": "Introduction: Neither a Temporal Parenthesis nor a Racial Replacement"
+            },
+            {
+              "id": "7-1-one-people-of-god-covenantal-fulfillment-and-expansion",
+              "label": "7.1 One People of God: Covenantal Fulfillment and Expansion"
+            },
+            {
+              "id": "7-2-the-forty-years-of-transition-ad-30-70-and-the-emancipation-of-the-temple",
+              "label": "7.2 The Forty Years of Transition (AD 30–70) and the Emancipation of the Temple"
+            },
+            {
+              "id": "7-3-permanent-validity-of-the-church-the-great-commission-and-the-sacraments",
+              "label": "7.3 Permanent Validity of the Church, the Great Commission, and the Sacraments"
+            },
+            {
+              "id": "7-4-mission-and-history-amillennialism-in-dialogue-with-postmillennialism",
+              "label": "7.4 Mission and History: Amillennialism in Dialogue with Postmillennialism"
+            },
+            {
+              "id": "7-5-synthesis-of-block-x-and-source-map",
+              "label": "7.5 Synthesis of Block X and Source Map"
+            }
+          ]
+        },
+        {
+          "id": "volume-1/07B-Christian-Ethics-and-Cultural-Mandate",
+          "slug": "07B-Christian-Ethics-and-Cultural-Mandate",
+          "urlSlug": "christian-ethics-and-cultural-mandate",
+          "esSlug": "07B-Etica-Cristiana-y-Mandato-Cultural",
+          "esUrlSlug": "etica-cristiana-y-mandato-cultural",
+          "esPath": "/teologia/tomo-1/etica-cristiana-y-mandato-cultural/",
+          "code": "Block XI",
+          "title": "Block XI · Christian Ethics and the Cultural Mandate in the Present Millennium",
+          "fullTitle": "Block XI · Christian Ethics and the Cultural Mandate in the Present Millennium",
+          "subtitle": "Vocation, mission, civic witness, and active hope under the present reign of Christ between AD 70 and the Consummation",
+          "thesis": "Far from bringing human history to a close, the crisis of AD 70 inaugurated the public fullness of the messianic age in which Christ reigns seated at the right hand of the Father (Ps 110:1; Matt 28:18). The...",
+          "words": 1372,
+          "minutes": 6,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-1/07B-Christian-Ethics-and-Cultural-Mandate.md",
+          "sections": [
+            {
+              "id": "11-1-what-changes-in-the-christian-life-if-the-great-tribulation-and-the-old-covenant-have-already-passed",
+              "label": "11.1 What Changes in the Christian Life If the Great Tribulation and the Old Covenant Have Already Passed?"
+            },
+            {
+              "id": "11-2-three-approaches-to-culture-and-history-compared",
+              "label": "11.2 Three Approaches to Culture and History Compared"
+            },
+            {
+              "id": "11-3-the-four-spheres-of-ethics-in-the-present-millennium",
+              "label": "11.3 The Four Spheres of Ethics in the Present Millennium"
+            },
+            {
+              "id": "11-4-active-hope-sober-watchfulness-without-anxiety-or-sloth-titus-2-11-14-1-cor-15-58",
+              "label": "11.4 Active Hope: Sober Watchfulness Without Anxiety or Sloth (Titus 2:11-14; 1 Cor 15:58)"
+            },
+            {
+              "id": "11-5-synthesis-of-block-xi-and-sources",
+              "label": "11.5 Synthesis of Block XI and Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-1/08-Eschatology-Historical-Judgment-and-Consummation",
+          "slug": "08-Eschatology-Historical-Judgment-and-Consummation",
+          "urlSlug": "eschatology-historical-judgment-and-consummation",
+          "esSlug": "08-Escatologia-Juicio-Historico-y-Consumacion",
+          "esUrlSlug": "escatologia-juicio-historico-y-consumacion",
+          "esPath": "/teologia/tomo-1/escatologia-juicio-historico-y-consumacion/",
+          "code": "Block XII",
+          "title": "Block XII · Eschatology: Historical Judgment, Consummation, and Apologetics",
+          "fullTitle": "Block XII · Eschatology: Historical Judgment, Consummation, and Apologetics",
+          "subtitle": "Volume I · Systematic Theology of Partial Preterism",
+          "thesis": "\"Men of Galilee, why do you stand looking into the sky? This same Jesus, who was taken up from you into the sky, will come back in the same way you saw him going into the sky\" (Acts 1:11; cf. Matt 24:36; 1 T...",
+          "words": 4685,
+          "minutes": 21,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-1/08-Eschatology-Historical-Judgment-and-Consummation.md",
+          "sections": [
+            {
+              "id": "introduction-convergence-of-all-systematic-theology",
+              "label": "Introduction: Convergence of All Systematic Theology"
+            },
+            {
+              "id": "8-1-fulfilled-eschatology-ad-30-70-the-end-of-the-mosaic-age",
+              "label": "8.1 Fulfilled Eschatology (AD 30–70): The End of the Mosaic Age"
+            },
+            {
+              "id": "8-2-revelation-20-as-the-hinge-chapter-the-millennium",
+              "label": "8.2 Revelation 20 as the Hinge Chapter: The Millennium"
+            },
+            {
+              "id": "8-3-future-eschatology-cosmic-and-bodily-consummation",
+              "label": "8.3 Future Eschatology: Cosmic and Bodily Consummation"
+            },
+            {
+              "id": "8-4-apologetic-and-patristic-appendix",
+              "label": "8.4 Apologetic and Patristic Appendix"
+            },
+            {
+              "id": "8-5-synthesis-of-block-xii-close-of-volume-i-and-sources",
+              "label": "8.5 Synthesis of Block XII, Close of Volume I, and Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-1/09-Glossary-Biblical-and-Theological-Terms",
+          "slug": "09-Glossary-Biblical-and-Theological-Terms",
+          "urlSlug": "glossary-biblical-and-theological-terms",
+          "esSlug": "09-Glosario-Terminos-Bibl-Teologicos",
+          "esUrlSlug": "glosario-terminos-biblicos-y-teologicos",
+          "esPath": "/teologia/tomo-1/glosario-terminos-biblicos-y-teologicos/",
+          "code": "Glossary",
+          "title": "Glossary · Biblical and Theological Terms",
+          "fullTitle": "Glossary · Biblical and Theological Terms",
+          "subtitle": "",
+          "thesis": "Purpose: To standardize the exegetical, Greek, and Hebrew vocabulary used throughout Volume I and to establish the lexical reference base for the chapter-by-chapter commentary of Volume II (Revelation). Each...",
+          "words": 2797,
+          "minutes": 13,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-1/09-Glossary-Biblical-and-Theological-Terms.md",
+          "sections": [
+            {
+              "id": "alphabetical-reference-table",
+              "label": "Alphabetical Reference Table"
+            },
+            {
+              "id": "technical-entries",
+              "label": "Technical Entries"
+            },
+            {
+              "id": "quick-reference-guide-for-volume-ii-revelation",
+              "label": "Quick Reference Guide for Volume II (Revelation)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "volume-2",
+      "esId": "tomo-2",
+      "num": "II",
+      "shortLabel": "Volume II · Revelation",
+      "title": "Exegetical Commentary on Revelation",
+      "subtitle": "Chapters 1 to 22, verse by verse",
+      "summary": "Historical and theological exegesis of the entire Book of Revelation under Reformed amillennialism, in dialogue with Schreiner, Bauckham, Gentry Jr., Chilton, and verified patristic sources.",
+      "accent": "#c97b74",
+      "cover": "/img/teologia/tomo-2-apocalipsis.webp",
+      "chapterCount": 22,
+      "words": 72935,
+      "minutes": 331,
+      "chapters": [
+        {
+          "id": "volume-2/Cap-01-Prologue-and-Son-of-Man",
+          "slug": "Cap-01-Prologue-and-Son-of-Man",
+          "urlSlug": "prologue-and-son-of-man",
+          "esSlug": "Cap-01-Prologo-y-Hijo-del-Hombre",
+          "esUrlSlug": "prologo-y-hijo-del-hombre",
+          "esPath": "/teologia/tomo-2/prologo-y-hijo-del-hombre/",
+          "code": "Revelation 1",
+          "title": "Prologue and the Vision of the Son of Man",
+          "fullTitle": "Volume II · Chapter 1: Prologue and the Vision of the Son of Man",
+          "subtitle": "Exegetical Commentary on Revelation 1:1–20",
+          "thesis": "Revelation 1 establishes the epistolary, liturgical, and temporal framework of the entire prophecy. Far from projecting the central events of the book into distant millennia, the prologue (en táchei, 1:1; ho...",
+          "words": 4599,
+          "minutes": 21,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-2/Cap-01-Prologue-and-Son-of-Man.md",
+          "sections": [
+            {
+              "id": "1-1-placement-and-structure",
+              "label": "1.1 Placement and Structure"
+            },
+            {
+              "id": "1-2-detailed-exegesis-verse-by-verse",
+              "label": "1.2 Detailed Exegesis (Verse by Verse)"
+            },
+            {
+              "id": "1-3-guiding-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "1.3 Guiding Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "1-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "1.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "1-5-historical-and-patristic-witness",
+              "label": "1.5 Historical and Patristic Witness"
+            },
+            {
+              "id": "1-6-doctrinal-synthesis-pastoral-application-and-verified-sources",
+              "label": "1.6 Doctrinal Synthesis, Pastoral Application, and Verified Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-2/Cap-02-Letters-Ephesus-to-Thyatira",
+          "slug": "Cap-02-Letters-Ephesus-to-Thyatira",
+          "urlSlug": "letters-ephesus-to-thyatira",
+          "esSlug": "Cap-02-Cartas-Efeso-a-Tiatira",
+          "esUrlSlug": "cartas-efeso-a-tiatira",
+          "esPath": "/teologia/tomo-2/cartas-efeso-a-tiatira/",
+          "code": "Revelation 2",
+          "title": "The Letters to Ephesus, Smyrna, Pergamum, and Thyatira",
+          "fullTitle": "Volume II · Chapter 2: The Letters to Ephesus, Smyrna, Pergamum, and Thyatira",
+          "subtitle": "Exegetical Commentary on Revelation 2:1–29",
+          "thesis": "The messages dictated by the glorified Christ to the first four churches of Asia Minor reveal the real spiritual anatomy of the Church on the threshold of the first-century imperial and covenantal crisis: th...",
+          "words": 4108,
+          "minutes": 19,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-2/Cap-02-Letters-Ephesus-to-Thyatira.md",
+          "sections": [
+            {
+              "id": "2-1-location-and-structure",
+              "label": "2.1 Location and Structure"
+            },
+            {
+              "id": "2-2-detailed-exegesis-verse-by-verse",
+              "label": "2.2 Detailed Exegesis (Verse by Verse)"
+            },
+            {
+              "id": "2-3-guiding-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "2.3 Guiding Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "2-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "2.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "2-5-historical-and-patristic-witness",
+              "label": "2.5 Historical and Patristic Witness"
+            },
+            {
+              "id": "2-6-doctrinal-synthesis-pastoral-application-and-verified-sources",
+              "label": "2.6 Doctrinal Synthesis, Pastoral Application, and Verified Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-2/Cap-03-Letters-Sardis-to-Laodicea",
+          "slug": "Cap-03-Letters-Sardis-to-Laodicea",
+          "urlSlug": "letters-sardis-to-laodicea",
+          "esSlug": "Cap-03-Cartas-Sardis-a-Laodicea",
+          "esUrlSlug": "cartas-sardis-a-laodicea",
+          "esPath": "/teologia/tomo-2/cartas-sardis-a-laodicea/",
+          "code": "Revelation 3",
+          "title": "The Letters to Sardis, Philadelphia, and Laodicea",
+          "fullTitle": "Volume II · Chapter 3: The Letters to Sardis, Philadelphia, and Laodicea",
+          "subtitle": "Exegetical Commentary on Revelation 3:1–22",
+          "thesis": "The closing of the epistolary cycle to the churches of Asia completes the covenantal diagnosis of the risen Christ over his visible people: over against the empty reputation of Sardis, the weak yet unyieldin...",
+          "words": 3613,
+          "minutes": 16,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-2/Cap-03-Letters-Sardis-to-Laodicea.md",
+          "sections": [
+            {
+              "id": "3-1-location-and-structure",
+              "label": "3.1 Location and Structure"
+            },
+            {
+              "id": "3-2-detailed-exegesis-verse-by-verse",
+              "label": "3.2 Detailed Exegesis (Verse by Verse)"
+            },
+            {
+              "id": "3-3-governing-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "3.3 Governing Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "3-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "3.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "3-5-historical-and-patristic-witness",
+              "label": "3.5 Historical and Patristic Witness"
+            },
+            {
+              "id": "3-6-doctrinal-synthesis-pastoral-application-and-verified-sources",
+              "label": "3.6 Doctrinal Synthesis, Pastoral Application, and Verified Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-2/Cap-04-The-Throne-and-the-Elders",
+          "slug": "Cap-04-The-Throne-and-the-Elders",
+          "urlSlug": "the-throne-and-the-elders",
+          "esSlug": "Cap-04-El-Trono-y-los-Ancianos",
+          "esUrlSlug": "el-trono-y-los-ancianos",
+          "esPath": "/teologia/tomo-2/el-trono-y-los-ancianos/",
+          "code": "Revelation 4",
+          "title": "The Heavenly Throne and the Twenty-Four Elders",
+          "fullTitle": "Volume II · Chapter 4: The Heavenly Throne and the Twenty-Four Elders",
+          "subtitle": "Exegetical Commentary on Revelation 4:1–11",
+          "thesis": "Before a single seal of judgment is opened on earth, Revelation 4 lifts the Church's gaze toward the absolute center of gravity of the universe: the Throne established in heaven (4:2). The theophany of the C...",
+          "words": 3486,
+          "minutes": 16,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-2/Cap-04-The-Throne-and-the-Elders.md",
+          "sections": [
+            {
+              "id": "4-1-location-and-structure",
+              "label": "4.1 Location and Structure"
+            },
+            {
+              "id": "4-2-detailed-exegesis-verse-by-verse",
+              "label": "4.2 Detailed Exegesis (Verse by Verse)"
+            },
+            {
+              "id": "4-3-governing-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "4.3 Governing Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "4-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "4.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "4-5-historical-and-patristic-witness",
+              "label": "4.5 Historical and Patristic Witness"
+            },
+            {
+              "id": "4-6-doctrinal-synthesis-pastoral-application-and-verified-sources",
+              "label": "4.6 Doctrinal Synthesis, Pastoral Application, and Verified Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-2/Cap-05-The-Sealed-Scroll-and-the-Lamb",
+          "slug": "Cap-05-The-Sealed-Scroll-and-the-Lamb",
+          "urlSlug": "the-sealed-scroll-and-the-lamb",
+          "esSlug": "Cap-05-El-Libro-Sellado-y-el-Cordero",
+          "esUrlSlug": "el-libro-sellado-y-el-cordero",
+          "esPath": "/teologia/tomo-2/el-libro-sellado-y-el-cordero/",
+          "code": "Revelation 5",
+          "title": "The Sealed Scroll and the Slain Lamb",
+          "fullTitle": "Volume II · Chapter 5: The Sealed Scroll and the Slain Lamb",
+          "subtitle": "Exegetical Commentary on Revelation 5:1–14",
+          "thesis": "If Revelation 4 beholds the eternal majesty of the Creator upon His Throne, Revelation 5 dramatizes the decisive redemptive-historical event of AD 30: the ascension and mediatorial enthronement of Jesus Chri...",
+          "words": 2950,
+          "minutes": 13,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-2/Cap-05-The-Sealed-Scroll-and-the-Lamb.md",
+          "sections": [
+            {
+              "id": "5-1-placement-and-structure",
+              "label": "5.1 Placement and Structure"
+            },
+            {
+              "id": "5-2-detailed-exegesis-verse-by-verse",
+              "label": "5.2 Detailed Exegesis (Verse by Verse)"
+            },
+            {
+              "id": "5-3-governing-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "5.3 Governing Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "5-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "5.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "5-5-historical-and-patristic-witness",
+              "label": "5.5 Historical and Patristic Witness"
+            },
+            {
+              "id": "5-6-doctrinal-synthesis-pastoral-application-and-verified-sources",
+              "label": "5.6 Doctrinal Synthesis, Pastoral Application, and Verified Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-2/Cap-06-The-First-Six-Seals",
+          "slug": "Cap-06-The-First-Six-Seals",
+          "urlSlug": "the-first-six-seals",
+          "esSlug": "Cap-06-Los-Seis-Primeros-Sellos",
+          "esUrlSlug": "los-seis-primeros-sellos",
+          "esPath": "/teologia/tomo-2/los-seis-primeros-sellos/",
+          "code": "Revelation 6",
+          "title": "The First Six Seals",
+          "fullTitle": "Volume II · Chapter 6: The First Six Seals",
+          "subtitle": "Exegetical Commentary on Revelation 6:1–17",
+          "thesis": "When the enthroned Lamb begins to open the seals of the covenant scroll (5:7), history unleashes in exact prophetic sequence the judgments announced by Jesus on the Mount of Olives (Matt 24:4–30; Luke 21:8–2...",
+          "words": 3507,
+          "minutes": 16,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-2/Cap-06-The-First-Six-Seals.md",
+          "sections": [
+            {
+              "id": "6-1-placement-and-structure",
+              "label": "6.1 Placement and Structure"
+            },
+            {
+              "id": "6-2-detailed-exegesis-verse-by-verse",
+              "label": "6.2 Detailed Exegesis (Verse by Verse)"
+            },
+            {
+              "id": "6-3-guiding-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "6.3 Guiding Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "6-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "6.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "6-5-historical-and-patristic-testimony",
+              "label": "6.5 Historical and Patristic Testimony"
+            },
+            {
+              "id": "6-6-doctrinal-synthesis-pastoral-application-and-verified-sources",
+              "label": "6.6 Doctrinal Synthesis, Pastoral Application, and Verified Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-2/Cap-07-The-144000-and-the-Great-Multitude",
+          "slug": "Cap-07-The-144000-and-the-Great-Multitude",
+          "urlSlug": "the-144000-and-the-great-multitude",
+          "esSlug": "Cap-07-Los-144000-y-la-Gran-Multitud",
+          "esUrlSlug": "los-144000-y-la-gran-multitud",
+          "esPath": "/teologia/tomo-2/los-144000-y-la-gran-multitud/",
+          "code": "Revelation 7",
+          "title": "The 144,000 Sealed and the Great Multitude",
+          "fullTitle": "Volume II · Chapter 7: The 144,000 Sealed and the Great Multitude",
+          "subtitle": "Exegetical Commentary on Revelation 7:1–17",
+          "thesis": "Inserted as a comforting interlude between the sixth seal (6:12–17) and the seventh seal (8:1), Revelation 7 directly answers the question with which the preceding chapter closed (\"Who is able to stand?\", 6:...",
+          "words": 2921,
+          "minutes": 13,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-2/Cap-07-The-144000-and-the-Great-Multitude.md",
+          "sections": [
+            {
+              "id": "7-1-placement-and-structure",
+              "label": "7.1 Placement and Structure"
+            },
+            {
+              "id": "7-2-detailed-exegesis-verse-by-verse",
+              "label": "7.2 Detailed Exegesis (Verse by Verse)"
+            },
+            {
+              "id": "7-3-guiding-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "7.3 Guiding Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "7-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "7.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "7-5-historical-and-patristic-witness",
+              "label": "7.5 Historical and Patristic Witness"
+            },
+            {
+              "id": "7-6-doctrinal-synthesis-pastoral-application-and-verified-sources",
+              "label": "7.6 Doctrinal Synthesis, Pastoral Application, and Verified Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-2/Cap-08-Seventh-Seal-and-First-Trumpets",
+          "slug": "Cap-08-Seventh-Seal-and-First-Trumpets",
+          "urlSlug": "seventh-seal-and-first-trumpets",
+          "esSlug": "Cap-08-Septimo-Sello-y-Primeras-Trompetas",
+          "esUrlSlug": "septimo-sello-y-primeras-trompetas",
+          "esPath": "/teologia/tomo-2/septimo-sello-y-primeras-trompetas/",
+          "code": "Revelation 8",
+          "title": "The Seventh Seal and the First Four Trumpets",
+          "fullTitle": "Volume II · Chapter 8: The Seventh Seal and the First Four Trumpets",
+          "subtitle": "Exegetical Commentary on Revelation 8:1–13",
+          "thesis": "The opening of the seventh seal (8:1) does not introduce an empty calm, but rather the telescopic unfolding of the second great septenary of judgment: the seven trumpets (8:2–11:19). Preceded by the liturgic...",
+          "words": 3019,
+          "minutes": 14,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-2/Cap-08-Seventh-Seal-and-First-Trumpets.md",
+          "sections": [
+            {
+              "id": "8-1-placement-and-structure",
+              "label": "8.1 Placement and Structure"
+            },
+            {
+              "id": "8-2-detailed-exegesis-verse-by-verse",
+              "label": "8.2 Detailed Exegesis (Verse by Verse)"
+            },
+            {
+              "id": "8-3-governing-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "8.3 Governing Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "8-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "8.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "8-5-historical-and-patristic-testimony",
+              "label": "8.5 Historical and Patristic Testimony"
+            },
+            {
+              "id": "8-6-doctrinal-synthesis-pastoral-application-and-verified-sources",
+              "label": "8.6 Doctrinal Synthesis, Pastoral Application, and Verified Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-2/Cap-09-Fifth-and-Sixth-Trumpets",
+          "slug": "Cap-09-Fifth-and-Sixth-Trumpets",
+          "urlSlug": "fifth-and-sixth-trumpets",
+          "esSlug": "Cap-09-Quinta-y-Sexta-Trompeta",
+          "esUrlSlug": "quinta-y-sexta-trompeta",
+          "esPath": "/teologia/tomo-2/quinta-y-sexta-trompeta/",
+          "code": "Revelation 9",
+          "title": "The Fifth and Sixth Trumpets (The First Two Woes)",
+          "fullTitle": "Volume II · Chapter 9: The Fifth and Sixth Trumpets (The First Two Woes)",
+          "subtitle": "Exegetical Commentary on Revelation 9:1–21",
+          "thesis": "With the sounding of the fifth and sixth trumpets begin the first two “Woes!” announced by the eagle in 8:13. The focus shifts from the natural environment toward spiritual torment and direct human destructi...",
+          "words": 2995,
+          "minutes": 14,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-2/Cap-09-Fifth-and-Sixth-Trumpets.md",
+          "sections": [
+            {
+              "id": "9-1-placement-and-structure",
+              "label": "9.1 Placement and Structure"
+            },
+            {
+              "id": "9-2-detailed-exegesis-verse-by-verse",
+              "label": "9.2 Detailed Exegesis (Verse by Verse)"
+            },
+            {
+              "id": "9-3-governing-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "9.3 Governing Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "9-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "9.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "9-5-historical-and-patristic-witness",
+              "label": "9.5 Historical and Patristic Witness"
+            },
+            {
+              "id": "9-6-doctrinal-synthesis-pastoral-application-and-verified-sources",
+              "label": "9.6 Doctrinal Synthesis, Pastoral Application, and Verified Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-2/Cap-10-The-Mighty-Angel-and-the-Little-Scroll",
+          "slug": "Cap-10-The-Mighty-Angel-and-the-Little-Scroll",
+          "urlSlug": "the-mighty-angel-and-the-little-scroll",
+          "esSlug": "Cap-10-El-Angel-Fuerte-y-el-Librito",
+          "esUrlSlug": "el-angel-fuerte-y-el-librito",
+          "esPath": "/teologia/tomo-2/el-angel-fuerte-y-el-librito/",
+          "code": "Revelation 10",
+          "title": "The Mighty Angel and the Open Little Scroll",
+          "fullTitle": "Volume II · Chapter 10: The Mighty Angel and the Open Little Scroll",
+          "subtitle": "Exegetical Commentary on Revelation 10:1–11",
+          "thesis": "Between the second woe of impenitence (9:20–21) and the definitive triumph of the seventh trumpet (11:15–19), Revelation 10 opens the second great interlude of the book (10:1–11:14). Faced with the insuffici...",
+          "words": 2805,
+          "minutes": 13,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-2/Cap-10-The-Mighty-Angel-and-the-Little-Scroll.md",
+          "sections": [
+            {
+              "id": "10-1-location-and-structure",
+              "label": "10.1 Location and Structure"
+            },
+            {
+              "id": "10-2-detailed-exegesis-verse-by-verse",
+              "label": "10.2 Detailed Exegesis (Verse by Verse)"
+            },
+            {
+              "id": "10-3-governing-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "10.3 Governing Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "10-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "10.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "10-5-historical-and-patristic-witness",
+              "label": "10.5 Historical and Patristic Witness"
+            },
+            {
+              "id": "10-6-doctrinal-synthesis-pastoral-application-and-verified-sources",
+              "label": "10.6 Doctrinal Synthesis, Pastoral Application, and Verified Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-2/Cap-11-The-Measured-Temple-and-Two-Witnesses",
+          "slug": "Cap-11-The-Measured-Temple-and-Two-Witnesses",
+          "urlSlug": "the-measured-temple-and-two-witnesses",
+          "esSlug": "Cap-11-El-Templo-Medido-y-los-Dos-Testigos",
+          "esUrlSlug": "el-templo-medido-y-los-dos-testigos",
+          "esPath": "/teologia/tomo-2/el-templo-medido-y-los-dos-testigos/",
+          "code": "Revelation 11",
+          "title": "The Measured Temple, the Two Witnesses, and the Seventh Trumpet",
+          "fullTitle": "Volume II · Chapter 11: The Measured Temple, the Two Witnesses, and the Seventh Trumpet",
+          "subtitle": "Exegetical Commentary on Revelation 11:1–19",
+          "thesis": "Revelation 11 constitutes the central architectural axis of the entire book. By measuring the true sanctuary (naós) while leaving out the court given over to the Gentiles for 42 months (11:1–2, a direct para...",
+          "words": 3404,
+          "minutes": 15,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-2/Cap-11-The-Measured-Temple-and-Two-Witnesses.md",
+          "sections": [
+            {
+              "id": "11-1-placement-and-structure",
+              "label": "11.1 Placement and Structure"
+            },
+            {
+              "id": "11-2-detailed-exegesis-verse-by-verse",
+              "label": "11.2 Detailed Exegesis (Verse by Verse)"
+            },
+            {
+              "id": "11-3-guiding-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "11.3 Guiding Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "11-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "11.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "11-5-historical-and-patristic-testimony",
+              "label": "11.5 Historical and Patristic Testimony"
+            },
+            {
+              "id": "11-6-doctrinal-synthesis-pastoral-application-and-verified-sources",
+              "label": "11.6 Doctrinal Synthesis, Pastoral Application, and Verified Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-2/Cap-12-The-Woman-the-Dragon-and-the-Child",
+          "slug": "Cap-12-The-Woman-the-Dragon-and-the-Child",
+          "urlSlug": "the-woman-the-dragon-and-the-child",
+          "esSlug": "Cap-12-La-Mujer-el-Dragon-y-el-Hijo",
+          "esUrlSlug": "la-mujer-el-dragon-y-el-hijo",
+          "esPath": "/teologia/tomo-2/la-mujer-el-dragon-y-el-hijo/",
+          "code": "Revelation 12",
+          "title": "The Woman, the Dragon, and the Male Child",
+          "fullTitle": "Volume II · Chapter 12: The Woman, the Dragon, and the Male Child",
+          "subtitle": "Exegetical Commentary on Revelation 12:1–17",
+          "thesis": "Opening the second half of Revelation (chs. 12–22), chapter 12 reaches back theologically to the birth and enthronement of the Messiah (12:5, AD 30) to unveil the deep spiritual conflict behind the first-cen...",
+          "words": 3143,
+          "minutes": 14,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-2/Cap-12-The-Woman-the-Dragon-and-the-Child.md",
+          "sections": [
+            {
+              "id": "12-1-placement-and-structure",
+              "label": "12.1 Placement and Structure"
+            },
+            {
+              "id": "12-2-detailed-exegesis-verse-by-verse",
+              "label": "12.2 Detailed Exegesis (Verse by Verse)"
+            },
+            {
+              "id": "12-3-guiding-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "12.3 Guiding Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "12-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "12.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "12-5-historical-and-patristic-testimony",
+              "label": "12.5 Historical and Patristic Testimony"
+            },
+            {
+              "id": "12-6-doctrinal-synthesis-pastoral-application-and-verified-sources",
+              "label": "12.6 Doctrinal Synthesis, Pastoral Application, and Verified Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-2/Cap-13-The-Two-Beasts-and-666",
+          "slug": "Cap-13-The-Two-Beasts-and-666",
+          "urlSlug": "the-two-beasts-and-666",
+          "esSlug": "Cap-13-Las-Dos-Bestias-y-el-666",
+          "esUrlSlug": "las-dos-bestias-y-el-666",
+          "esPath": "/teologia/tomo-2/las-dos-bestias-y-el-666/",
+          "code": "Revelation 13",
+          "title": "The Two Beasts and the Number 666",
+          "fullTitle": "Volume II · Chapter 13: The Two Beasts and the Number 666",
+          "subtitle": "Exegetical Commentary on Revelation 13:1–18",
+          "thesis": "In direct response to 12:17, the Dragon cast down from heaven summons two earthly agents—the Beast rising out of the sea (13:1–10, the persecuting Roman imperial power parodying the slain and risen Lamb) and...",
+          "words": 3619,
+          "minutes": 16,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-2/Cap-13-The-Two-Beasts-and-666.md",
+          "sections": [
+            {
+              "id": "13-1-placement-and-structure",
+              "label": "13.1 Placement and Structure"
+            },
+            {
+              "id": "13-2-detailed-exegesis-verse-by-verse",
+              "label": "13.2 Detailed Exegesis (Verse by Verse)"
+            },
+            {
+              "id": "13-3-guiding-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "13.3 Guiding Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "13-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "13.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "13-5-historical-and-patristic-testimony",
+              "label": "13.5 Historical and Patristic Testimony"
+            },
+            {
+              "id": "13-6-doctrinal-synthesis-pastoral-application-and-verified-sources",
+              "label": "13.6 Doctrinal Synthesis, Pastoral Application, and Verified Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-2/Cap-14-The-Lamb-on-Zion-and-Two-Harvests",
+          "slug": "Cap-14-The-Lamb-on-Zion-and-Two-Harvests",
+          "urlSlug": "the-lamb-on-zion-and-two-harvests",
+          "esSlug": "Cap-14-El-Cordero-en-Sion-y-las-Dos-Siegas",
+          "esUrlSlug": "el-cordero-en-sion-y-las-dos-siegas",
+          "esPath": "/teologia/tomo-2/el-cordero-en-sion-y-las-dos-siegas/",
+          "code": "Revelation 14",
+          "title": "The Lamb on Mount Zion, the Three Angels, and the Two Harvests",
+          "fullTitle": "Volume II · Chapter 14: The Lamb on Mount Zion, the Three Angels, and the Two Harvests",
+          "subtitle": "Exegetical Commentary on Revelation 14:1–20",
+          "thesis": "Over against the apparent reign of the satanic trinity in chs. 12–13, Revelation 14 closes the central section by revealing the certain victory of the Lamb on Mount Zion with the 144,000 marked with the name...",
+          "words": 3238,
+          "minutes": 15,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-2/Cap-14-The-Lamb-on-Zion-and-Two-Harvests.md",
+          "sections": [
+            {
+              "id": "14-1-placement-and-structure",
+              "label": "14.1 Placement and Structure"
+            },
+            {
+              "id": "14-2-detailed-exegesis-verse-by-verse",
+              "label": "14.2 Detailed Exegesis (Verse by Verse)"
+            },
+            {
+              "id": "14-3-governing-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "14.3 Governing Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "14-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "14.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "14-5-historical-and-patristic-testimony",
+              "label": "14.5 Historical and Patristic Testimony"
+            },
+            {
+              "id": "14-6-doctrinal-synthesis-pastoral-application-and-verified-sources",
+              "label": "14.6 Doctrinal Synthesis, Pastoral Application, and Verified Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-2/Cap-15-The-Sea-of-Glass-and-the-Conquerors",
+          "slug": "Cap-15-The-Sea-of-Glass-and-the-Conquerors",
+          "urlSlug": "the-sea-of-glass-and-the-conquerors",
+          "esSlug": "Cap-15-El-Mar-de-Vidrio-y-los-Vencedores",
+          "esUrlSlug": "el-mar-de-vidrio-y-los-vencedores",
+          "esPath": "/teologia/tomo-2/el-mar-de-vidrio-y-los-vencedores/",
+          "code": "Revelation 15",
+          "title": "The Sea of Glass, the Conquerors, and the Preparation of the Seven Bowls",
+          "fullTitle": "Volume II · Chapter 15: The Sea of Glass, the Conquerors, and the Preparation of the Seven Bowls",
+          "subtitle": "Exegetical Commentary on Revelation 15:1–8",
+          "thesis": "Although it is the shortest chapter in Revelation (8 verses), Revelation 15 functions as the liturgical portico of the New Exodus before the unmixed outpouring of the seven bowls of God's wrath (ch. 16). By...",
+          "words": 2617,
+          "minutes": 12,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-2/Cap-15-The-Sea-of-Glass-and-the-Conquerors.md",
+          "sections": [
+            {
+              "id": "15-1-placement-and-structure",
+              "label": "15.1 Placement and Structure"
+            },
+            {
+              "id": "15-2-detailed-exegesis-verse-by-verse",
+              "label": "15.2 Detailed Exegesis (Verse by Verse)"
+            },
+            {
+              "id": "15-3-guiding-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "15.3 Guiding Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "15-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "15.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "15-5-historical-and-patristic-witness",
+              "label": "15.5 Historical and Patristic Witness"
+            },
+            {
+              "id": "15-6-doctrinal-synthesis-pastoral-application-and-verified-sources",
+              "label": "15.6 Doctrinal Synthesis, Pastoral Application, and Verified Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-2/Cap-16-The-Seven-Bowls-and-Armageddon",
+          "slug": "Cap-16-The-Seven-Bowls-and-Armageddon",
+          "urlSlug": "the-seven-bowls-and-armageddon",
+          "esSlug": "Cap-16-Las-Siete-Copas-y-Armagedon",
+          "esUrlSlug": "las-siete-copas-y-armagedon",
+          "esPath": "/teologia/tomo-2/las-siete-copas-y-armagedon/",
+          "code": "Revelation 16",
+          "title": "The Seven Bowls of Wrath and Armageddon",
+          "fullTitle": "Volume II · Chapter 16: The Seven Bowls of Wrath and Armageddon",
+          "subtitle": "Exegetical Commentary on Revelation 16:1–21",
+          "thesis": "With the swift and total (100%) outpouring of the seven bowls of the wrath of God, Revelation brings the plagues of the New Exodus to their judicial climax without delay. Far from narrating a modern World Wa...",
+          "words": 3331,
+          "minutes": 15,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-2/Cap-16-The-Seven-Bowls-and-Armageddon.md",
+          "sections": [
+            {
+              "id": "16-1-placement-and-structure",
+              "label": "16.1 Placement and Structure"
+            },
+            {
+              "id": "16-2-detailed-exegesis-verse-by-verse",
+              "label": "16.2 Detailed Exegesis (Verse by Verse)"
+            },
+            {
+              "id": "16-3-guiding-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "16.3 Guiding Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "16-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "16.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "16-5-historical-and-patristic-testimony",
+              "label": "16.5 Historical and Patristic Testimony"
+            },
+            {
+              "id": "16-6-doctrinal-synthesis-pastoral-application-and-verified-sources",
+              "label": "16.6 Doctrinal Synthesis, Pastoral Application, and Verified Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-2/Cap-17-The-Great-Harlot-and-the-Beast",
+          "slug": "Cap-17-The-Great-Harlot-and-the-Beast",
+          "urlSlug": "the-great-harlot-and-the-beast",
+          "esSlug": "Cap-17-La-Gran-Ramera-y-la-Bestia",
+          "esUrlSlug": "la-gran-ramera-y-la-bestia",
+          "esPath": "/teologia/tomo-2/la-gran-ramera-y-la-bestia/",
+          "code": "Revelation 17",
+          "title": "The Great Harlot and the Seven-Headed Beast",
+          "fullTitle": "Volume II · Chapter 17: The Great Harlot and the Seven-Headed Beast",
+          "subtitle": "Exegetical Commentary on Revelation 17:1–18",
+          "thesis": "Revelation 17 draws back the veil on the identity and ruin of \"Babylon the great\" mentioned in 14:8 and 16:19. By deliberately contrasting the Great Harlot arrayed in high-priestly purple and scarlet (17:4–5...",
+          "words": 3485,
+          "minutes": 16,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-2/Cap-17-The-Great-Harlot-and-the-Beast.md",
+          "sections": [
+            {
+              "id": "17-1-placement-and-structure",
+              "label": "17.1 Placement and Structure"
+            },
+            {
+              "id": "17-2-detailed-exegesis-verse-by-verse",
+              "label": "17.2 Detailed Exegesis (Verse by Verse)"
+            },
+            {
+              "id": "17-3-guiding-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "17.3 Guiding Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "17-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "17.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "17-5-historical-and-patristic-witness",
+              "label": "17.5 Historical and Patristic Witness"
+            },
+            {
+              "id": "17-6-doctrinal-synthesis-pastoral-application-and-verified-sources",
+              "label": "17.6 Doctrinal Synthesis, Pastoral Application, and Verified Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-2/Cap-18-The-Fall-of-Babylon",
+          "slug": "Cap-18-The-Fall-of-Babylon",
+          "urlSlug": "the-fall-of-babylon",
+          "esSlug": "Cap-18-La-Caida-de-Babilonia",
+          "esUrlSlug": "la-caida-de-babilonia",
+          "esPath": "/teologia/tomo-2/la-caida-de-babilonia/",
+          "code": "Revelation 18",
+          "title": "The Fall of Babylon and the Commercial Laments",
+          "fullTitle": "Volume II · Chapter 18: The Fall of Babylon and the Commercial Laments",
+          "subtitle": "Exegetical Commentary on Revelation 18:1–24",
+          "thesis": "While chapter 17 unveiled the theological mystery of the Great Harlot riding upon the Beast, Revelation 18 chants her prophetic funeral dirge following the pattern of the laments over Babylon (Isa 13; 21; 47...",
+          "words": 2973,
+          "minutes": 14,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-2/Cap-18-The-Fall-of-Babylon.md",
+          "sections": [
+            {
+              "id": "18-1-placement-and-structure",
+              "label": "18.1 Placement and Structure"
+            },
+            {
+              "id": "18-2-detailed-exegesis-verse-by-verse",
+              "label": "18.2 Detailed Exegesis (Verse by Verse)"
+            },
+            {
+              "id": "18-3-guiding-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "18.3 Guiding Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "18-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "18.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "18-5-historical-and-patristic-testimony",
+              "label": "18.5 Historical and Patristic Testimony"
+            },
+            {
+              "id": "18-6-doctrinal-synthesis-pastoral-application-and-verified-sources",
+              "label": "18.6 Doctrinal Synthesis, Pastoral Application, and Verified Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-2/Cap-19-Marriage-Supper-of-the-Lamb-and-the-Rider",
+          "slug": "Cap-19-Marriage-Supper-of-the-Lamb-and-the-Rider",
+          "urlSlug": "marriage-supper-of-the-lamb-and-the-rider",
+          "esSlug": "Cap-19-Las-Bodas-del-Cordero-y-el-Jinete",
+          "esUrlSlug": "las-bodas-del-cordero-y-el-jinete",
+          "esPath": "/teologia/tomo-2/las-bodas-del-cordero-y-el-jinete/",
+          "code": "Revelation 19",
+          "title": "The Marriage of the Lamb and the Rider on the White Horse",
+          "fullTitle": "Volume II · Chapter 19: The Marriage of the Lamb and the Rider on the White Horse",
+          "subtitle": "Exegetical Commentary on Revelation 19:1–21",
+          "thesis": "Revelation 19 constitutes the supreme triumphal turning point of the second half of the book. In its first half (19:1–10), it responds to \"Rejoice over her, O heaven\" (18:20) with the only fourfold \"Halleluj...",
+          "words": 3169,
+          "minutes": 14,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-2/Cap-19-Marriage-Supper-of-the-Lamb-and-the-Rider.md",
+          "sections": [
+            {
+              "id": "19-1-placement-and-structure",
+              "label": "19.1 Placement and Structure"
+            },
+            {
+              "id": "19-2-detailed-exegesis-verse-by-verse",
+              "label": "19.2 Detailed Exegesis (Verse by Verse)"
+            },
+            {
+              "id": "19-3-guiding-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "19.3 Guiding Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "19-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "19.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "19-5-historical-and-patristic-witness",
+              "label": "19.5 Historical and Patristic Witness"
+            },
+            {
+              "id": "19-6-doctrinal-synthesis-pastoral-application-and-verified-sources",
+              "label": "19.6 Doctrinal Synthesis, Pastoral Application, and Verified Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-2/Cap-20-The-Millennium-Gog-and-Final-Judgment",
+          "slug": "Cap-20-The-Millennium-Gog-and-Final-Judgment",
+          "urlSlug": "the-millennium-gog-and-final-judgment",
+          "esSlug": "Cap-20-El-Milenio-Gog-y-el-Juicio-Final",
+          "esUrlSlug": "el-milenio-gog-y-el-juicio-final",
+          "esPath": "/teologia/tomo-2/el-milenio-gog-y-el-juicio-final/",
+          "code": "Revelation 20",
+          "title": "The Millennium, Gog and Magog, and the Great White Throne Judgment",
+          "fullTitle": "Volume II · Chapter 20: The Millennium, Gog and Magog, and the Great White Throne Judgment",
+          "subtitle": "Exegetical Commentary on Revelation 20:1–15",
+          "thesis": "Revelation 20 is the structural keystone that articulates the amillennial eschatology of orthodox Partial Preterism. Far from narrating an earthly Jewish kingdom following the physical return of Christ, the...",
+          "words": 3646,
+          "minutes": 17,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-2/Cap-20-The-Millennium-Gog-and-Final-Judgment.md",
+          "sections": [
+            {
+              "id": "20-1-placement-and-structure",
+              "label": "20.1 Placement and Structure"
+            },
+            {
+              "id": "20-2-detailed-exegesis-verse-by-verse",
+              "label": "20.2 Detailed Exegesis (Verse by Verse)"
+            },
+            {
+              "id": "20-3-governing-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "20.3 Governing Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "20-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "20.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "20-5-historical-and-patristic-witness",
+              "label": "20.5 Historical and Patristic Witness"
+            },
+            {
+              "id": "20-6-doctrinal-synthesis-pastoral-application-and-verified-sources",
+              "label": "20.6 Doctrinal Synthesis, Pastoral Application, and Verified Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-2/Cap-21-New-Heavens-and-New-Jerusalem",
+          "slug": "Cap-21-New-Heavens-and-New-Jerusalem",
+          "urlSlug": "new-heavens-and-new-jerusalem",
+          "esSlug": "Cap-21-Cielos-Nuevos-y-Nueva-Jerusalen",
+          "esUrlSlug": "cielos-nuevos-y-nueva-jerusalen",
+          "esPath": "/teologia/tomo-2/cielos-nuevos-y-nueva-jerusalen/",
+          "code": "Revelation 21",
+          "title": "New Heavens, New Earth, and the New Jerusalem",
+          "fullTitle": "Volume II · Chapter 21: New Heavens, New Earth, and the New Jerusalem",
+          "subtitle": "Exegetical Commentary on Revelation 21:1–27",
+          "thesis": "Immediately after Death and Hades are cast into the lake of fire (20:14), Revelation 21 inaugurates the consummated physical New Creation (kainós, qualitative renewal, not annihilation) in which there will n...",
+          "words": 2938,
+          "minutes": 13,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-2/Cap-21-New-Heavens-and-New-Jerusalem.md",
+          "sections": [
+            {
+              "id": "21-1-location-and-structure",
+              "label": "21.1 Location and Structure"
+            },
+            {
+              "id": "21-2-detailed-exegesis-verse-by-verse",
+              "label": "21.2 Detailed Exegesis (Verse by Verse)"
+            },
+            {
+              "id": "21-3-guiding-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "21.3 Guiding Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "21-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "21.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "21-5-historical-and-patristic-witness",
+              "label": "21.5 Historical and Patristic Witness"
+            },
+            {
+              "id": "21-6-doctrinal-synthesis-pastoral-application-and-verified-sources",
+              "label": "21.6 Doctrinal Synthesis, Pastoral Application, and Verified Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-2/Cap-22-River-of-Life-and-Epilogue",
+          "slug": "Cap-22-River-of-Life-and-Epilogue",
+          "urlSlug": "river-of-life-and-epilogue",
+          "esSlug": "Cap-22-El-Rio-de-Vida-y-el-Epilogo",
+          "esUrlSlug": "el-rio-de-vida-y-el-epilogo",
+          "esPath": "/teologia/tomo-2/el-rio-de-vida-y-el-epilogo/",
+          "code": "Revelation 22",
+          "title": "The River of the Water of Life, the Tree of Life, and the Maranatha Epilogue",
+          "fullTitle": "Volume II · Chapter 22: The River of the Water of Life, the Tree of Life, and the Maranatha Epilogue",
+          "subtitle": "Exegetical Commentary on Revelation 22:1–21",
+          "thesis": "The final chapter of Revelation—and of the entire Christian canon—closes two great simultaneous architectural arcs. In 22:1–5, the vision of the eternal state (21:1–22:5) culminates by restoring and surpassi...",
+          "words": 3369,
+          "minutes": 15,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-2/Cap-22-River-of-Life-and-Epilogue.md",
+          "sections": [
+            {
+              "id": "22-1-location-and-structure",
+              "label": "22.1 Location and Structure"
+            },
+            {
+              "id": "22-2-detailed-exegesis-verse-by-verse",
+              "label": "22.2 Detailed Exegesis (Verse by Verse)"
+            },
+            {
+              "id": "22-3-guiding-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "22.3 Guiding Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "22-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "22.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "22-5-historical-and-patristic-witness",
+              "label": "22.5 Historical and Patristic Witness"
+            },
+            {
+              "id": "22-6-doctrinal-synthesis-closing-of-volume-ii-pastoral-application-and-verified-sources",
+              "label": "22.6 Doctrinal Synthesis, Closing of Volume II, Pastoral Application, and Verified Sources"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "volume-3",
+      "esId": "tomo-3",
+      "num": "III",
+      "shortLabel": "Volume III · Olivet Discourse",
+      "title": "Synoptic Commentary on the Olivet Discourse",
+      "subtitle": "Parallel harmony of Matthew 24–25, Mark 13, and Luke 21",
+      "summary": "Comparative synoptic reading taking Luke 21:20 as the Rosetta Stone and the grammatical hinge of Matthew 24:36 (\"Perì dè\") between the AD 70 judgment and the universal Final Judgment.",
+      "accent": "#8fb3a2",
+      "cover": "/img/teologia/tomo-3-sinopticos.webp",
+      "chapterCount": 6,
+      "words": 23901,
+      "minutes": 109,
+      "chapters": [
+        {
+          "id": "volume-3/01-Temple-Setting-and-Disciples-Questions",
+          "slug": "01-Temple-Setting-and-Disciples-Questions",
+          "urlSlug": "temple-setting-and-disciples-questions",
+          "esSlug": "01-Escenario-y-Preguntas-de-los-Discipulos",
+          "esUrlSlug": "escenario-y-preguntas-de-los-discipulos",
+          "esPath": "/teologia/tomo-3/escenario-y-preguntas-de-los-discipulos/",
+          "code": "Ch. 1",
+          "title": "The Temple Setting and the Disciples' Questions",
+          "fullTitle": "Volume III · Chapter 1: The Temple Setting and the Disciples' Questions",
+          "subtitle": "Synoptic Commentary on Matthew 24:1–3 | Mark 13:1–4 | Luke 21:5–7",
+          "thesis": "The Olivet Discourse did not originate as an abstract treatise on twenty-first-century geopolitics, but as Jesus' direct response to the consternation of four disciples over his explicit announcement that th...",
+          "words": 3783,
+          "minutes": 17,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-3/01-Temple-Setting-and-Disciples-Questions.md",
+          "sections": [
+            {
+              "id": "1-1-location-and-parallel-synoptic-table",
+              "label": "1.1 Location and Parallel Synoptic Table"
+            },
+            {
+              "id": "1-2-detailed-synoptic-exegesis",
+              "label": "1.2 Detailed Synoptic Exegesis"
+            },
+            {
+              "id": "1-3-governing-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "1.3 Governing Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "1-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "1.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "1-5-historical-and-patristic-testimony",
+              "label": "1.5 Historical and Patristic Testimony"
+            },
+            {
+              "id": "1-6-doctrinal-synthesis-pastoral-application-and-verified-sources",
+              "label": "1.6 Doctrinal Synthesis, Pastoral Application, and Verified Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-3/02-Beginning-of-Birth-Pains-and-Apostolic-Witness",
+          "slug": "02-Beginning-of-Birth-Pains-and-Apostolic-Witness",
+          "urlSlug": "beginning-of-birth-pains-and-apostolic-witness",
+          "esSlug": "02-Principio-de-Dolores-y-Testimonio-Apostolico",
+          "esUrlSlug": "principio-de-dolores-y-testimonio-apostolico",
+          "esPath": "/teologia/tomo-3/principio-de-dolores-y-testimonio-apostolico/",
+          "code": "Ch. 2",
+          "title": "The Beginning of Birth Pains and the Worldwide Apostolic Witness",
+          "fullTitle": "Volume III · Chapter 2: The Beginning of Birth Pains and the Worldwide Apostolic Witness",
+          "subtitle": "Synoptic Commentary on Matthew 24:4–14 | Mark 13:5–13 | Luke 21:8–19",
+          "thesis": "Far from being a perpetual catalog of sensationalist news headlines for the twenty-first century, Matthew 24:4–14 (exact parallel of Mark 13:5–13, Luke 21:8–19, and the first five seals of Revelation 6:1–11)...",
+          "words": 3958,
+          "minutes": 18,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-3/02-Beginning-of-Birth-Pains-and-Apostolic-Witness.md",
+          "sections": [
+            {
+              "id": "2-1-placement-and-parallel-synoptic-table",
+              "label": "2.1 Placement and Parallel Synoptic Table"
+            },
+            {
+              "id": "2-2-detailed-synoptic-exegesis",
+              "label": "2.2 Detailed Synoptic Exegesis"
+            },
+            {
+              "id": "2-3-guiding-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "2.3 Guiding Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "2-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "2.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "2-5-historical-and-patristic-witness",
+              "label": "2.5 Historical and Patristic Witness"
+            },
+            {
+              "id": "2-6-doctrinal-synthesis-pastoral-application-and-verified-sources",
+              "label": "2.6 Doctrinal Synthesis, Pastoral Application, and Verified Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-3/03-Abomination-of-Desolation-and-Great-Tribulation",
+          "slug": "03-Abomination-of-Desolation-and-Great-Tribulation",
+          "urlSlug": "abomination-of-desolation-and-great-tribulation",
+          "esSlug": "03-La-Abominacion-Desoladora-y-la-Gran-Tribulacion",
+          "esUrlSlug": "la-abominacion-desoladora-y-la-gran-tribulacion",
+          "esPath": "/teologia/tomo-3/la-abominacion-desoladora-y-la-gran-tribulacion/",
+          "code": "Ch. 3",
+          "title": "The Abomination of Desolation, the Flight from Judea, and the Great Tribulation",
+          "fullTitle": "Volume III · Chapter 3: The Abomination of Desolation, the Flight from Judea, and the Great Tribulation",
+          "subtitle": "Synoptic Commentary on Matthew 24:15–28 | Mark 13:14–23 | Luke 21:20–24",
+          "thesis": "The synoptic parallel between Matt 24:15, Mark 13:14, and Luke 21:20 functions as the true \"Rosetta Stone\" of all biblical eschatology: where Matthew and Mark preserve the prophetic Danielic cipher of \"the a...",
+          "words": 4608,
+          "minutes": 21,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-3/03-Abomination-of-Desolation-and-Great-Tribulation.md",
+          "sections": [
+            {
+              "id": "3-1-placement-and-parallel-synoptic-table",
+              "label": "3.1 Placement and Parallel Synoptic Table"
+            },
+            {
+              "id": "3-2-detailed-synoptic-exegesis",
+              "label": "3.2 Detailed Synoptic Exegesis"
+            },
+            {
+              "id": "3-3-governing-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "3.3 Governing Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "3-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "3.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "3-5-historical-and-patristic-testimony",
+              "label": "3.5 Historical and Patristic Testimony"
+            },
+            {
+              "id": "3-6-doctrinal-synthesis-pastoral-application-and-verified-sources",
+              "label": "3.6 Doctrinal Synthesis, Pastoral Application, and Verified Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-3/04-Coming-on-the-Clouds-Fig-Tree-and-This-Generation",
+          "slug": "04-Coming-on-the-Clouds-Fig-Tree-and-This-Generation",
+          "urlSlug": "coming-on-the-clouds-fig-tree-and-this-generation",
+          "esSlug": "04-Venida-en-las-Nubes-Higuera-y-Esta-Generacion",
+          "esUrlSlug": "venida-en-las-nubes-higuera-y-esta-generacion",
+          "esPath": "/teologia/tomo-3/venida-en-las-nubes-higuera-y-esta-generacion/",
+          "code": "Ch. 4",
+          "title": "Coming on the Clouds, the Parable of the Fig Tree, and \"This Generation\"",
+          "fullTitle": "Volume III · Chapter 4: Coming on the Clouds, the Parable of the Fig Tree, and \"This Generation\"",
+          "subtitle": "Synoptic Commentary on Matthew 24:29–35 | Mark 13:24–31 | Luke 21:25–33",
+          "thesis": "Introduced by the immediate temporal adverb euthéōs (\"immediately after the tribulation of those days,\" Matt 24:29), this pericope brings to a climax Jesus' direct answer concerning the fall of the Herodian...",
+          "words": 4322,
+          "minutes": 20,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-3/04-Coming-on-the-Clouds-Fig-Tree-and-This-Generation.md",
+          "sections": [
+            {
+              "id": "4-1-location-and-synoptic-parallel-table",
+              "label": "4.1 Location and Synoptic Parallel Table"
+            },
+            {
+              "id": "4-2-detailed-synoptic-exegesis",
+              "label": "4.2 Detailed Synoptic Exegesis"
+            },
+            {
+              "id": "4-3-guiding-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "4.3 Guiding Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "4-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "4.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "4-5-historical-and-patristic-witness",
+              "label": "4.5 Historical and Patristic Witness"
+            },
+            {
+              "id": "4-6-doctrinal-synthesis-pastoral-application-and-verified-sources",
+              "label": "4.6 Doctrinal Synthesis, Pastoral Application, and Verified Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-3/05-The-Hinge-of-Matthew-24-36-and-Watchfulness",
+          "slug": "05-The-Hinge-of-Matthew-24-36-and-Watchfulness",
+          "urlSlug": "the-hinge-of-matthew-24-36-and-watchfulness",
+          "esSlug": "05-La-Bisagra-de-Mateo-24-36-y-Vigilancia",
+          "esUrlSlug": "la-bisagra-de-mateo-24-36-y-vigilancia",
+          "esPath": "/teologia/tomo-3/la-bisagra-de-mateo-24-36-y-vigilancia/",
+          "code": "Ch. 5",
+          "title": "The Hinge of Matthew 24:36 and the Call to Watchfulness",
+          "fullTitle": "Volume III · Chapter 5: The Hinge of Matthew 24:36 and the Call to Watchfulness",
+          "subtitle": "Synoptic Commentary on Matthew 24:36–51 | Mark 13:32–37 | Luke 21:34–36 (cf. 17:26–37)",
+          "thesis": "With the Greek topic-shift formula Perì dè tēs hēméras ekeínēs (\"But concerning that day and hour…\", Matt 24:36; Mark 13:32), Jesus opens the second major half of the Olivet Discourse (Matt 24:36–25:46). Whi...",
+          "words": 3865,
+          "minutes": 18,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-3/05-The-Hinge-of-Matthew-24-36-and-Watchfulness.md",
+          "sections": [
+            {
+              "id": "5-1-location-and-parallel-synoptic-table",
+              "label": "5.1 Location and Parallel Synoptic Table"
+            },
+            {
+              "id": "5-2-detailed-synoptic-exegesis",
+              "label": "5.2 Detailed Synoptic Exegesis"
+            },
+            {
+              "id": "5-3-governing-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "5.3 Governing Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "5-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "5.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "5-5-historical-and-patristic-witness",
+              "label": "5.5 Historical and Patristic Witness"
+            },
+            {
+              "id": "5-6-doctrinal-synthesis-pastoral-application-and-verified-sources",
+              "label": "5.6 Doctrinal Synthesis, Pastoral Application, and Verified Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-3/06-Parables-of-the-Kingdom-and-Final-Judgment-Matthew-25",
+          "slug": "06-Parables-of-the-Kingdom-and-Final-Judgment-Matthew-25",
+          "urlSlug": "parables-of-the-kingdom-and-final-judgment-matthew-25",
+          "esSlug": "06-Parabolas-del-Reino-y-Juicio-Final-Mateo-25",
+          "esUrlSlug": "parabolas-del-reino-y-juicio-final-mateo-25",
+          "esPath": "/teologia/tomo-3/parabolas-del-reino-y-juicio-final-mateo-25/",
+          "code": "Ch. 6",
+          "title": "Parables of the Kingdom and the Final Judgment in Matthew 25",
+          "fullTitle": "Volume III · Chapter 6: Parables of the Kingdom and the Final Judgment in Matthew 25",
+          "subtitle": "Synoptic-Eschatological Commentary on Matthew 25:1–46 (and thematic parallels in Luke 12:35–48; 19:11–27)",
+          "thesis": "Syntactically connected by means of the adverb Tóte (\"Then,\" 25:1) directly to the horizon of \"that day\" opened in Matt 24:36, Matthew chapter 25 constitutes the inseparable culmination of the Olivet Discour...",
+          "words": 3365,
+          "minutes": 15,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-3/06-Parables-of-the-Kingdom-and-Final-Judgment-Matthew-25.md",
+          "sections": [
+            {
+              "id": "6-1-location-and-parallel-structural-table",
+              "label": "6.1 Location and Parallel Structural Table"
+            },
+            {
+              "id": "6-2-detailed-synoptic-exegesis",
+              "label": "6.2 Detailed Synoptic Exegesis"
+            },
+            {
+              "id": "6-3-governing-reading-amillennial-partial-preterism-and-fraternal-dialogue",
+              "label": "6.3 Governing Reading (Amillennial Partial Preterism and Fraternal Dialogue)"
+            },
+            {
+              "id": "6-4-contrast-with-futurism-and-hyper-preterism",
+              "label": "6.4 Contrast with Futurism and Hyper-Preterism"
+            },
+            {
+              "id": "6-5-historical-and-patristic-witness",
+              "label": "6.5 Historical and Patristic Witness"
+            },
+            {
+              "id": "6-6-doctrinal-synthesis-closing-of-volume-iii-pastoral-application-and-verified-sources",
+              "label": "6.6 Doctrinal Synthesis, Closing of Volume III, Pastoral Application, and Verified Sources"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "volume-4",
+      "esId": "tomo-4",
+      "num": "IV",
+      "shortLabel": "Volume IV · Critical Texts & Apologetics",
+      "title": "Critical Texts, Consummation, and Comparative Apologetics",
+      "subtitle": "Future eschatology, hard-text exegesis, and comparative matrix",
+      "summary": "The second half of biblical eschatology (Intermediate State, bodily Parousia, physical Resurrection, and Final Judgment), exegesis of Daniel 2–12, Romans 9–11, Thessalonians, 2 Peter 3, and 1 Corinthians 15, and apologetics against rival systems.",
+      "accent": "#9b8ec4",
+      "cover": "/img/teologia/tomo-4-critica-apologetica.webp",
+      "chapterCount": 6,
+      "words": 9484,
+      "minutes": 43,
+      "chapters": [
+        {
+          "id": "volume-4/01-Second-Half-of-Eschatology-Final-Consummation",
+          "slug": "01-Second-Half-of-Eschatology-Final-Consummation",
+          "urlSlug": "second-half-of-eschatology-final-consummation",
+          "esSlug": "01-Segunda-Mitad-Escatologia-Consumacion-Final",
+          "esUrlSlug": "segunda-mitad-escatologia-consumacion-final",
+          "esPath": "/teologia/tomo-4/segunda-mitad-escatologia-consumacion-final/",
+          "code": "Ch. 1",
+          "title": "The Second Half of Eschatology — Intermediate State, Bodily Parousia, and Final Consummation",
+          "fullTitle": "Volume IV · Chapter 1: The Second Half of Eschatology — Intermediate State, Bodily Parousia, and Final Consummation",
+          "subtitle": "Why partial preterism distinguishes the covenantal judgments of AD 70 from the physical Second Coming, bodily resurrection, Final Judgment, and New Heavens",
+          "thesis": "The adjective partial in partial preterism does not arise from exegetical indecision, but from strict fidelity to Scripture: while the covenantal judgments against unbelieving Jerusalem were historically con...",
+          "words": 1811,
+          "minutes": 8,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-4/01-Second-Half-of-Eschatology-Final-Consummation.md",
+          "sections": [
+            {
+              "id": "1-1-the-necessity-of-demarcating-the-two-halves-of-biblical-hope",
+              "label": "1.1 The Necessity of Demarcating the Two Halves of Biblical Hope"
+            },
+            {
+              "id": "1-2-the-intermediate-state-conscious-presence-with-christ-before-the-parousia",
+              "label": "1.2 The Intermediate State: Conscious Presence with Christ Before the Parousia"
+            },
+            {
+              "id": "1-3-distinction-between-the-comings-in-judgment-and-the-final-parousia-acts-1-11",
+              "label": "1.3 Distinction Between the \"Comings in Judgment\" and the Final Parousia (Acts 1:11)"
+            },
+            {
+              "id": "1-4-the-general-physical-resurrection-john-5-28-29-1-cor-15-20-26-51-54",
+              "label": "1.4 The General Physical Resurrection (John 5:28-29; 1 Cor 15:20-26, 51-54)"
+            },
+            {
+              "id": "1-5-the-final-judgment-and-the-new-heavens-and-new-earth",
+              "label": "1.5 The Final Judgment and the New Heavens and New Earth"
+            },
+            {
+              "id": "1-6-unanimous-patristic-witnesses-to-bodily-hope",
+              "label": "1.6 Unanimous Patristic Witnesses to Bodily Hope"
+            },
+            {
+              "id": "1-7-summary-of-chapter-1-and-sources",
+              "label": "1.7 Summary of Chapter 1 and Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-4/02-Exegesis-of-Daniel-2-7-9-and-12",
+          "slug": "02-Exegesis-of-Daniel-2-7-9-and-12",
+          "urlSlug": "exegesis-of-daniel-2-7-9-and-12",
+          "esSlug": "02-Exegesis-de-Daniel-2-7-9-y-12",
+          "esUrlSlug": "exegesis-de-daniel-2-7-9-y-12",
+          "esPath": "/teologia/tomo-4/exegesis-de-daniel-2-7-9-y-12/",
+          "code": "Ch. 2",
+          "title": "Exegesis of Daniel 2, 7, 9, and 12",
+          "fullTitle": "Volume IV · Chapter 2: Exegesis of Daniel 2, 7, 9, and 12",
+          "subtitle": "The four empires up to Rome, the enthronement of the Son of Man, the seventy weeks of Daniel 9:24–27 without an artificial parenthesis, and the end of the holy people",
+          "thesis": "The book of Daniel is the prophetic scaffolding of the Olivet Discourse and of Revelation. Both the continuous succession of the four empires (Dan 2 and 7) and the chronological seventy weeks (Dan 9:24-27) c...",
+          "words": 1784,
+          "minutes": 8,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-4/02-Exegesis-of-Daniel-2-7-9-and-12.md",
+          "sections": [
+            {
+              "id": "2-1-daniel-as-the-prophetic-grammar-of-jesus-and-the-apostles",
+              "label": "2.1 Daniel as the Prophetic Grammar of Jesus and the Apostles"
+            },
+            {
+              "id": "2-2-daniel-2-and-7-the-four-successive-empires-and-the-kingdom-in-the-days-of-rome",
+              "label": "2.2 Daniel 2 and 7: The Four Successive Empires and the Kingdom in the Days of Rome"
+            },
+            {
+              "id": "2-3-daniel-9-24-27-the-seventy-weeks-without-an-artificial-parenthesis",
+              "label": "2.3 Daniel 9:24-27: The Seventy Weeks Without an Artificial Parenthesis"
+            },
+            {
+              "id": "2-4-daniel-12-the-end-of-the-shattering-of-the-power-of-the-holy-people",
+              "label": "2.4 Daniel 12: The End of the Shattering of the Power of the Holy People"
+            },
+            {
+              "id": "2-5-synthesis-of-chapter-2-and-sources",
+              "label": "2.5 Synthesis of Chapter 2 and Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-4/03-Exegesis-of-Romans-9-to-11",
+          "slug": "03-Exegesis-of-Romans-9-to-11",
+          "urlSlug": "exegesis-of-romans-9-to-11",
+          "esSlug": "03-Exegesis-de-Romanos-9-al-11",
+          "esUrlSlug": "exegesis-de-romanos-9-al-11",
+          "esPath": "/teologia/tomo-4/exegesis-de-romanos-9-al-11/",
+          "code": "Ch. 3",
+          "title": "Exegesis of Romans 9 to 11",
+          "fullTitle": "Volume IV · Chapter 3: Exegesis of Romans 9 to 11",
+          "subtitle": "Covenantal election, faithful remnant, partial hardening of Israel, the single cultivated olive tree, and the biblical meaning of \"all Israel will be saved\" (Rom 11:26)",
+          "thesis": "Romans 9–11 neither teaches a parallel program of salvation for ethnic Israel separate from the Church nor promises a future national conversion following the return of Christ; rather, it demonstrates that t...",
+          "words": 1272,
+          "minutes": 6,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-4/03-Exegesis-of-Romans-9-to-11.md",
+          "sections": [
+            {
+              "id": "3-1-the-problem-that-motivates-romans-9-11-around-ad-57",
+              "label": "3.1 The Problem That Motivates Romans 9–11 Around AD 57"
+            },
+            {
+              "id": "3-2-the-single-cultivated-olive-tree-and-the-end-of-israel-church-dualism-rom-11-17-24",
+              "label": "3.2 The Single Cultivated Olive Tree and the End of Israel / Church Dualism (Rom 11:17-24)"
+            },
+            {
+              "id": "3-3-exegesis-of-and-so-all-israel-will-be-saved-rom-11-26",
+              "label": "3.3 Exegesis of \"And So All Israel Will Be Saved\" (καὶ οὕτως πᾶς Ἰσραὴλ σωθήσεται, Rom 11:26)"
+            },
+            {
+              "id": "3-4-what-about-rom-11-26b-27-the-deliverer-will-come-out-of-zion-and-ad-70",
+              "label": "3.4 What About Rom 11:26b-27 (\"The Deliverer Will Come Out of Zion...\") and AD 70?"
+            },
+            {
+              "id": "3-5-synthesis-of-chapter-3-and-sources",
+              "label": "3.5 Synthesis of Chapter 3 and Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-4/04-Exegesis-of-1-and-2-Thessalonians",
+          "slug": "04-Exegesis-of-1-and-2-Thessalonians",
+          "urlSlug": "exegesis-of-1-and-2-thessalonians",
+          "esSlug": "04-Exegesis-de-1-y-2-Tesalonicenses",
+          "esUrlSlug": "exegesis-de-1-y-2-tesalonicenses",
+          "esPath": "/teologia/tomo-4/exegesis-de-1-y-2-tesalonicenses/",
+          "code": "Ch. 4",
+          "title": "Exegesis of 1 and 2 Thessalonians",
+          "fullTitle": "Volume IV · Chapter 4: Exegesis of 1 and 2 Thessalonians",
+          "subtitle": "The Parousia and imperial reception (apántēsis) in 1 Thessalonians 4–5 versus the man of sin and the restrainer (katéchon) in 2 Thessalonians 2",
+          "thesis": "The two letters to the Thessalonians—written around AD 50–51—complement each other without contradiction: 1 Thessalonians 4:13–5:11 comforts the church with the final bodily Parousia by employing the civic m...",
+          "words": 1566,
+          "minutes": 7,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-4/04-Exegesis-of-1-and-2-Thessalonians.md",
+          "sections": [
+            {
+              "id": "4-1-1-thessalonians-4-13-18-apantesis-and-the-myth-of-the-secret-rapture",
+              "label": "4.1 1 Thessalonians 4:13–18: Apántēsis and the Myth of the \"Secret Rapture\""
+            },
+            {
+              "id": "4-2-2-thessalonians-2-1-12-the-man-of-sin-and-the-katejon",
+              "label": "4.2 2 Thessalonians 2:1–12: The Man of Sin and the katéjon (κατέχων)"
+            },
+            {
+              "id": "4-3-two-sister-reformed-readings-first-century-partial-preterism-and-turrettini-s-historicism",
+              "label": "4.3 Two Sister Reformed Readings: First-Century Partial Preterism and Turrettini's Historicism"
+            },
+            {
+              "id": "4-4-patristic-witnesses-on-the-katejon-in-2-thessalonians-2",
+              "label": "4.4 Patristic Witnesses on the katéjon in 2 Thessalonians 2"
+            },
+            {
+              "id": "4-5-synthesis-of-chapter-4-and-sources",
+              "label": "4.5 Synthesis of Chapter 4 and Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-4/05-Exegesis-of-2-Peter-3-and-1-Corinthians-15",
+          "slug": "05-Exegesis-of-2-Peter-3-and-1-Corinthians-15",
+          "urlSlug": "exegesis-of-2-peter-3-and-1-corinthians-15",
+          "esSlug": "05-Exegesis-de-2-Pedro-3-y-1-Corintios-15",
+          "esUrlSlug": "exegesis-de-2-pedro-3-y-1-corintios-15",
+          "esPath": "/teologia/tomo-4/exegesis-de-2-pedro-3-y-1-corintios-15/",
+          "code": "Ch. 5",
+          "title": "Exegesis of 2 Peter 3 and 1 Corinthians 15",
+          "fullTitle": "Volume IV · Chapter 5: Exegesis of 2 Peter 3 and 1 Corinthians 15",
+          "subtitle": "Apocalyptic language of covenantal dissolution versus cosmic renewal in 2 Peter 3, and bodily resurrection as the boundary against hyper-preterism in 1 Corinthians 15",
+          "thesis": "Read together in their canonical unity, 2 Peter 3:1-13 and 1 Corinthians 15:20-28, 50-58 form the double wall of orthodox Partial Preterism: Peter answers the scoffers of the apostolic generation by distingu...",
+          "words": 1368,
+          "minutes": 6,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-4/05-Exegesis-of-2-Peter-3-and-1-Corinthians-15.md",
+          "sections": [
+            {
+              "id": "5-1-2-peter-3-1-13-the-first-century-scoffers-and-peter-s-three-worlds",
+              "label": "5.1 2 Peter 3:1-13: The First-Century Scoffers and Peter's Three Worlds"
+            },
+            {
+              "id": "5-2-1-corinthians-15-20-28-the-present-mediatorial-reign-and-its-close",
+              "label": "5.2 1 Corinthians 15:20-28: The Present Mediatorial Reign and Its Close"
+            },
+            {
+              "id": "5-3-1-corinthians-15-50-58-the-incorruptible-transformation-at-the-last-trumpet",
+              "label": "5.3 1 Corinthians 15:50-58: The Incorruptible Transformation at the Last Trumpet"
+            },
+            {
+              "id": "5-4-patristic-witness-irenaeus-against-those-who-spiritualized-the-resurrection",
+              "label": "5.4 Patristic Witness: Irenaeus Against Those Who Spiritualized the Resurrection"
+            },
+            {
+              "id": "5-5-summary-of-chapter-5-and-sources",
+              "label": "5.5 Summary of Chapter 5 and Sources"
+            }
+          ]
+        },
+        {
+          "id": "volume-4/06-Comparative-Apologetics-of-Eschatological-Systems",
+          "slug": "06-Comparative-Apologetics-of-Eschatological-Systems",
+          "urlSlug": "comparative-apologetics-of-eschatological-systems",
+          "esSlug": "06-Apologetica-Comparativa-Sistemas-Escatologicos",
+          "esUrlSlug": "apologetica-comparativa-sistemas-escatologicos",
+          "esPath": "/teologia/tomo-4/apologetica-comparativa-sistemas-escatologicos/",
+          "code": "Ch. 6",
+          "title": "Comparative Apologetics of Eschatological Systems",
+          "fullTitle": "Volume IV · Chapter 6: Comparative Apologetics of Eschatological Systems",
+          "subtitle": "Doctrinal matrix and biblical refutation against hyper-preterism, dispensationalism, Adventism, and Shincheonji, alongside dialogue with other Reformed positions",
+          "thesis": "Amillennial partial preterism occupies the biblical and historical center between two contemporary extremes: against speculative futurism (dispensationalism, Adventism, Korean sectarianism), it defends the l...",
+          "words": 1683,
+          "minutes": 8,
+          "published": "2026-12-25",
+          "updated": "2026-12-25",
+          "file": "/textos/teologia-en/volume-4/06-Comparative-Apologetics-of-Eschatological-Systems.md",
+          "sections": [
+            {
+              "id": "6-1-comparative-table-of-the-five-major-systems",
+              "label": "6.1 Comparative Table of the Five Major Systems"
+            },
+            {
+              "id": "6-2-apologetic-development-by-position",
+              "label": "6.2 Apologetic Development by Position"
+            },
+            {
+              "id": "6-3-fraternal-dialogue-within-historic-orthodoxy",
+              "label": "6.3 Fraternal Dialogue Within Historic Orthodoxy"
+            },
+            {
+              "id": "6-4-synthesis-of-chapter-6-and-closing-of-the-four-volumes",
+              "label": "6.4 Synthesis of Chapter 6 and Closing of the Four Volumes"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

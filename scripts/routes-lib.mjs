@@ -41,7 +41,14 @@ import { hebreoSeo } from '../src/lib/hebreoSeo.js';
 import { libroSeo, librosIndexSeo } from '../src/lib/librosSeo.js';
 import { ogImageForRoute } from '../src/lib/og.js';
 import { seriesSeo } from '../src/lib/seriesSeo.js';
-import { TEOLOGIA_DEFAULT_DATES, teologiaCapituloSeo, teologiaSeo } from '../src/lib/teologiaSeo.js';
+import {
+  TEOLOGIA_DEFAULT_DATES,
+  TEOLOGIA_EN_DEFAULT_DATES,
+  teologiaCapituloSeo,
+  teologiaCapituloSeoEn,
+  teologiaSeo,
+  teologiaSeoEn
+} from '../src/lib/teologiaSeo.js';
 import {
   TRATADOS_DEFAULT_DATES,
   tratadoCapituloSeo,
@@ -132,6 +139,15 @@ export function teologiaIndex() {
   }
 }
 
+/** Catálogo de Teología Sistemática en inglés (`public/textos/teologia-en/index.json`). */
+export function teologiaEnIndex() {
+  try {
+    return JSON.parse(fs.readFileSync(path.join(PUBLIC, 'textos', 'teologia-en', 'index.json'), 'utf8'));
+  } catch {
+    return { tomos: [] };
+  }
+}
+
 /** Catálogo de Monografías de Concilios (`public/textos/concilios/index.json`). */
 export function conciliosMonografiasIndex() {
   try {
@@ -203,6 +219,15 @@ export function siteRoutes() {
     }, '2026-12-06') || '2026-12-06';
   const destacado = studies.find(s => s.destacado) || null;
   const teoIdx = teologiaIndex();
+  const teoEnIdx = teologiaEnIndex();
+  const teoEnMap = new Map();
+  for (const vol of teoEnIdx.tomos || []) {
+    for (const cap of vol.chapters || []) {
+      if (vol.esId && cap.esUrlSlug) {
+        teoEnMap.set(`${vol.esId}/${cap.esUrlSlug}`, `/en/theology/${vol.id}/${cap.urlSlug}`);
+      }
+    }
+  }
   const conciliosMon = conciliosMonografiasIndex();
   const tratadosIdx = tratadosIndex();
   const turIdx = turrettiniIndex();
@@ -255,6 +280,15 @@ export function siteRoutes() {
       type: 'website',
       lastmod: TEOLOGIA_DEFAULT_DATES.updated,
       ogImage: OG_IMAGE,
+      ...(teoEnIdx.tomos?.length
+        ? {
+            alternates: [
+              { hreflang: 'es', path: '/teologia' },
+              { hreflang: 'en', path: '/en/theology' },
+              { hreflang: 'x-default', path: '/teologia' }
+            ]
+          }
+        : {}),
       breadcrumbs: [
         { label: 'Inicio', to: '/' },
         { label: 'Teología Sistemática', to: '/teologia/' }
@@ -273,6 +307,40 @@ export function siteRoutes() {
         }),
       indexable: true
     },
+    ...(teoEnIdx.tomos?.length
+      ? [
+          {
+            path: '/en/theology',
+            ...teologiaSeoEn(brand),
+            lang: 'en',
+            type: 'website',
+            lastmod: TEOLOGIA_EN_DEFAULT_DATES.updated,
+            ogImage: OG_IMAGE,
+            alternates: [
+              { hreflang: 'es', path: '/teologia' },
+              { hreflang: 'en', path: '/en/theology' },
+              { hreflang: 'x-default', path: '/teologia' }
+            ],
+            breadcrumbs: [
+              { label: 'Home', to: '/en/apologetics/shincheonji/' },
+              { label: 'Systematic Theology', to: '/en/theology/' }
+            ],
+            prerenderFn: () =>
+              renderIndexPrerender({
+                heading: 'Systematic Theology of Partial Preterism',
+                description: teologiaSeoEn(brand).description,
+                sections: (teoEnIdx.tomos || []).map(vol => ({
+                  title: `${vol.shortLabel || vol.title} (${vol.chapterCount} chapters)`,
+                  links: (vol.chapters || []).map(c => ({
+                    to: `/en/theology/${vol.id}/${c.urlSlug}/`,
+                    label: c.title
+                  }))
+                }))
+              }),
+            indexable: true
+          }
+        ]
+      : []),
     {
       path: '/biblia',
       title: `Biblia Patrística — ${brand}`,
@@ -925,19 +993,62 @@ export function siteRoutes() {
     });
   }
 
-  for (const tomo of teologiaIndex().tomos || []) {
+  for (const tomo of teoIdx.tomos || []) {
     for (const cap of tomo.chapters || []) {
       const capPath = `/teologia/${tomo.id}/${cap.urlSlug}`;
+      const enCounterpart = teoEnMap.get(`${tomo.id}/${cap.urlSlug}`);
       routes.push({
         path: capPath,
         ...teologiaCapituloSeo(tomo, cap, brand),
         type: 'article',
         published: cap.published || TEOLOGIA_DEFAULT_DATES.published,
         lastmod: cap.updated || TEOLOGIA_DEFAULT_DATES.updated,
+        ...(enCounterpart
+          ? {
+              alternates: [
+                { hreflang: 'es', path: capPath },
+                { hreflang: 'en', path: enCounterpart },
+                { hreflang: 'x-default', path: capPath }
+              ]
+            }
+          : {}),
         breadcrumbs: [
           { label: 'Inicio', to: '/' },
           { label: 'Teología Sistemática', to: '/teologia/' },
           { label: tomo.shortLabel || `Tomo ${tomo.num}`, to: `/teologia/?tomo=${tomo.id}` },
+          { label: cap.title, to: `${capPath}/` }
+        ],
+        prerenderFile: cap.file,
+        prerenderTitle: cap.title,
+        indexable: true
+      });
+    }
+  }
+
+  for (const vol of teoEnIdx.tomos || []) {
+    for (const cap of vol.chapters || []) {
+      const capPath = `/en/theology/${vol.id}/${cap.urlSlug}`;
+      const esPath = vol.esId && cap.esUrlSlug ? `/teologia/${vol.esId}/${cap.esUrlSlug}` : '';
+      routes.push({
+        path: capPath,
+        ...teologiaCapituloSeoEn(vol, cap, brand),
+        lang: 'en',
+        type: 'article',
+        published: cap.published || TEOLOGIA_EN_DEFAULT_DATES.published,
+        lastmod: cap.updated || TEOLOGIA_EN_DEFAULT_DATES.updated,
+        ...(esPath
+          ? {
+              alternates: [
+                { hreflang: 'es', path: esPath },
+                { hreflang: 'en', path: capPath },
+                { hreflang: 'x-default', path: esPath }
+              ]
+            }
+          : {}),
+        breadcrumbs: [
+          { label: 'Home', to: '/en/apologetics/shincheonji/' },
+          { label: 'Systematic Theology', to: '/en/theology/' },
+          { label: vol.shortLabel || `Volume ${vol.num}`, to: `/en/theology/?tomo=${vol.id}` },
           { label: cap.title, to: `${capPath}/` }
         ],
         prerenderFile: cap.file,

@@ -87,6 +87,7 @@ function kickerForRoute(route) {
   if (p === '/exegesis/guia') return 'EXÉGESIS Y LENGUAS BÍBLICAS';
   if (p.startsWith('/apologetica/')) return 'APOLOGÉTICA · PREGUNTAS CON LA BIBLIA';
   if (p.startsWith('/en/apologetics/')) return 'APOLOGETICS · ONLY WITH THE BIBLE';
+  if (p.startsWith('/en/theology')) return 'SYSTEMATIC THEOLOGY';
   if (p.startsWith('/teologia')) return 'TEOLOGÍA SISTEMÁTICA';
   if (p.startsWith('/biblioteca/turrettini')) return 'BIBLIOTECA · FRANCISCO TURRETTINI';
   if (p.startsWith('/biblia')) return 'BIBLIOTECA BÍBLICA';

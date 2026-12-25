@@ -1,20 +1,22 @@
 import { assetUrl } from '../lib/assets';
 
 /**
- * Galería editorial de historiadores y Padres de la Iglesia relevantes para el capítulo.
- * Muestra retrato en 3:4, fechas, obra citada y cita primaria traducida.
+ * Editorial gallery of historians and Church Fathers relevant to the chapter.
  */
-export default function WitnessGallery({ witnesses }) {
+export default function WitnessGallery({ witnesses, lang = 'es' }) {
   if (!witnesses || !witnesses.length) return null;
+  const isEn = lang === 'en';
 
   return (
     <section className="teo-witnesses" aria-labelledby="teo-witnesses-title">
       <header className="teo-witnesses__head">
         <h2 id="teo-witnesses-title" className="teo-witnesses__title">
-          Testigos Históricos y Patrísticos
+          {isEn ? 'Historical & Patristic Witnesses' : 'Testigos Históricos y Patrísticos'}
         </h2>
         <p className="teo-witnesses__subtitle">
-          Fuentes documentales primarias contemporáneas y patrísticas vinculadas a la exégesis de este capítulo.
+          {isEn
+            ? 'Primary contemporary and patristic documentary sources connected to the exegesis of this chapter.'
+            : 'Fuentes documentales primarias contemporáneas y patrísticas vinculadas a la exégesis de este capítulo.'}
         </p>
       </header>
 

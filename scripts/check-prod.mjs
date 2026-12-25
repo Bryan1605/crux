@@ -55,6 +55,8 @@ const cases = [
   { url: `${BASE}/apologetica/shincheonji`, label: '/apologetica/shincheonji (100 preguntas)', selector: '.scj-tabs, main' },
   { url: `${BASE}/apologetica/adventismo`, label: '/apologetica/adventismo (50 preguntas)', selector: '.scj-q, main' },
   { url: `${BASE}/apologetica/dispensacionalismo`, label: '/apologetica/dispensacionalismo (50 preguntas)', selector: '.scj-tabs, main' },
+  { url: `${BASE}/en/theology/`, label: '/en/theology/ (Systematic Theology EN hub)', selector: '.teo-hero, main' },
+  { url: `${BASE}/en/theology/volume-1/prolegomena-hermeneutics-of-the-two-ages/`, label: '/en/theology/volume-1/prolegomena (EN chapter)', selector: '.teo-folio, main' },
   { url: `${BASE}/videos`, label: '/videos (parrilla de videos)', selector: '.video-card, .empty-state, main' },
   { url: `${BASE}/temas`, label: '/temas (categorías y temas)', selector: '.temas__cats, .temas__cloud, main' },
   { url: `${BASE}/buscar?q=nicea`, label: '/buscar?q=nicea (búsqueda global)', selector: '.buscar__item, main' },

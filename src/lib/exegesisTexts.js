@@ -35,6 +35,9 @@ export const loadExegesisIndex = () => loadJson('/textos/exegesis/index.json');
 export const loadWitnessBook = (witness, bookId) =>
   loadJson(`/textos/exegesis/${witness}/${bookId}.json`);
 
+export const loadWebBook = bookId =>
+  loadJson(`/textos/web/${bookId}.json`);
+
 /**
  * Mapa de lemas del Codex para un libro (formato V1 o V2 compacto).
  */

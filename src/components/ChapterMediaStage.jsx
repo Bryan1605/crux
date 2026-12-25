@@ -1,21 +1,22 @@
 import { useEffect, useState } from 'react';
 import { assetUrl } from '../lib/assets';
 import { cleanCodexText, cleanNtvText } from '../lib/bibleRefs';
-import { loadWitnessBook } from '../lib/exegesisTexts';
+import { loadWebBook, loadWitnessBook } from '../lib/exegesisTexts';
 import ChapterAudio from './ChapterAudio';
 
 /**
- * Escenario multimedia del capítulo dentro del lector editorial:
- * 1) Reproductor de Biblia NTV narrada (con selector si el capítulo abarca varios pasajes sinópticos)
- * 2) Visor desplegable del capítulo bíblico completo (Español NTV / Griego Codex Sinaiticus)
- * 3) Video ilustrativo (p. ej. Teofanía de Apocalipsis 1)
- * 4) Carrusel de ilustraciones históricas y apocalípticas
+ * Chapter multimedia stage inside the editorial reader:
+ * 1) Narrated Bible audio player (with selector on synoptic chapters; Spanish audio labeled clearly when in English)
+ * 2) Expandable full-chapter text viewer (NTV/WEB vs. Codex Sinaiticus Greek)
+ * 3) Illustrative video (e.g. Theophany of Revelation 1)
+ * 4) Carousel of historical and apocalyptic scenes
  */
-export default function ChapterMediaStage({ media }) {
+export default function ChapterMediaStage({ media, lang = 'es' }) {
+  const isEn = lang === 'en';
   const [audioIdx, setAudioIdx] = useState(0);
   const [sceneIdx, setSceneIdx] = useState(0);
   const [showText, setShowText] = useState(false);
-  const [textLang, setTextLang] = useState('ntv');
+  const [textLang, setTextLang] = useState('vernacular');
   const [chapterText, setChapterText] = useState({ status: 'idle', items: [], notice: null });
 
   const audios = media?.audios || [];
@@ -37,8 +38,13 @@ export default function ChapterMediaStage({ media }) {
     if (!showText || !activeBook || !activeChapter) return undefined;
     let alive = true;
     setChapterText(prev => ({ ...prev, status: 'loading' }));
-    const witness = textLang === 'codex' ? 'codex' : 'ntv';
-    loadWitnessBook(witness, activeBook)
+    const witness = textLang === 'codex' ? 'codex' : isEn ? 'web' : 'ntv';
+    const loader =
+      witness === 'web'
+        ? loadWebBook(activeBook)
+        : loadWitnessBook(witness, activeBook);
+
+    loader
       .then(bookData => {
         if (!alive) return;
         const ch = bookData?.chapters?.find(c => c.num === activeChapter);
@@ -54,19 +60,26 @@ export default function ChapterMediaStage({ media }) {
     return () => {
       alive = false;
     };
-  }, [showText, activeBook, activeChapter, textLang]);
+  }, [showText, activeBook, activeChapter, textLang, isEn]);
 
   if (!audios.length && !video && !scenes.length) return null;
 
   const activeScene = scenes[sceneIdx] || scenes[0] || null;
 
   return (
-    <section className="teo-media" aria-label="Biblia narrada e ilustraciones del capítulo">
+    <section
+      className="teo-media"
+      aria-label={isEn ? 'Narrated Bible and chapter illustrations' : 'Biblia narrada e ilustraciones del capítulo'}
+    >
       {audios.length > 0 && (
         <div className="teo-media__audio-box">
           <div className="teo-media__audio-bar">
             {audios.length > 1 ? (
-              <div className="teo-media__audio-tabs" role="tablist" aria-label="Capítulo bíblico en audio">
+              <div
+                className="teo-media__audio-tabs"
+                role="tablist"
+                aria-label={isEn ? 'Audio Bible chapter' : 'Capítulo bíblico en audio'}
+              >
                 {audios.map((item, idx) => (
                   <button
                     key={`${item.book}-${item.chapter}`}
@@ -82,7 +95,7 @@ export default function ChapterMediaStage({ media }) {
               </div>
             ) : (
               <span className="teo-media__audio-label">
-                Biblia Narrada · {activeAudio.label}
+                {isEn ? `Narrated Bible (Spanish audio) · ${activeAudio.label}` : `Biblia Narrada · ${activeAudio.label}`}
               </span>
             )}
 
@@ -92,7 +105,13 @@ export default function ChapterMediaStage({ media }) {
               aria-expanded={showText}
               onClick={() => setShowText(v => !v)}
             >
-              {showText ? 'Ocultar pasaje' : `Leer ${activeAudio.label}`}
+              {showText
+                ? isEn
+                  ? 'Hide passage'
+                  : 'Ocultar pasaje'
+                : isEn
+                  ? `Read ${activeAudio.label}`
+                  : `Leer ${activeAudio.label}`}
             </button>
           </div>
 
@@ -102,16 +121,16 @@ export default function ChapterMediaStage({ media }) {
             <div className="teo-media__passage" aria-live="polite">
               <div className="teo-media__passage-head">
                 <strong>
-                  {activeAudio.label} · {textLang === 'codex' ? 'Codex Sinaiticus' : 'NTV'}
+                  {activeAudio.label} · {textLang === 'codex' ? 'Codex Sinaiticus' : isEn ? 'WEB' : 'NTV'}
                 </strong>
                 <div className="teo-media__lang-switch">
                   <button
                     type="button"
-                    className={`teo-media__lang-btn ${textLang === 'ntv' ? 'is-active' : ''}`}
-                    aria-pressed={textLang === 'ntv'}
-                    onClick={() => setTextLang('ntv')}
+                    className={`teo-media__lang-btn ${textLang === 'vernacular' ? 'is-active' : ''}`}
+                    aria-pressed={textLang === 'vernacular'}
+                    onClick={() => setTextLang('vernacular')}
                   >
-                    Español (NTV)
+                    {isEn ? 'English (WEB)' : 'Español (NTV)'}
                   </button>
                   <button
                     type="button"
@@ -119,23 +138,29 @@ export default function ChapterMediaStage({ media }) {
                     aria-pressed={textLang === 'codex'}
                     onClick={() => setTextLang('codex')}
                   >
-                    Griego (Codex)
+                    {isEn ? 'Greek (Codex)' : 'Griego (Codex)'}
                   </button>
                 </div>
               </div>
 
               {chapterText.status === 'loading' && (
-                <p className="teo-media__status">Cargando versículos del capítulo…</p>
+                <p className="teo-media__status">
+                  {isEn ? 'Loading chapter verses...' : 'Cargando versículos del capítulo…'}
+                </p>
               )}
               {chapterText.status === 'error' && (
-                <p className="teo-media__status">No se pudo cargar el texto en este idioma.</p>
+                <p className="teo-media__status">
+                  {isEn
+                    ? 'Could not load the text in this language.'
+                    : 'No se pudo cargar el texto en este idioma.'}
+                </p>
               )}
               {chapterText.status === 'ready' && (
                 <ol className="teo-media__verses">
                   {chapterText.items.map(v => (
                     <li key={v.n} className="teo-media__verse">
                       <span className="teo-media__vnum">{v.n}</span>
-                      <span lang={textLang === 'codex' ? 'el' : 'es'}>{v.text}</span>
+                      <span lang={textLang === 'codex' ? 'el' : isEn ? 'en' : 'es'}>{v.text}</span>
                     </li>
                   ))}
                 </ol>
@@ -175,14 +200,18 @@ export default function ChapterMediaStage({ media }) {
               </div>
               <figcaption className="teo-media__caption">{activeScene.caption}</figcaption>
               {scenes.length > 1 && (
-                <div className="teo-media__thumbs" role="tablist" aria-label="Escenas del capítulo">
+                <div
+                  className="teo-media__thumbs"
+                  role="tablist"
+                  aria-label={isEn ? 'Chapter scenes' : 'Escenas del capítulo'}
+                >
                   {scenes.map((sc, idx) => (
                     <button
                       key={sc.src}
                       type="button"
                       role="tab"
                       aria-selected={idx === sceneIdx}
-                      aria-label={`Escena ${idx + 1}`}
+                      aria-label={isEn ? `Scene ${idx + 1}` : `Escena ${idx + 1}`}
                       className={`teo-media__thumb ${idx === sceneIdx ? 'is-active' : ''}`}
                       onClick={() => setSceneIdx(idx)}
                     >

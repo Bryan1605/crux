@@ -68,6 +68,7 @@ const EN_NAV = [
     bgColor: '#1b1b21',
     textColor: '#f4f4f5',
     links: [
+      { label: 'Systematic Theology (4 Volumes)', href: '/en/theology/', ariaLabel: 'Systematic Theology of Partial Preterism in English' },
       { label: '100 Questions (Shincheonji)', href: '/en/apologetics/shincheonji/', ariaLabel: '100 questions for Shincheonji, only with the Bible' },
       { label: 'What Does Shincheonji Believe?', href: '/en/apologetics/shincheonji/doctrine/', ariaLabel: 'Documentary analysis of Shincheonji teachings' },
       { label: 'Apologetic Treatise (6 Chapters)', href: '/en/apologetics/shincheonji/treatise/', ariaLabel: 'Full 6-chapter apologetic treatise and printable trifolds' },
@@ -95,6 +96,7 @@ const EN_NAV = [
 ];
 
 const EN_FOOTER_LINKS = [
+  { label: 'Systematic Theology', href: '/en/theology/' },
   { label: '100 Questions', href: '/en/apologetics/shincheonji/' },
   { label: 'Doctrine Analysis', href: '/en/apologetics/shincheonji/doctrine/' },
   { label: 'Apologetic Treatise', href: '/en/apologetics/shincheonji/treatise/' },
@@ -102,7 +104,7 @@ const EN_FOOTER_LINKS = [
   { label: 'Bible (WEB)', href: '/en/bible/' },
   { label: 'Author', href: '/autor/' },
   { label: 'Español (Inicio)', href: '/' },
-  { label: 'Shincheonji (ES)', href: '/apologetica/shincheonji/' }
+  { label: 'Teología (ES)', href: '/teologia/' }
 ];
 
 function SiteFooter({ site, isEn = false }) {
@@ -272,6 +274,8 @@ function AppShell({ site }) {
             element={<ApologeticaRuta lang="en" routeMode="guide" />}
           />
           <Route path="/en/bible" element={<BibliaWeb />} />
+          <Route path="/en/theology" element={<TeologiaSistematica lang="en" />} />
+          <Route path="/en/theology/:tomo/:capitulo" element={<TeologiaSistematica lang="en" />} />
           {import.meta.env.DEV && <Route path="/admin" element={<Admin />} />}
           <Route path="*" element={<NotFound />} />
         </Routes>
