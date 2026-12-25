@@ -276,13 +276,15 @@ export function siteRoutes() {
     {
       path: '/biblia',
       title: `Biblia Patrística — ${brand}`,
-      description: 'Los Padres de la Iglesia: sus cartas, homilías y tratados, del siglo I al VIII.',
+      description:
+        'Biblia Patrística completa en español: cartas, homilías y tratados de los Padres de la Iglesia desde el siglo I al VIII con citas bíblicas verificadas.',
       type: 'website',
       lastmod: '2026-11-15',
       prerenderFn: () =>
         renderIndexPrerender({
           heading: 'Biblia Patrística — Padres de la Iglesia (siglos I–VIII)',
-          description: 'Los Padres de la Iglesia: sus cartas, homilías y tratados, del siglo I al VIII.',
+          description:
+            'Biblia Patrística completa en español: cartas, homilías y tratados de los Padres de la Iglesia desde el siglo I al VIII con citas bíblicas verificadas.',
           sections: [
             {
               title: 'Lectores bíblicos y exegéticos en Crux',
@@ -304,6 +306,11 @@ export function siteRoutes() {
         'La Nueva Traducción Viviente completa, versículo a versículo: 39 libros del Antiguo Testamento y 27 del Nuevo, en rejilla o en pliego de dos páginas, con sus notas del traductor y un buscador por palabras.',
       type: 'website',
       lastmod: '2026-11-29',
+      alternates: [
+        { hreflang: 'es', path: '/biblia/ntv' },
+        { hreflang: 'en', path: '/en/bible' },
+        { hreflang: 'x-default', path: '/biblia/ntv' }
+      ],
       prerenderFn: () =>
         renderIndexPrerender({
           heading: 'Biblia NTV completa — Antiguo y Nuevo Testamento',
@@ -430,6 +437,11 @@ export function siteRoutes() {
       type: 'website',
       ogImage: OG_IMAGE,
       lastmod: WEB_BIBLE_DATES.updated,
+      alternates: [
+        { hreflang: 'es', path: '/biblia/ntv' },
+        { hreflang: 'en', path: '/en/bible' },
+        { hreflang: 'x-default', path: '/biblia/ntv' }
+      ],
       breadcrumbs: [
         { label: 'Home', to: '/en/apologetics/shincheonji/' },
         { label: 'World English Bible', to: '/en/bible/' }
@@ -454,13 +466,13 @@ export function siteRoutes() {
     {
       path: '/concilios',
       title: `${brand} — Concilios y herejías`,
-      description: `${nConcilios} concilios y ${nHerejias} herejías de la historia de la Iglesia: año, decisiones y a quién condenaron.`,
+      description: `${nConcilios} concilios ecuménicos y ${nHerejias} herejías de la historia de la Iglesia (siglos I–VIII): fechas, decisiones, doctrinas condenadas y monografías en español.`,
       type: 'website',
       lastmod: '2026-11-01',
       prerenderFn: () =>
         renderIndexPrerender({
           heading: 'Concilios ecuménicos y herejías de la historia de la Iglesia',
-          description: `${nConcilios} concilios y ${nHerejias} herejías de la historia de la Iglesia: año, decisiones y a quién condenaron.`,
+          description: `${nConcilios} concilios ecuménicos y ${nHerejias} herejías de la historia de la Iglesia (siglos I–VIII): fechas, decisiones, doctrinas condenadas y monografías en español.`,
           sections: [
             {
               title: 'Monografías disponibles',
@@ -559,7 +571,8 @@ export function siteRoutes() {
     {
       path: '/videos',
       title: `${brand} — Videos`,
-      description: seo.description || '',
+      description:
+        'Vídeos de estudio bíblico, apologética y análisis del Codex Sinaiticus en español, organizados por temas y libros para acompañar cada ficha de Crux.',
       type: 'website',
       videos,
       indexable: false

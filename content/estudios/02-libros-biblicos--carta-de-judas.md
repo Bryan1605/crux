@@ -226,13 +226,13 @@ Su respuesta tiene tres pasos: (1) **recordar los juicios del pasado** (Israel, 
 
 ## Fuentes
 
-- **Biblia NTV**: Nueva Traducción Viviente (NTV) — Judas 1:1-25 (líneas 82074-82158); notas al pie `[a]`-`[j]` (líneas 97645-97678); tabla editorial de autores (línea 97983)
+- **Biblia NTV**: Nueva Traducción Viviente (NTV) — Judas 1:1-25; notas al pie `[a]`-`[j]`; tabla editorial de autores de la edición NTV
 - **Patrística**: Biblia Patrística Completa — sin menciones de la carta de Judas
 
 ## Conexiones y lectura bíblica
 
-- **[Ficha canónica del libro de Judas](/biblia/libros/judas/)** — autoría, recepción patrística y notas críticas del códice.
-- **[Leer Judas 1 en la Biblia NTV](/biblia/ntv/?libro=judas&cap=1)** — texto bíblico completo con notas al pie.
+- [**Ficha canónica del libro de Judas**](/biblia/libros/judas/) — autoría, recepción patrística y notas críticas del códice.
+- [**Leer Judas 1 en la Biblia NTV**](/biblia/ntv/?libro=judas&cap=1) — texto bíblico completo con notas al pie.
 - [Judas Tadeo](/estudio/03-personajes--apostoles--12-judas-tadeo/) — examen de su identidad en el Nuevo Testamento.
 - [Pedro](/estudio/03-personajes--apostoles--01-pedro/) — su segunda carta trata un peligro semejante (2 Pedro 2).
 - [Pablo](/estudio/03-personajes--apostoles--02-pablo/) — la gracia y el libertinaje en Romanos 6:15.

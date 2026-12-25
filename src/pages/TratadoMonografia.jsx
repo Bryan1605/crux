@@ -393,7 +393,10 @@ function TratadoFolioReader({ tratado, chapter }) {
     el.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
   };
 
-  const witnesses = useMemo(() => witnessesForIds(chapter.witnesses || []), [chapter]);
+  const witnesses = useMemo(
+    () => witnessesForIds(chapter.witnesses || [], 'es', tratado.id || 'ley-de-cristo'),
+    [chapter, tratado.id]
+  );
 
   return (
     <main id="main" className={`tr-reader teo-papel--${paper}`}>
@@ -580,6 +583,8 @@ function TratadoFolioReader({ tratado, chapter }) {
           {witnesses.length > 0 && (
             <ConcilioWitnessChamber
               witnesses={witnesses}
+              eyebrowLabel="Cámara de testigos · La Ley de Cristo"
+              verdictLabel="Dictamen ante la Escritura:"
               title="Testigos Patrísticos y Reformados del Capítulo"
               subtitle="Voces tempranas de los siglos I al III y síntesis reformada citadas en este capítulo."
             />
@@ -745,17 +750,21 @@ export default function TratadoMonografia() {
     return <TratadoFolioReader tratado={tratado} chapter={chapter} />;
   }
 
-  const featuredWitnesses = witnessesForIds([
-    'didaje',
-    'ignacio',
-    'bernabe',
-    'diogneto',
-    'justino',
-    'ireneo',
-    'tertuliano',
-    'agustin',
-    'turrettini'
-  ]);
+  const featuredWitnesses = witnessesForIds(
+    [
+      'didaje',
+      'ignacio',
+      'bernabe',
+      'diogneto',
+      'justino',
+      'ireneo',
+      'tertuliano',
+      'agustin',
+      'turrettini'
+    ],
+    'es',
+    tratado.id || 'ley-de-cristo'
+  );
 
   const showImgCover = Boolean(tratado.cover && !coverFailed);
 
@@ -896,6 +905,8 @@ export default function TratadoMonografia() {
         <div className="container">
           <ConcilioWitnessChamber
             witnesses={featuredWitnesses}
+            eyebrowLabel="Cámara de testigos · La Ley de Cristo"
+            verdictLabel="Dictamen ante la Escritura:"
             title="Testigos Patrísticos y Reformados de la Nova Lex"
             subtitle="Recorre las voces de los siglos I al XVII que definieron la Ley de Cristo frente al yugo mosaico."
           />

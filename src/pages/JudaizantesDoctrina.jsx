@@ -388,7 +388,7 @@ function DoctrinaFolioReader({ monograph, chapter }) {
     el.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
   };
 
-  const witnesses = useMemo(() => witnessesForIds(chapter.witnesses || []), [chapter]);
+  const witnesses = useMemo(() => witnessesForIds(chapter.witnesses || [], 'es', 'concilio'), [chapter]);
 
   return (
     <main id="main" className={`tr-reader teo-papel--${paper}`}>
@@ -571,6 +571,8 @@ function DoctrinaFolioReader({ monograph, chapter }) {
           {witnesses.length > 0 && (
             <ConcilioWitnessChamber
               witnesses={witnesses}
+              eyebrowLabel="Cámara de testigos · Apologética"
+              verdictLabel="Dictamen ante la Escritura:"
               title="Testigos Históricos y Patrísticos del Capítulo"
               subtitle="Testimonios del Segundo Templo, Padres prenicenos y síntesis reformada citados en este análisis."
             />
@@ -737,20 +739,24 @@ export default function JudaizantesDoctrina({ capSlug = '' }) {
     return <DoctrinaFolioReader monograph={monograph} chapter={chapter} />;
   }
 
-  const featuredWitnesses = witnessesForIds([
-    'filon',
-    'josefo',
-    'didaje',
-    'ignacio',
-    'bernabe',
-    'diogneto',
-    'justino',
-    'eusebio',
-    'ireneo',
-    'tertuliano',
-    'crisostomo',
-    'turrettini'
-  ]);
+  const featuredWitnesses = witnessesForIds(
+    [
+      'filon',
+      'josefo',
+      'didaje',
+      'ignacio',
+      'bernabe',
+      'diogneto',
+      'justino',
+      'eusebio',
+      'ireneo',
+      'tertuliano',
+      'crisostomo',
+      'turrettini'
+    ],
+    'es',
+    'concilio'
+  );
 
   const showImgCover = Boolean(monograph.cover && !coverFailed);
 
@@ -889,6 +895,8 @@ export default function JudaizantesDoctrina({ capSlug = '' }) {
         <div className="container">
           <ConcilioWitnessChamber
             witnesses={featuredWitnesses}
+            eyebrowLabel="Cámara de testigos · Apologética"
+            verdictLabel="Dictamen ante la Escritura:"
             title="Testigos Históricos: Segundo Templo, Padres y Reforma"
             subtitle="Doce voces históricas que desmienten el mito constantiniano y respaldan la libertad del Nuevo Pacto."
           />

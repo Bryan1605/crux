@@ -9,12 +9,19 @@
 export const SHINCHEONJI_PATH = '/apologetica/shincheonji';
 export const SHINCHEONJI_EN_PATH = '/en/apologetics/shincheonji';
 
+const htmlLen = s =>
+  String(s || '')
+    .replace(/&/g, '&amp;')
+    .replace(/"/g, '&quot;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;').length;
+
 function fitDescription(candidatos) {
-  const exact = candidatos.find(c => c.length >= 140 && c.length <= 160);
+  const exact = candidatos.find(c => c.length >= 140 && htmlLen(c) <= 160);
   if (exact) return exact;
-  const picked = candidatos.find(c => c.length <= 160) || candidatos[candidatos.length - 1];
-  if (picked.length > 160) {
-    const cut = picked.slice(0, 159);
+  const picked = candidatos.find(c => htmlLen(c) <= 160) || candidatos[candidatos.length - 1];
+  if (htmlLen(picked) > 160) {
+    const cut = picked.slice(0, 155);
     const sp = cut.lastIndexOf(' ');
     return `${(sp > 100 ? cut.slice(0, sp) : cut).replace(/[,:;.\s]+$/, '')}.`;
   }

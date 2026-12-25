@@ -615,7 +615,8 @@ if (WITH_BROWSER) {
   await wait(250);
   check('Diccionario (móvil): Escape cierra el panel', (await page.$('.lex')) === null);
 
-  await page.setViewport({ width: 1440, height: 950 });
+  await page.setViewport({ width: 1440, height: 950, isMobile: false, hasTouch: false });
+  await page.waitForSelector('#exg-search', { visible: true, timeout: 6000 });
   await page.click('#exg-search');
   await page.type('#exg-search', 'nacer de nuevo');
   await page.waitForSelector('.bsearch__hit', { timeout: 4000 });
@@ -675,6 +676,7 @@ if (WITH_BROWSER) {
   );
 
   await visit(`${BASE}/estudio/01-fundamentos--33-resurreccion-de-cristo`, 'estudio-cta');
+  await page.waitForSelector('.bcta__card', { timeout: 6000 });
   const ctaEstudio = await page.$$eval('.bcta__card', els => els.map(el => el.getAttribute('href')));
   check(
     'CTAs: un estudio enlaza su pasaje (1 Corintios 15:17) en los tres lectores',

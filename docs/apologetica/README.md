@@ -31,8 +31,9 @@ Estado actual (2026-12): `shincheonji` (ES + EN), `adventismo`, `dispensacionali
 
 1. `AGENTS.md` (raíz de `Web Crux/`) — reglas del proyecto, SEO, hosts, comandos.
 2. `docs/proyecto-biblico/README.md` — fuentes, licencias, etiquetas `[NTV]` / `[Estudio]`.
-3. Este `README.md` → `METODOLOGIA.md` → `PASO-A-PASO.md` → `DISENO.md`.
-4. Un fascículo ya publicado como modelo: `scripts/apologetica-data/dispensacionalismo.mjs` (preguntas) y `content/apologetica/adventismo-doctrina.json` (doctrina con patrística).
+3. [`../METODOLOGIA-ESTUDIOS-TRATADOS-Y-AUDITORIA.md`](../METODOLOGIA-ESTUDIOS-TRATADOS-Y-AUDITORIA.md) — metodología unificada de investigación, uso obligatorio de `crux-ficha-design` / `crux-tratado-design` y checklist de auditoría en 4 niveles.
+4. Este `README.md` → `METODOLOGIA.md` → `PASO-A-PASO.md` → `DISENO.md`.
+5. Un fascículo ya publicado como modelo: `scripts/apologetica-data/dispensacionalismo.mjs` (preguntas) y `content/apologetica/adventismo-doctrina.json` (doctrina con patrística).
 
 ## Las cinco reglas que no se negocian
 

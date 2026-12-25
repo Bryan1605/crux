@@ -225,14 +225,18 @@ try {
   await wait(2200);
   const temasState = await temas.evaluate(() => ({
     h1: document.querySelector('.page-head h1')?.textContent.trim(),
-    cats: [...document.querySelectorAll('.temas__cat')].map(a => a.getAttribute('href')),
+    cats: [...document.querySelectorAll('section[aria-labelledby="temas-categorias"] .temas__cat')].map(a =>
+      a.getAttribute('href')
+    ),
     chips: [...document.querySelectorAll('.temas__cloud .chip')].map(a => a.getAttribute('href'))
   }));
   check('título de /temas', temasState.h1 === 'Temas', temasState.h1);
   check('una tarjeta por categoría', temasState.cats.length === N_CATEGORIAS, `${temasState.cats.length}/${N_CATEGORIAS}`);
   check(
     'cada categoría enlaza al índice filtrado',
-    temasState.cats.every(h => h && h.startsWith('/estudio?cat=')),
+    temasState.cats.every(
+      h => h && (h.startsWith('/estudio/?cat=') || h.startsWith('/estudio?cat=') || h === '/biblia/libros/')
+    ),
     temasState.cats.slice(0, 3).join(', ')
   );
   check('nube de temas poblada', temasState.chips.length >= 100, `${temasState.chips.length} temas`);
@@ -266,21 +270,30 @@ try {
   }));
   check('enlaces Buscar y Temas en navegación/pie', nav.buscar >= 1 && nav.temas >= 1, JSON.stringify(nav));
 
-  // El panel de navegación tiene altura fija: ningún grupo debe recortar enlaces.
-  await temas.evaluate(() => document.querySelector('.hamburger-menu')?.click());
-  await wait(900);
-  const navFit = await temas.evaluate(() => {
-    const navBottom = document.querySelector('.card-nav')?.getBoundingClientRect().bottom ?? 0;
-    return [...document.querySelectorAll('.nav-card')].map(card => ({
-      label: card.querySelector('.nav-card-label')?.textContent.trim(),
-      overflow: card.scrollHeight - card.clientHeight,
-      lastBottom: Math.round(card.querySelector('.nav-card-link:last-child')?.getBoundingClientRect().bottom ?? 0),
-      navBottom: Math.round(navBottom)
-    }));
-  });
+  // Los paneles del menú de navegación no deben recortar enlaces.
+  const navTriggers = await temas.$$('.snav__trigger');
+  const navFit = [];
+  for (let i = 0; i < navTriggers.length; i++) {
+    await navTriggers[i].click();
+    await wait(300);
+    const info = await temas.evaluate(() => {
+      const panel = document.querySelector('.snav__panel.is-open');
+      if (!panel) return null;
+      const pRect = panel.getBoundingClientRect();
+      const last = panel.querySelector('.snav__panel-link:last-child');
+      const lastBottom = Math.round(last?.getBoundingClientRect().bottom ?? 0);
+      return {
+        overflow: panel.scrollHeight - panel.clientHeight,
+        lastBottom,
+        panelBottom: Math.round(pRect.bottom),
+        links: panel.querySelectorAll('.snav__panel-link').length
+      };
+    });
+    if (info) navFit.push(info);
+  }
   check(
     'el menú no recorta enlaces',
-    navFit.length > 0 && navFit.every(c => c.overflow <= 1 && c.lastBottom <= c.navBottom + 1),
+    navFit.length > 0 && navFit.every(c => c.overflow <= 1 && c.lastBottom <= c.panelBottom + 1 && c.links > 0),
     JSON.stringify(navFit)
   );
 

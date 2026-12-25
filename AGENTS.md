@@ -4,7 +4,10 @@ Guía operativa para trabajar en **`Web Crux/`**. Todo se ejecuta desde esta car
 
 > El `../AGENTS.md` es un resumen del portafolio completo y puede quedar desfasado.
 > Para Web Crux mandan este archivo, `package.json` y los scripts. El proyecto
-> bíblico tiene su propia memoria en **`docs/proyecto-biblico/`**.
+> bíblico tiene su propia memoria en **`docs/proyecto-biblico/`**, la guía de
+> fascículos en **`docs/apologetica/`** y el manual maestro de investigación,
+> tratados, concilios, fichas y auditoría en
+> **`docs/METODOLOGIA-ESTUDIOS-TRATADOS-Y-AUDITORIA.md`**.
 
 ## Arranque
 
@@ -84,6 +87,7 @@ npm run dev        # http://localhost:5173/  (panel /admin solo en dev)
 11. **No reformatees `public/textos/biblia-patristica.md`** ni los textos fuente sin necesidad; `qa:biblia` verifica su geometría y contenido. Es una **copia** del original del usuario, `D:\Biblia\BibliaPatristica\Biblia_Patristica_Completa.md` (allí se traduce y se corrige; los estudios citan ese archivo por número de línea). Para actualizarla se copia tal cual y solo se pasan los fines de línea a LF (el repo usa `eol=lf`); las correcciones de texto se hacen en el original, no aquí.
 12. **NTV es una traducción con derechos** (Tyndale House Foundation). No la trates como dominio público ni etiquetes una traducción nueva como NTV. Las traducciones nuevas del Codex son obras derivadas con **CC BY-NC-SA 3.0** y etiqueta «Traducción de trabajo · Borrador».
 13. **El proyecto bíblico tiene reglas propias**: antes de tocar hebreo, traducciones o fichas, lee `docs/proyecto-biblico/README.md`. No inventes fechas, consensos ni fuentes.
+14. **Skills y auditoría de estudios, tratados y concilios**: al investigar, redactar o auditar fichas individuales o tratados/concilios multicapítulo, lee `docs/METODOLOGIA-ESTUDIOS-TRATADOS-Y-AUDITORIA.md` y aplica obligatoriamente las skills **`crux-ficha-design`** (fichas y guías) o **`crux-tratado-design`** (tratados y concilios).
 
 ## Antes de terminar
 

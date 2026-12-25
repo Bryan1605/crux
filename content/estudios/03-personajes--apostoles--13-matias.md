@@ -195,8 +195,8 @@ Precisamente por eso su caso enseña algo sobre **cómo el NT define el apostola
 | Oración y sorteo | Hechos 1:24-26 | El único caso en el NT; cómo lo lee la patrística |
 | Salmo 69 y Salmo 109 | Hechos 1:20 + nota `[e]` | Qué dicen los salmos citados y a quién se aplican |
 | José Barsabás (Justo) | Hechos 1:23 | El candidato no elegido: qué dice (y qué no dice) el NT |
-| La "profecía en un salmo" | Tertuliano, DPR 20 (línea 4143) | Cómo usaban los Padres la cita del Salmo |
-| La "plenitud de los apóstoles" | Ireneo, AH III.12 (línea 3355) | El número doce como símbolo de restauración |
+| La "profecía en un salmo" | Tertuliano, *De Praescriptione Haereticorum* 20 | Cómo usaban los Padres la cita del Salmo |
+| La "plenitud de los apóstoles" | Ireneo, *Adversus Haereses* III.12 | El número doce como símbolo de restauración |
 
 ### 6.3 Dudas abiertas
 
@@ -207,8 +207,8 @@ Precisamente por eso su caso enseña algo sobre **cómo el NT define el apostola
 
 ## Fuentes
 
-- **Biblia NTV**: Nueva Traducción Viviente (NTV) — Hechos 1:15-26 (líneas 72055-72085); notas `[d]` (línea 95446) y `[e]` (línea 95449)
-- **Patrística**: Biblia Patrística Completa — Tertuliano, *De Praescriptione Haereticorum* 20 (línea 4143); Ireneo, *Adversus Haereses* III.12 (línea 3355). Es la **única** mención nominal de Matías en todo el corpus (línea 4143); Ireneo narra el episodio pero no lo nombra
+- **Biblia NTV**: Nueva Traducción Viviente (NTV) — Hechos 1:15-26; notas `[d]` y `[e]` de la edición NTV
+- **Patrística**: Biblia Patrística Completa — Tertuliano, *De Praescriptione Haereticorum* 20; Ireneo, *Adversus Haereses* III.12. La obra de Tertuliano es la **única** mención nominal de Matías en todo el corpus; Ireneo narra el episodio pero no lo nombra
 
 ## Conexiones
 

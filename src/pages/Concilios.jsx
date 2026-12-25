@@ -12,7 +12,7 @@ export default function Concilios() {
   const site = useSite();
   useSeo({
     title: `${site.marca.nombre} — Concilios y herejías`,
-    description: `${CONCILIOS_LIST.length} concilios y ${HEREJIAS_LIST.length} herejías de la historia de la Iglesia: año, decisiones y a quién condenaron.`
+    description: `${CONCILIOS_LIST.length} concilios ecuménicos y ${HEREJIAS_LIST.length} herejías de la historia de la Iglesia (siglos I–VIII): fechas, decisiones, doctrinas condenadas y monografías en español.`
   });
 
   return (

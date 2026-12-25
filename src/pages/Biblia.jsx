@@ -467,7 +467,7 @@ export default function Biblia() {
       : `Biblia Patrística — ${site.marca.nombre}`,
     description: page
       ? `Biblia Patrística, página ${page.folio} de ${totalPages}: ${seoSection || ''}`.trim()
-      : 'Los Padres de la Iglesia: sus cartas, homilías y tratados, del siglo I al VIII.'
+      : 'Biblia Patrística completa en español: cartas, homilías y tratados de los Padres de la Iglesia desde el siglo I al VIII con citas bíblicas verificadas.'
   });
 
   /* ------------------------------ sub-render ------------------------------ */

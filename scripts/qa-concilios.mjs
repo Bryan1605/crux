@@ -7,9 +7,19 @@
  * Deja capturas en C:\Users\PC\AppData\Local\Temp\opencode\crux.
  */
 import puppeteer from 'puppeteer-core';
+import fs from 'node:fs';
 import { mkdir, mkdtemp } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+
+const CONCILIOS_DATA = JSON.parse(
+  fs.readFileSync(new URL('../content/concilios.json', import.meta.url), 'utf8')
+);
+const N_CONCILIOS = CONCILIOS_DATA.filter(x => x.tipo === 'concilio').length;
+const N_HEREJIAS = CONCILIOS_DATA.filter(x => x.tipo === 'herejia').length;
+const N_HEREJIAS_TIMELINE = new Set(
+  CONCILIOS_DATA.filter(x => x.tipo === 'concilio').flatMap(c => c.herejias || [])
+).size;
 
 const CHROME = 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
 const OUT = 'C:\\Users\\PC\\AppData\\Local\\Temp\\opencode\\crux';
@@ -65,8 +75,8 @@ try {
   }));
   check('título de la página', head.h1 === 'Concilios y herejías', head.h1);
   check('lead presente', head.lead);
-  check('tarjetas de concilios', head.councils === 8, `${head.councils}`);
-  check('tarjetas de herejías', head.heresies === 9, `${head.heresies}`);
+  check('tarjetas de concilios', head.councils === N_CONCILIOS, `${head.councils}/${N_CONCILIOS}`);
+  check('tarjetas de herejías', head.heresies === N_HEREJIAS, `${head.heresies}/${N_HEREJIAS}`);
 
   // Cada concilio: fecha, nombre, resumen y pie (estudio o «próximamente»).
   const cards = await page.$$eval('.concilios__card', els =>
@@ -144,8 +154,8 @@ try {
     herejias: document.querySelectorAll(".timeline__badge[data-tipo='herejia']").length,
     chips: [...document.querySelectorAll('.chips .timeline__chip, .chips .chip')].map(c => c.textContent.trim())
   }));
-  check('línea de tiempo con hitos de concilios', tlState.concilios === 8, `${tlState.concilios} concilios`);
-  check('línea de tiempo con hitos de herejías', tlState.herejias === 7, `${tlState.herejias} herejías`);
+  check('línea de tiempo con hitos de concilios', tlState.concilios === N_CONCILIOS, `${tlState.concilios}/${N_CONCILIOS} concilios`);
+  check('línea de tiempo con hitos de herejías', tlState.herejias === N_HEREJIAS_TIMELINE, `${tlState.herejias}/${N_HEREJIAS_TIMELINE} herejías`);
   check('total de hitos crece con concilios', tlState.total >= 40, `${tlState.total} hitos`);
   check('chips de filtro incluyen Concilio y Herejía',
     tlState.chips.some(c => c.includes('Concilio')) && tlState.chips.some(c => c.includes('Herejía')),
@@ -162,7 +172,7 @@ try {
     all: [...document.querySelectorAll('.timeline__badge')].every(b => b.dataset.tipo === 'concilio')
   }));
   check('filtro Concilio muestra solo concilios',
-    filtered.cards === 8 && filtered.all,
+    filtered.cards === N_CONCILIOS && filtered.all,
     `${filtered.cards} tarjetas · todos concilio=${filtered.all}`);
 
   await browser.close();

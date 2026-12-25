@@ -240,5 +240,5 @@ Respuesta en cinco pasos:
 
 - **NTV**: todas las citas bíblicas (Nueva Traducción Viviente).
 - **Biblia Patrística Completa** (proyecto) — traducciones desde ANF (1885, dominio público):
-  - Didaché (~100), 1 Clemente (~96), Ignacio Ef 7:2 y saludos (~110), Policarpo Mart. 14 (~155), Justino 1 Apol 6 y 13 (~155), Atenágoras Embajada 10 y 12 (~177), Teófilo 2 Autólico 15 (~180), Ireneo AH 3.18.7, 3.19.1 y 5.16 (~185), Tertuliano Contra Práxeas 2, 19 y 30 (~213); acuñación de "trinitas" (línea 3684).
+  - Didaché (~100), 1 Clemente (~96), Ignacio Ef 7:2 y saludos (~110), Policarpo Mart. 14 (~155), Justino 1 Apol 6 y 13 (~155), Atenágoras Embajada 10 y 12 (~177), Teófilo 2 Autólico 15 (~180), Ireneo AH 3.18.7, 3.19.1 y 5.16 (~185), Tertuliano Contra Práxeas 2, 19 y 30 (~213; acuñación de «trinitas» en *De Pudicitia* 21).
 - **Códices**: Codex Sinaiticus (s. IV; contiene NT + Bernabé + Hermas); Codex Alexandrinus (s. V; contiene 1 Clemente); Martirio de Policarpo en manuscrito griego del s. X.

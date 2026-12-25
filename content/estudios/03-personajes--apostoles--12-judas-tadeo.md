@@ -66,7 +66,7 @@ Para orientarse, conviene ver que "Judas" era un nombre común:
 
 La patrística recogida localmente (`Biblia_Patristica_Completa.md`) **no contiene ni una sola mención** de "Tadeo", "Lebeo" ni de este apóstol.
 
-Hay, sin embargo, una **trampa**: el archivo incluye bajo el encabezado "**Fragmento 3 - Sobre Judas**" (línea 1057) la frase: "Judas anduvo en este mundo como un ejemplo de impiedad".
+Hay, sin embargo, una **trampa**: el archivo incluye bajo el encabezado "**Fragmento 3 - Sobre Judas**" (Papías de Hierápolis) la frase: "Judas anduvo en este mundo como un ejemplo de impiedad".
 
 Ese fragmento de Papías **no habla de Judas Tadeo**: se refiere a **Judas Iscariote** (es el testimonio sobre su muerte que recoge Eusebio). **No debe usarse** como fuente sobre este apóstol.
 
@@ -181,7 +181,7 @@ Su único diálogo registrado —la pregunta de Juan 14:22— provoca una de las
 ## Fuentes
 
 - **Biblia NTV**: Nueva Traducción Viviente (NTV) — Mateo 10:3 (+ nota `[bw]`); 13:55; Marcos 3:18; 6:3; Lucas 6:13-16; Juan 14:22-26; Hechos 1:13; 5:37; 15:22,27,32; Judas 1:1
-- **Patrística**: Biblia Patrística Completa — sin menciones de "Tadeo" ni "Lebeo"; el "Fragmento 3 - Sobre Judas" (línea 1057) se refiere a Judas Iscariote, no a este apóstol
+- **Patrística**: Biblia Patrística Completa — sin menciones de "Tadeo" ni "Lebeo"; el "Fragmento 3 - Sobre Judas" de Papías se refiere a Judas Iscariote, no a este apóstol
 
 ## Conexiones
 

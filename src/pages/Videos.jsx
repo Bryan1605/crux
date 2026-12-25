@@ -19,7 +19,12 @@ export default function Videos() {
   const [active, setActive] = useState(null);
   const dialogRef = useRef(null);
 
-  useSeo({ title: `${site.marca.nombre} — Videos`, description: site.seo.description, noIndex: true });
+  useSeo({
+    title: `${site.marca.nombre} — Videos`,
+    description:
+      'Vídeos de estudio bíblico, apologética y análisis del Codex Sinaiticus en español, organizados por temas y libros para acompañar cada ficha de Crux.',
+    noIndex: true
+  });
   const jsonLd = useMemo(
     () =>
       pageGraphSchema({

@@ -34,9 +34,13 @@ export default function ConcilioWitnessChamber({
   witnesses = [],
   lang = 'es',
   title = 'Cámara de Testigos en Sesión',
-  subtitle = 'Recorre en orden cronológico las voces históricas, patrísticas y reformadas que atestiguan la libertad gentil de Hechos 15.'
+  subtitle = 'Recorre en orden cronológico las voces históricas, patrísticas y reformadas que atestiguan la libertad gentil de Hechos 15.',
+  eyebrowLabel,
+  verdictLabel
 }) {
   const isEn = lang === 'en';
+  const resolvedEyebrow = eyebrowLabel || (isEn ? 'Council in session' : 'Concilio en sesión');
+  const resolvedVerdict = verdictLabel || (isEn ? 'Testimony before Scripture:' : 'Dictamen ante el Concilio:');
   const titleId = useId();
   const [era, setEra] = useState('all');
   const [activeId, setActiveId] = useState(() => witnesses[0]?.id || '');
@@ -104,8 +108,8 @@ export default function ConcilioWitnessChamber({
           <p className="chamber__eyebrow">
             <span className="chamber__pulse" aria-hidden="true" />
             {isEn
-              ? `Council in session · ${filtered.length} ${filtered.length === 1 ? 'witness' : 'witnesses'}`
-              : `Concilio en sesión · ${filtered.length} ${filtered.length === 1 ? 'testigo' : 'testigos'}`}
+              ? `${resolvedEyebrow} · ${filtered.length} ${filtered.length === 1 ? 'witness' : 'witnesses'}`
+              : `${resolvedEyebrow} · ${filtered.length} ${filtered.length === 1 ? 'testigo' : 'testigos'}`}
           </p>
           <h2 id={titleId} className="chamber__title">
             {title}
@@ -244,7 +248,7 @@ export default function ConcilioWitnessChamber({
 
           {current.verdict && (
             <p className="chamber__verdict">
-              <strong>{isEn ? 'Testimony before Scripture:' : 'Dictamen ante el Concilio:'}</strong> {current.verdict}
+              <strong>{resolvedVerdict}</strong> {current.verdict}
             </p>
           )}
           <p className="chamber__note">{current.note}</p>

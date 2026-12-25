@@ -443,7 +443,10 @@ function ShincheonjiFolioReader({ monograph, chapter, lang = 'es' }) {
     el.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
   };
 
-  const witnesses = useMemo(() => witnessesForIds(chapter.witnesses || [], lang), [chapter, lang]);
+  const witnesses = useMemo(
+    () => witnessesForIds(chapter.witnesses || [], lang, 'shincheonji'),
+    [chapter, lang]
+  );
 
   return (
     <main id="main" className={`tr-reader teo-papel--${paper}`}>
@@ -686,6 +689,8 @@ function ShincheonjiFolioReader({ monograph, chapter, lang = 'es' }) {
             <ConcilioWitnessChamber
               witnesses={witnesses}
               lang={lang}
+              eyebrowLabel={isEn ? 'Witness chamber · Shincheonji' : 'Cámara de testigos · Shincheonji'}
+              verdictLabel={isEn ? 'Testimony before Scripture:' : 'Dictamen ante la Escritura:'}
               title={
                 isEn
                   ? 'Historical, Patristic & Reformed Witnesses in This Chapter'
@@ -788,7 +793,8 @@ function ShincheonjiTratadoIndex({ monograph, site, lang = 'es' }) {
     () =>
       witnessesForIds(
         ['josefo', 'didaje', 'ignacio', 'justino', 'ireneo', 'eusebio', 'tertuliano', 'crisostomo', 'agustin', 'turrettini'],
-        lang
+        lang,
+        'shincheonji'
       ),
     [lang]
   );
@@ -972,6 +978,8 @@ function ShincheonjiTratadoIndex({ monograph, site, lang = 'es' }) {
           <ConcilioWitnessChamber
             witnesses={featuredWitnesses}
             lang={lang}
+            eyebrowLabel={isEn ? 'Witness chamber · Shincheonji' : 'Cámara de testigos · Shincheonji'}
+            verdictLabel={isEn ? 'Testimony before Scripture:' : 'Dictamen ante la Escritura:'}
             title={
               isEn
                 ? 'Historical Witnesses: Patristics (Centuries I–V) & Reformation'

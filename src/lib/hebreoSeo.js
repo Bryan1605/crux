@@ -8,5 +8,5 @@
 export const hebreoSeo = brand => ({
   title: `Biblia Hebrea (WLC / OSHB) — ${brand}`,
   description:
-    'Antiguo Testamento completo en hebreo y arameo bíblico (Westminster Leningrad Codex / OSHB), lectura RTL con tipografía Ezra SIL, arameo marcado palabra por palabra y variantes ketiv/qere visibles.'
+    'Antiguo Testamento completo en hebreo y arameo bíblico (WLC / OSHB) con tipografía Ezra SIL, arameo marcado palabra por palabra y variantes ketiv/qere.'
 });

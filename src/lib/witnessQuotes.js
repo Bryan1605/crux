@@ -1,4 +1,4 @@
-import { CONCILIOS_WITNESSES, CONCILIOS_WITNESSES_EN } from '../data/conciliosWitnesses';
+import { WITNESS_PROFILES_EN, WITNESS_PROFILES_ES } from '../data/conciliosWitnesses';
 import { assetUrl } from './assets';
 
 /**
@@ -63,10 +63,10 @@ const AUTHOR_RULES = [
 
 function detectWitness(text, lang = 'es') {
   if (!text) return null;
-  const map = lang === 'en' ? CONCILIOS_WITNESSES_EN : CONCILIOS_WITNESSES;
+  const map = lang === 'en' ? WITNESS_PROFILES_EN : WITNESS_PROFILES_ES;
   for (const rule of AUTHOR_RULES) {
     if (rule.match.test(text)) {
-      return map[rule.id] || CONCILIOS_WITNESSES[rule.id] || null;
+      return map[rule.id] || WITNESS_PROFILES_ES[rule.id] || null;
     }
   }
   return null;
